@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v5.1.84",
-  "version": "5.1.84",
-  "hash": "a1r7JtOm7W0bjSldxsrz9+l76q0uFqPs9St03k761aM=",
+  "rev": "refs/tags/v5.1.86",
+  "version": "5.1.86",
+  "hash": "ToUJn5ZFL7c57Vj/iJmsbWIDFEPttctk90agTsvMqsM=",
   "paths": {
     ".agents/skills": ["codex-qa", "get-unpublished-changes", "github-triage", "hyperplan", "omomomo", "opencode-qa", "pre-publish-review", "publish", "remove-deadcode", "security-research", "senpi-qa", "tech-debt-audit", "work-with-pr"],
     "packages/omo-codex/plugin/components/comment-checker/skills": ["comment-checker"],
@@ -11,7 +11,7 @@
     "packages/omo-codex/plugin/components/teammode/skills": ["teammode"],
     "packages/omo-senpi/skills": ["give-me-tips", "init-deep", "mass-ulw", "omo-relay", "onboarding", "ultrawork", "ulw-loop", "ulw-plan", "ulw-research", "visualize"],
     "packages/omo-senpi/src/components/x-search": ["skill"],
-    "packages/shared-skills/skills": ["ast-grep", "browser", "coding-agent-sessions", "data-scientist", "debugging", "eval-integrity", "frontend", "git-master", "lsp-setup", "programming", "refactor", "remove-ai-slops", "review-work", "ultimate-browsing", "ulw-execute", "visual-qa"],
+    "packages/shared-skills/skills": ["ast-grep", "browser", "coding-agent-sessions", "data-scientist", "debugging", "eval-integrity", "frontend", "git", "github", "lsp-setup", "programming", "refactor", "remove-ai-slops", "review-work", "ultimate-browsing", "ulw-execute", "visual-qa"],
     "packages/skills-loader-core/src/features/builtin-skills": ["dev-browser"]
   }
 }
