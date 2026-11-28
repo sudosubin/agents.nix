@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v1.40.0",
-  "version": "1.40.0",
-  "hash": "niOWW6KbiKOmRJ7MDzFWC4sjTbyxbhnETxEzoXnFP4I=",
+  "rev": "refs/tags/v1.41.0",
+  "version": "1.41.0",
+  "hash": "vMBsepefWHqdBrqA9Ql9IOqJHYYfWtR99aGQ/ekQkBE=",
   "paths": {
     ".claude/skills": ["angualar-best-practices", "cdk-infrastructure", "cors-deployment", "cutting-a-release", "efficiency-review", "frontend-design", "kaizen-research", "kaizen-review-prep", "release-readout", "smoke-regression", "strands-release-review", "tailwind-ui", "usage-patterns-dashboard"],
-    "backend/scripts/seed_skills": ["skill_creator"]
+    "backend/scripts/seed_skills": ["skill_creator"],
+    "docs/examples/workflows/nsf-career-review": ["skill"]
   }
 }
