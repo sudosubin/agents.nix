@@ -1,0 +1,19 @@
+--- a/plugins/scrapely-app/scrapely-mcp/mcp.json
++++ b/plugins/scrapely-app/scrapely-mcp/mcp.json
+@@ -1,5 +1,6 @@
+ {
++  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+   "mcpServers": {
+-    "scrapely": { "type": "http", "url": "https://mcp.scrape.ly" }
++    "scrapely": { "type": "streamable-http", "url": "https://mcp.scrape.ly" }
+   }
+ }
+--- a/plugins/zeyu-j/centricmem-skill/mcp.json
++++ b/plugins/zeyu-j/centricmem-skill/mcp.json
+@@ -3,5 +3,5 @@
+   "mcpServers": {
+     "centricmem": {
+-      "type": "http",
++      "type": "streamable-http",
+       "url": "https://mem.centricmem.com/mcp"
+     }
