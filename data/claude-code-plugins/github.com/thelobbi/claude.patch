@@ -201,7 +201,7 @@
 +  "repository": "https://github.com/brookside-bi/infrastructure-template-generator",
    "provides": {
      "commands": 16,
-@@ -37,369 +36,200 @@
+@@ -37,369 +36,194 @@
      "hooks": 1
    },
 -  "agents": {
@@ -336,12 +336,6 @@
 +    "./agents/template-registry-manager.md",
 +    "./agents/gitops-generator.md",
 +    "./agents/council-coordinator.md"
-+  ],
-+  "skills": [
-+    "./skills/pattern-extraction",
-+    "./skills/template-validation",
-+    "./skills/harness-api-operations",
-+    "./skills/gitops-patterns"
 +  ],
 +  "commands": {
 +    "analyze": {
@@ -764,7 +758,7 @@
 +    ]
    },
    "configuration": {
-@@ -422,19 +252,21 @@
+@@ -422,19 +246,21 @@
      ]
    },
 -  "dependencies": {
@@ -812,7 +806,7 @@
 +  },
    "license": "MIT",
    "keywords": [
-@@ -16,46 +18,28 @@
+@@ -16,46 +18,25 @@
      "productivity"
    ],
 -  "agents": {
@@ -841,9 +835,6 @@
 -  },
 +  "agents": [
 +    "./agents/example-agent.md"
-+  ],
-+  "skills": [
-+    "./skills/example-skill"
 +  ],
    "commands": {
 -    "/example": {

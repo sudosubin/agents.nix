@@ -9,7 +9,7 @@
 +  },
    "repository": "https://github.com/kamranahmedse/developer-roadmap",
    "license": "SEE LICENSE IN LICENSE",
-@@ -23,34 +25,30 @@
+@@ -23,34 +25,21 @@
      "./agents/07-react-native-deploy.md"
    ],
 -  "commands": [
@@ -43,8 +43,7 @@
        "description": "Browse all 65+ developer roadmaps by category"
      }
 -  ],
-+  },
-   "skills": [
+-  "skills": [
 -    "./skills/react-native-basics/SKILL.md",
 -    "./skills/react-native-navigation/SKILL.md",
 -    "./skills/react-native-state/SKILL.md",
@@ -52,12 +51,6 @@
 -    "./skills/react-native-native-modules/SKILL.md",
 -    "./skills/react-native-testing/SKILL.md",
 -    "./skills/react-native-deployment/SKILL.md"
-+    "./skills/react-native-basics",
-+    "./skills/react-native-navigation",
-+    "./skills/react-native-state",
-+    "./skills/react-native-animations",
-+    "./skills/react-native-native-modules",
-+    "./skills/react-native-testing",
-+    "./skills/react-native-deployment"
-   ]
+-  ]
++  }
  }
