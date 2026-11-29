@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.128.0",
-  "version": "0.128.0",
-  "hash": "Dnypf4HQuLt609vnWNEOYEhGs+n4DuHRy/Xg0pLCsHQ=",
+  "rev": "refs/tags/v0.129.0",
+  "version": "0.129.0",
+  "hash": "CacMLIImj9lfpEsn5i4kq5GESenNNJGSG3dZXmgi4s8=",
   "paths": {
     ".agents/skills": ["verify-maestro"],
-    "src/plugins/skills": ["maestro-bundle", "maestro-coach", "maestro-council", "maestro-design", "maestro-questionnaire", "maestro-verify", "maestro-work"]
+    "src/plugins/skills": ["maestro-coach", "maestro-council", "maestro-design", "maestro-questionnaire", "maestro-topic", "maestro-verify", "maestro-work"]
   }
 }
