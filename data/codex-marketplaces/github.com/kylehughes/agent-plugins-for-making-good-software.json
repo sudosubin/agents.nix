@@ -1,11 +1,11 @@
 {
-  "rev": "88321dbd75d045a2400f9795fc15ed74be646b0d",
+  "rev": "18e2d68d8bda10ba8b6862756072ad8d0c65be7d",
   "version": "0-unstable-2026-11-28",
-  "hash": "EQQFBfvWcshLiVyj72mVlQOnHMqLtbwqvOePQUAZRbQ=",
+  "hash": "b2LXd5EUSlex2Nt7pli7YoqOgWk2WszQN7WnDgMYnlw=",
   "paths": {
     "": ["making-good-software"]
   },
   "plugins": {
-    "making-good-software": ["plugins/apple-platform", "plugins/universal"]
+    "making-good-software": ["plugins/apple-apps", "plugins/apple-ops", "plugins/swift", "plugins/universal"]
   }
 }
