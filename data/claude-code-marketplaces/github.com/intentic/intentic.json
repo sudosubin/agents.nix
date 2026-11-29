@@ -3,11 +3,14 @@
   "version": "1.433.0",
   "hash": "fhtGbPreZwVnE/3Nd8zw4CGeSAMWMohvpVWTFggSaHg=",
   "paths": {
-    "_sandbox/sandbox/claude-policy": ["intentic-policy"],
-    "_tools/registry-scan/seed": ["intentic"]
+    "_sandbox/sandbox/claude-policy": [
+      "intentic-policy"
+    ]
   },
   "plugins": {
-    "_sandbox/sandbox/claude-policy/intentic-policy": ["_sandbox/sandbox/claude-policy/plugins/intentic-guard"],
+    "_sandbox/sandbox/claude-policy/intentic-policy": [
+      "_sandbox/sandbox/claude-policy/plugins/intentic-guard"
+    ],
     "_tools/registry-scan/seed/intentic": []
   }
 }
