@@ -1,0 +1,11 @@
+{
+  "rev": "57441c96b10ac1250e60b8dcd867caed611fc091",
+  "version": "0-unstable-2026-10-28",
+  "hash": "BzL7lkKinCKBXBDLEjFmIowkFWImEkhCikxagOXHskY=",
+  "paths": {
+    "": ["crestron-ai-skills"]
+  },
+  "plugins": {
+    "crestron-ai-skills": ["plugins/crestron-ai-skills", "plugins/crestron-driver-extension"]
+  }
+}
