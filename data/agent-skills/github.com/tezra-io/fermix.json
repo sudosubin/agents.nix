@@ -1,0 +1,12 @@
+{
+  "rev": "refs/tags/v0.21.0",
+  "version": "0.21.0",
+  "hash": "+bGkcVxPSZdqcSqeqKrhjgmLBjBYBra/2Sq3fBjHcv8=",
+  "paths": {
+    "apps/fermix_core/priv/plugins/gmail/skills": ["gmail"],
+    "apps/fermix_core/priv/plugins/google_calendar/skills": ["google-calendar"],
+    "apps/fermix_core/priv/plugins/google_drive/skills": ["google-drive"],
+    "apps/fermix_core/priv/skills": ["browser_guidance", "self_knowledge"],
+    "benchmark/skills": ["fermix-audit"]
+  }
+}
