@@ -1,6 +1,6 @@
 --- a/.claude-plugin/plugin.json
 +++ b/.claude-plugin/plugin.json
-@@ -32,200 +32,52 @@
+@@ -32,201 +32,30 @@
    "repository": "https://github.com/pluginagentmarketplace/custom-plugin-game-developer",
    "agents": [
 -    {
@@ -88,8 +88,7 @@
        "description": "Browse hands-on game development projects from beginner to professional level with complete guides"
      }
 -  ],
-+  },
-   "skills": [
+-  "skills": [
 -    {
 -      "id": "game-design-theory",
 -      "name": "Game Design Theory",
@@ -216,26 +215,7 @@
 -      "file": "./skills/monetization-systems/SKILL.md",
 -      "description": "Monetization strategies, in-app purchases, battle passes, economy design, and player retention mechanics"
 -    }
-+    "./skills/game-design-theory",
-+    "./skills/level-design",
-+    "./skills/gameplay-mechanics",
-+    "./skills/game-engines",
-+    "./skills/programming-languages",
-+    "./skills/programming-architecture",
-+    "./skills/memory-management",
-+    "./skills/graphics-rendering",
-+    "./skills/shader-techniques",
-+    "./skills/particle-systems",
-+    "./skills/audio-systems",
-+    "./skills/daw-music",
-+    "./skills/networking-servers",
-+    "./skills/synchronization-algorithms",
-+    "./skills/game-servers",
-+    "./skills/optimization-performance",
-+    "./skills/game-tools-workflows",
-+    "./skills/ci-cd-automation",
-+    "./skills/asset-optimization",
-+    "./skills/publishing-platforms",
-+    "./skills/monetization-systems"
-   ],
+-  ],
++  },
    "documentation": {
+     "readme": "README.md",

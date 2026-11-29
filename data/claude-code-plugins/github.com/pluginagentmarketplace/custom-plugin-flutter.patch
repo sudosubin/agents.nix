@@ -9,7 +9,7 @@
 +  },
    "license": "SEE LICENSE IN LICENSE",
    "repository": "https://github.com/pluginagentmarketplace/custom-plugin-flutter.git",
-@@ -30,152 +32,44 @@
+@@ -30,153 +32,31 @@
    ],
    "agents": [
 -    {
@@ -109,8 +109,7 @@
 -      "path": "./commands/projects.md"
 -    }
 -  ],
-+  },
-   "skills": [
+-  "skills": [
 -    {
 -      "name": "custom-plugin-flutter-skill-ui",
 -      "displayName": "custom-plugin-flutter-skill-ui",
@@ -183,17 +182,7 @@
 -      "description": "Plugin development mastery - Platform channels, federated architecture, MethodChannel/EventChannel, iOS Swift/Android Kotlin integration, pub.dev publishing",
 -      "path": "./skills/plugins/SKILL.md"
 -    }
-+    "./skills/flutter-ui",
-+    "./skills/state-management",
-+    "./skills/backend-integration",
-+    "./skills/database-storage",
-+    "./skills/performance",
-+    "./skills/testing",
-+    "./skills/devops",
-+    "./skills/accessibility",
-+    "./skills/animations",
-+    "./skills/navigation",
-+    "./skills/localization",
-+    "./skills/plugins"
-   ],
+-  ],
++  },
    "metadata": {
+     "contentLines": 18500,
