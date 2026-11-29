@@ -23,32 +23,3 @@ Upstream-Revision: refs/tags/v2.4.0
 +- DOC_CONFIRM_GATE: required
 +- PREVIEW_CONFIRM_GATE: required
 +- HOST_PARITY: required
---- a/plugins/super-dev-codex/.codex-plugin/plugin.json
-+++ b/plugins/super-dev-codex/.codex-plugin/plugin.json
-@@ -10,7 +10,13 @@
-   "homepage": "https://github.com/shangyankeji/super-dev",
-   "repository": "https://github.com/shangyankeji/super-dev",
-   "license": "MIT",
--  "keywords": ["codex", "super-dev", "workflow", "skills", "agents"],
-+  "keywords": [
-+    "codex",
-+    "super-dev",
-+    "workflow",
-+    "skills",
-+    "agents"
-+  ],
-   "skills": "./skills/",
-   "interface": {
-     "displayName": "Super Dev for Codex",
-@@ -18,7 +24,10 @@
-     "longDescription": "Adds a Codex-local plugin surface for Super Dev so Codex App/Desktop can expose the same governed research -> docs -> confirmation -> implementation flow more consistently alongside AGENTS.md and Skills.",
-     "developerName": "Shangyan Technology",
-     "category": "Productivity",
--    "capabilities": ["Interactive", "Write"],
-+    "capabilities": [
-+      "Interactive",
-+      "Write"
-+    ],
-     "websiteURL": "https://github.com/shangyankeji/super-dev",
-     "privacyPolicyURL": "https://github.com/shangyankeji/super-dev/blob/main/README_EN.md",
-     "termsOfServiceURL": "https://github.com/shangyankeji/super-dev/blob/main/README_EN.md",
