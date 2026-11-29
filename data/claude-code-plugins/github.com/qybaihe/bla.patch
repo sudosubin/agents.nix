@@ -1,0 +1,9 @@
+--- a/.claude-plugin/plugin.json
++++ b/.claude-plugin/plugin.json
+@@ -11,5 +11,5 @@
+   "license": "MIT",
+   "skills": [
+-    "../.agents/skills/blind-llm-agents"
++    "./.agents/skills/blind-llm-agents"
+   ],
+   "mcpServers": {
