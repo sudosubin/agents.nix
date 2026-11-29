@@ -1,0 +1,13 @@
+--- a/.claude-plugin/marketplace.json
++++ b/.claude-plugin/marketplace.json
+@@ -32,10 +32,4 @@
+         },
+         {
+-            "name": "021-tooling-github",
+-            "source": "./skills/021-tooling-github",
+-            "description": "Use when you need the GitHub CLI (`gh`) to verify installation, list issues (all or by milestone) as markdown tables, fetch issue bodies and comments for analysis, or hand off to @014-agile-user-story when creating user stories from GitHub threads. Uses an interactive install gate — if `gh` is missing, ask whether to show installation guidance before any issue commands.",
+-            "version": "0.14.0-SNAPSHOT"
+-        },
+-        {
+             "name": "030-architecture-adr-general",
+             "source": "./skills/030-architecture-adr-general",
