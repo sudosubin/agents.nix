@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v1.0.23",
-  "version": "1.0.23",
-  "hash": "z+nhnOz808eCIuOFUIrBnY8UfEzU2eseCOZhoXyYpDI=",
+  "rev": "refs/tags/v1.0.31",
+  "version": "1.0.31",
+  "hash": "9IYi7SFHEo6lInG8HUFY3xy+fBeddRyJx5+bbB2qo6Q=",
   "paths": {
-    "plugins/copybook/skills": ["codebase-tips", "copybook", "design-tips", "launch-tips", "long-run-tips", "model-tips", "review-tips", "writing-tips"],
-    "standalone/coordinator/skills": ["coordinator", "parallel-goal-fleet"]
+    "plugins/coordinator/skills": ["coordinator", "parallel-goal-fleet"],
+    "plugins/copybook/skills": ["codebase-tips", "copybook", "design-tips", "launch-tips", "long-run-tips", "model-tips", "review-tips", "writing-tips"]
   }
 }
