@@ -70,6 +70,10 @@ jobs:
           uv sync --script ci/scripts/reconcile.py
           uvx ty@0.0.82 check --python "$(uv python find --script ci/scripts/reconcile.py)" ci/scripts ci/lib
 
+      - name: run CI tests
+        if: steps.changes.outputs.python == 'true'
+        run: uv run --no-project --with-editable ./ci/lib --python 3.15t -- python -m unittest discover -s ci/tests
+
       - name: check out the data
         if: steps.changes.outputs.nix == 'true' || steps.changes.outputs.website == 'true'
         run: git sparse-checkout add data

@@ -95,15 +95,18 @@ def open_pr(branch: str) -> int | None:
     return int(found) if found else None
 
 
-def propose(branch: str, title: str, body: str, retitle: bool = False) -> None:
-    number = open_pr(branch)
-    if number is None:
-        run(
-            "gh", "pr", "create", "--head", branch, "--base", "main",
-            "--title", title, "--body", body,
-        )  # fmt: skip
-    elif retitle:
-        run("gh", "pr", "edit", str(number), "--title", title, "--body", body)
+def create_pr(branch: str, title: str, body: str) -> None:
+    run(
+        "gh", "pr", "create", "--head", branch, "--base", "main",
+        "--title", title, "--body", body,
+    )  # fmt: skip
+
+
+def edit_pr(number: int, title: str, body: str) -> None:
+    run("gh", "pr", "edit", str(number), "--title", title, "--body", body)
+
+
+def enable_auto_merge(branch: str) -> None:
     merge = ["gh", "pr", "merge", "--auto", "--squash", branch]
     if subprocess.run(merge, check=False).returncode == 0:
         return
@@ -115,3 +118,12 @@ def propose(branch: str, title: str, body: str, retitle: bool = False) -> None:
     ).strip()  # fmt: skip
     if waiting != "true":
         raise OSError(f"could not set {branch} to merge")
+
+
+def propose(branch: str, title: str, body: str, retitle: bool = False) -> None:
+    number = open_pr(branch)
+    if number is None:
+        create_pr(branch, title, body)
+    elif retitle:
+        edit_pr(number, title, body)
+    enable_auto_merge(branch)

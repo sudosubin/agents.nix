@@ -75,6 +75,11 @@ is cut again each run, so a request that could not merge is rebuilt.
 
 A snapshot is the other way round: every package of a changed repository is built
 first, so each goes through a pull request of its own and merges once it builds.
+A signed snapshot commit records a fingerprint of the candidate, its patches, and
+its build inputs. A matching open pull request keeps its commit and check result;
+a different candidate updates the snapshot without overwriting changes on the
+branch. Changed build inputs get a fresh check even if the snapshot is identical.
+Open pull requests from before the fingerprint get one fresh check to record it.
 Those are titled the way nixpkgs titles a commit, so `git log` reads as a package
 history. Everything else keeps the ordinary `feat:`/`chore:` shape:
 

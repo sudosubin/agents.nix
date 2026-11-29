@@ -14,20 +14,14 @@ import json
 import logging
 import pathlib
 import re
-import subprocess
 import sys
 import typing
 
-from agents.nix import (
-    NOTE,
-    api,
-    blob_at,
-    configure_logging,
-    git,
-    open_pr,
-    propose,
-    put_file,
-    put_files,
+from agents.nix import NOTE, blob_at, configure_logging, git
+from agents.nix.snapshot_landing import (
+    Proposal,
+    publish_snapshot,
+    validation_basis,
 )
 
 log = logging.getLogger(__name__)
@@ -46,9 +40,9 @@ def short(rev: str) -> str:
     return rev[:7] if re.fullmatch(r"[0-9a-f]{40}", rev) else rev
 
 
-def propose_one(
-    file: str, base: str, forges: dict[str, str], unit: str
-) -> None:
+def proposal_for(
+    file: str, base: str, basis: str, forges: dict[str, str], unit: str
+) -> Proposal:
     key = file.removeprefix("data/").removesuffix(".json")
     kind, host, owner, repo = key.split("/")
     # the attribute path the flake exposes, which is what nixpkgs titles with
@@ -57,16 +51,6 @@ def propose_one(
 
     was = snapshot_at(base, file)
     now = snapshot_at("", file)
-    blob = blob_at(base, file)
-    # resetting an open PR to main closes it before the new commit arrives
-    if open_pr(branch) is None:
-        git("push", "-q", "--force", "origin", f"{base}:refs/heads/{branch}")
-    elif now is not None:
-        try:
-            blob = api(f"contents/{file}?ref={branch}")["sha"]
-        except subprocess.CalledProcessError:
-            blob = None
-
     if now is None:
         assert was is not None
         title = f"{attr}: remove"
@@ -74,11 +58,6 @@ def propose_one(
             "This repository was retired from collection. "
             f"It was last pinned at `{short(was['rev'])}`."
         )
-        patch = str(pathlib.Path(file).with_suffix(".patch"))
-        deleted: dict[str, bytes | None] = {file: None}
-        if blob_at(base, patch):
-            deleted[patch] = None
-        put_files(deleted, branch, title, base)
     else:
         rev, version = short(now["rev"]), now["version"]
         count = sum(map(len, now["paths"].values()))
@@ -98,11 +77,17 @@ def propose_one(
                 f"Pinned revision `{old}` → `{rev}`, packaging {packages}.\n\n"
                 f"https://github.com/{owner}/{repo}/compare/{old}...{rev}"
             )
-        content = git("show", f":{file}").encode()
-        put_file(file, branch, title, content, blob)
 
-    # the title names the revisions, so one left open has to be retitled
-    propose(branch, title, f"## Summary\n\n{NOTE}\n\n{body}", retitle=True)
+    return Proposal(
+        branch=branch,
+        file=file,
+        base=base,
+        basis=basis,
+        title=title,
+        body=f"## Summary\n\n{NOTE}\n\n{body}",
+        blob=blob_at("", file) if now is not None else None,
+        content=git("show", f":{file}").encode() if now is not None else None,
+    )
 
 
 def main(unit: str, patches: pathlib.Path) -> None:
@@ -122,12 +107,13 @@ def main(unit: str, patches: pathlib.Path) -> None:
     log.info("%d snapshots changed", len(changed))
 
     base = git("rev-parse", "HEAD").strip()
+    basis = validation_basis(base)
     # a forge not listed keeps its directory name, which is already unique
     forges = typing.cast(
         dict[str, str], json.loads(pathlib.Path("nix/forges.json").read_text())
     )
     for file in changed:
-        propose_one(file, base, forges, unit)
+        publish_snapshot(proposal_for(file, base, basis, forges, unit))
 
 
 if __name__ == "__main__":
