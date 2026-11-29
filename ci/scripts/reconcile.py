@@ -84,8 +84,10 @@ def confirm(sources: list[str]) -> dict[str, str]:
     today = datetime.date.today().isoformat()
 
     def gone(source: str) -> bool:
-        url = f"https://github.com/{source.removeprefix('github:')}"
-        return is_gone(http, url)
+        owner_repo = source.removeprefix("github:")
+        return is_gone(
+            http, f"https://github.com/{owner_repo}", owner_repo=owner_repo
+        )
 
     with ThreadPoolExecutor(max_workers=CONCURRENCY) as workers:
         answers = zip(sources, workers.map(gone, sources), strict=True)
