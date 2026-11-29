@@ -10,7 +10,6 @@
 # all = "error"
 # ///
 
-import collections.abc
 import json
 import logging
 import pathlib
@@ -54,10 +53,11 @@ def fetch_kiro_registry() -> list[str]:
     return repos
 
 
-def fetch_github_code() -> collections.abc.Iterator[str]:
+def fetch_github_code(out: pathlib.Path) -> None:
     # Metadata terms narrow the candidate search.
-    return discovery.code(
+    discovery.code(
         http,
+        out,
         ["name description keywords filename:POWER.md"],
         filenames={"POWER.md"},
     )
@@ -69,19 +69,16 @@ def fetch_github_topics() -> list[str]:
 
 FETCHERS = {
     "kiro-registry": fetch_kiro_registry,
-    "github-code": fetch_github_code,
     "github-topics": fetch_github_topics,
 }
-
-
-def main(site: str, out: pathlib.Path) -> None:
-    discovery.write_scan(out, site, FETCHERS[site]())
 
 
 if __name__ == "__main__":
     configure_logging()
     match sys.argv[1:]:
+        case ["github-code", out]:
+            fetch_github_code(pathlib.Path(out))
         case [site, out] if site in FETCHERS:
-            main(site, pathlib.Path(out))
+            discovery.write_scan(pathlib.Path(out), site, FETCHERS[site]())
         case _:
             sys.exit("kiro-powers-scan.py <site> <out.json>")
