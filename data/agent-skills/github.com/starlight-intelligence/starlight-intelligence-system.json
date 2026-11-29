@@ -1,16 +1,28 @@
 {
-  "rev": "refs/tags/v8.2.1",
-  "version": "8.2.1",
-  "hash": "5UIjYQlEHKqZcPXtvqqwO3mYIM64w2xU89LVHd6kH6U=",
+  "rev": "refs/tags/idea/pr-607",
+  "version": "607",
+  "hash": "wu0iunH1cfyoO8jh1kgqssgx/NmbBe/QQHFInbdZMVw=",
   "paths": {
     "": ["."],
+    ".agents/skills": ["frank-brand-editor"],
+    ".claude/skills": ["agent-hygiene", "estate-guard"],
+    ".grok/skills": ["excellence-review", "harness-integration", "multi-harness-orchestrator", "repo-mastery"],
+    "examples": ["creative-director"],
+    "foundry/designer": ["skill"],
+    "plugins/starlight-activation-router/skills": ["acos-router", "starlight-si", "starlight-so"],
+    "plugins/starlight-agent-designer/skills": ["starlight-agent-designer"],
+    "plugins/starlight-community/skills": ["community-loop"],
+    "plugins/starlight-intelligence/skills": ["starlight-command-center", "starlight-decision-ledger", "starlight-execution", "starlight-knowledge"],
+    "plugins/starlight-web-production/skills": ["starlight-web-production"],
     "skills": ["crypto-intelligence"],
+    "skills/foundry": ["agent-forge", "skill-forge", "system-forge", "taste-engine"],
     "skills/integration": ["ecosystem-sync", "repo-bridge", "transmission-protocol", "universal-adapter"],
-    "skills/intelligence": ["decision-framework", "pattern-recognition", "strategic-reasoning", "systems-thinking"],
+    "skills/intelligence": ["decision-framework", "hermes-search", "pattern-recognition", "strategic-reasoning", "systems-thinking"],
     "skills/machine": ["heart", "storage"],
     "skills/memory": ["capture-discipline", "context-preservation", "insight-distillation", "knowledge-synthesis", "memory-consolidation", "sis-memory-orchestrator", "vault-management"],
-    "skills/orchestration": ["context-engineering", "gencreator-stack", "multi-agent-coordination", "parallel-execution", "workflow-design"],
-    "templates": ["domain-stack-starter", "vertical-starter"],
-    "verticals": ["_template", "people-intelligence", "sound-intelligence"]
+    "skills/orchestration": ["agent-creator", "context-engineering", "gencreator-stack", "hermes-swarm", "multi-agent-coordination", "parallel-execution", "starlight-teammates", "workflow-design", "workflow-skill-creator"],
+    "skills/safety": ["mutation-approval", "permission-gate", "private-public-split", "secret-detector"],
+    "templates": ["domain-stack-starter", "estate-os", "vertical-starter"],
+    "verticals": ["_template", "alexandria", "people-intelligence", "sound-intelligence"]
   }
 }
