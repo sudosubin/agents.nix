@@ -1,0 +1,8 @@
+--- a/plugins/token-guard/.claude-plugin/plugin.json
++++ b/plugins/token-guard/.claude-plugin/plugin.json
+@@ -39,5 +39,4 @@
+     "PostToolUse": [
+       {
+-        "matcher": {},
+         "hooks": [
+           {
