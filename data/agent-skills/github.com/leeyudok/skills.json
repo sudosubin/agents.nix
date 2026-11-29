@@ -1,8 +1,10 @@
 {
-  "rev": "ec49e1923bfd26dcda37a26be2e08f51d2d07f9a",
-  "version": "0-unstable-2026-10-17",
-  "hash": "mk4426deUUad+lRsu/+2dGM/GNugDYgNih6QtfEzuXU=",
+  "rev": "50e82288470e9cc1a8e30a8a7774e9c6e3afc559",
+  "version": "0-unstable-2026-11-28",
+  "hash": "rs/ugCrpN0r6Y7VN5E4G//XT7DQVItAnT1psaazrNOQ=",
   "paths": {
-    "skills": ["yd-agents-mem", "yd-agents-yaml", "yd-blueprint", "yd-claude-auth-sync", "yd-db-expert", "yd-doc-sync", "yd-doksam-ui", "yd-finguard", "yd-frontend-build", "yd-git-ship", "yd-git-sync", "yd-go-expert", "yd-handoff", "yd-memory-factcheck", "yd-mobile-web-planner", "yd-nextjs-implementer", "yd-oracle-expert", "yd-pg-expert", "yd-react-expert", "yd-script-editor", "yd-sdlc-orchestrator", "yd-session-recording", "yd-skill-evolve", "yd-sqlite-expert", "yd-typescript", "yd-writer-kr"]
+    "skills/core": ["example-skill", "grill-me", "review", "search-first", "security-precheck", "status"],
+    "skills/yd-skills-personal/skills": ["dok3-orchestrator", "hugo-tech-blog", "yd-agents-mem", "yd-claude-auth-sync", "yd-doksam-ui", "yd-finguard", "yd-git-ship", "yd-git-sync", "yd-naver-blog", "yd-script-editor", "yd-sdlc-orchestrator", "yd-session-recording"],
+    "skills/yd-skills/skills": ["docs-sync", "handoff", "memory-factcheck", "skill-evolve", "yd-agents-yaml", "yd-blueprint", "yd-cve-check", "yd-db-expert", "yd-frontend-build", "yd-go-expert", "yd-mobile-web-planner", "yd-nextjs-implementer", "yd-oracle-expert", "yd-pentest-report-kr", "yd-pg-expert", "yd-react-expert", "yd-sqlite-expert", "yd-typescript", "yd-visual-brief", "yd-writer-kr"]
   }
 }
