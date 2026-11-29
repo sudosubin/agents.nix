@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v0.7.0",
+  "version": "0.7.0",
+  "hash": "9iYEfhhvBuL+1fDlLVCjDkgzQw7bWtgPgQXysgAM8+o=",
+  "paths": {
+    "": ["human-edge-skills"]
+  },
+  "plugins": {
+    "human-edge-skills": ["plugins/build-in-public-launcher", "plugins/skill-from-scars", "plugins/voice-to-work", "plugins/voice-with-temperature"]
+  }
+}
