@@ -1,9 +1,8 @@
 {
-  "rev": "refs/tags/v1.0.22",
-  "version": "1.0.22",
-  "hash": "hLhRjZCjxJjzNQN1uxtLAC73wJ58qMRqJPevBrkoVrQ=",
+  "rev": "refs/tags/v1.0.32",
+  "version": "1.0.32",
+  "hash": "Sc1OYPnsldz0MlROUlhNff9IoMILG5dyXJqcy9jqmLA=",
   "paths": {
-    "": ["zh"],
-    "plugins": ["copybook"]
+    "plugins": ["coordinator", "copybook", "copybook-zh"]
   }
 }
