@@ -1,0 +1,8 @@
+--- a/.claude-plugin/plugins/reanimated-dnd/.claude-plugin/plugin.json
++++ b/.claude-plugin/plugins/reanimated-dnd/.claude-plugin/plugin.json
+@@ -3,4 +3,4 @@
+   "version": "2.0.0",
+   "description": "Claude Code skill for integrating react-native-reanimated-dnd — drag-and-drop, sortable lists, sortable grids, and drop zones for React Native apps",
+-  "skills": ["skills/reanimated-dnd"]
++  "skills": ["./skills/reanimated-dnd"]
+ }
