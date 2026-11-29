@@ -1,0 +1,18 @@
+--- a/plugin/.claude-plugin/marketplace.json
++++ b/plugin/.claude-plugin/marketplace.json
+@@ -1,3 +1,6 @@
+ {
++  "owner": {
++    "name": "CronusL-1141"
++  },
+   "name": "ai-team-os-marketplace",
+   "description": "AI Team OS plugin marketplace entry",
+@@ -7,5 +10,7 @@
+       "version": "1.17.1",
+       "description": "Shared tasks, project memory, reports, channels and Dashboard for Claude Code and Codex. This package installs the Claude Code plugin; Codex connects through its independent MCP and hook setup.",
+-      "author": "CronusL-1141",
++      "author": {
++        "name": "CronusL-1141"
++      },
+       "source": "./",
+       "homepage": "https://github.com/CronusL-1141/AI-company",
