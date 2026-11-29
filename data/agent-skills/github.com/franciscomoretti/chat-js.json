@@ -1,10 +1,8 @@
 {
-  "rev": "refs/tags/v0.3.0",
-  "version": "0.3.0",
-  "hash": "R32ZGAGwaUGfOz0nRuEU3k59v8N3fUR/MNTcVfiHVSU=",
+  "rev": "6ed19b3d76037b4f863443848a308cdd2ac7d6b4",
+  "version": "0-unstable-2026-10-19",
+  "hash": "gN9+SCpbSWkyP81AJl6yVT0leeAHONOu+BgsQMuDnzw=",
   "paths": {
-    ".agents/skills": ["general"],
-    "apps/chat/.claude/skills": ["chat-context", "lazy-prefetch-pattern", "react", "trpc-patterns", "typescript", "ultracite"],
-    "apps/docs/.claude/skills": ["review-docs"]
+    ".agents/skills": ["check-visual-changes", "create-vercel-ai-issue", "dev-auth-bypass", "economical-visual-tests", "generate-code-snippet", "lazy-prefetch-pattern", "making-ui-changes", "next-cache-components-adoption", "next-dev-loop", "next-partial-prefetching-adoption", "review-docs", "strategic-testing", "triage-visual-changes", "trpc-patterns", "vitest-visual-testing", "worktree-ports"]
   }
 }
