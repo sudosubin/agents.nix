@@ -430,9 +430,7 @@ class Engine[S: Snapshot]:
             owner_repo = source.removeprefix("github:")
             snapshot = self.snapshots.read(owner_repo)
             if snapshot and not is_gone(
-                self.http,
-                archive_url(owner_repo, snapshot["rev"]),
-                owner_repo=owner_repo,
+                self.http, archive_url(owner_repo, snapshot["rev"])
             ):
                 log.warning(
                     "keeping %s: NOT_FOUND but its archive downloads",

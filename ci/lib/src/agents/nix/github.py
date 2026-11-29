@@ -6,6 +6,7 @@ import typing
 import urllib3
 
 log = logging.getLogger(__name__)
+GONE_STATUSES = frozenset({403, 404, 410, 451})
 
 
 class Error(typing.TypedDict, total=False):
@@ -25,7 +26,7 @@ def github_token_headers() -> dict[str, str]:
     return {}
 
 
-def is_tos_blocked(http: urllib3.PoolManager, owner_repo: str) -> bool:
+def _is_tos_blocked(http: urllib3.PoolManager, owner_repo: str) -> bool:
     try:
         response = http.request(
             "GET",
@@ -53,27 +54,38 @@ def is_tos_blocked(http: urllib3.PoolManager, owner_repo: str) -> bool:
             return False
 
 
-def is_gone(
-    http: urllib3.PoolManager, url: str, *, owner_repo: str | None = None
-) -> bool:
+def _head(
+    http: urllib3.PoolManager, url: str
+) -> urllib3.BaseHTTPResponse | None:
     try:
         response = http.request("HEAD", url, redirect=False)
     except urllib3.exceptions.HTTPError as error:
         log.warning("could not reach %s: %s", url, error)
-        return False
+        return None
     if response.status in {403, 429} and "Retry-After" in response.headers:
         log.warning("throttled asking about %s", url)
+        return None
+    return response
+
+
+def is_gone(http: urllib3.PoolManager, url: str) -> bool:
+    response = _head(http, url)
+    return response is not None and response.status in GONE_STATUSES
+
+
+def is_repository_gone(http: urllib3.PoolManager, owner_repo: str) -> bool:
+    """Confirm that a repository missing from GraphQL is unavailable."""
+    response = _head(http, f"https://github.com/{owner_repo}")
+    if response is None:
         return False
-    if response.status in {403, 404, 410, 451}:
+    if response.status in GONE_STATUSES:
         return True
-    # GitHub can serve its disabled-repository page with status 200, even for
-    # an archive URL. Only an explicit REST ToS block confirms this case.
+    # GitHub can serve a disabled-repository page with status 200.
     content_type = response.headers.get("Content-Type", "")
     return (
-        owner_repo is not None
-        and response.status == 200
+        response.status == 200
         and content_type.split(";", 1)[0].strip().lower() == "text/html"
-        and is_tos_blocked(http, owner_repo)
+        and _is_tos_blocked(http, owner_repo)
     )
 
 
