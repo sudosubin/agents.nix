@@ -1,11 +1,11 @@
 {
-  "rev": "af1686b3d49fa8b024e87b85679d5ae7ae997aab",
-  "version": "0-unstable-2026-11-16",
-  "hash": "6cBeWoLEjk4WXsvK33T3t/QkGZ3gLQYP7Vm5DDUQ7u0=",
+  "rev": "78000746095b5241c9a84c6484db43b0b079599c",
+  "version": "0-unstable-2026-11-29",
+  "hash": "Y3sdaaZSCpY7YpGyTOGIRi5pr0dChd/9CFJu/JIH2eI=",
   "paths": {
     "": ["claude-code-mods"]
   },
   "plugins": {
-    "claude-code-mods": ["plugins/budget-fence"]
+    "claude-code-mods": ["plugins/budget-fence", "plugins/grok-bot"]
   }
 }
