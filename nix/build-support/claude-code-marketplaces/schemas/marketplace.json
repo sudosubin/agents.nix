@@ -1884,6 +1884,32 @@
                   }
                 },
                 "required": ["source", "url", "path"]
+              },
+              {
+                "description": "ZIP archive downloaded over HTTPS by Claude Code",
+                "type": "object",
+                "properties": {
+                  "source": { "const": "archive" },
+                  "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+                  "sha256": { "type": "string", "minLength": 64, "maxLength": 64, "pattern": "^[A-Fa-f0-9]{64}$" }
+                },
+                "required": ["source", "url"]
+              },
+              {
+                "description": "Command run by Claude Code on the user's machine after approval to locate the plugin directory",
+                "type": "object",
+                "properties": {
+                  "source": { "const": "command" },
+                  "command": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 500,
+                    "not": { "anyOf": [{ "pattern": "[^ -~]" }, { "pattern": " {4}" }] }
+                  },
+                  "timeout": { "type": "integer", "minimum": 1, "maximum": 600 },
+                  "mode": { "enum": ["copy", "link"] }
+                },
+                "required": ["source", "command"]
               }
             ]
           },
