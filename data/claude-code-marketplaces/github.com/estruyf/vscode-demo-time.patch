@@ -1,0 +1,10 @@
+--- a/.claude-plugin/marketplace.json
++++ b/.claude-plugin/marketplace.json
+@@ -12,5 +12,6 @@
+       "source": {
+         "source": "archive",
+-        "url": "https://github.com/estruyf/vscode-demo-time/releases/latest/download/demotime-skills.zip"
++        "url": "https://github.com/estruyf/vscode-demo-time/releases/download/v2.5.0/demotime-skills.zip",
++        "sha256": "be9216bfb68163dcd1bae6cd966822b92479b1e41ddd3dc89597893d1be7167f"
+       },
+       "description": "Skills to plan a talk, create Demo Time slides and slide themes, and script live coding demos as Demo Time acts.",
