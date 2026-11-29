@@ -1,11 +1,11 @@
 {
-  "rev": "ad362da837b3f769bcc062f46ec0f116b9f10cd8",
+  "rev": "cdfb86a09fdeaedb36d6ee0dee02b66b9fc1a935",
   "version": "0-unstable-2026-11-29",
-  "hash": "Fsgp9uhBYlDxmIl4cJffSOMldOIZYtw/E8clwRcIHGM=",
+  "hash": "EN5WCNju+6X181NDx4AtIYJjUlFMZ1Zml5Doup6pFDY=",
   "paths": {
     "": ["erikdarling"]
   },
   "plugins": {
-    "erikdarling": ["plugins/model-allowlist", "plugins/open-asks", "plugins/seat-resume", "plugins/sqlserver-before-you-ship", "plugins/sqlserver-query-plans", "plugins/subagent-band", "plugins/subagent-fence", "plugins/subagent-wall", "plugins/usage-budget"]
+    "erikdarling": ["plugins/model-allowlist", "plugins/open-asks", "plugins/review-agents", "plugins/seat-resume", "plugins/sqlserver-before-you-ship", "plugins/sqlserver-docs-first", "plugins/sqlserver-query-plans", "plugins/subagent-band", "plugins/subagent-fence", "plugins/subagent-lane", "plugins/subagent-wall", "plugins/usage-budget"]
   }
 }
