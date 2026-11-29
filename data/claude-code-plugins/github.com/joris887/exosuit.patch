@@ -1,0 +1,11 @@
+--- a/.claude-plugin/plugin.json
++++ b/.claude-plugin/plugin.json
+@@ -4,5 +4,7 @@
+   "description": "Structured development framework for Claude Code — TDD, sprints, quality gates, 45 skills, 8 agents, 11 hooks, path-scoped rules",
+   "homepage": "https://github.com/joris887/exosuit",
+-  "author": "Joris de Umens",
++  "author": {
++    "name": "Joris de Umens"
++  },
+   "license": "MIT",
+   "permissions": {
