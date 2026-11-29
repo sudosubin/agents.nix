@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v2.6.1",
+  "version": "2.6.1",
+  "hash": "Cnqp4Z7t3vjApucqmlrjz/uMVrWw1IKk4unVhQHGFwI=",
+  "paths": {
+    "": ["dotnet-agentic-engineering"]
+  },
+  "plugins": {
+    "dotnet-agentic-engineering": ["plugins/dotnet", "plugins/orleans", "plugins/uno-platform"]
+  }
+}
