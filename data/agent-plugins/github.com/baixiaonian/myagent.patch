@@ -1,0 +1,6 @@
+--- a/plugins/report-assistant/mcp.json
++++ b/plugins/report-assistant/mcp.json
+@@ -1 +1,2 @@
+-{"mcpServers":{"sales":{"type":"stdio","command":"node","args":["${PLUGIN_ROOT}/scripts/sales-mcp.mjs"]}}}
++{
++  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json","mcpServers":{"sales":{"type":"stdio","command":"node","args":["${PLUGIN_ROOT}/scripts/sales-mcp.mjs"]}}}
