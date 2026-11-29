@@ -1,0 +1,11 @@
+--- a/cognitive-toolkit/.claude-plugin/plugin.json
++++ b/cognitive-toolkit/.claude-plugin/plugin.json
+@@ -3,5 +3,7 @@
+   "version": "0.2.0",
+   "description": "Guided CBT and DBT practice exercises for AI assistants: thought record, Opposite Action, TIPP, DEAR MAN with roleplay, Wise Mind, Chain Analysis and Behavioral Activation. Configurable pushback levels 0–3. Optional HRV context from a health MCP.",
+-  "author": "Gleb Kalinin",
++  "author": {
++    "name": "Gleb Kalinin"
++  },
+   "homepage": "https://github.com/glebis/claude-cognitive-toolkit",
+   "keywords": [
