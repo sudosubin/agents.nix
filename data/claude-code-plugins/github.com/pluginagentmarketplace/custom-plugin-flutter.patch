@@ -1,10 +1,6 @@
-Subject: Fix packaged plugin manifests
-Upstream-Revision: 60b0b083d8f3ddc80c72ec5b9f6bbb1f7d17d616
-
 --- a/.claude-plugin/plugin.json
 +++ b/.claude-plugin/plugin.json
-@@ -3,7 +3,9 @@
-   "displayName": "custom-plugin-flutter",
+@@ -4,5 +4,7 @@
    "version": "2.0.0",
    "description": "Industrial-grade Flutter development plugin with 8 specialized agents and 12 production-ready skills covering UI, state management, backend integration, database design, performance optimization, testing, DevOps, and native platform integration. 15,500+ lines of expert content, 200+ code examples, 25+ projects.",
 -  "author": "Custom Plugin Development Team",
@@ -13,9 +9,7 @@ Upstream-Revision: 60b0b083d8f3ddc80c72ec5b9f6bbb1f7d17d616
 +  },
    "license": "SEE LICENSE IN LICENSE",
    "repository": "https://github.com/pluginagentmarketplace/custom-plugin-flutter.git",
-   "eqhm_enabled": true,
-@@ -29,154 +31,46 @@
-     "enterprise-architecture"
+@@ -30,152 +32,44 @@
    ],
    "agents": [
 -    {
@@ -203,11 +197,3 @@ Upstream-Revision: 60b0b083d8f3ddc80c72ec5b9f6bbb1f7d17d616
 +    "./skills/plugins"
    ],
    "metadata": {
-     "contentLines": 18500,
-@@ -216,4 +110,4 @@
-       "2024-2025"
-     ]
-   }
--}
-\ No newline at end of file
-+}

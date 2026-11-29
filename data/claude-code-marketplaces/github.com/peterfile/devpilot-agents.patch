@@ -1,10 +1,6 @@
-Subject: Repair marketplace metadata and plugin sources
-Upstream-Revision: 406430193233a409ebcadf4f945847a5bc1937b3
-
 --- a/.claude-plugin/marketplace.json
 +++ b/.claude-plugin/marketplace.json
-@@ -10,120 +10,6 @@
-     "version": "1.0.0"
+@@ -11,118 +11,4 @@
    },
    "plugins": [
 -    {
@@ -123,18 +119,14 @@ Upstream-Revision: 406430193233a409ebcadf4f945847a5bc1937b3
 -    },
      {
        "name": "codex-cli",
-       "source": "./skills/codex/",
-@@ -147,7 +33,7 @@
-       "category": "essentials",
+@@ -148,5 +34,5 @@
        "strict": false,
        "skills": [
 -        "./SKILL.md"
 +        "."
        ]
      },
-     {
-@@ -172,37 +58,7 @@
-       "category": "essentials",
+@@ -173,35 +59,5 @@
        "strict": false,
        "skills": [
 -        "./SKILL.md"
@@ -171,4 +163,3 @@ Upstream-Revision: 406430193233a409ebcadf4f945847a5bc1937b3
 +        "."
        ]
      }
-   ]

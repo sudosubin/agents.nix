@@ -1,10 +1,6 @@
-Subject: Fix packaged plugin manifests
-Upstream-Revision: baa8a75fe7b91350e9227c601db1be7dcc4f34ad
-
 --- a/.claude-plugin/plugin.json
 +++ b/.claude-plugin/plugin.json
-@@ -2,7 +2,9 @@
-   "name": "react-native-development-assistant",
+@@ -3,5 +3,7 @@
    "version": "1.0.0",
    "description": "React Native plugin with specialized agents for mobile development, navigation, native modules, and cross-platform apps",
 -  "author": "Developer Roadmap Community",
@@ -13,9 +9,7 @@ Upstream-Revision: baa8a75fe7b91350e9227c601db1be7dcc4f34ad
 +  },
    "repository": "https://github.com/kamranahmedse/developer-roadmap",
    "license": "SEE LICENSE IN LICENSE",
-   "keywords": [
-@@ -22,35 +24,31 @@
-     "./agents/06-react-native-testing.md",
+@@ -23,34 +25,30 @@
      "./agents/07-react-native-deploy.md"
    ],
 -  "commands": [

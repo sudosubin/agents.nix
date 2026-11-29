@@ -1,19 +1,6 @@
-Subject: Fix packaged plugin manifests
-Upstream-Revision: aa7edfe267b34eac63d888f60b13e08aca7850ed
-
 --- a/.claude-plugin/plugin.json
 +++ b/.claude-plugin/plugin.json
-@@ -1,7 +1,7 @@
- {
-   "name": "custom-plugin-game-developer",
-   "version": "1.0.0",
--  "title": "\ud83c\udfae Complete Game Developer Plugin - Master Game Development",
-+  "title": "🎮 Complete Game Developer Plugin - Master Game Development",
-   "description": "Comprehensive game development learning system with 7 specialized agents, 21 in-depth skills, 4 slash commands, and automation hooks. Master game design, programming, graphics, audio, networking, tools, and publishing across Unity, Unreal Engine, and Godot.",
-   "author": {
-     "name": "Game Developer Community",
-@@ -31,202 +31,54 @@
-   ],
+@@ -32,200 +32,52 @@
    "repository": "https://github.com/pluginagentmarketplace/custom-plugin-game-developer",
    "agents": [
 -    {
@@ -252,4 +239,3 @@ Upstream-Revision: aa7edfe267b34eac63d888f60b13e08aca7850ed
 +    "./skills/monetization-systems"
    ],
    "documentation": {
-     "readme": "README.md",

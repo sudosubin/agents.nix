@@ -1,10 +1,6 @@
-Subject: Repair marketplace metadata and plugin sources
-Upstream-Revision: refs/tags/v0.7.16
-
 --- a/.claude-plugin/marketplace.json
 +++ b/.claude-plugin/marketplace.json
-@@ -6,11 +6,11 @@
-   "plugins": [
+@@ -7,9 +7,9 @@
      {
        "name": "rp1-base",
 -      "source": "./cli/dist/claude-code/base/"
@@ -16,11 +12,9 @@ Upstream-Revision: refs/tags/v0.7.16
 +      "source": "./plugins/dev"
      }
    ]
- }
 --- a/local-marketplace/.claude-plugin/marketplace.json
 +++ b/local-marketplace/.claude-plugin/marketplace.json
-@@ -6,15 +6,30 @@
-   "plugins": [
+@@ -7,13 +7,28 @@
      {
        "name": "rp1-base",
 -      "source": "./../plugins/base/"
@@ -52,4 +46,3 @@ Upstream-Revision: refs/tags/v0.7.16
 +      }
      }
    ]
- }

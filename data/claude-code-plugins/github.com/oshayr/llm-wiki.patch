@@ -1,10 +1,6 @@
-Subject: Fix packaged plugin manifests
-Upstream-Revision: c18b3a826a1783b570b89ec7d3346148df5f291a
-
 --- a/.claude-plugin/plugin.json
 +++ b/.claude-plugin/plugin.json
-@@ -18,23 +18,23 @@
-     "claude-code"
+@@ -19,21 +19,21 @@
    ],
    "agents": [
 -    "agents/backlink-manager.md",
@@ -41,15 +37,3 @@ Upstream-Revision: c18b3a826a1783b570b89ec7d3346148df5f291a
 +    "./skills/write"
    ],
    "rules": [
-     "rules/wiki-integration.md",
-@@ -55,7 +55,9 @@
-   "mcpServers": {
-     "wiki-mcp": {
-       "command": "python3",
--      "args": ["${PLUGIN_ROOT}/mcp_server/wiki-mcp-server.py"]
-+      "args": [
-+        "${PLUGIN_ROOT}/mcp_server/wiki-mcp-server.py"
-+      ]
-     }
-   }
- }
