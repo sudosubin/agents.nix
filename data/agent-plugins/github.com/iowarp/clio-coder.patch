@@ -1,0 +1,14 @@
+--- a/library/plugins/literature/mcp.json
++++ b/library/plugins/literature/mcp.json
+@@ -1,3 +1,4 @@
+ {
++	"$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+ 	"mcpServers": {
+ 		"cite-nexus": {
+--- a/library/plugins/science-data/mcp.json
++++ b/library/plugins/science-data/mcp.json
+@@ -1,3 +1,4 @@
+ {
++	"$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+ 	"mcpServers": {
+ 		"parquet": {
