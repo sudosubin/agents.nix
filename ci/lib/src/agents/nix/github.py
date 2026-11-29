@@ -6,7 +6,6 @@ import typing
 import urllib3
 
 log = logging.getLogger(__name__)
-GONE_STATUSES = frozenset({403, 404, 410, 451})
 
 
 class Error(typing.TypedDict, total=False):
@@ -26,7 +25,21 @@ def github_token_headers() -> dict[str, str]:
     return {}
 
 
-def _is_tos_blocked(http: urllib3.PoolManager, owner_repo: str) -> bool:
+def is_gone(http: urllib3.PoolManager, url: str) -> bool:
+    try:
+        response = http.request("HEAD", url, redirect=False)
+    except urllib3.exceptions.HTTPError as error:
+        log.warning("could not reach %s: %s", url, error)
+        return False
+    if response.status in {403, 429} and "Retry-After" in response.headers:
+        log.warning("throttled asking about %s", url)
+        return False
+    return response.status in frozenset({403, 404, 410, 451})
+
+
+def is_repository_gone(http: urllib3.PoolManager, owner_repo: str) -> bool:
+    """Confirm that a repository missing from GraphQL is unavailable."""
+    # The web page can return 200 even when GitHub disables the repository.
     try:
         response = http.request(
             "GET",
@@ -38,6 +51,8 @@ def _is_tos_blocked(http: urllib3.PoolManager, owner_repo: str) -> bool:
     except urllib3.exceptions.HTTPError as error:
         log.warning("could not confirm access to %s: %s", owner_repo, error)
         return False
+    if response.status in {404, 410, 451}:
+        return True
     if response.status != 403 or "Retry-After" in response.headers:
         return False
     try:
@@ -52,41 +67,6 @@ def _is_tos_blocked(http: urllib3.PoolManager, owner_repo: str) -> bool:
             return True
         case _:
             return False
-
-
-def _head(
-    http: urllib3.PoolManager, url: str
-) -> urllib3.BaseHTTPResponse | None:
-    try:
-        response = http.request("HEAD", url, redirect=False)
-    except urllib3.exceptions.HTTPError as error:
-        log.warning("could not reach %s: %s", url, error)
-        return None
-    if response.status in {403, 429} and "Retry-After" in response.headers:
-        log.warning("throttled asking about %s", url)
-        return None
-    return response
-
-
-def is_gone(http: urllib3.PoolManager, url: str) -> bool:
-    response = _head(http, url)
-    return response is not None and response.status in GONE_STATUSES
-
-
-def is_repository_gone(http: urllib3.PoolManager, owner_repo: str) -> bool:
-    """Confirm that a repository missing from GraphQL is unavailable."""
-    response = _head(http, f"https://github.com/{owner_repo}")
-    if response is None:
-        return False
-    if response.status in GONE_STATUSES:
-        return True
-    # GitHub can serve a disabled-repository page with status 200.
-    content_type = response.headers.get("Content-Type", "")
-    return (
-        response.status == 200
-        and content_type.split(";", 1)[0].strip().lower() == "text/html"
-        and _is_tos_blocked(http, owner_repo)
-    )
 
 
 def is_too_many_gone(missing: int, total: int) -> bool:
