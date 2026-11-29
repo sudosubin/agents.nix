@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v0.3.10",
+  "version": "0.3.10",
+  "hash": "mn6KvxkbAv7GuO84Ri+U6QAvDMozL9VeZPluY3Acp50=",
+  "paths": {
+    "": ["one-c-erp-diagnostics-marketplace"]
+  },
+  "plugins": {
+    "one-c-erp-diagnostics-marketplace": ["plugins/one-c-erp-diagnostics", "github:ingvarconsulting/unica-marketplace", "github:nikolay-shirokov/cc-1c-skills", "github:wy-coliney/jev-browser-use"]
+  }
+}
