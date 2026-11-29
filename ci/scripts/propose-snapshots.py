@@ -12,6 +12,7 @@
 
 import json
 import logging
+import os
 import pathlib
 import re
 import subprocess
@@ -20,7 +21,6 @@ import typing
 
 from agents.nix import (
     NOTE,
-    api,
     blob_at,
     configure_logging,
     git,
@@ -29,6 +29,7 @@ from agents.nix import (
     put_file,
     put_files,
 )
+from agents.nix.landing import error_text, prepare_branch, remote_blob
 
 log = logging.getLogger(__name__)
 
@@ -60,12 +61,9 @@ def propose_one(
     blob = blob_at(base, file)
     # resetting an open PR to main closes it before the new commit arrives
     if open_pr(branch) is None:
-        git("push", "-q", "--force", "origin", f"{base}:refs/heads/{branch}")
+        prepare_branch(branch, base)
     elif now is not None:
-        try:
-            blob = api(f"contents/{file}?ref={branch}")["sha"]
-        except subprocess.CalledProcessError:
-            blob = None
+        blob = remote_blob(branch, file)
 
     if now is None:
         assert was is not None
@@ -126,8 +124,20 @@ def main(unit: str, patches: pathlib.Path) -> None:
     forges = typing.cast(
         dict[str, str], json.loads(pathlib.Path("nix/forges.json").read_text())
     )
+    failed = []
     for file in changed:
-        propose_one(file, base, forges, unit)
+        try:
+            propose_one(file, base, forges, unit)
+        except (OSError, subprocess.SubprocessError) as error:
+            log.error("could not publish %s: %s", file, error_text(error))
+            failed.append(file)
+    if failed:
+        if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
+            with pathlib.Path(summary).open("a") as out:
+                count = f"{len(failed)}/{len(changed)}"
+                out.write(f"\nSnapshot proposals failed: {count}\n\n")
+                out.writelines(f"- `{file}`\n" for file in failed)
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":
