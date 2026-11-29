@@ -80,6 +80,10 @@ its build inputs. A matching open pull request keeps its commit and check result
 a different candidate updates the snapshot without overwriting changes on the
 branch. Changed build inputs get a fresh check even if the snapshot is identical.
 Open pull requests from before the fingerprint get one fresh check to record it.
+Transient publication errors are retried with backoff. Before repeating a write,
+the publisher checks the branch or pull request to see whether GitHub applied it.
+After an item fails, other snapshots in the shard are still processed. Remaining
+failures appear in the job summary and fail the job so they are not hidden.
 Those are titled the way nixpkgs titles a commit, so `git log` reads as a package
 history. Everything else keeps the ordinary `feat:`/`chore:` shape:
 

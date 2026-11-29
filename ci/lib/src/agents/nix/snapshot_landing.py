@@ -1,13 +1,21 @@
 import base64
+import collections.abc
 import dataclasses
 import hashlib
+import html
 import json
 import logging
 import os
+import pathlib
 import subprocess
+import time
 import typing
 
-from .landing import blob_at, create_pr, edit_pr, enable_auto_merge, git
+import urllib3
+
+from . import publication
+from .github import github_token_headers
+from .landing import blob_at, git
 
 log = logging.getLogger(__name__)
 
@@ -19,6 +27,7 @@ BASIS = (
     ".github/workflows/validate.yml",
 )
 TRAILER = "Agents-Nix-Validation: "
+HTTP = urllib3.PoolManager()
 
 BRANCH_QUERY = """
 query($owner: String!, $repo: String!, $ref: String!,
@@ -48,18 +57,41 @@ mutation($input: CreateCommitOnBranchInput!) {
 def graphql(
     query: str, variables: dict[str, typing.Any], *, missing_files: bool = False
 ) -> dict[str, typing.Any]:
-    result = subprocess.run(
-        ["gh", "api", "graphql", "--input", "-"],
-        input=json.dumps({"query": query, "variables": variables}),
-        capture_output=True,
-        text=True,
-        check=False,
-    )
     try:
-        payload = json.loads(result.stdout)
+        response = HTTP.request(
+            "POST",
+            "https://api.github.com/graphql",
+            body=json.dumps({"query": query, "variables": variables}).encode(),
+            headers=github_token_headers()
+            | {
+                "Content-Type": "application/json",
+                "User-Agent": "agents-nix-ci",
+            },
+            timeout=urllib3.Timeout(total=40, connect=10),
+            redirect=False,
+            retries=False,  # POST may have already committed, even on timeout
+        )
+    except urllib3.exceptions.HTTPError as error:
+        raise publication.RemoteError(str(error), retryable=True) from error
+    after = response.headers.get("Retry-After")
+    delay = float(after) if after and after.isdecimal() else None
+    reset = response.headers.get("X-RateLimit-Reset")
+    if (
+        response.headers.get("X-RateLimit-Remaining") == "0"
+        and reset
+        and reset.isdecimal()
+    ):
+        delay = max(delay or 0.0, float(reset) - time.time() + 1)
+    if response.status != 200:
+        detail = response.data[:400].decode(errors="replace")
+        raise publication.remote_error(
+            f"HTTP {response.status}: {detail}", response.status, delay
+        )
+    try:
+        payload = json.loads(response.data)
     except ValueError as error:
-        raise OSError(
-            result.stderr.strip() or "no GitHub GraphQL response"
+        raise publication.RemoteError(
+            "no JSON in GitHub GraphQL response", retryable=True
         ) from error
     errors = payload.get("errors") or []
     # Commit.file reports a missing path as a partial GraphQL error.
@@ -76,12 +108,10 @@ def graphql(
             ]
         )
     ]
-    if (
-        unexpected
-        or (result.returncode and not errors)
-        or not payload.get("data")
-    ):
-        raise OSError(result.stderr.strip() or f"GitHub GraphQL: {unexpected}")
+    if unexpected or not payload.get("data"):
+        raise publication.remote_error(
+            f"GitHub GraphQL: {unexpected or 'no data'}", 200, delay
+        )
     return typing.cast(dict[str, typing.Any], payload["data"])
 
 
@@ -165,9 +195,9 @@ def prepare_branch(proposal: Proposal, head: Head | None) -> None:
     ref = f"refs/heads/{proposal.branch}"
     previous = head.oid if head else ""
     if previous != proposal.base:
-        git(
-            "push", "-q", f"--force-with-lease={ref}:{previous}", "origin",
-            f"{proposal.base}:{ref}",
+        publication.run(
+            "git", "push", "-q", f"--force-with-lease={ref}:{previous}",
+            "origin", f"{proposal.base}:{ref}",
         )  # fmt: skip
 
 
@@ -217,11 +247,48 @@ def matches(head: Head, proposal: Proposal, trailer: str) -> bool:
     )
 
 
+def create_pr(branch: str, title: str, body: str) -> None:
+    publication.run(
+        "gh", "pr", "create", "--head", branch, "--base", "main",
+        "--title", title, "--body", body,
+    )  # fmt: skip
+
+
+def edit_pr(number: int, title: str, body: str) -> None:
+    publication.run(
+        "gh", "pr", "edit", str(number), "--title", title, "--body", body
+    )
+
+
+def pull_state(selector: str) -> dict[str, typing.Any]:
+    result = publication.run(
+        "gh", "pr", "view", selector,
+        "--json", "state,title,body,autoMergeRequest",
+    )  # fmt: skip
+    return typing.cast(dict[str, typing.Any], json.loads(result))
+
+
+def merge_enabled(selector: str) -> bool:
+    pull = pull_state(selector)
+    return pull["state"] == "MERGED" or (
+        pull["state"] == "OPEN" and pull["autoMergeRequest"] is not None
+    )
+
+
+def enable_auto_merge(selector: str) -> None:
+    publication.run("gh", "pr", "merge", "--auto", "--squash", selector)
+
+
 def publish_snapshot(
-    proposal: Proposal,
+    proposal: Proposal, retries: publication.Retries | None = None
 ) -> typing.Literal["published", "unchanged"]:
+    retries = retries or publication.Retries()
     base_patch = blob_at(proposal.base, proposal.patch)
-    head = branch_head(proposal.branch, proposal.file, proposal.patch)
+
+    def remote() -> Head | None:
+        return branch_head(proposal.branch, proposal.file, proposal.patch)
+
+    head = retries.read(remote)
     after_patch = head.patch if head and proposal.blob is not None else None
     trailer = proposal.trailer(base_patch, after_patch)
 
@@ -232,7 +299,13 @@ def publish_snapshot(
             or (proposal.blob is not None and head.patch != base_patch)
         )
     ):
-        prepare_branch(proposal, head)
+        previous = head
+
+        def prepared() -> bool:
+            observed = remote()
+            return observed is not None and observed.oid == proposal.base
+
+        retries.write(lambda: prepare_branch(proposal, previous), prepared)
         head = Head(
             proposal.base, blob_at(proposal.base, proposal.file), base_patch
         )
@@ -240,16 +313,86 @@ def publish_snapshot(
             base_patch, base_patch if proposal.blob is not None else None
         )
 
-    commit = not matches(head, proposal, trailer)
+    target = head
+
+    def committed() -> bool:
+        observed = remote()
+        return observed is not None and matches(observed, proposal, trailer)
+
+    commit = not matches(target, proposal, trailer)
     if commit:
-        commit_snapshot(proposal, head, trailer)
-    if head.pr is None:
-        create_pr(proposal.branch, proposal.title, proposal.body)
-    elif commit and head.snapshot != proposal.blob:
-        edit_pr(head.pr.number, proposal.title, proposal.body)
-    if head.pr is None or not head.pr.auto_merge:
-        enable_auto_merge(proposal.branch)
+        retries.write(
+            lambda: commit_snapshot(proposal, target, trailer), committed
+        )
+    pr = target.pr
+    if pr is None:
+
+        def created() -> bool:
+            observed = remote()
+            return (
+                observed is not None
+                and observed.pr is not None
+                and matches(observed, proposal, trailer)
+            )
+
+        retries.write(
+            lambda: create_pr(proposal.branch, proposal.title, proposal.body),
+            created,
+        )
+    elif commit and target.snapshot != proposal.blob:
+
+        def edited() -> bool:
+            observed = pull_state(str(pr.number))
+            return (
+                observed["title"] == proposal.title
+                and observed["body"] == proposal.body
+            )
+
+        retries.write(
+            lambda: edit_pr(pr.number, proposal.title, proposal.body), edited
+        )
+    if pr is None or not pr.auto_merge:
+        selector = str(pr.number) if pr else proposal.branch
+
+        def authorized() -> bool:
+            return merge_enabled(selector)
+
+        try:
+            retries.write(lambda: enable_auto_merge(selector), authorized)
+        except publication.RemoteError as error:
+            # A PR may have merged before gh attempted to enable auto-merge.
+            if error.retryable or not retries.read(authorized):
+                raise
     elif not commit:
         log.info("unchanged proposal: %s", proposal.file)
         return "unchanged"
     return "published"
+
+
+def publish_batch(proposals: collections.abc.Iterable[Proposal]) -> bool:
+    retries = publication.Retries()
+    published = unchanged = 0
+    failures: list[tuple[str, str]] = []
+    for proposal in proposals:
+        try:
+            result = publish_snapshot(proposal, retries)
+        except (OSError, subprocess.CalledProcessError) as error:
+            detail = " ".join(str(error).split())[:500]
+            failures.append((proposal.file, detail))
+            log.error("could not publish %s: %s", proposal.file, detail)
+        else:
+            published += result == "published"
+            unchanged += result == "unchanged"
+
+    result = (
+        f"Snapshot publication: {published} published, {unchanged} unchanged, "
+        f"{len(failures)} failed"
+    )
+    log.info("%s", result)
+    if path := os.environ.get("GITHUB_STEP_SUMMARY"):
+        with pathlib.Path(path).open("a") as summary:
+            summary.write(f"\n{result}\n\n")
+            for file, detail in failures:
+                item = f"- <code>{html.escape(file)}</code>: "
+                summary.write(item + html.escape(detail) + "\n")
+    return not failures

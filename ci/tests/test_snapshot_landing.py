@@ -1,9 +1,12 @@
 import dataclasses
 import json
-import subprocess
+import pathlib
+import tempfile
 import unittest
 from unittest.mock import patch
 
+import urllib3
+from agents.nix import publication
 from agents.nix import snapshot_landing as landing
 
 
@@ -35,6 +38,7 @@ class SnapshotLandingTests(unittest.TestCase):
         self.merge = self.enterContext(
             patch.object(landing, "enable_auto_merge")
         )
+        self.enterContext(patch.object(publication.Retries, "backoff"))
 
     def test_same_candidate_on_new_main_has_no_writes(self) -> None:
         p = self.proposal
@@ -71,7 +75,7 @@ class SnapshotLandingTests(unittest.TestCase):
             landing.Pull(42, False),
         )
         landing.publish_snapshot(p)
-        self.merge.assert_called_once_with(p.branch)
+        self.merge.assert_called_once_with("42")
         self.commit.assert_not_called()
         self.edit.assert_not_called()
         self.create.assert_not_called()
@@ -152,6 +156,73 @@ class SnapshotLandingTests(unittest.TestCase):
         self.assertEqual(landing.publish_snapshot(p), "unchanged")
         self.assertEqual(self.commit.call_count, 1)
 
+    def test_commit_timeout_does_not_duplicate_a_completed_write(self) -> None:
+        p = self.proposal
+        pr = landing.Pull(42, True)
+        self.remote.side_effect = [
+            landing.Head("before", "old", "manual-patch", pr=pr),
+            landing.Head(
+                "after",
+                p.blob,
+                "manual-patch",
+                p.trailer("main-patch", "manual-patch"),
+                pr,
+            ),
+        ]
+        self.commit.side_effect = publication.remote_error("HTTP 504")
+        self.assertEqual(landing.publish_snapshot(p), "published")
+        self.commit.assert_called_once()
+        self.edit.assert_called_once_with(42, p.title, p.body)
+
+    def test_create_and_merge_timeout_are_checked_before_retry(self) -> None:
+        p = self.proposal
+        head = landing.Head(
+            "head", p.blob, "main-patch", p.trailer("main-patch", "main-patch")
+        )
+        self.remote.side_effect = [
+            head,
+            dataclasses.replace(head, pr=landing.Pull(42, False)),
+        ]
+        self.create.side_effect = self.merge.side_effect = (
+            publication.remote_error("HTTP 504")
+        )
+        with patch.object(
+            landing, "pull_state", return_value={"state": "MERGED"}
+        ) as state:
+            self.assertEqual(landing.publish_snapshot(p), "published")
+        self.create.assert_called_once()
+        self.merge.assert_called_once()
+        state.assert_called_once_with(p.branch)
+
+    def test_a_failed_publication_does_not_block_the_next_snapshot(
+        self,
+    ) -> None:
+        p = self.proposal
+        second = dataclasses.replace(
+            p, file="data/agent-skills/github.com/example/second.json"
+        )
+        with (
+            tempfile.TemporaryDirectory() as directory,
+            patch.dict(
+                "os.environ", {"GITHUB_STEP_SUMMARY": f"{directory}/summary.md"}
+            ),
+            patch.object(
+                landing,
+                "publish_snapshot",
+                side_effect=[
+                    publication.remote_error("HTTP 403: permission denied"),
+                    "published",
+                    "unchanged",
+                ],
+            ) as publish,
+        ):
+            self.assertFalse(landing.publish_batch([p, second, second]))
+            text = (pathlib.Path(directory) / "summary.md").read_text()
+        self.assertEqual(publish.call_count, 3)
+        self.assertIn("1 published, 1 unchanged, 1 failed", text)
+        self.assertIn(p.file, text)
+        self.assertNotIn(second.file, text)
+
 
 class CommitTests(unittest.TestCase):
     @patch.dict("os.environ", {"GITHUB_REPOSITORY": "example/agents.nix"})
@@ -192,9 +263,9 @@ class CommitTests(unittest.TestCase):
             {"deletions": [{"path": "repo.json"}, {"path": "repo.patch"}]},
         )
 
-    @patch.object(landing.subprocess, "run")
+    @patch.object(landing.HTTP, "request")
     def test_only_missing_blob_errors_are_accepted(
-        self, run: unittest.mock.MagicMock
+        self, request: unittest.mock.MagicMock
     ) -> None:
         payload = {
             "data": {"repository": {"ref": None}},
@@ -205,13 +276,28 @@ class CommitTests(unittest.TestCase):
                 }
             ],
         }
-        run.return_value = subprocess.CompletedProcess(
-            [], 1, json.dumps(payload), "missing"
+        request.return_value = urllib3.HTTPResponse(
+            status=200, body=json.dumps(payload).encode()
         )
         self.assertEqual(
             landing.graphql("query", {}, missing_files=True), payload["data"]
         )
         payload["errors"][0]["path"] = ["repository"]
-        run.return_value.stdout = json.dumps(payload)
+        request.return_value = urllib3.HTTPResponse(
+            status=200, body=json.dumps(payload).encode()
+        )
         with self.assertRaises(OSError):
             landing.graphql("query", {}, missing_files=True)
+
+    @patch.object(landing.HTTP, "request")
+    def test_graphql_mutation_transport_does_not_retry_post(
+        self, request: unittest.mock.MagicMock
+    ) -> None:
+        request.return_value = urllib3.HTTPResponse(
+            status=429, headers={"Retry-After": "12"}, body=b"{}"
+        )
+        with self.assertRaises(publication.RemoteError) as context:
+            landing.graphql("mutation", {})
+        self.assertTrue(context.exception.retryable)
+        self.assertEqual(context.exception.delay, 12)
+        self.assertIs(request.call_args.kwargs["retries"], False)

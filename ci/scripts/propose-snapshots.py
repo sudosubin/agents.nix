@@ -20,7 +20,7 @@ import typing
 from agents.nix import NOTE, blob_at, configure_logging, git
 from agents.nix.snapshot_landing import (
     Proposal,
-    publish_snapshot,
+    publish_batch,
     validation_basis,
 )
 
@@ -112,8 +112,10 @@ def main(unit: str, patches: pathlib.Path) -> None:
     forges = typing.cast(
         dict[str, str], json.loads(pathlib.Path("nix/forges.json").read_text())
     )
-    for file in changed:
-        publish_snapshot(proposal_for(file, base, basis, forges, unit))
+    if not publish_batch(
+        proposal_for(file, base, basis, forges, unit) for file in changed
+    ):
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":
