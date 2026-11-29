@@ -1,10 +1,6 @@
-Subject: Fix packaged plugin manifests
-Upstream-Revision: 1f04f9b061bd110666911f689b1ddcbde16d99ee
-
 --- a/.claude/plugins/api-integration-helper/.claude-plugin/plugin.json
 +++ b/.claude/plugins/api-integration-helper/.claude-plugin/plugin.json
-@@ -30,18 +30,18 @@
-     "stripe",
+@@ -31,16 +31,16 @@
      "api-integration"
    ],
 -  "agents": {
@@ -33,18 +29,9 @@ Upstream-Revision: 1f04f9b061bd110666911f689b1ddcbde16d99ee
 +  ],
    "categories": [
      "api-integration",
-     "utilities",
-@@ -52,4 +52,4 @@
-     "agents": 10,
-     "skills": 0
-   }
--}
-\ No newline at end of file
-+}
 --- a/.claude/plugins/code-quality-orchestrator/.claude-plugin/plugin.json
 +++ b/.claude/plugins/code-quality-orchestrator/.claude-plugin/plugin.json
-@@ -25,20 +25,26 @@
-     "clean-code"
+@@ -26,18 +26,24 @@
    ],
    "commands": {
 -    "coverage-check": "commands/coverage-check.md",
@@ -82,18 +69,9 @@ Upstream-Revision: 1f04f9b061bd110666911f689b1ddcbde16d99ee
 +  ],
    "categories": [
      "testing",
-     "orchestration",
-@@ -49,4 +55,4 @@
-     "agents": 8,
-     "skills": 0
-   }
--}
-\ No newline at end of file
-+}
 --- a/.claude/plugins/dev-environment-bootstrap/.claude-plugin/plugin.json
 +++ b/.claude/plugins/dev-environment-bootstrap/.claude-plugin/plugin.json
-@@ -30,9 +30,9 @@
-     "debug-setup",
+@@ -31,7 +31,7 @@
      "requirements"
    ],
 -  "agents": {
@@ -104,18 +82,9 @@ Upstream-Revision: 1f04f9b061bd110666911f689b1ddcbde16d99ee
 +  ],
    "categories": [
      "devops",
-     "utilities",
-@@ -43,4 +43,4 @@
-     "agents": 1,
-     "skills": 0
-   }
--}
-\ No newline at end of file
-+}
 --- a/.claude/plugins/langgraph-architect/.claude-plugin/plugin.json
 +++ b/.claude/plugins/langgraph-architect/.claude-plugin/plugin.json
-@@ -27,29 +27,45 @@
-     "cli-agents"
+@@ -28,27 +28,43 @@
    ],
    "commands": {
 -    "agent": "commands/agent.md",
@@ -181,11 +150,9 @@ Upstream-Revision: 1f04f9b061bd110666911f689b1ddcbde16d99ee
 +  ],
    "categories": [
      "orchestration",
-     "agents",
 --- a/.claude/plugins/migration-wizard/.claude-plugin/plugin.json
 +++ b/.claude/plugins/migration-wizard/.claude-plugin/plugin.json
-@@ -30,11 +30,11 @@
-     "api-migration",
+@@ -31,9 +31,9 @@
      "breaking-changes"
    ],
 -  "agents": {
@@ -200,18 +167,9 @@ Upstream-Revision: 1f04f9b061bd110666911f689b1ddcbde16d99ee
 +  ],
    "categories": [
      "utilities",
-     "productivity",
-@@ -45,4 +45,4 @@
-     "agents": 3,
-     "skills": 0
-   }
--}
-\ No newline at end of file
-+}
 --- a/.claude/plugins/testforge/.claude-plugin/plugin.json
 +++ b/.claude/plugins/testforge/.claude-plugin/plugin.json
-@@ -30,9 +30,9 @@
-     "coverage-gap",
+@@ -31,7 +31,7 @@
      "tdd"
    ],
 -  "agents": {
@@ -222,18 +180,9 @@ Upstream-Revision: 1f04f9b061bd110666911f689b1ddcbde16d99ee
 +  ],
    "categories": [
      "testing",
-     "agents"
-@@ -42,4 +42,4 @@
-     "agents": 1,
-     "skills": 0
-   }
--}
-\ No newline at end of file
-+}
 --- a/.claude/tools/plugin-cli/infrastructure-template-generator/.claude-plugin/plugin.json
 +++ b/.claude/tools/plugin-cli/infrastructure-template-generator/.claude-plugin/plugin.json
-@@ -2,7 +2,9 @@
-   "name": "infrastructure-template-generator",
+@@ -3,5 +3,7 @@
    "version": "2.0.0",
    "description": "Transforms existing code into reusable scaffolding pipelines with Cookiecutter templates, Terraform modules, Harness pipelines, GitOps configurations, and multi-agent council reviews",
 -  "author": "Brookside BI",
@@ -242,9 +191,7 @@ Upstream-Revision: 1f04f9b061bd110666911f689b1ddcbde16d99ee
 +  },
    "license": "MIT",
    "keywords": [
-     "infrastructure",
-@@ -26,381 +28,209 @@
-     "automation",
+@@ -27,8 +29,5 @@
      "gitops"
    ],
 -  "repository": {
@@ -254,8 +201,7 @@ Upstream-Revision: 1f04f9b061bd110666911f689b1ddcbde16d99ee
 +  "repository": "https://github.com/brookside-bi/infrastructure-template-generator",
    "provides": {
      "commands": 16,
-     "agents": 10,
-     "skills": 4,
+@@ -37,369 +36,200 @@
      "hooks": 1
    },
 -  "agents": {
@@ -818,9 +764,7 @@ Upstream-Revision: 1f04f9b061bd110666911f689b1ddcbde16d99ee
 +    ]
    },
    "configuration": {
-     "localConfig": ".claude/itg.local.md",
-@@ -421,20 +251,22 @@
-       "ARGOCD_AUTH_TOKEN"
+@@ -422,19 +252,21 @@
      ]
    },
 -  "dependencies": {
@@ -859,8 +803,7 @@ Upstream-Revision: 1f04f9b061bd110666911f689b1ddcbde16d99ee
  }
 --- a/.claude/tools/plugin-cli/workflow-automator/.claude-plugin/plugin.json
 +++ b/.claude/tools/plugin-cli/workflow-automator/.claude-plugin/plugin.json
-@@ -2,7 +2,9 @@
-   "name": "workflow-automator",
+@@ -3,5 +3,7 @@
    "version": "0.1.0",
    "description": "Workflow automation and process orchestration tools for streamlined business operations",
 -  "author": "Brookside BI",
@@ -869,9 +812,7 @@ Upstream-Revision: 1f04f9b061bd110666911f689b1ddcbde16d99ee
 +  },
    "license": "MIT",
    "keywords": [
-     "claude",
-@@ -15,48 +17,30 @@
-   "categories": [
+@@ -16,46 +18,28 @@
      "productivity"
    ],
 -  "agents": {
@@ -938,4 +879,3 @@ Upstream-Revision: 1f04f9b061bd110666911f689b1ddcbde16d99ee
 +    ]
    },
    "configuration": {
-     "localConfig": ".claude/plugin.local.md",

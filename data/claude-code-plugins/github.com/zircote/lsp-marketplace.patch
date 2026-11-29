@@ -1,10 +1,6 @@
-Subject: Fix packaged plugin manifests
-Upstream-Revision: refs/tags/v1.0.0
-
 --- a/.claude-plugin/plugin.json
 +++ b/.claude-plugin/plugin.json
-@@ -2,10 +2,18 @@
-   "name": "lsp-marketplace",
+@@ -3,5 +3,7 @@
    "version": "1.0.0",
    "description": "A marketplace of LSP-enabled Claude Code plugins for language-specific development workflows",
 -  "author": "zircote",
@@ -13,14 +9,3 @@ Upstream-Revision: refs/tags/v1.0.0
 +  },
    "license": "MIT",
    "repository": "https://github.com/zircote/lsp-marketplace",
--  "keywords": ["lsp", "language-server", "diagnostics", "code-quality", "hooks"],
-+  "keywords": [
-+    "lsp",
-+    "language-server",
-+    "diagnostics",
-+    "code-quality",
-+    "hooks"
-+  ],
-   "plugins": [
-     "bash-lsp",
-     "cpp-lsp",
