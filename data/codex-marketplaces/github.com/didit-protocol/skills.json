@@ -1,0 +1,11 @@
+{
+  "rev": "dcdc82cd596f79e06c1e3cc0d7671d249b7ea291",
+  "version": "0-unstable-2026-11-24",
+  "hash": "kMEMUP5fYRLf0mA8KVkod/J/rABaoa7k/81eJeDnhrE=",
+  "paths": {
+    "": ["didit"]
+  },
+  "plugins": {
+    "didit": ["plugins/didit", "plugins/didit-authentication", "plugins/didit-transaction-monitoring", "plugins/didit-user-management"]
+  }
+}
