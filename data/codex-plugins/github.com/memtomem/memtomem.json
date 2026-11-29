@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v0.7.14",
-  "version": "0.7.14",
-  "hash": "hegChjOb2IuFbx5s4NJSLDy87bHjsNAJLM0uLjACXP0=",
+  "rev": "refs/tags/v0.7.15",
+  "version": "0.7.15",
+  "hash": "xj+RVrxOEv87eCSRMshaxfgZbOJsooOpfQ9hikDXH5I=",
   "paths": {
     "packages": ["memtomem-claude-automation-plugin", "memtomem-claude-plugin", "memtomem-openclaw-bundle"],
-    "plugins": ["memtomem"]
+    "plugins": ["memtomem"],
+    "tools/agent-eval": ["plugin"]
   }
 }
