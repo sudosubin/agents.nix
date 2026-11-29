@@ -1,0 +1,37 @@
+--- a/.claude-plugin/plugin.json
++++ b/.claude-plugin/plugin.json
+@@ -2,22 +2,19 @@
+   "name": "devflow",
+   "version": "1.0.0",
+   "description": "Full-lifecycle AI development workflow — fuses grill-with-docs (Matt Pocock) + OpenSpec (Fission-AI) + superpowers (obra) into one disciplined pipeline. Three modes: Design (quick-grill → spec-lite), Build (grill → spec → plan → isolate → enhanced-apply → review → archive), Fix (diagnose → apply → verify → archive).",
+-  "author": "DevFlow",
++  "author": { "name": "DevFlow" },
+   "license": "MIT",
+   "repository": "https://github.com/user/devflow",
+   "keywords": ["devflow", "workflow", "spec-driven", "tdd", "grill", "design", "development"],
+-  "skills": [
+-    {
+-      "name": "devflow",
+-      "description": "Route to the right mode (design/build/fix) and enforce the full development pipeline. Auto-detects whether you're discussing design, building features, or fixing bugs.",
+-      "path": "skills/devflow/SKILL.md"
+-    }
+-  ],
+   "hooks": {
+     "SessionStart": [
+       {
+-        "prompt": "DevFlow is active. Before any action, analyze the user's intent: Are they discussing/designing a solution (→ Design mode)? Are they building a feature or implementing a change (→ Build mode)? Are they reporting a bug or unexpected behavior (→ Fix mode)? Route to the devflow skill accordingly. All artifacts go to devwork/ directory. Templates are in skills/devflow/templates/.",
+-        "skills": ["devflow"]
++        "hooks": [
++          {
++            "type": "command",
++            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/session-start.sh\""
++          }
++        ]
+       }
+     ]
+   }
+--- /dev/null
++++ b/hooks/session-start.sh
+@@ -0,0 +1,2 @@
++#!/bin/sh
++printf '%s\n' '{"hookSpecificOutput":{"hookEventName":"SessionStart","additionalContext":"DevFlow is active. Before any action, analyze the user'"'"'s intent: Are they discussing/designing a solution (→ Design mode)? Are they building a feature or implementing a change (→ Build mode)? Are they reporting a bug or unexpected behavior (→ Fix mode)? Route to the devflow skill accordingly. All artifacts go to devwork/ directory. Templates are in skills/devflow/templates/."}}'
