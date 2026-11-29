@@ -1,12 +1,11 @@
 {
-  "rev": "310db48f60750d4d796267a8e5dc7ce2526df572",
-  "version": "0-unstable-2026-11-24",
-  "hash": "E2t4blKK96Af47jSlU1JWVoD4ktiBDQe2TMec4N8vJA=",
+  "rev": "27e590614261bb4e823c92780ebbb003d4753e10",
+  "version": "0-unstable-2026-11-29",
+  "hash": "qWlwXoI10NCK4N55Z8qGXTawlQcE0c1HXoD1GV/V3Rk=",
   "paths": {
     "plugins/agents-md-optimizer/skills": ["agents-md-optimizer"],
     "plugins/apify-scraper/skills": ["apify-scraping"],
     "plugins/apollo/skills": ["enrich-lead", "prospect", "sequence-load"],
-    "plugins/claude-folder-janitor/skills": ["claude-folder-janitor"],
     "plugins/cowork-mem/skills": ["cowork-mem", "do", "knowledge-agent", "make-plan", "mem-search", "smart-explore", "timeline-report"],
     "plugins/cowork-session-fixer/skills": ["fix-stuck-session"],
     "plugins/csharp-lsp/skills": ["csharp-lsp"],
@@ -21,6 +20,7 @@
     "plugins/mac-agent-hygiene/skills": ["mac-agent-hygiene"],
     "plugins/mac-disk-cleaner/skills": ["disk-explorer", "mac-cleanup"],
     "plugins/md-composer/skills": ["md-composer"],
+    "plugins/msapps-folder-janitor/skills": ["msapps-folder-janitor"],
     "plugins/notion-memory/skills": ["notion-knowledge-capture", "notion-meeting-intelligence", "notion-memory", "notion-research-documentation", "notion-spec-to-implementation"],
     "plugins/opsagent-shopify/skills": ["shopify-mcp", "shopify-partner-marketing", "symmetry-install"],
     "plugins/python-lsp/skills": ["python-lsp"],
