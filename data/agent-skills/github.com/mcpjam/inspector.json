@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v3.26.0",
-  "version": "3.26.0",
-  "hash": "TpZFs5UmSzo7S7ujV6PlB4sGz1vInfy1plHaMrJ3H9U=",
+  "rev": "refs/tags/v3.26.1",
+  "version": "3.26.1",
+  "hash": "F4q9ozkdrOgCij8Yvn8sMYqlgI3raggN2xBD5rqra0w=",
   "paths": {
-    ".agents/skills": ["error-message-review", "fix-ci", "investigate-production", "run-inspector", "server-change", "ui-change", "ui-copy", "verify-before-pr"],
+    ".agents/skills": ["engineering-writing", "error-message-review", "fix-ci", "frontend-design", "investigate-production", "run-inspector", "server-change", "ui-change", "ui-copy", "verify-before-pr", "visual-explainer"],
     "sdk/skills": ["create-mcp-eval", "explore-to-sdk-evals"],
     "skills": ["drive-mcpjam-playground", "mcp-inspector", "mcpjam-eval-import", "run-mcpjam-evals", "user-value-chain-glossary"]
   }
