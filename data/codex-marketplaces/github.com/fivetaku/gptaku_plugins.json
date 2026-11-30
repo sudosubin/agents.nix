@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/gptaku-core--v0.3.0",
-  "version": "0.3.0",
-  "hash": "aMl1xHNd7lx6vXF/Qg3pB3lrHRDNhUgaU23kQ/IR9Hg=",
+  "rev": "refs/tags/gptaku-core--v0.3.1",
+  "version": "0.3.1",
+  "hash": "L6GVaoGnIrEwjHdHh07JO8stHgoHuY7ObArDWfaTG2c=",
   "paths": {
     "": ["gptaku-plugins"]
   },
   "plugins": {
-    "gptaku-plugins": ["github:fivetaku/gptaku_plugins"]
+    "gptaku-plugins": ["github:fivetaku/dd", "github:fivetaku/ddiring", "github:fivetaku/docs-guide", "github:fivetaku/gaseo", "github:fivetaku/git-teacher", "github:fivetaku/goaljaby", "github:fivetaku/golla-jev", "github:fivetaku/gptaku_plugins", "github:fivetaku/insane-design", "github:fivetaku/insane-loop", "github:fivetaku/insane-research", "github:fivetaku/insane-review", "github:fivetaku/insane-search", "github:fivetaku/kkirikkiri", "github:fivetaku/nopal", "github:fivetaku/playmaker", "github:fivetaku/pumasi", "github:fivetaku/sangse", "github:fivetaku/show-me-the-prd", "github:fivetaku/skillers-suda", "github:fivetaku/tikeytaka", "github:fivetaku/vibe-sunsang"]
   }
 }
