@@ -1,9 +1,10 @@
 {
-  "rev": "7ac701221fa9fa08089f2220768cdb1e93f58b58",
-  "version": "0-unstable-2026-10-07",
-  "hash": "nAxIa7TQr99q+wQOrNv3IOEkSP58S+EtUVBKbd0tqzY=",
+  "rev": "b881031a612916d7e8fedc13404a2c22a20a9e0f",
+  "version": "0-unstable-2026-11-26",
+  "hash": "PWhCz2lGrMLeykVHQ29ZhGEXW8rCUvuO4BsZMEq7XoI=",
   "paths": {
     ".agents/skills": ["allium", "distill", "elicit", "propagate", "tend", "weed"],
-    ".claude/skills": ["grain-command-handler", "grain-periodic-task", "grain-query-handler", "grain-read-model", "grain-schema", "grain-service", "grain-todo-processor", "nrepl-connect", "orc-evaluate", "orc-optimize", "orc-workflow", "qa", "test"]
+    ".claude/skills": ["grain-command-handler", "grain-periodic-task", "grain-query-handler", "grain-read-model", "grain-schema", "grain-service", "grain-todo-processor", "nrepl-connect", "orc-evaluate", "orc-optimize", "orc-workflow", "qa", "test"],
+    "orc-skills": ["orc-blackboard-contracts", "orc-compose-specialists", "orc-decision-models", "orc-design-tree", "orc-grain-application", "orc-judges", "orc-model-sio", "orc-observe-debug", "orc-prompt-caching", "orc-repl-researcher", "orc-researcher-pattern-reuse", "orc-runtime-bootstrap", "orc-tools"]
   }
 }
