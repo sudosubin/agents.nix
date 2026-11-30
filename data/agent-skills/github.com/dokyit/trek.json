@@ -1,0 +1,9 @@
+{
+  "rev": "refs/tags/v0.4.74",
+  "version": "0.4.74",
+  "hash": "ym1zPFrPAdgR05IEDTYAekaH7pD2+4HFaanEWsORSkA=",
+  "paths": {
+    ".agents/skills": ["verify-trek"],
+    "crates/trek-core/skills": ["create-verification-skill", "database-migration-card", "maintain-verification-skill", "map-card", "pull-request-card", "study", "trek-html", "trek-plugin", "trek-theme"]
+  }
+}
