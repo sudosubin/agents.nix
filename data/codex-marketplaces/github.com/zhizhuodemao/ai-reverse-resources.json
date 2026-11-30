@@ -1,11 +1,11 @@
 {
-  "rev": "13b021d13c617ce5c1ca6597d4fcff03157ca947",
-  "version": "0-unstable-2026-11-18",
-  "hash": "AppTmDL+q4h9SXPKtX9ytPb8nnPLvIewUAAWMpKZpck=",
+  "rev": "f371de485c565a1311b3e75afa09cf52361661a9",
+  "version": "0-unstable-2026-11-30",
+  "hash": "ra9ie7qIpwcan7kACxFrzLdP0+8CviCiEC86wuSiFa8=",
   "paths": {
     "": ["ai-reverse-resources"]
   },
   "plugins": {
-    "ai-reverse-resources": ["plugins/ios-reverse-plugin", "plugins/js-reverse-plugin"]
+    "ai-reverse-resources": ["plugins/android-reverse-plugin", "plugins/ios-reverse-plugin", "plugins/js-reverse-plugin"]
   }
 }
