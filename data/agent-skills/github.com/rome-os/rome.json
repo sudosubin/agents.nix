@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v1.1.230",
-  "version": "1.1.230",
-  "hash": "4PMijd2jwhw2xPU2YvbXZUZE1ms5iW9kjHbWigIqiYs=",
+  "rev": "refs/tags/v1.1.231",
+  "version": "1.1.231",
+  "hash": "pjEo2aKnkw7zdLho1Q7ckVhTOO1yCFzE2Uq1vvv8sF4=",
   "paths": {
     ".claude/skills": ["add-oauth-integration", "babysit-pr", "color-audit", "ddd", "file-issue", "imports-of", "move-code", "release-rome-image", "respond-to-review", "secondary-text-audit", "todos-to-github-project", "ux-semantics-audit", "validate-oauth-integration"],
     "rome_apps/assistant/skills": ["routine-from-chat"],
@@ -9,7 +9,7 @@
     "rome_apps/coding/src/skills": ["app_creation", "app_remix", "app_tagline_backfill", "app_verification", "workflow_creation"],
     "rome_apps/connector/src/skills": ["composio-cli"],
     "rome_apps/skills/src/skills": ["import-skill"],
-    "rome_apps/system/src/skills": ["app-lifecycle", "custom-dependencies"],
+    "rome_apps/system/src/skills": ["app-lifecycle", "custom-dependencies", "instance-health"],
     "rome_apps/workflow-studio/src/skills": ["design-workflow"]
   }
 }
