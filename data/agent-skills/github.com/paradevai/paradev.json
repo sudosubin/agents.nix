@@ -1,7 +1,7 @@
 {
-  "rev": "3b7eb11e8b5ad77e98e6e3167d67985a9a97b43c",
-  "version": "0-unstable-2026-11-28",
-  "hash": "RjnjcroU9A0STQtCR1L/+mM31sYZKgsoHtgn8+Qfb1Y=",
+  "rev": "37b88fd8bfcd4166021ddcaebcfb9bd0bd780146",
+  "version": "0-unstable-2026-11-29",
+  "hash": "CBqG+GcmwkaRT5Qxcp0oIGLbTEpeUYRQrFfFrNp0LQ0=",
   "paths": {
     ".agents/skills": ["autumn", "cdp-verification", "db-migrations", "decide", "dev-doctor", "incident-triage", "mobile-android-verification", "mobile-demo-film", "mobile-demo-record", "mobile-eas-dev", "mobile-sim-verification", "redesign", "superset-settings", "ticket-format", "trpc-compat", "verify-sandbox-asleep"],
     "plugins/circleback/skills": ["find-in-circleback", "prep-with-circleback", "work-circleback-action-items"],
@@ -15,6 +15,7 @@
     "plugins/sazabi/skills": ["add-logging", "build-a-dashboard", "instrument-with-sazabi", "investigate-production", "send-agent-telemetry", "triage-issues", "use-project-memory", "verify-a-deploy"],
     "plugins/sentry/skills": ["debug-with-sentry", "find-in-sentry"],
     "plugins/stripe/skills": ["build-a-stripe-integration", "refund-and-dispute", "trace-a-payment"],
-    "plugins/superhuman/skills": ["find-in-superhuman", "reply-from-superhuman", "schedule-with-superhuman", "triage-superhuman-inbox"]
+    "plugins/superhuman/skills": ["find-in-superhuman", "reply-from-superhuman", "schedule-with-superhuman", "triage-superhuman-inbox"],
+    "scripts/skills-repo/skills": ["paradev-mcp"]
   }
 }
