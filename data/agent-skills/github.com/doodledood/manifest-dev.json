@@ -1,11 +1,11 @@
 {
-  "rev": "58fdd08bc47f8160d6c9dd65c3ecc8682fa809f7",
-  "version": "0-unstable-2026-11-26",
-  "hash": "PkUoLQDSrJ4FOlwNPLK6jO6m0IAYh8SnMMIsos5F4fk=",
+  "rev": "85df33c0e5b195a3e2f2c5347c0ed6a6525e995c",
+  "version": "0-unstable-2026-11-29",
+  "hash": "XtGmnWTpYH9uAX1Rwk/y9RmjJFk/q+Gb6QT7xHpuNDc=",
   "paths": {
     ".claude/skills": ["architecture-principles", "bump-surfaces-version", "code-principles", "design-principles", "evaluation-principles", "harden-task-file", "learn-from-session", "mirror-pairs", "product-principles", "prompt-principles", "security-principles", "sync-claude-code-plugins", "sync-tools", "working-practice-principles", "writing-principles"],
     "claude-plugins/PLUGIN_TEMPLATE/skills": ["example"],
-    "claude-plugins/manifest-dev-tools/skills": ["babysit-pr", "eli5", "handoff", "hillclimb", "prompt-engineering", "review-pr", "review-pr-holistic", "review-pr-judgment", "review-pr-thread-verify", "review-prompt", "teach-me", "walk-pr", "write-goal"],
+    "claude-plugins/manifest-dev-tools/skills": ["audit-ux", "babysit-pr", "eli5", "handoff", "hillclimb", "prompt-engineering", "review-pr", "review-pr-holistic", "review-pr-judgment", "review-pr-thread-verify", "review-prompt", "teach-me", "walk-pr", "write-goal"],
     "claude-plugins/manifest-dev/skills": ["audit-state-machines", "auto", "check-pr", "create-principles-skill", "define", "design", "do", "done", "escalate", "figure-out", "figure-out-team", "manifest-dev-help", "next-ticket", "orchestrate", "poll-slack", "review-code", "review-design", "review-writing", "run-ticket", "setup-project", "ticket-up"]
   }
 }
