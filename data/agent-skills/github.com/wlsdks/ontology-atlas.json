@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v2.7.15",
-  "version": "2.7.15",
-  "hash": "Q1GoByQzxTIOg+K0SK5+tklMz5zvm35FyVe1R7hoaOU=",
+  "rev": "refs/tags/v2.8.0",
+  "version": "2.8.0",
+  "hash": "d9vvkLIeCjX/YjfwjvPNYQdIbfhZJ6SPrAFDwrR+iR0=",
   "paths": {
     ".agents/skills": ["delegate", "gate-probe", "integrate", "merge", "ontology-bootstrap", "ontology-extract", "ontology-field-trial", "ontology-sync", "security-audit", "ui-build", "ui-proof"],
-    "cli/templates/vault-ko/.claude/skills": ["atlas-absorb", "atlas-grow", "atlas-review"]
+    "templates/starter-vault/en/.claude/skills": ["atlas-absorb", "atlas-grow", "atlas-review"]
   }
 }
