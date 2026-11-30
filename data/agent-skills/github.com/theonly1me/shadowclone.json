@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v0.0.52",
-  "version": "0.0.52",
-  "hash": "BtnOYp974c3Ds43xBbtnwch3jjSiJtJ6SnQ7iZaqjxA=",
+  "rev": "refs/tags/v0.0.53",
+  "version": "0.0.53",
+  "hash": "wbHsI/xEpmnl0Nb92Gt+bOlXy/0NFliP0eMcWPnFEvI=",
   "paths": {
     ".agents/skills": ["shadowclone-build-preferences"],
     ".claude/skills": ["data-handling"],
     "plugins/shadowclone/skills": ["setup-clones", "setup-shadowclone"],
-    "skills": ["choose-by-consequence", "design-deep-modules", "diagnose-before-editing", "guided-pr-review", "plan-with-review-page", "research-primary-sources", "resolve-conflicts-by-intent", "scope-confirmed-changes", "shadowclone-review", "shadowclone-work", "tests-that-catch-bugs", "typescript-type-safety", "verify-and-review", "verify-review-findings", "write-plain-english"]
+    "skills": ["choose-by-consequence", "design-deep-modules", "diagnose-before-editing", "guided-pr-review", "plan-with-review-page", "research-primary-sources", "resolve-conflicts-by-intent", "scope-confirmed-changes", "shadowclone-projects", "shadowclone-review", "shadowclone-work", "tests-that-catch-bugs", "typescript-type-safety", "verify-and-review", "verify-review-findings", "write-plain-english"]
   }
 }
