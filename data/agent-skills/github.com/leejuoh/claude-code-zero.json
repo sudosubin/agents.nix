@@ -1,13 +1,13 @@
 {
-  "rev": "refs/tags/v1.89.0",
-  "version": "1.89.0",
-  "hash": "hpBeXt2K9ycIt9qbT3XrCgqz55o8w8NnBik9y+H4h9w=",
+  "rev": "refs/tags/v1.90.0",
+  "version": "1.90.0",
+  "hash": "IpqHLdS42Gpj4uiiGb5/GGX/2OnVa70AaAY60e/H9j0=",
   "paths": {
     "plugins/claw-mo/skills": ["claw-mo-down", "claw-mo-manage", "claw-mo-open", "claw-mo-setup", "claw-mo-up"],
     "plugins/claw-mux/skills": ["claw-mux", "cmux-browser", "cmux-markdown"],
     "plugins/codex-advisor/skills": ["codex-adversarial", "codex-cancel", "codex-rescue", "codex-research", "codex-result", "codex-review", "codex-setup", "codex-status", "codex-transfer", "codex-verify"],
     "plugins/notebooklm-connector/skills": ["notebooklm-manager"],
-    "plugins/one-minute-pr/skills": ["one-minute-pr"],
+    "plugins/pr-for-humans/skills": ["explain-pr", "open-pr"],
     "plugins/rubber-duck-tutor/skills": ["coach", "duck", "duck-orient", "duck-prebuild", "duck-review", "duck-verify"],
     "plugins/skill-creator-pro/skills": ["auto-optimize", "skill-creator-pro"],
     "plugins/toolbox/skills": ["fetch-sitemap", "handoff", "secret-setup", "sync-references"],
