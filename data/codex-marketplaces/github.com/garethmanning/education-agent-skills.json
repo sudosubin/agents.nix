@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v3.1.0",
-  "version": "3.1.0",
-  "hash": "LL6IwfnNhSlTY1bcU9VsG8PxYN+B5Pa/jn33IX9cVfE=",
+  "rev": "refs/tags/v3.2.0",
+  "version": "3.2.0",
+  "hash": "IDF9wN/VnLCfpMdVUtpWfzWJX48QZNwvQ6kviTZmM6c=",
   "paths": {
     "": ["education-agent-skills"]
   },
   "plugins": {
-    "education-agent-skills": ["."]
+    "education-agent-skills": ["plugins/edu-ai", "plugins/edu-core", "plugins/edu-experiential", "plugins/edu-history", "plugins/edu-inclusion", "plugins/edu-leadership", "plugins/edu-literacy", "plugins/edu-student", "plugins/edu-systems", "plugins/education-agent-skills", "plugins/educator-toolkit"]
   }
 }
