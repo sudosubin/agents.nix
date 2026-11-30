@@ -1,11 +1,13 @@
 {
-  "rev": "c7ff5dce8053ccb0e054e9782f62d5f492d9025d",
-  "version": "0-unstable-2026-11-29",
-  "hash": "sZ7UX5wfrdqAaMZBJDNckK2vCJcoZliNu0AhOiYzC88=",
+  "rev": "632675c022f966fa2bf190206cdd6ac6570f16b6",
+  "version": "0-unstable-2026-11-30",
+  "hash": "pBEjcEGrlRDttkn+8I8a7LFuIxuTnPg7cA5RwSV6h54=",
   "paths": {
-    "": ["superset"]
+    "": ["superset"],
+    "scripts/skills-repo": ["paradev"]
   },
   "plugins": {
+    "scripts/skills-repo/paradev": ["scripts/skills-repo"],
     "superset": ["plugins/paradev"]
   }
 }
