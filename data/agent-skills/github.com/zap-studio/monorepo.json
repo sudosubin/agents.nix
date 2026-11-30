@@ -1,6 +1,24 @@
 {
-  "rev": "d985e8058d8e535f377d84eaa96de1f6cdb7f420",
-  "version": "0-unstable-2026-11-15",
-  "hash": "wJx7ghTvC33VrbV3kXfK/oIIgq27AzRZkC/WW6vvnzk=",
-  "paths": {}
+  "rev": "2e7ce9c20cb50669d651b14417a7fe1d71e118f7",
+  "version": "0-unstable-2026-11-29",
+  "hash": "fGiQp2M4n1NmsXx46aIQmGdeNwAxidOM3mAjMK0+xK0=",
+  "paths": {
+    ".claude/skills": ["zap-studio-release"],
+    "packages/cache/skills": ["zap-studio-cache"],
+    "packages/env/skills": ["zap-studio-env"],
+    "packages/fetch/skills": ["zap-studio-fetch"],
+    "packages/logger/skills": ["zap-studio-logger"],
+    "packages/monads/skills": ["zap-studio-monads"],
+    "packages/oxfmt/skills": ["zap-studio-oxfmt"],
+    "packages/oxlint/skills": ["zap-studio-oxlint"],
+    "packages/permit/skills": ["zap-studio-permit"],
+    "packages/react-hooks/skills": ["zap-studio-react-hooks"],
+    "packages/retry/skills": ["zap-studio-retry"],
+    "packages/store-react/skills": ["zap-studio-store-react"],
+    "packages/store/skills": ["zap-studio-store"],
+    "packages/validation/skills": ["zap-studio-validation"],
+    "packages/webhooks/skills": ["zap-studio-webhooks"],
+    "packages/webmcp-react/skills": ["zap-studio-webmcp-react"],
+    "packages/webmcp/skills": ["zap-studio-webmcp"]
+  }
 }
