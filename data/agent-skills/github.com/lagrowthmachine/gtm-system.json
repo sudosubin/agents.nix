@@ -1,6 +1,11 @@
 {
-  "rev": "7558ec28ffc659b1a5dc076d3f8345de9f792899",
-  "version": "0-unstable-2026-11-25",
-  "hash": "l3AX8UqgC8wbxM5CUXHjPhDzJRW0HkqU66adVtnz3o0=",
-  "paths": {}
+  "rev": "9cd878bad352445e7f0684f7638d41f677cbd53d",
+  "version": "0-unstable-2026-11-30",
+  "hash": "RsWteeSAm0LCvlWfRPC3m6ryGhVe0Lkkmzl8BiBM62g=",
+  "paths": {
+    "agents": ["analysis-agent", "hiring-signal-agent", "landing-page-builder", "outreach-agent", "performance-agent", "sourcing-agent"],
+    "skills/catch-opportunities": ["outbound-nurture-engine"],
+    "skills/fuel-my-pipeline": ["outreach-icp-finder", "won-deal-icp-finder"],
+    "skills/get-qualified-meetings": ["campaign-impact-analyzer", "team-performance-dashboard"]
+  }
 }
