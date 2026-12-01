@@ -1,13 +1,13 @@
 {
-  "rev": "refs/tags/v0.29.8",
-  "version": "0.29.8",
-  "hash": "G+3RDkaRGp0zAjM29zCOLVYgU+7UlEv5hTiBHy20xx8=",
+  "rev": "refs/tags/v0.29.10",
+  "version": "0.29.10",
+  "hash": "ygE77v8kvsX1vCG5Wa5SegXzV4gQzf3Bcrplp8IDxxg=",
   "paths": {
     ".agents/skills": ["release", "review-renovate", "update-deps"],
     "apps/kiro-cli/skills": ["plannotator-annotate", "plannotator-review"],
     "apps/qwen-code/skills": ["plannotator-last"],
     "apps/skills/claude": ["plannotator-inbox"],
-    "apps/skills/core": ["plannotator"],
+    "apps/skills/core": ["diagram", "plannotator"],
     "apps/skills/extra": ["plannotator-compound", "plannotator-setup-goal", "plannotator-visual-explainer"]
   }
 }
