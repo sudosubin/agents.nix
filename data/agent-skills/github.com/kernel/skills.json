@@ -1,11 +1,11 @@
 {
-  "rev": "8fc1ac7cd203132012e95d7623d526460b57f830",
-  "version": "0-unstable-2026-11-04",
-  "hash": "goMJETznjOwNv8+OOVxf+UcD2qCNH9CDbGJsp1IGpEE=",
+  "rev": "c252649b17fc407499978ef076d2ae22ce913cc5",
+  "version": "0-unstable-2026-12-01",
+  "hash": "3ETbtYqfe+34Fhfh3FueASpz7aKSHISePu0/XBBB6Eo=",
   "paths": {
-    "grok/skills": ["kernel-mcp"],
     "plugins/generate-video/skills": ["generate-video"],
     "plugins/kernel-cli/skills": ["create-agent-site-skill", "debug-browser-session", "diff-profile-archives", "kernel-agent-browser", "kernel-auth", "kernel-browser-harness", "kernel-cli", "profile-website-bot-detection"],
-    "plugins/kernel-sdks/skills": ["kernel-python-sdk", "kernel-typescript-sdk"]
+    "plugins/kernel-sdks/skills": ["kernel-python-sdk", "kernel-typescript-sdk"],
+    "skills": ["kernel-mcp"]
   }
 }
