@@ -1,22 +1,6 @@
 {
-  "rev": "refs/tags/v0.23.0",
-  "version": "0.23.0",
-  "hash": "Zl2liyZ1zaDhMbdFz2N3Eft5T/3kAaSjO8XL+KGfF1k=",
-  "paths": {
-    ".claude/skills": ["antigravity-native-e2e-dev", "antigravity-sdk-e2e-dev", "cli-setup-verify", "copilot-sdk-e2e-dev", "cursor-sdk-e2e-dev", "draft-release-notes", "harness-integration-guide", "pi-native-e2e-dev", "polly-e2e-dev", "run-load-test"],
-    "deploy": ["docker"],
-    "dev/agent-skills": ["otto-drive-pr", "otto-impact-assessment", "otto-pr-review-loop", "otto-review-remediation"],
-    "dev/feature-agent/skills": ["feature-demo", "feature-design", "feature-handoff", "feature-implement", "feature-inputs", "feature-publish", "feature-requirements"],
-    "dev/resolve-agent/skills": ["resolve-author-fix", "resolve-drive-pr", "resolve-handoff", "resolve-inputs", "resolve-investigate", "resolve-publish", "resolve-repro-audit", "resolve-review-pr"],
-    "examples/debby/skills": ["debate"],
-    "examples/deep-research/skills": ["deep-research"],
-    "examples/polly/skills": ["cross-review", "fanout", "investigate"],
-    "examples/scribe/skills": ["api-docs", "changelog", "migration-guide"],
-    "examples/sentinel/skills": ["security-audit"],
-    "feature-map/skills": ["verify-omnigent"],
-    "omnigent/onboarding/agent/skills": ["build-omnigent", "detect-framework", "omnigent-knowledge"],
-    "omnigent/resources/skills": ["save-workflow", "workflow"],
-    "tests/resources/agents/codex_skills_all/skills": ["codex_e2e_xyz_count_b8d4e7", "codex_e2e_xyz_greet_a3f9c2"],
-    "tests/resources/agents/pi_skills_all/skills": ["pi-e2e-xyz-count-d2f6e1", "pi-e2e-xyz-greet-c4a8d5"]
-  }
+  "rev": "refs/tags/v0.24.0",
+  "version": "0.24.0",
+  "hash": "m1KuUJPXHFWmZMbNUoRiCXtmRR8NphlMHfHx+cNNkUM=",
+  "paths": {}
 }
