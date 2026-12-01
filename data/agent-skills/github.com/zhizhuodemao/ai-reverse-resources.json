@@ -1,8 +1,10 @@
 {
-  "rev": "974d82aae11fe0e2ba35ba282dbfe47e66c728a3",
-  "version": "0-unstable-2026-08-13",
-  "hash": "4F/G/V3x6591EpS2nOBRqjKAZ+/kn2yYcMMgRs1YrxY=",
+  "rev": "6ef262a88a04559ae98577ab85162c278126ce49",
+  "version": "0-unstable-2026-12-01",
+  "hash": "5jPy4UprbYgAp7jr313K39+QyLwLSnLjB7s5uVeBUT4=",
   "paths": {
+    "plugins/android-reverse-plugin/skills": ["adb-install", "android-dex-static", "android-hook", "android-kpm", "android-reverse", "android-root", "android-so-static", "android-trace", "android-unidbg", "frida-install", "reqable-capture", "reqable-install"],
+    "plugins/ios-reverse-plugin/skills": ["ios-device-bridge"],
     "plugins/js-reverse-plugin/skills": ["iv8-env-runtime", "iv8-jsvmp-recovery", "js-ast-deobfuscation"]
   }
 }
