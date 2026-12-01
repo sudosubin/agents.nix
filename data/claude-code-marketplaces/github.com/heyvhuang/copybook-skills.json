@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v1.0.37",
-  "version": "1.0.37",
-  "hash": "2Tb56UjYqy3QB3ZoWZRj0cSLR48asJtOWx2vyhIPlhg=",
+  "rev": "refs/tags/v1.0.42",
+  "version": "1.0.42",
+  "hash": "HrToPcgGYf41CMO0M9v4AnjE73ji5kH0VojQIE8cd/Q=",
   "paths": {
     "": ["copybook"]
   },
   "plugins": {
-    "copybook": ["plugins/coordinator", "plugins/copybook", "plugins/copybook-zh"]
+    "copybook": ["plugins/coordinator", "plugins/copybook", "plugins/copybook-zh", "plugins/skills"]
   }
 }
