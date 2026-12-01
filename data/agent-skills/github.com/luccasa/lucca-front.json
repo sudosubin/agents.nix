@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v22.1.2",
-  "version": "22.1.2",
-  "hash": "QJhp/Qd1nhKYVghyD8gBwwmCjab91HD5a951ZK97crc=",
+  "rev": "refs/tags/v22.1.3",
+  "version": "22.1.3",
+  "hash": "spGRHWkIl5cnjXoPIpu/Dy6aKbQohltaDvz4A2/SM/c=",
   "paths": {
-    ".claude/skills": ["analyze-bug-report", "audit-pr", "create-feature-issue", "draft-component-api", "generate-e2e-test", "generate-story", "generate-story-qa", "generate-test", "generate-version-changelog-markdown", "lucca-front-migrate-22", "lucca-front-migrate-22-1", "recette-pr-fix", "release", "update-components-changelog", "update-deprecated-doc"],
-    ".github/skills": ["lf-select-migration", "lucca-front", "lucca-front-deprecated-resolver", "lucca-front-scss"],
+    ".claude/skills": ["analyze-bug-report", "audit-pr", "bump-qa", "create-feature-issue", "deprecate", "draft-component-api", "generate-e2e-test", "generate-story", "generate-story-qa", "generate-test", "generate-version-changelog-markdown", "recette-pr-fix", "release", "update-components-changelog", "update-deprecated-doc"],
+    ".github/skills": ["lf-select-migration", "lucca-front", "lucca-front-deprecated-resolver", "lucca-front-migrate-22", "lucca-front-migrate-22-1"],
     ".github/skills/_lucca-front": ["llms"],
     ".github/skills/deprecated-components": ["textfield"]
   }
