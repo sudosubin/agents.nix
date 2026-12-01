@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v0.29.8",
-  "version": "0.29.8",
-  "hash": "G+3RDkaRGp0zAjM29zCOLVYgU+7UlEv5hTiBHy20xx8=",
+  "rev": "refs/tags/v0.29.9",
+  "version": "0.29.9",
+  "hash": "K4KkkNas2jH23hEA04NR1v996Q5bv7B720nFbzdRrP0=",
   "paths": {
     "": ["plannotator"]
   },
   "plugins": {
-    "plannotator": ["apps/hook"]
+    "plannotator": ["apps/hook", "apps/hook-run"]
   }
 }
