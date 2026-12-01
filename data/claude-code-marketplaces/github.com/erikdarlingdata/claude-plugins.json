@@ -1,11 +1,11 @@
 {
-  "rev": "4747c59aced2f3b3501ce6b60408d240b9e1ba15",
+  "rev": "9070ca482347629d0449d74309ba4b75b88c3d07",
   "version": "0-unstable-2026-11-30",
-  "hash": "2RUV0msfivLwoFbHekSeFWVAtAa4sm5rgn7CIjKmVEs=",
+  "hash": "EUFuHBIC106MrcOIKW1c0wVILDmV+avd/unRCvAFlbc=",
   "paths": {
     "": ["erikdarling"]
   },
   "plugins": {
-    "erikdarling": ["plugins/dispatch-lines", "plugins/model-allowlist", "plugins/open-asks", "plugins/review-agents", "plugins/seat-resume", "plugins/sqlserver-before-you-ship", "plugins/sqlserver-docs-first", "plugins/sqlserver-query-plans", "plugins/subagent-band", "plugins/subagent-fence", "plugins/subagent-lane", "plugins/subagent-wall", "plugins/usage-budget"]
+    "erikdarling": ["plugins/agent-evals", "plugins/dispatch-lines", "plugins/model-allowlist", "plugins/open-asks", "plugins/perfmon-oncall", "plugins/review-agents", "plugins/seat-resume", "plugins/sqlserver-before-you-ship", "plugins/sqlserver-docs-first", "plugins/sqlserver-query-plans", "plugins/sqlserver-tune-a-query", "plugins/sqlserver-write-guard", "plugins/subagent-band", "plugins/subagent-fence", "plugins/subagent-lane", "plugins/subagent-wall", "plugins/usage-budget"]
   }
 }
