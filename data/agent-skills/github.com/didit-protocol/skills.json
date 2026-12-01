@@ -1,12 +1,12 @@
 {
-  "rev": "dcdc82cd596f79e06c1e3cc0d7671d249b7ea291",
-  "version": "0-unstable-2026-11-24",
-  "hash": "kMEMUP5fYRLf0mA8KVkod/J/rABaoa7k/81eJeDnhrE=",
+  "rev": "ec3f851cf5762e015ffcc46a8bc8983dfe4f0a89",
+  "version": "0-unstable-2026-12-01",
+  "hash": "KnVt23XnV6G6TkhxWSqG4vmJuZ/mRqSAGgQOGelrDnE=",
   "paths": {
     "plugins/didit-authentication/skills": ["didit-auth-events", "didit-auth-integrate", "didit-auth-sign-in-methods", "didit-auth-start"],
     "plugins/didit-transaction-monitoring/skills": ["didit-tm-alerts-cases", "didit-tm-investigator", "didit-tm-rules", "didit-tm-start", "didit-tm-transactions", "didit-tm-travel-rule", "didit-tm-wallet-screening"],
     "plugins/didit-user-management/skills": ["didit-users-businesses", "didit-users-lists", "didit-users-records", "didit-users-start", "didit-users-team"],
-    "plugins/didit/skills": ["didit-connect", "didit-monitor-transactions", "didit-reports", "didit-review-queue", "didit-run-checks", "didit-verify-businesses", "didit-verify-people", "didit-workspace-admin"],
+    "plugins/didit/skills": ["didit-build-workflows", "didit-connect", "didit-monitor-transactions", "didit-reports", "didit-review-queue", "didit-run-checks", "didit-verify-businesses", "didit-verify-people", "didit-workspace-admin"],
     "skills": ["didit-aml-screening", "didit-biometric-age-estimation", "didit-case-management", "didit-database-validation", "didit-document-ai", "didit-email-verification", "didit-event-monitoring", "didit-face-match", "didit-face-search", "didit-fraud-check", "didit-fraud-networks", "didit-id-document-verification", "didit-kyc-onboarding", "didit-liveness-detection", "didit-mcp-server", "didit-phone-verification", "didit-proof-of-address", "didit-sdk-integration", "didit-transaction-monitoring", "didit-verification-management"]
   }
 }
