@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v1.0.39",
-  "version": "1.0.39",
-  "hash": "E3rDMMrI0yxjNFALDbHY1OpeSG0hfSad4sJ3DP7S32g=",
+  "rev": "refs/tags/v1.0.45",
+  "version": "1.0.45",
+  "hash": "cB464k+oEyRa4e2UdbTTyfOEMePxeNyztf70R3j35l8=",
   "paths": {
     "plugins/coordinator/skills": ["coordinator", "parallel-goal-fleet"],
-    "plugins/copybook/skills": ["codebase-tips", "copybook", "design-tips", "launch-tips", "long-run-tips", "model-tips", "review-tips", "writing-tips"]
+    "plugins/copybook/skills": ["codebase-tips", "copybook", "design-tips", "launch-tips", "long-run-tips", "model-tips", "review-tips", "writing-tips"],
+    "plugins/skills/skills": ["find-root-cause", "optimize-react", "polish-video-motion", "review-my-changes", "ship-web-video", "test-in-browser", "test-ui-worst-case", "verify-work-done", "write-video-brief"]
   }
 }
