@@ -1,13 +1,11 @@
 {
-  "rev": "refs/tags/helm/onyx-0.10.2",
-  "version": "0.10.2",
-  "hash": "lapKljmXjXRhHjfBs3e2ICUa6k3O9iwlt4HfyDWvlNQ=",
+  "rev": "refs/tags/v5.1.4",
+  "version": "5.1.4",
+  "hash": "olVd7djiuyPAboyZ0tTW2e94w/+E5YFWlMJ31avNpjs=",
   "paths": {
     ".agents/skills": ["docs-writing", "feature-map", "merge-dependabot-prs", "onyx-cli", "onyx-craft-dev", "onyx-dev-stack", "playwright"],
-    ".agents/skills/greptile/plugins/greptile/skills": ["login", "review"],
-    ".agents/skills/greptile/skills": ["check-pr", "cli-review", "greploop"],
+    ".agents/skills/greptile": ["check-pr", "cli-review", "greploop"],
     "backend/onyx/skills/builtin": ["browser", "craft-documentation", "image-generation", "pptx"],
-    "cli/internal": ["embedded"],
-    "extensions/agent-plugin/skills": ["onyx"]
+    "cli/internal": ["embedded"]
   }
 }
