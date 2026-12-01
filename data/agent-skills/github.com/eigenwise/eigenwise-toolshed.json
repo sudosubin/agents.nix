@@ -1,14 +1,12 @@
 {
-  "rev": "refs/tags/v3.626.0",
-  "version": "3.626.0",
-  "hash": "ui/XkOqLI5DdobqJJyG/Kt0VAwxTNrSLLhzTubW9BOE=",
+  "rev": "c9f9b20429b086b96cda11c7fd7f86088b9a7a87",
+  "version": "0-unstable-2026-12-01",
+  "hash": "6cVumccXE8QQs3A1N+bwCrLS9C/yS5AUilNxoJXPCPc=",
   "paths": {
-    "plugins/codebase-mapper/skills": ["map-codebase", "update-codebase-map"],
-    "plugins/live-rules/skills": ["add-rule", "manage-rules"],
-    "plugins/model-gateway/.claude/skills": ["verify"],
-    "plugins/model-gateway/skills": ["model-gateway", "remote-control-compatibility"],
-    "plugins/quality-gate/skills": ["review"],
-    "plugins/quartermaster/skills": ["resupply", "setup", "toolshed-doctor", "update-toolshed"],
-    "plugins/sidequest/skills": ["board", "groom", "sidequest", "user-story", "verify-discipline"]
+    "plugins/codebase-mapper/skills": ["map", "refresh"],
+    "plugins/live-rules/skills": ["add-rule", "audit-rules"],
+    "plugins/observability/skills": ["usage-report"],
+    "plugins/quartermaster/skills": ["apply", "insights", "inspect", "outfit", "report", "resupply", "review", "setup", "upgrade"],
+    "plugins/sidequest/skills": ["land", "plan", "run", "sidequest", "tidy"]
   }
 }
