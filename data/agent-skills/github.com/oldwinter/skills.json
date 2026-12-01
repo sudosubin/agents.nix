@@ -1,6 +1,10 @@
 {
-  "rev": "31c6282afe61d33e3d9f4a0042dc6a3593fe5436",
-  "version": "0-unstable-2026-10-12",
-  "hash": "9Fn6WATnBGugPxWdkxVJ4VnGUCguiQVzDVzrklPFxVY=",
-  "paths": {}
+  "rev": "c84d903816011d7d9157614a98fc474e4496455d",
+  "version": "0-unstable-2026-12-01",
+  "hash": "7gp1cLyiLiaQpV/9sxUE3fktLGnl8Xk/Fu0Hjd6+Zeg=",
+  "paths": {
+    "": ["add-just-doctor", "agent-autoresearch", "agent-harness-repair", "change-evidence", "ci-speed", "deck-style-gallery", "done", "longform-fiction", "loop-kit", "loop-nightly-review", "loop-triage-github", "loop-watch-social", "oldwinter-mode", "orch-claude-pi-codex", "skills-doctor", "tdd-pstack", "teach-pstack", "windows-leftover-cleanup"],
+    ".claude/skills": ["verify"],
+    "obsidian-skills": ["canvas-atlas", "to-note", "vault-moc"]
+  }
 }
