@@ -1,10 +1,9 @@
 {
-  "rev": "refs/tags/v6.6.0",
-  "version": "6.6.0",
-  "hash": "0OZT+aa6O91RkK0uvfMyfVGYhWB/h0AiD0Lkgju4HZc=",
+  "rev": "refs/tags/v6.8.1",
+  "version": "6.8.1",
+  "hash": "c2lmU/J7T+d7BAvCcI/dQ3buwrkg7v8OptOGjkAojKc=",
   "paths": {
-    "skills": ["audit-hosting", "audit-vps", "connect-domain", "deploy-to-hosting", "deploy-to-vps", "headless", "maintain-wordpress", "make-website-agent-ready", "migrate-to-hosting", "provision-vps", "secure-vps", "troubleshoot-vps", "troubleshoot-website"],
-    "skills/headless": ["connect"],
+    "skills": ["audit-hosting", "audit-vps", "connect", "connect-domain", "deploy-to-hosting", "deploy-to-vps", "headless", "maintain-wordpress", "make-website-agent-ready", "migrate-to-hosting", "provision-vps", "secure-vps", "troubleshoot-vps", "troubleshoot-website"],
     "skills/headless/steps": ["01-check-state", "02-refine", "03-provision", "04-content-model", "05-design", "06-frontend", "07-validate", "08-deploy", "09-done"],
     "skills/headless/steps/03-provision": ["ecommerce", "pocketbase", "wordpress"]
   }
