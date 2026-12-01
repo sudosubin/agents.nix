@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v2.3.1",
-  "version": "2.3.1",
-  "hash": "Y2v0i015kVbREUWdVD7KyG/8DB5KH0ijZykjdzKnVNA=",
+  "rev": "refs/tags/v3.0.0",
+  "version": "3.0.0",
+  "hash": "9wJAtDbAWxZqVluzcHngBqxmEpmYugBUPqMfxVTJYAI=",
   "paths": {
-    "skills/core": ["roblox-architecture", "roblox-collaboration-mode", "roblox-data", "roblox-luau-core", "roblox-luau-patterns", "roblox-luau-types", "roblox-networking", "roblox-performance", "roblox-security", "roblox-server-data"],
-    "skills/design": ["roblox-analytics", "roblox-game-design", "roblox-growth-design", "roblox-monetization", "roblox-player-psychology"],
-    "skills/gameplay": ["roblox-animation-vfx", "roblox-audio", "roblox-building", "roblox-camera", "roblox-gui", "roblox-input", "roblox-lighting", "roblox-localization", "roblox-npc-ai", "roblox-physics"],
-    "skills/tools": ["roblox-cloud", "roblox-publish-checklist", "roblox-studio-mcp", "roblox-tooling"]
+    "skills/core": ["roblox-architecture", "roblox-data", "roblox-luau", "roblox-networking", "roblox-performance", "roblox-security"],
+    "skills/design": ["roblox-analytics", "roblox-growth", "roblox-monetization"],
+    "skills/gameplay": ["roblox-animation-vfx", "roblox-audio", "roblox-building", "roblox-camera", "roblox-input", "roblox-npc-ai", "roblox-physics", "roblox-text", "roblox-ui"],
+    "skills/tools": ["roblox-cloud", "roblox-debugging", "roblox-publish-checklist", "roblox-studio-mcp", "roblox-tooling"]
   }
 }
