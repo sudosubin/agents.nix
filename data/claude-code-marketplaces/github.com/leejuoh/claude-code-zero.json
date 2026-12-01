@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v1.89.0",
-  "version": "1.89.0",
-  "hash": "hpBeXt2K9ycIt9qbT3XrCgqz55o8w8NnBik9y+H4h9w=",
+  "rev": "refs/tags/v1.90.0",
+  "version": "1.90.0",
+  "hash": "IpqHLdS42Gpj4uiiGb5/GGX/2OnVa70AaAY60e/H9j0=",
   "paths": {
     "": ["claude-code-zero"]
   },
   "plugins": {
-    "claude-code-zero": ["plugins/claw-mo", "plugins/claw-mux", "plugins/codex-advisor", "plugins/notebooklm-connector", "plugins/one-minute-pr", "plugins/rubber-duck-tutor", "plugins/skill-creator-pro", "plugins/toolbox", "plugins/vibeproxy-kit", "plugins/vision-powers", "plugins/worktree-plus"]
+    "claude-code-zero": ["plugins/claw-mo", "plugins/claw-mux", "plugins/codex-advisor", "plugins/notebooklm-connector", "plugins/pr-for-humans", "plugins/rubber-duck-tutor", "plugins/skill-creator-pro", "plugins/toolbox", "plugins/vibeproxy-kit", "plugins/vision-powers", "plugins/worktree-plus"]
   }
 }
