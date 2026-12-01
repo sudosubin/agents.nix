@@ -1,10 +1,11 @@
 {
-  "rev": "4ff1c54bb82b8c27430d51d14d8c8222e5a3909c",
-  "version": "0-unstable-2026-11-30",
-  "hash": "zHwFmI5Tr+jup+VQqitkCFMFjbEKMPjNuLZ+JVCYXdc=",
+  "rev": "a4faa3d493903d3ad9c32b5a0c2ac2e57b1a2554",
+  "version": "0-unstable-2026-12-01",
+  "hash": "8EW7DaVFr6At5HE4xgvvz7RRZbGbZDTSxaoiCMsUSuk=",
   "paths": {
     "console/packages/plugins/src": ["switch-skill"],
     "core/switch_core/connections/catalog/airtable": ["skill"],
-    "core/switch_core/connections/catalog/google-workspace/skill": ["drive-file"]
+    "core/switch_core/connections/catalog/google-workspace/skill": ["drive-file"],
+    "core/switch_core/official_templates/switch-buddy/skills": ["switch-buddy", "switch-buddy-channels", "switch-buddy-connectors", "switch-buddy-console", "switch-buddy-first-agent", "switch-buddy-hosting", "switch-buddy-onboarding"]
   }
 }
