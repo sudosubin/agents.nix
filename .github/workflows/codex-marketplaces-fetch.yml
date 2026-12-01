@@ -20,6 +20,7 @@ jobs:
       queue: max
       cancel-in-progress: false
     permissions:
+      actions: read
       contents: read
     env:
       KIND: codex-marketplaces
@@ -41,13 +42,15 @@ jobs:
         run: uv run --script "ci/scripts/$KIND-scan.py" "$SITE" "scans/$SITE.json"
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CODE_SEARCH_MINUTES: "150"
 
       - uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: scan-${{ env.SITE }}
+          name: scan-${{ env.KIND }}-${{ env.SITE }}
           path: scans/
-          retention-days: 1
+          retention-days: 14
+          overwrite: true
 
   propose:
     name: Propose

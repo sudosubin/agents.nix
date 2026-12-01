@@ -10,7 +10,6 @@
 # all = "error"
 # ///
 
-import collections.abc
 import json
 import logging
 import pathlib
@@ -41,11 +40,11 @@ def fetch_claudemarketplaces() -> list[str]:
     return [f"github:{repo}" for m in listed if (repo := m.get("repo"))]
 
 
-def fetch_github_code() -> collections.abc.Iterator[str]:
+def fetch_github_code(out: pathlib.Path) -> None:
     # only a marketplace's manifest carries that key
     query = '"claude-plugin" filename:marketplace.json'
-    return discovery.code(
-        github, [query], ignore_dirs=discovery.PLUGIN_IGNORE_DIRS
+    discovery.code(
+        github, out, [query], ignore_dirs=discovery.PLUGIN_IGNORE_DIRS
     )
 
 
@@ -57,19 +56,16 @@ def fetch_github_topics() -> list[str]:
 
 FETCHERS = {
     "claudemarketplaces-com": fetch_claudemarketplaces,
-    "github-code": fetch_github_code,
     "github-topics": fetch_github_topics,
 }
-
-
-def main(site: str, out: pathlib.Path) -> None:
-    discovery.write_scan(out, site, FETCHERS[site]())
 
 
 if __name__ == "__main__":
     configure_logging()
     match sys.argv[1:]:
+        case ["github-code", out]:
+            fetch_github_code(pathlib.Path(out))
         case [site, out] if site in FETCHERS:
-            main(site, pathlib.Path(out))
+            discovery.write_scan(pathlib.Path(out), site, FETCHERS[site]())
         case _:
             sys.exit("claude-code-marketplaces-scan.py <site> <out.json>")

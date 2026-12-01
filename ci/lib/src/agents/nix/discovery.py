@@ -1,17 +1,24 @@
 import collections.abc
+import hashlib
 import json
 import logging
+import os
 import pathlib
 import time
 import typing
 
 import urllib3
 
+from . import code_search
+
 log = logging.getLogger(__name__)
 
-# GitHub answers at most this many results per search, however many it counts.
+# GitHub counts more matches than it lets us page through.
 CEILING = 1000
 PAGE = 100
+type ReadPage = collections.abc.Callable[
+    [str, int], dict[str, typing.Any] | None
+]
 IGNORE_DIRS = frozenset(
     """
     node_modules .git vendor Pods .bundle .pnpm-store .venv venv
@@ -55,12 +62,8 @@ def write_scan(
         pending.replace(out)
 
     try:
-        for index, repo in enumerate(repos, 1):
-            names.add(repo.lower())
-            if site == "github-code" and index % PAGE == 0:
-                save()
+        names.update(repo.lower() for repo in repos)
     finally:
-        # Failed or interrupted searches still contribute their completed pages.
         save()
 
 
@@ -89,108 +92,114 @@ def get(
     return typing.cast(dict[str, typing.Any], json.loads(response.data))
 
 
-def drain(
-    http: urllib3.PoolManager,
-    kind: str,
-    query: str,
-    first: dict[str, typing.Any],
-) -> collections.abc.Iterator[dict[str, typing.Any]]:
-    """Every result of a query that fits under the ceiling, from page one."""
-    total = min(typing.cast(int, first["total_count"]), CEILING)
-    yield from first.get("items") or []
-    for page in range(2, -(-total // PAGE) + 1):
-        try:
-            payload = get(http, kind, query, page)
-        except OSError as error:
-            if kind == "code":
-                raise
-            log.warning("stopped at page %d: %s", page, error)
-            break
-        yield from payload.get("items") or []
-
-
-def shards(
-    http: urllib3.PoolManager,
-    kind: str,
-    base: str,
-    field: str,
-    low: int,
-    high: int | None,
-) -> collections.abc.Iterator[tuple[str, dict[str, typing.Any]]]:
-    """Split `base` on `field` until every part fits under the ceiling."""
-    query = (
-        f"{base} {field}:{low}..{high}"
-        if high is not None
-        else f"{base} {field}:>={low}"
-    )
-    try:
-        first = get(http, kind, query, 1)
-    except OSError as error:
-        if kind == "code":
-            raise
-        log.warning("could not count %r: %s", query, error)
-        return
-    total = typing.cast(int, first["total_count"])
-    if total == 0:
-        return
-    if total <= CEILING:
-        yield query, first
-        return
-    if high is None:
-        # the open end has no midpoint, so walk outwards until it closes
-        middle = low * 2 if low else 8
-        yield from shards(http, kind, base, field, low, middle - 1)
-        yield from shards(http, kind, base, field, middle, None)
-        return
-    if low >= high:
-        log.warning("%r counts %d and cannot split further", query, total)
-        yield query, first
-        return
-    middle = low + (high - low) // 2
-    yield from shards(http, kind, base, field, low, middle)
-    yield from shards(http, kind, base, field, middle + 1, high)
-
-
 def search(
-    http: urllib3.PoolManager, kind: str, query: str, field: str
+    read: ReadPage, base: str, field: str, low: int = 0, high: int | None = None
 ) -> collections.abc.Iterator[dict[str, typing.Any]]:
     """Every search result, split on `field` past the ceiling."""
-    for shard, first in shards(http, kind, query, field, 0, None):
-        log.info("  %s → %d", shard, first["total_count"])
-        yield from drain(http, kind, shard, first)
+    size = f"{low}..{high}" if high is not None else f">={low}"
+    query = f"{base} {field}:{size}"
+    first = read(query, 1)
+    if first is None:
+        return
+    total = typing.cast(int, first["total_count"])
+    if total > CEILING and low != high:
+        middle = (low * 2 or 8) if high is None else (low + high) // 2 + 1
+        yield from search(read, base, field, low, middle - 1)
+        yield from search(read, base, field, middle, high)
+        return
+    if total > CEILING:
+        log.warning("%r counts %d and cannot split further", query, total)
+    elif total:
+        log.info("  %s → %d", query, total)
+    yield from first.get("items") or []
+    for page in range(2, -(-min(total, CEILING) // PAGE) + 1):
+        payload = read(query, page)
+        if payload is None:
+            break
+        yield from payload.get("items") or []
 
 
 def topics(
     http: urllib3.PoolManager, names: collections.abc.Iterable[str]
 ) -> list[str]:
+    def read(query: str, page: int) -> dict[str, typing.Any] | None:
+        try:
+            return get(http, "repositories", query, page)
+        except OSError as error:
+            log.warning("stopped %r at page %d: %s", query, page, error)
+            return None
+
     repos: list[str] = []
     for topic in names:
         log.info("topic:%s", topic)
         repos += [
             f"github:{item['full_name']}"
-            for item in search(http, "repositories", f"topic:{topic}", "stars")
+            for item in search(read, f"topic:{topic}", "stars")
         ]
     return repos
 
 
 def code(
     http: urllib3.PoolManager,
-    queries: collections.abc.Iterable[str],
+    out: pathlib.Path,
+    queries: list[str],
     *,
     paths: set[str] | None = None,
     filenames: set[str] | None = None,
     ignore_dirs: collections.abc.Set[str] = IGNORE_DIRS,
-) -> collections.abc.Iterator[str]:
-    for query in queries:
-        log.info("code: %s", query)
-        yield from (
-            f"github:{item['repository']['full_name']}"
-            for item in search(http, "code", query, "size")
-            if item.get("repository")
-            and not ignored(item.get("path", ""), ignore_dirs)
-            and (paths is None or item.get("path") in paths)
-            and (
-                filenames is None
-                or pathlib.PurePosixPath(item.get("path", "")).name in filenames
-            )
-        )
+) -> None:
+    inputs = [
+        1, queries, sorted(ignore_dirs),
+        sorted(paths) if paths is not None else None,
+        sorted(filenames) if filenames is not None else None,
+    ]  # fmt: skip
+    key = hashlib.sha256(json.dumps(inputs).encode()).hexdigest()
+    kind = os.environ.get("KIND", "")
+    checkpoint = out.with_suffix(".checkpoint")
+    state = code_search.restore(kind, checkpoint.name, key)
+    known = code_search.published(kind)
+    repositories = set(state["repositories"]) - known
+    visited = state["pages"]
+    previous = len(visited)
+    budget = code_search.SearchBudget(
+        int(os.environ.get("CODE_SEARCH_MINUTES", "150"))
+    )
+
+    def read(query: str, page: int) -> dict[str, typing.Any]:
+        cursor = f"{page}:{query}"
+        if cursor in visited:
+            return {"total_count": visited[cursor]}
+        log.info("code: %s (page %d)", query, page)
+        result = budget.request(http, query, page, PAGE)
+        visited[cursor] = result["total_count"]
+        return result
+
+    status = "stopped"
+    try:
+        for query in queries:
+            for item in search(read, query, "size"):
+                path = item.get("path", "")
+                if (
+                    item.get("repository")
+                    and not ignored(path, ignore_dirs)
+                    and (paths is None or path in paths)
+                    and (
+                        filenames is None
+                        or pathlib.PurePosixPath(path).name in filenames
+                    )
+                ):
+                    repo = f"github:{item['repository']['full_name'].lower()}"
+                    if repo not in known:
+                        repositories.add(repo)
+        status = "finished"
+        state["pages"] = {}
+    except code_search.SearchPausedError as error:
+        status = f"paused: {error}"
+        if len(visited) == previous or not os.environ.get(
+            "CODE_SEARCH_MINUTES"
+        ):
+            raise
+    finally:
+        state["repositories"] = sorted(repositories)
+        write_scan(out, "github-code", state["repositories"])
+        code_search.finish(checkpoint, state, status, len(visited) - previous)
