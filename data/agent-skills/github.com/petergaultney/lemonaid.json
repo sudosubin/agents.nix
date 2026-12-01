@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.157.0",
-  "version": "0.157.0",
-  "hash": "/gO1XSb8/JtSHPmdU31T4pA8onKcIkX+SMn6m+OE68Y=",
+  "rev": "refs/tags/v0.158.0",
+  "version": "0.158.0",
+  "hash": "iv+30t8VMHMbw7OlxNBSIQJKJlkkM93hhcH0DYkOJX8=",
   "paths": {
-    "src/lemonaid/skills/packaged": ["brief", "triage-notifications", "watch-briefs", "watch-doc", "watch-pr"]
+    "src/lemonaid/skills/packaged": ["brief", "triage-notifications", "watch-briefs", "watch-doc", "watch-pr"],
+    "src/pith/skills": ["review-guide"]
   }
 }
