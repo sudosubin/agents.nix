@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.5.0",
-  "version": "0.5.0",
-  "hash": "B9vEbNIjYZfSCTh3j4mlCP1Fq5Tf2X2xeLl3v9zhN1g=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.6.0",
+  "version": "0.6.0",
+  "hash": "6eSaK1MrGtidrqrJIfDNmRRCCGlSWBuGgwx6hwKcugU=",
+  "paths": {
+    "": ["asyra"]
+  },
+  "plugins": {
+    "asyra": ["plugins/asyra-skill"]
+  }
 }
