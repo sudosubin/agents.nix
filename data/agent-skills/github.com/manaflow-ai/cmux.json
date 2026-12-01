@@ -1,11 +1,11 @@
 {
-  "rev": "8db78584d31e43c2e405006769b753de44c0272c",
+  "rev": "c54389ce51e540cdf0e1d963ebd7f2a6fec2d69f",
   "version": "0-unstable-2026-11-30",
-  "hash": "0LBWEHDELXvDEJuLNZ0chGJmPpQW9rZXolIgbuVlsiM=",
+  "hash": "eK8sAfEvWh3Z2tIKjdAfSSzdiF+9zKjOsG0tnhFAm9A=",
   "paths": {
-    "Native/OptChat/optchat-chief/skills": ["agent-session-teleport", "chief-auth-escalation", "chief-cloud-machines", "chief-teleport", "cmux-adoption", "cmux-setup", "cmux-views", "paid-plans", "whats-new"],
+    "Native/OptChat/optchat-chief/skills": ["agent-session-teleport", "chief-auth-escalation", "chief-cloud-machines", "chief-teleport", "ci-wait", "cmux-adoption", "cmux-setup", "cmux-views", "landing", "paid-plans", "send-agents", "whats-new"],
     "Native/OptChat/optchat-chief/toolpacks": ["browser", "gdocs", "github", "vercel"],
-    "cmux-tui/crates/acpmux/skills": ["acpmux", "cmux-chat", "cmux-sudo", "integrate-harness"],
-    "skills": ["cmux", "cmux-acpmux", "cmux-agent-memory", "cmux-architecture", "cmux-backend", "cmux-backend-migrations", "cmux-billing", "cmux-browser", "cmux-bug-triage", "cmux-cloud-vm", "cmux-code-mode", "cmux-cua", "cmux-customization", "cmux-debugging", "cmux-dev-workflow", "cmux-diagnostics", "cmux-ghostty", "cmux-keyboard-shortcuts", "cmux-live", "cmux-localization", "cmux-markdown", "cmux-next-feature", "cmux-release", "cmux-review", "cmux-settings", "cmux-shared-behavior", "cmux-socket-policy", "cmux-terminal-agents", "cmux-test-bisect", "cmux-testing", "cmux-workspace"]
+    "cmux-tui/crates/acpmux/skills": ["agents", "cmux-chat", "cmux-quota", "cmux-rich-output", "cmux-sudo", "integrate-harness"],
+    "skills": ["cmux", "cmux-acpmux", "cmux-agent-memory", "cmux-architecture", "cmux-backend", "cmux-backend-migrations", "cmux-billing", "cmux-browser", "cmux-bug-triage", "cmux-cloud-vm", "cmux-code-mode", "cmux-computer-use", "cmux-customization", "cmux-debugging", "cmux-dev-workflow", "cmux-diagnostics", "cmux-extension-author", "cmux-ghostty", "cmux-hot-loop", "cmux-ios", "cmux-keyboard-shortcuts", "cmux-live", "cmux-localization", "cmux-markdown", "cmux-next-feature", "cmux-release", "cmux-review", "cmux-settings", "cmux-shared-behavior", "cmux-socket-policy", "cmux-terminal-agents", "cmux-test-bisect", "cmux-testing", "cmux-ui-preview", "cmux-workspace", "compare-mobile"]
   }
 }
