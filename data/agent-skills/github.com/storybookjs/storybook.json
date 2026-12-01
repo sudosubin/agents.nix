@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v10.6.9",
-  "version": "10.6.9",
-  "hash": "zs0UVaIYkLjJ5HYdpBRpOZXRfbG0iikPmtv/Rpb0Slk=",
+  "rev": "refs/tags/v11.0.0",
+  "version": "11.0.0",
+  "hash": "b3jPVBzeqK31tX9h+Tsy+ooGBFSn7c6WnYirmIpKpdI=",
   "paths": {
-    ".agents/skills": ["canary", "docs-review", "fix-linting-types-on-pr", "github-qa-labels", "handle-pr-comments", "minor-release", "open-pr", "pr", "rebuild-restart-storybook", "storybook-startup-benchmark", "storybook-upgrade", "update-pr-description"],
-    "code/lib/claude-plugin/skills": ["stories", "storybook-init", "storybook-setup"],
+    ".agents/skills": ["build-it", "canary", "check-pr", "code-review", "docs-review", "fix-linting-types-on-pr", "github-qa-labels", "handle-pr-comments", "invariants-hunt", "minor-release", "no-comments", "open-pr", "pr", "principle-encode-lessons-in-structure", "ready-for-review", "real-world-qa", "rebuild-restart-storybook", "second-opinion", "storybook-startup-benchmark", "storybook-upgrade", "update-browser-support", "update-pr-description"],
+    "code/lib/claude-plugin/skills": ["component-docs", "storybook-init", "storybook-setup", "test-stories", "ui-review", "write-stories"],
     "code/lib/codex-plugin/plugins/storybook/skills": ["init", "setup", "upgrade"]
   }
 }
