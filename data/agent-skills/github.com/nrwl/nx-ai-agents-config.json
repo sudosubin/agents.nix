@@ -1,8 +1,9 @@
 {
-  "rev": "d36b53059f88dbb13264fde35d467a9d8261aec4",
-  "version": "0-unstable-2026-10-28",
-  "hash": "ZrawOAhKkwS66b7lK+ylM5bZatGggNbAtJncFgNezsI=",
+  "rev": "9ed3e725570d2bff6277db75c6af4cabd5ef37e7",
+  "version": "0-unstable-2026-12-01",
+  "hash": "JLucgp0Cf6sFYelzwk8eqdVP1ND3q4Msf15G4f0a47w=",
   "paths": {
+    "plugins/nx-cloud/skills": ["ci-optimization"],
     "skills": ["link-workspace-packages", "monitor-ci", "nx-cloud-api", "nx-cloud-cache-investigator", "nx-cloud-ci-failure-review", "nx-generate", "nx-import", "nx-plugins", "nx-run-tasks", "nx-workspace"]
   }
 }
