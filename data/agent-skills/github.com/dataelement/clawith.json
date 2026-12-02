@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v1.11.4",
-  "version": "1.11.4",
-  "hash": "MNPzGQ8fJyVpXPV7DBUfbrK4VhuSwbBKpzSkp/41DKQ=",
+  "rev": "refs/tags/v1.12.0",
+  "version": "1.12.0",
+  "hash": "YoJVHmwfi1Sskq0BLGZD+Rjl9wj/axHqvYPI/3X3hDQ=",
   "paths": {
-    "backend/agent_template/skills": ["mcp-installer"]
+    "backend/agent_template/skills": ["mcp-installer"],
+    "backend/app/services/recruitment_assets": ["author-capability"]
   }
 }
