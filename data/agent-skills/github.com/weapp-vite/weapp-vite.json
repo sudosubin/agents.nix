@@ -1,10 +1,15 @@
 {
-  "rev": "refs/tags/weapp-vite@7.12.2",
-  "version": "7.12.2",
-  "hash": "TykZc83YqvfjfFWIfpgKbnsTPlY4hxm+w1Am3DxDHws=",
+  "rev": "refs/tags/weapp-vite@7.13.0",
+  "version": "7.13.0",
+  "hash": "SAvq8wqgpRigPAnS8A1kge+oVuAB6tpy3GQq6OEFfg8=",
   "paths": {
-    ".agents/skills": ["playwright-cli"],
+    ".agents/skills": ["playwright-cli", "test-audit"],
     "maintainers/skills": ["weapp-vite-website-curator"],
-    "skills": ["docs-and-website-sync", "native-to-weapp-vite-wevu-migration", "release-and-changeset-best-practices", "weapp-acceptance", "weapp-devtools-e2e-best-practices", "weapp-vite-best-practices", "weapp-vite-react-best-practices", "weapp-vite-vue-sfc-best-practices", "wevu-best-practices"]
+    "packages-runtime/a2ui/skills": ["wevu-a2ui-best-practices"],
+    "packages-runtime/json-render/skills": ["wevu-json-render-best-practices"],
+    "packages-runtime/react/skills": ["weapp-vite-react-best-practices"],
+    "packages-runtime/wevu/skills": ["wevu-best-practices"],
+    "packages/weapp-vite/skills": ["weapp-vite-best-practices", "weapp-vite-vue-sfc-best-practices"],
+    "skills": ["docs-and-website-sync", "native-to-weapp-vite-wevu-migration", "release-and-changeset-best-practices", "weapp-acceptance", "weapp-devtools-e2e-best-practices"]
   }
 }
