@@ -1,11 +1,12 @@
 {
-  "rev": "refs/tags/v2.3.8",
-  "version": "2.3.8",
-  "hash": "o7XRB+pp8y00+wsnG6i/VnVGj1Ol1zxALMwl2NDEYf4=",
+  "rev": "refs/tags/v2.4.0",
+  "version": "2.4.0",
+  "hash": "zn/NIhvy8F0irRRL6BSWWfv4zCxi6Mm6cnQOEyhhWT8=",
   "paths": {
     "apps/mem-claude/skills": ["sno-mem-claude"],
     "apps/mem-codex/skills": ["sno-mem-codex"],
     "apps/mem-cursor/skills": ["sno-mem-cursor"],
+    "apps/mem-gemini/skills": ["sno-mem-gemini"],
     "packages/memory/skills": ["extract-atomic-memory", "judge-rem-memory-updates", "judge-retired-position", "judge-task-lifecycle", "key-state-attribute", "resolve-entity-identity", "resolve-relative-time"]
   }
 }
