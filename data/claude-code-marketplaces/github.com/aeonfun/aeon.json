@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.1.0",
-  "version": "0.1.0",
-  "hash": "AJFMLJvQt6lusXHfcA9dRAwYIjxqav9V0am84CljWCQ=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.1.1",
+  "version": "0.1.1",
+  "hash": "9ic+udA2UrfEXDIumjfJjcaFbbxNCA1ScZjbPB+zYns=",
+  "paths": {
+    "": ["aeon"]
+  },
+  "plugins": {
+    "aeon": ["plugin"]
+  }
 }
