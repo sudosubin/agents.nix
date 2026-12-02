@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v2.1.0",
-  "version": "2.1.0",
-  "hash": "GaYjk4PGg5F7WU/nEmf/fQ2c/myPjaor13KjaBzeMtc=",
+  "rev": "refs/tags/v3.0.0",
+  "version": "3.0.0",
+  "hash": "Bm1ya9Avn68jUY3Ep7FKBRQGJfY3XW8Ah4V8ncmx60w=",
   "paths": {
     "": ["ai-marketing-hub-claude-ads"]
   },
   "plugins": {
-    "ai-marketing-hub-claude-ads": [".", "mods/claude-ads-cockpit"]
+    "ai-marketing-hub-claude-ads": ["mods/claude-ads-cockpit", "plugins/paid-ads", "github:agricidaniel/claude-ads"]
   }
 }
