@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v1.0.45",
-  "version": "1.0.45",
-  "hash": "cB464k+oEyRa4e2UdbTTyfOEMePxeNyztf70R3j35l8=",
+  "rev": "refs/tags/v1.0.47",
+  "version": "1.0.47",
+  "hash": "xIB8k5Gqe2A4Aytg63JKIFf5FjHQkdF6Y0F7Mt+EogI=",
   "paths": {
     "plugins/coordinator/skills": ["coordinator", "parallel-goal-fleet"],
     "plugins/copybook/skills": ["codebase-tips", "copybook", "design-tips", "launch-tips", "long-run-tips", "model-tips", "review-tips", "writing-tips"],
-    "plugins/skills/skills": ["find-root-cause", "optimize-react", "polish-video-motion", "review-my-changes", "ship-web-video", "test-in-browser", "test-ui-worst-case", "verify-work-done", "write-video-brief"]
+    "plugins/skills/skills": ["find-root-cause", "optimize-react", "polish-video-motion", "review-my-changes", "ship-web-video", "test-in-browser", "test-ui-worst-case", "verify-work-done", "write-video-brief"],
+    "standalone/tips": ["add-agents-md-rules", "add-writing-rules", "check-before-launch", "clean-mac-disk", "coordinate-parallel-agents", "design-html-pages", "find-startup-ideas", "review-claude-md-rules", "stop-overengineering", "use-design-prompts"]
   }
 }
