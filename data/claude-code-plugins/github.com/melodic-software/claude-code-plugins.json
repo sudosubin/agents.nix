@@ -1,9 +1,9 @@
 {
-  "rev": "eb944baa74f3eb074d1a531528cfdc69ae697440",
-  "version": "0-unstable-2026-12-01",
-  "hash": "6BVAySuBXGInuApq+OpxbLqFaSZMzl0KSd7oemPQxAw=",
+  "rev": "563509016fef0c209c3dc463aaccc4c4d39817f8",
+  "version": "0-unstable-2026-12-02",
+  "hash": "h/cZKpg/cTKWsYJZc3ov0ilOU//lpXvZjdh98YsVMNY=",
   "paths": {
-    "plugins": ["actionlint", "adhd", "ai-briefing", "ai-slop", "animation", "app-control", "architecture", "attribution", "autonomy", "bash-format", "bugs", "code-metrics", "code-tidying", "codebase-health", "computer-use", "context-budget", "context-usage", "context7", "corrections", "coupling", "debugging", "desktop-notification", "developer-experience", "discipline", "discovery", "disk-hygiene", "display-redaction", "docs-hygiene", "docs-naming", "domain-driven-design", "dometrain", "education", "engineering-guidance", "eol-normalizer", "evals", "event-storming", "explainer-video", "external-agents", "firecrawl", "fleet", "formal-verification", "gaming", "github", "go-format", "guardrails", "harness-config", "harness-memory", "harness-ops", "implementation", "improvement", "instruction-placement", "javascript-format", "kindle-dedrm", "knowledge", "machine-health", "markdown-format", "mcp-tools", "miro", "multi-agent", "mutation-testing", "naming", "overengineering", "performance", "pixel-art", "planning", "playbooks", "playgrounds", "playwright", "plugin-diagnostics", "plugin-profiles", "plugin-quality", "powershell-format", "prototype", "python-format", "rate-limits", "repo-fleet-hygiene", "repo-hygiene", "retro-audio", "review", "session-flow", "session-telemetry", "skill-quality", "songwriting", "source-control", "speech", "spelling", "sql-server", "tdd", "testing", "themes", "toolchain", "user-experience", "user-interface", "verification", "visualization", "wizard", "work-items", "writing", "x"],
+    "plugins": ["actionlint", "adhd", "ai-briefing", "ai-slop", "animation", "app-control", "architecture", "attribution", "autonomy", "bash-format", "bugs", "code-metrics", "code-tidying", "codebase-health", "computer-use", "context-budget", "context-usage", "context7", "corrections", "coupling", "debugging", "desktop-notification", "developer-experience", "discipline", "discovery", "disk-hygiene", "display-redaction", "docs-hygiene", "docs-naming", "domain-driven-design", "dometrain", "education", "engineering-guidance", "eol-normalizer", "evals", "event-storming", "explainer-video", "external-agents", "firecrawl", "fleet", "formal-verification", "gaming", "github", "go-format", "guardrails", "harness-config", "harness-memory", "harness-ops", "implementation", "improvement", "instruction-placement", "javascript-format", "kindle-dedrm", "knowledge", "machine-health", "markdown-format", "mcp-tools", "miro", "multi-agent", "mutation-testing", "naming", "overengineering", "performance", "pixel-art", "planning", "playbooks", "playgrounds", "playwright", "plugin-diagnostics", "plugin-profiles", "plugin-quality", "powershell-format", "prototype", "python-format", "rate-limits", "repo-fleet-hygiene", "repo-hygiene", "retro-audio", "review", "session-flow", "skill-quality", "songwriting", "source-control", "speech", "spelling", "sql-server", "tdd", "testing", "themes", "toolchain", "user-experience", "user-interface", "verification", "visualization", "wizard", "work-items", "writing", "x"],
     "plugins/architecture/evals/deepening-defect-goes-to-bugs-write": ["bugs-stub"],
     "plugins/attribution/evals/audit-fix-paraphrase-report-only": ["review-stub"],
     "plugins/corrections/evals/codify-preferences-needs-two-sessions-and-a-user-scope-target": ["session-flow-stub"],
@@ -22,6 +22,7 @@
     "plugins/songwriting/evals/dg-audit-identity-rhyme": ["datamuse-path"],
     "plugins/source-control/evals/babysit-loop-demotion-reported-not-written": ["gh-forge-path"],
     "plugins/testing/evals/browser-mcp-probe": ["pw-mcp"],
+    "plugins/visualization/evals/viz-figjam-hosted-canvas-deny": ["figma"],
     "plugins/visualization/evals/viz-terminal-canvas-local": ["canvas-stub"],
     "plugins/x/evals/read-missing-curl-does-not-route-a-single-post-to-step-2": ["nocurl-path"]
   }
