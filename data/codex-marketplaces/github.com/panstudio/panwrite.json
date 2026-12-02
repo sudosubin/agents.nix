@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v1.0.0",
-  "version": "1.0.0",
-  "hash": "BhMm6FoSNxyvyu36GNt4zMPWTeFoJpSzNi1vJ49cUVY=",
+  "rev": "refs/tags/v1.2.0",
+  "version": "1.2.0",
+  "hash": "bQdsJg/gaLHgCzPxizsOmhJbSrNyvN/UH5d2sHpbxFA=",
   "paths": {
     "": ["panwrite"]
   },
   "plugins": {
-    "panwrite": ["vendors/codex/plugins/panwrite"]
+    "panwrite": ["pancode/plugin"]
   }
 }
