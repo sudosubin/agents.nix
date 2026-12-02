@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/@tanstack/query-db-collection@1.5.3",
-  "version": "1.5.3",
-  "hash": "AtiS9ZXtxWDyOXDw1KPBVXONwDiONDlbziX+JYrmuWo=",
+  "rev": "refs/tags/@tanstack/query-db-collection@1.5.4",
+  "version": "1.5.4",
+  "hash": "hZJaPH96r3eTBeEHBO6BIljQb7fmJN3ekQbwXMzw1+U=",
   "paths": {
-    ".agents/skills": ["oracle-authoring", "oracle-review"],
+    ".agents/skills": ["oracle-authoring", "oracle-review", "oracles-design", "oracles-evaluate-review", "oracles-explore", "oracles-review", "oracles-setup"],
     "packages/angular-db/skills": ["angular-db"],
     "packages/db/skills": ["db-core", "meta-framework"],
     "packages/db/skills/db-core": ["collection-setup", "custom-adapter", "live-queries", "mutations-optimistic", "persistence"],
