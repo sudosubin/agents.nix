@@ -1,6 +1,8 @@
 {
-  "rev": "ffe99cdaaec361e95d156abb8a84d40d162cab91",
-  "version": "0-unstable-2026-12-01",
-  "hash": "U8ZtYWvkTuUh4ktODjS8i5A4o3SUynSV8x572PGAXDE=",
-  "paths": {}
+  "rev": "eb4d70e623893575de13a0187e9f1b70ceb93b85",
+  "version": "0-unstable-2026-12-02",
+  "hash": "HDRQdQbqa20N35otsp+7y6BPLfGn6Jv7pDRmjHMiyV0=",
+  "paths": {
+    ".agents/skills": ["auth-and-authorization", "database-and-models", "queues-and-workflows", "testing-laravel-rust-apps", "validation-and-input", "writing-laravel-rust-apps"]
+  }
 }
