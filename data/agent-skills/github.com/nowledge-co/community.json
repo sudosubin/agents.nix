@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v0.10.127",
-  "version": "0.10.127",
-  "hash": "fr1a4RDtZoXqrTzSAM5ZvSRX9zAmURUWtjbMkjl8/BQ=",
+  "rev": "refs/tags/v0.10.128",
+  "version": "0.10.128",
+  "hash": "JoSoZzEE6wheRenAqUyaEA7rhG3noRTlgfxtOfAzc1o=",
   "paths": {
     "": ["nowledge-mem-openclaw-plugin"],
     ".agents/skills": ["plugin-release"],
@@ -11,6 +11,7 @@
     "nowledge-mem-codebuddy-plugin/skills": ["nowledge-mem"],
     "nowledge-mem-codex-plugin/skills": ["working-memory"],
     "nowledge-mem-openclaw-plugin/skills": ["memory-guide"],
+    "shared/bridge": ["nowledge-bridge-mcp"],
     "skills": ["nowledge-mem-docker"]
   }
 }
