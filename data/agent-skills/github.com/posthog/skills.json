@@ -1,6 +1,11 @@
 {
-  "rev": "598936fe2ffd39767170ec1f22f68941687abc7e",
-  "version": "0-unstable-2026-12-02",
-  "hash": "rm2VCn4ipe4Z7bVa7AV7GYviHeesNolSr601LKD/DF0=",
-  "paths": {}
+  "rev": "a80f5e937ace812731674bc5be1ffc3d6e080db6",
+  "version": "0-unstable-2026-12-03",
+  "hash": "Xt1Gy64Iq5qbRbiNX3cL2K3HgitPS6K7t7GpiapsqiA=",
+  "paths": {
+    "skills/team/customer-success": ["impersonation-toolkit", "monthly-to-annual", "posthog-debugger", "posthog-onboarding", "posthog-survey-creator", "user-deep-dive", "workload-analysis"],
+    "skills/team/new-business-sales": ["big-fish-lead", "inbound-lead", "onboarding-lead", "transition-leads"],
+    "skills/team/onboarding": ["posthog-customer-deep-dive"],
+    "skills/team/product-led-sales": ["account-handover"]
+  }
 }
