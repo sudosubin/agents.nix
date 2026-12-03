@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.10.127",
-  "version": "0.10.127",
-  "hash": "fr1a4RDtZoXqrTzSAM5ZvSRX9zAmURUWtjbMkjl8/BQ=",
+  "rev": "refs/tags/v0.10.128",
+  "version": "0.10.128",
+  "hash": "JoSoZzEE6wheRenAqUyaEA7rhG3noRTlgfxtOfAzc1o=",
   "paths": {
-    "": ["nowledge-mem-claude-code-plugin", "nowledge-mem-copilot-cli-plugin", "nowledge-mem-proma-plugin"]
+    "": ["nowledge-mem-claude-code-plugin", "nowledge-mem-copilot-cli-plugin", "nowledge-mem-proma-plugin"],
+    "shared/hooks/adapters": ["minimax-code"]
   }
 }
