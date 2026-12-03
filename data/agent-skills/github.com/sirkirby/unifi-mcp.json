@@ -1,12 +1,13 @@
 {
-  "rev": "8e6d8a79c132f5435b1737498295fda813cf4cc3",
-  "version": "0-unstable-2026-11-29",
-  "hash": "Uca7Pyk7i5DUysUBJoYpk3n58u4sZIhbi7Vn61hsC3A=",
+  "rev": "ab0d5fe9560af5f360549568b38314194eead5d2",
+  "version": "0-unstable-2026-12-02",
+  "hash": "fLuvBp8FeTDFXpoRQ9mjs1V5Ba2/EFNF9PbYiMIzLWs=",
   "paths": {
     ".agents/skills": ["add-integration-api-tool", "api-endpoint-serializer-authoring", "community-pr-batch-review", "community-pr-review", "extend-unifi-api", "live-smoke-testing", "mcp-response-redaction-governance", "monorepo-release-pipeline", "runtime-bootstrap-and-test-isolation", "skill-reference-and-manifest-drift-maintenance", "test-pruning", "unifi-client-data-correctness"],
     ".github/skills": ["code-review"],
     "plugins/unifi-access/skills": ["unifi-access", "unifi-access-setup", "unifi-access-support"],
     "plugins/unifi-drive/skills": ["unifi-drive", "unifi-drive-setup"],
+    "plugins/unifi-innerspace/skills": ["unifi-innerspace", "unifi-innerspace-setup"],
     "plugins/unifi-intelligence/skills": ["incident-investigation", "security-patrol", "visitor-audit"],
     "plugins/unifi-network/skills": ["firewall-auditor", "firewall-manager", "network-health-check", "unifi-network", "unifi-network-setup", "unifi-network-support"],
     "plugins/unifi-protect/skills": ["security-digest", "unifi-protect", "unifi-protect-setup", "unifi-protect-support"],
