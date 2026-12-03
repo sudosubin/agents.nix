@@ -1,0 +1,11 @@
+{
+  "rev": "0cd0057d3b6b0e50e4a0e04807773d7fae0f1aaf",
+  "version": "0-unstable-2026-11-24",
+  "hash": "8FrHP4DJr7KsYNXXJVYba36ZyJjOSHBSDUO1VdAh4sY=",
+  "paths": {
+    "": ["quillshield-security-skills"]
+  },
+  "plugins": {
+    "quillshield-security-skills": ["plugins/behavioral-state-analysis", "plugins/defender", "plugins/dos-griefing-analysis", "plugins/external-call-safety", "plugins/input-arithmetic-safety", "plugins/oracle-flashloan-analysis", "plugins/proxy-upgrade-safety", "plugins/reentrancy-pattern-analysis", "plugins/semantic-guard-analysis", "plugins/signature-replay-analysis", "plugins/state-invariant-detection"]
+  }
+}
