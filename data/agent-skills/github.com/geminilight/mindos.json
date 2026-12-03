@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v1.1.67",
-  "version": "1.1.67",
-  "hash": "jtoalPn88tMS8Z74Q6Meg+UwAHHBlA4Y8xVjx6f2oOk=",
+  "rev": "refs/tags/v1.1.69",
+  "version": "1.1.69",
+  "hash": "jZWX6/xVozFVWD1GluSncEeyRPp/KYgCJIzur4wbbzw=",
   "paths": {
-    "skills": ["find-skills", "mindos", "mindos-max", "mindos-max-zh", "mindos-zh", "plugin-core-builtin-migration", "project-wiki"],
+    "plugins/mindos/skills": ["setup"],
+    "skills": ["find-skills", "mindos", "mindos-max", "mindos-max-zh", "mindos-views", "mindos-zh", "plugin-core-builtin-migration", "project-wiki"],
     "skills/mindos-max-workspace/skill-snapshot": ["mindos-original"]
   }
 }
