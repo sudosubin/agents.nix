@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v2.0.0",
+  "version": "2.0.0",
+  "hash": "2o9ODA794KO1S4jPfCD0jYBV0688kd9UzG5giNdWuS0=",
+  "paths": {
+    "": ["eplan-tools"]
+  },
+  "plugins": {
+    "eplan-tools": ["github:canary-ecad/eec-pro-skill", "github:canary-ecad/eplan-scripting-skill"]
+  }
+}
