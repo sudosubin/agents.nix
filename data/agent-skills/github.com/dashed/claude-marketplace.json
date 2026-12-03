@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v0.61.0",
-  "version": "0.61.0",
-  "hash": "aYki1gZcXt4CgbvEP7eJO86koQWYcPpYCNN+WI1aNHE=",
+  "rev": "refs/tags/v0.62.0",
+  "version": "0.62.0",
+  "hash": "lYlPDjjIMBXZ7lpHy16p/N57mPYNpi22z5zQ29a/jrs=",
   "paths": {
     "plugins/agent-skill-init/skills": ["agent-skill-init"],
     "plugins/ai-friendly-cli/skills": ["ai-friendly-cli"],
@@ -11,6 +11,7 @@
     "plugins/code-walkthrough/skills": ["code-walkthrough"],
     "plugins/comment-slop/skills": ["comment-slop"],
     "plugins/conventional-commits/skills": ["conventional-commits"],
+    "plugins/delete-comment/skills": ["delete-comment"],
     "plugins/design-principles/skills": ["design-principles"],
     "plugins/doc-quality/skills": ["doc-quality"],
     "plugins/duckdb/skills": ["duckdb"],
@@ -52,6 +53,8 @@
     "plugins/show-me/skills": ["show-me"],
     "plugins/skill-creator/skills": ["skill-creator"],
     "plugins/skill-reviewer/skills": ["skill-reviewer"],
+    "plugins/spock/skills": ["spock"],
+    "plugins/statechart/skills": ["statechart"],
     "plugins/statusline/skills": ["statusline"],
     "plugins/style-extractor/skills": ["style-extractor"],
     "plugins/style-writer/skills": ["style-writer"],
