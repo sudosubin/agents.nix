@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v0.36.0",
+  "version": "0.36.0",
+  "hash": "il1ISlGzHXvlEA89tCAG5dBFChZTirPDZtth6aruaAE=",
+  "paths": {
+    ".claude/skills": ["add-adapter", "open-pull-request", "run-locally", "schema-change"],
+    "setups/baseline/skills": ["code-review"],
+    "setups/mail/skills": ["gateweave-mail"],
+    "setups/review/skills": ["review-changes", "security-review"]
+  }
+}
