@@ -1,6 +1,9 @@
 {
-  "rev": "refs/tags/v5.1.4",
-  "version": "5.1.4",
-  "hash": "olVd7djiuyPAboyZ0tTW2e94w/+E5YFWlMJ31avNpjs=",
-  "paths": {}
+  "rev": "refs/tags/v5.2.0",
+  "version": "5.2.0",
+  "hash": "PEnS5q+ajXzUC1BbqEpR+X7Kh2+LPMrw65r+I8ZLHiY=",
+  "paths": {
+    ".agents/skills/greptile/plugins": ["greptile"],
+    "extensions": ["agent-plugin"]
+  }
 }
