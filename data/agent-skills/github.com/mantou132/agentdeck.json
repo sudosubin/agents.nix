@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v1.0.0",
-  "version": "1.0.0",
-  "hash": "/B/eS3YFUFaBlIYCtIcvzs6mYSqQWrz2/CuXrTsd4FE=",
+  "rev": "refs/tags/v1.1.0",
+  "version": "1.1.0",
+  "hash": "Yeph596bSRcxJ5wbowBhCdm6VD3JWmva501DNIAZoFA=",
   "paths": {
-    "packages/agentdeck/skills/basic": ["app", "chart", "courseware", "event", "map", "presentation", "preview", "session", "task", "travel", "widget"],
-    "packages/agentdeck/skills/desktop": ["job", "screen"]
+    "packages/agentdeck/skills/basic": ["app", "calendar-event", "chart", "courseware", "map", "presentation", "preview", "scheduled-task", "session-suggestions", "travel", "widget"],
+    "packages/agentdeck/skills/desktop": ["job", "live-screen"]
   }
 }
