@@ -1,14 +1,14 @@
 {
-  "rev": "refs/tags/v1.13.0",
-  "version": "1.13.0",
-  "hash": "xSmaXx0NQGqYzFitky51uOTbi6fbrAVjCTE9gBy16hw=",
+  "rev": "refs/tags/v1.14.0",
+  "version": "1.14.0",
+  "hash": "/krc4GiI+RJZ+js/5VN1T17BCBsk2eQZvZq5Q5YDOOc=",
   "paths": {
     "agent-skills/skills": ["go-code-audit", "go-code-review", "go-lint-audit", "go-standards-audit", "go-test-coverage"],
     "plugins/go-dev/skills": ["bench", "build-fix", "explain", "go", "go-profiling-optimization", "lint-fix", "profile", "refactor-clean", "test-gen", "validate-skills", "verify"],
     "plugins/go-web/skills": ["convert-to-go-project", "create-go-project", "goilerplate", "htmx", "templui"],
     "plugins/go-workflow/skills": ["address-review", "cancel-loop", "commit", "complete-issue", "create-pr", "e2e-verify", "review-deep", "ship", "start-issue", "tmux-start", "worktree"],
     "plugins/gopher-guides/skills": ["clear-cache", "gopher-guides"],
-    "plugins/llm-tools/skills": ["gemini", "gemini-image", "ollama", "second-opinion"],
+    "plugins/llm-tools/skills": ["agy", "gemini", "gemini-image", "ollama", "second-opinion"],
     "plugins/tailwind/skills": ["audit", "init", "migrate", "optimize", "tailwind-best-practices"]
   }
 }
