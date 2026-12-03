@@ -1,0 +1,11 @@
+{
+  "rev": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+  "version": "0-unstable-2026-11-24",
+  "hash": "atXOD9Rhg5d/8CqD3LRjfgAtx7G7bx+bllwkGAL/gJo=",
+  "paths": {
+    "": ["pydantic-skills"]
+  },
+  "plugins": {
+    "pydantic-skills": ["plugins/ai", "plugins/logfire", "plugins/pydantic", "plugins/pydantic-ai-harness"]
+  }
+}
