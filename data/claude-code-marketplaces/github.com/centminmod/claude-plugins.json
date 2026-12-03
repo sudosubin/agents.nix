@@ -1,11 +1,11 @@
 {
-  "rev": "a4cec926b2428378eb2e4deffaa05eef6583f25e",
-  "version": "0-unstable-2026-11-23",
-  "hash": "Vyt9D7KVstmuqVXcnQWpO0qm76WaClvde58tOeLAL04=",
+  "rev": "48dc5fddbb6b8ab00b3b25c81c73950e612524e2",
+  "version": "0-unstable-2026-12-02",
+  "hash": "0HMeGqBsGoEVQ8DYKKwPcOgJ3XlozrD13ma2bmJHhi8=",
   "paths": {
     "": ["centminmod"]
   },
   "plugins": {
-    "centminmod": ["plugins/desktop-statusline", "plugins/session-metrics"]
+    "centminmod": ["plugins/desktop-statusline", "plugins/session-metrics", "plugins/worktree-pane"]
   }
 }
