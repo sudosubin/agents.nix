@@ -1,10 +1,11 @@
 {
-  "rev": "a516c826a42940b3c4b2d83950b1c061b4b6d50d",
-  "version": "0-unstable-2026-12-02",
-  "hash": "nppcqceEtqaxRR0F117fm4pRnwxMBwOHPKSPD3kR0f4=",
+  "rev": "d921dfb15a0e98cb073cf7081178ba61c99c9a2a",
+  "version": "0.1.51-unstable-2026-12-03",
+  "hash": "qBzILaAUGtL7Ua452USQFJ0fahjnsNEW+LNwIRTYDJc=",
   "paths": {
     "integrations/companions/claude-desktop-buddy": ["claude-code-buddy", "skill"],
     "lampOS/crates/tasks/src/make_examples": ["agenda-count", "break-timer", "breathing-coach", "coin-flip", "desk-light", "exchange-rate", "morning-headline", "sun-times", "water-breaks", "water-while-here"],
+    "lampOS/dev/tutorials/skills": ["back-at-desk", "celebrate", "evening-plan", "goodnight", "pep-talk"],
     "lampOS/examples": ["relaxing-music"],
     "lampOS/sdk/agent-skill": ["lampos-sdk"],
     "lampOS/sdk/examples": ["hello-skill"],
