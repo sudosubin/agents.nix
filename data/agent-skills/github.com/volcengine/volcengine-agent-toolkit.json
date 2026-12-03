@@ -1,13 +1,14 @@
 {
-  "rev": "refs/tags/v1.8.0",
-  "version": "1.8.0",
-  "hash": "18X0y967yKAsWPlibfV4bbXc7HeJtLlobR5vChUV3ds=",
+  "rev": "refs/tags/v1.9.0",
+  "version": "1.9.0",
+  "hash": "PGwxTH+sEs3/KRcSyX/Uyir5yGsN52affM1vzP5z1Cw=",
   "paths": {
     "skills/core": ["volcengine-billing-and-cost-management", "volcengine-cli", "volcengine-feedback", "volcengine-find-skills", "volcengine-knowledge-search", "volcengine-troubleshooting"],
     "skills/specialized/ark": ["volcengine-ark"],
     "skills/specialized/containers-middleware": ["volcengine-vefaas"],
     "skills/specialized/database": ["volcengine-context-search", "volcengine-db-supabase"],
     "skills/specialized/identity-access-control": ["volcengine-landing-zone"],
+    "skills/specialized/network": ["volcengine-nat-gateway"],
     "skills/specialized/security": ["volcengine-cloud-trail", "volcengine-compliance"],
     "skills/specialized/service-support": ["volcengine-api", "volcengine-deploy", "volcengine-force-conference", "volcengine-iac", "volcengine-prepare", "volcengine-sale", "volcengine-sdk-generator"],
     "skills/specialized/storage": ["volcengine-tls", "volcengine-tls-logcollector", "volcengine-tosutil"]
