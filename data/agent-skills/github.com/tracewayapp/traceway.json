@@ -1,9 +1,10 @@
 {
-  "rev": "52a40402b4ba229f3e1ecab12932e2ad3d2d978f",
-  "version": "0-unstable-2026-11-30",
-  "hash": "jvFesrrph8M6sjAulJlrOvRo5Uu/TG3H/LYJDt8Ouzw=",
+  "rev": "17cc2a32fb64c579962832cb5daae17a830dbe2e",
+  "version": "0-unstable-2026-12-03",
+  "hash": "Oyl0nuddOKPEgTSJdC3l/fI5lX9Iafd5oKiL2eYCSa4=",
   "paths": {
     "cli/.claude/skills": ["integration-test"],
+    "cli/pkg/skills": ["setup"],
     "plugins/tw-write/skills": ["traceway-write"],
     "skills": ["traceway", "traceway-learn", "traceway-setup"]
   }
