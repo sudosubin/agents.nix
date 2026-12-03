@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.3.14",
-  "version": "0.3.14",
-  "hash": "fPfVU+l82omBX1Ii0sGSthKpLn4ue6lKDqcnAGPxDQ4=",
+  "rev": "refs/tags/v0.3.15",
+  "version": "0.3.15",
+  "hash": "WxLYWN2J5P7A4x5T4JFcqK6V1b1cg5lPaDWcq/sesOE=",
   "paths": {
-    ".claude/skills": ["doc-preview", "fuyu-agent-harness", "fuyu-motion", "fuyu-official-plugin", "fuyu-progress-report", "fuyu-release", "fuyu-skill-writing", "fuyu-task", "fuyu-testing", "fuyu-video"]
+    ".claude/skills": ["doc-preview", "fuyu-agent-harness", "fuyu-motion", "fuyu-official-plugin", "fuyu-progress-report", "fuyu-release", "fuyu-skill-writing", "fuyu-task", "fuyu-testing", "fuyu-video"],
+    "packages/create-plugin/template/.claude/skills": ["fuyu-plugin"]
   }
 }
