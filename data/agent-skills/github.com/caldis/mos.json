@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/4.2.1",
-  "version": "4.2.1",
-  "hash": "bB+ZNqGByHwH3lPnA/LvgFh0ajIGkiYHdVk6XEKVL6s=",
+  "rev": "refs/tags/4.4.1",
+  "version": "4.4.1",
+  "hash": "bkWJ15afkFGtht6w2f5InLWEDsPymv1T0FOh2XLsiqc=",
   "paths": {
-    ".agents/skills": ["release-preparation"],
+    ".agents/skills": ["community-pr-loop", "release-preparation"],
     "website/public/.well-known/agent-skills": ["mos-agent-instructions"]
   }
 }
