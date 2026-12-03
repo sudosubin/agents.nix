@@ -1,9 +1,9 @@
 {
-  "rev": "77344d1a26352978c87e020690c2d3ee1f5a1b60",
-  "version": "0-unstable-2026-12-01",
-  "hash": "sCy/VoGrrQAF/d4SRmfoIB/fFPE7cc7gcoS0qoicw/0=",
+  "rev": "2c5a96c631d7c3195beadcde69c2d176fdbfbf05",
+  "version": "0-unstable-2026-12-02",
+  "hash": "yEPMyJJQN/ecc0IeJALNyRrv2RePdJWo92a3B3JwyI8=",
   "paths": {
-    "skills": ["eaiapps-guided-install", "flydsl-kernel-authoring", "flydsl-kernel-trace-analysis", "hyperloom-workload-optimizer", "lemonade-router-builder", "local-ai-app-integration", "local-ai-use", "magpie-kernel-evaluator", "moat-cuda-to-rocm", "quark-install", "quark-torch-llm-ptq", "rocm-doctor", "rocprof-compute-kernel-bottleneck", "rocprof-compute-memory", "rocprof-compute-pc-sampling", "rocprof-compute-roofline", "rocprof-compute-speed-of-light", "rocprof-compute-torch-trace", "rocprofiler-pc-sampling", "rocprofiler-systems-choosing-a-profiling-preset", "rocprofiler-systems-discovering-profiling-options", "rocprofiler-systems-instrumenting-binaries", "serving-llms-on-epyc", "serving-llms-on-instinct", "tracelens-analysis-orchestrator"],
+    "skills": ["eaiapps-guided-install", "flydsl-kernel-authoring", "flydsl-kernel-trace-analysis", "hyperloom-workload-optimizer", "intellikit-accordo-validation", "intellikit-kerncap-isolate", "intellikit-linex-profiling", "intellikit-metrix-profiling", "intellikit-nexus-trace", "lemonade-router-builder", "local-ai-app-integration", "local-ai-use", "magpie-kernel-evaluator", "moat-cuda-to-rocm", "quark-install", "quark-torch-llm-ptq", "rocm-doctor", "rocprof-compute-kernel-bottleneck", "rocprof-compute-memory", "rocprof-compute-pc-sampling", "rocprof-compute-roofline", "rocprof-compute-speed-of-light", "rocprof-compute-torch-trace", "rocprofiler-pc-sampling", "rocprofiler-systems-choosing-a-profiling-preset", "rocprofiler-systems-discovering-profiling-options", "rocprofiler-systems-instrumenting-binaries", "serving-llms-on-epyc", "serving-llms-on-instinct", "tracelens-analysis-orchestrator"],
     "skills/tracelens-analysis-orchestrator/evals/skills": ["eval-post-processing", "quality-llm-eval", "workflow-llm-eval"],
     "staging": ["apu-memory-tuner"]
   }
