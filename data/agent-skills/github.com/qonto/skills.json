@@ -1,13 +1,14 @@
 {
-  "rev": "75c8cff25a38d46387709a0a9c1ac684778c033b",
-  "version": "0-unstable-2026-11-30",
-  "hash": "XiAVEnplLq8/3bjBzfZB9k0GJmRfdBiN8C40nw81rDI=",
+  "rev": "33a9b3135e56de56ffdb3d23cb979e9b72ea6264",
+  "version": "0-unstable-2026-12-03",
+  "hash": "ahCgkd5pZRhz3uSaJj30n44mnkYoCNSyyQ3uIZc6x2A=",
   "paths": {
     "community/argentier-btp/skills": ["argentier-btp"],
     "community/argentier-cash-forecast/skills": ["argentier-cash-forecast"],
     "community/argentier-founder-pay/skills": ["argentier-founder-pay"],
     "community/argentier/skills": ["argentier"],
     "community/meet2invoice/skills": ["meet2invoice"],
+    "community/mpp-tva-autoliquidation/skills": ["mpp-tva-autoliquidation"],
     "community/nexyzen-clearing-scout/skills": ["nexyzen-clearing-scout"],
     "community/qonto-asset-registry/skills": ["qonto-asset-registry"],
     "community/qonto-board-pack/skills": ["qonto-board-pack"],
@@ -20,6 +21,7 @@
     "community/qonto-fisca-copilot/skills": ["qonto-fisca-copilot"],
     "community/qonto-grant-scout/skills": ["qonto-grant-scout"],
     "community/qonto-invoice-chaser/skills": ["qonto-invoice-chaser"],
+    "community/qonto-monthly-close/skills": ["qonto-monthly-close"],
     "community/qonto-prescription-guard/skills": ["qonto-prescription-guard"],
     "community/qonto-receipt-hunter/skills": ["qonto-receipt-hunter"],
     "community/qonto-reimburse-batch/skills": ["qonto-reimburse-batch"],
@@ -31,6 +33,7 @@
     "community/qonto-tax-pilot/skills": ["qonto-tax-pilot"],
     "community/qonto-tax-radar/skills": ["qonto-tax-radar"],
     "community/qonto-vat-return/skills": ["qonto-vat-return"],
+    "community/qonto-working-cap-bfr/skills": ["qonto-working-cap-bfr"],
     "community/veto/skills": ["veto"],
     "community/weekly-payment-reconciliation/skills": ["weekly-payment-reconciliation"],
     "community/well/skills": ["board-pack"]
