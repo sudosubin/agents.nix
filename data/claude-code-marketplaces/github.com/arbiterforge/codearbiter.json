@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v3.8.9",
+  "version": "3.8.9",
+  "hash": "KWCwnITa4Z1X+H5wApuMk8t7iYX1Jgod3xmGHC9xK4s=",
+  "paths": {
+    "": ["codearbiter"]
+  },
+  "plugins": {
+    "codearbiter": ["plugins/ca-sandbox", "github:arbiterforge/codearbiter"]
+  }
+}
