@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/@composio/cli@0.6.5",
-  "version": "0.6.5",
-  "hash": "blU9jW81oP0VjhwNfg5D3Ka7BJ0yh8bm5iqjVIQvSq8=",
+  "rev": "3761cd9e8ec361323530a3772849f3696246df34",
+  "version": "0.6.5-unstable-2026-12-02",
+  "hash": "DPrVg5ht9Qrh7ONg8Z+XCvjnE9qDAxxc9nqGDpUpHoE=",
   "paths": {
     ".agents/skills": ["bug-fixing", "cli-binary-size", "cli-command", "cli-e2e", "cli-release", "cross-sdk-parity", "docs-decisions", "docs-page-rewrite", "effect-v4", "eve", "good-docs-audit", "good-docs-writing", "python-providers", "python-release", "python-sdk", "python-testing", "repo-guidance", "skill-maintenance", "typescript-providers", "typescript-sdk", "typescript-testing", "verify-change"],
+    "docs/public/assets/skills": ["migrate-browser-use-to-browserbase", "migrate-browser-use-to-hyperbrowser"],
     "skills": ["composio"]
   }
 }
