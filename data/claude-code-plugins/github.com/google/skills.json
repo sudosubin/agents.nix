@@ -1,8 +1,10 @@
 {
-  "rev": "16b41649b3c087253d5c3e5092f8d0378b0feff5",
-  "version": "0-unstable-2026-11-20",
-  "hash": "ohQ8817CTlI8EuomyInNKXNGcacUUA6kV9URl9SWUwg=",
+  "rev": "e96bf84f3cdd0fe59986eafccaa8bb68c38d0b8e",
+  "version": "0-unstable-2026-12-03",
+  "hash": "hIYs0K+zNsfFxkEjlx0tyajhbglezqnnWcHrRdaSGWw=",
   "paths": {
-    "plugins/cloud": ["google-cloud-developer"]
+    "plugins/cloud": ["google-cloud-developer"],
+    "plugins/health": ["google-health-developer"],
+    "plugins/home": ["google-home-developer"]
   }
 }
