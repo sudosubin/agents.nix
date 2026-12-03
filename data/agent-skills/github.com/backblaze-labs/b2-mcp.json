@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.2.2",
-  "version": "0.2.2",
-  "hash": "wpKg6oDDeYwDt8AZxEgF9+XXvKvE2LabW05ph5Y5Odc=",
+  "rev": "refs/tags/v0.2.3",
+  "version": "0.2.3",
+  "hash": "yJfUJbseBRnrKkKLOA9k6Ajfv5AcTep3NjGYV/mDBgo=",
   "paths": {
+    ".claude/skills": ["ai-native-sdlc", "sdlc-cicd", "sdlc-claude-md", "sdlc-close-the-loop", "sdlc-evals", "sdlc-explain-module", "sdlc-feedback-loop", "sdlc-harness-translate", "sdlc-hook-gate", "sdlc-intent", "sdlc-issue-templates", "sdlc-plan", "sdlc-policy-skill", "sdlc-pr-review", "sdlc-review-audit", "sdlc-review-tuning", "sdlc-risk-tiers", "sdlc-spec", "sdlc-subagents"],
     "skills": ["b2-backup-restore", "b2-incident-response", "b2-least-privilege-keys", "b2-lifecycle-cost-hygiene", "b2-migration", "b2-object-lock"]
   }
 }
