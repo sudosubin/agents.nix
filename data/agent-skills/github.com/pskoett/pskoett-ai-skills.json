@@ -1,9 +1,9 @@
 {
-  "rev": "878b0e48bca74849c6219815882e75e60cfa2b72",
-  "version": "0-unstable-2026-10-27",
-  "hash": "nUw1KGzG6Je93owMYYE0SKtWsmSyI/mX6LEYJg9r+Ag=",
+  "rev": "refs/tags/v2.9.1",
+  "version": "2.9.1",
+  "hash": "2mesCyAmn+Ex32RaMqhYhiaKrae8NZTo4YtRUPeo0M8=",
   "paths": {
     ".agents/skills": ["mcp-builder", "skill-creator"],
-    "skills": ["context-decay", "context-surfing", "control-session-orchestrator", "eval-creator", "eval-creator-ci", "intent-framed-agent", "learning-aggregator", "learning-aggregator-ci", "plan-interview", "pre-flight-check", "self-healing", "self-healing-ci", "self-improvement", "self-improvement-ci", "session-context", "simplify-and-harden", "simplify-and-harden-ci", "skill-pipeline", "skill-tester", "skill-tester-ci", "verify-gate"]
+    "skills": ["context-decay", "context-surfing", "control-session-orchestrator", "eval-creator", "eval-creator-ci", "intent-framed-agent", "learning-aggregator", "learning-aggregator-ci", "morpheus", "plan-interview", "pre-flight-check", "self-healing", "self-healing-ci", "self-improvement", "self-improvement-ci", "session-context", "simplify-and-harden", "simplify-and-harden-ci", "skill-pipeline", "skill-tester", "skill-tester-ci", "verify-gate"]
   }
 }
