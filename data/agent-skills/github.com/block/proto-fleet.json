@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.6.0",
-  "version": "0.6.0",
-  "hash": "/cLylOCOQczmdBYghDFbXqKfNf14s6jVotJfsDioAKI=",
+  "rev": "refs/tags/v0.6.2-internal.21",
+  "version": "0.6.2-internal.21",
+  "hash": "O1U+NWB8wyy6Gk/kHNphM7CnuUBdxoFyZ26IdrmjZcY=",
   "paths": {
-    ".agents/skills": ["asicrs-build", "code-generation", "docker-compose-dev", "fake-rig-fixtures", "hermit-tooling", "migration-immutability", "plan", "plugin-contract-tests", "pr-describe", "pr-ready", "proto-fleet-playwright-e2e", "python-gen-tarball", "regen", "release-notes", "triage-pr"],
+    ".agents/skills": ["asicrs-build", "code-generation", "docker-compose-dev", "fake-rig-fixtures", "frontend-consistency-review", "hermit-tooling", "migration-immutability", "plan", "plugin-contract-tests", "pr-describe", "pr-ready", "pr-screenshots", "proto-fleet-playwright-e2e", "python-gen-tarball", "regen", "release-notes", "triage-pr"],
     ".github/skills": ["code-review"]
   }
 }
