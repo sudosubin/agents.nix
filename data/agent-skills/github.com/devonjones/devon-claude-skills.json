@@ -1,15 +1,15 @@
 {
-  "rev": "9fced98fb7c539f0e6de21f62404163a4e5979cc",
-  "version": "0-unstable-2026-11-21",
-  "hash": "VvBcbR7CGBTlsosZWl23c1hlt7Xe17mp4BC5siCtd7k=",
+  "rev": "fcaae0858069265317d5d96d215cab0a6ba5be22",
+  "version": "0-unstable-2026-12-02",
+  "hash": "tX8d2iu0Vqmb5DjH3yJCs+0hXAkT/QDxjkUOGXht41o=",
   "paths": {
+    "plugins/agent-browser/skills": ["agent-browser"],
     "plugins/article-synthesizer/skills": ["article-synthesizer"],
     "plugins/assessing-skills/skills": ["assessing-skills"],
     "plugins/dream/skills": ["dream", "dream-reviewers"],
     "plugins/handoff/skills": ["handoff"],
     "plugins/nano-banana/skills": ["nano-banana"],
     "plugins/pr-review-loop/skills": ["pr-review-loop"],
-    "plugins/rodney/skills": ["rodney"],
     "plugins/youtube-screenshotter/skills": ["youtube-screenshotter"],
     "plugins/youtube-synthesizer/skills": ["youtube-synthesizer"],
     "plugins/youtube-transcript/skills": ["youtube-transcript"]
