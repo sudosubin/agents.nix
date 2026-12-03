@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/mastra@1.40.2",
-  "version": "1.40.2",
-  "hash": "sFodmLzqeA6fzdxsXPD3kNVsOAeUE4GkxEnGbQBt8vk=",
+  "rev": "refs/tags/mastra@1.41.0",
+  "version": "1.41.0",
+  "hash": "0jjjqkDCLyh7XZT4woZr8b18H36cMblEzsvVW3qhiLI=",
   "paths": {
     ".agents/skills": ["label-core-bugs", "real-world-testing", "testing-core-processors"],
     ".claude/skills": ["builder-smoke-test", "debugging-difficult-bugs", "docs-audit", "docs-diagrams", "e2e-tests-studio", "live-mastracode-instrumentation", "mastra-docs", "mastra-frontend", "mastra-smoke-test", "playground-msw-tests", "pr-explainer", "pr-splitter", "ralph-plan", "react-best-practices", "smoke-test", "tailwind-v4", "testing-mastracode-tui", "update-slack-users"],
@@ -10,6 +10,7 @@
     "examples/agent/src/mastra/public/workspace/.agents/skills": ["find-skills", "frontend-design"],
     "mastracode/factory/factory-skills": ["configure-factory-rules", "factory-build", "factory-gitlab-rereview", "factory-gitlab-review", "factory-plan", "factory-rereview", "factory-review", "factory-self-review", "factory-triage"],
     "packages/codemod/.claude/skills": ["codemod-patterns"],
+    "packages/core/skills": ["mastra"],
     "packages/editor/src/ee/workspace/skills": ["agent-prompt-quality-bar", "coding-agent", "content-writer-agent", "customer-support-agent", "generic-assistant", "ops-automation-agent", "research-agent", "spreadsheet-agent"],
     "templates/template-claw-assistant/workspace/skills": ["general-tasks", "research-tasks"],
     "templates/template-github-review-agent/workspace/skills": ["code-standards", "performance-review", "security-review"]
