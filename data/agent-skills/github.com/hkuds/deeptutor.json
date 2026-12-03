@@ -1,9 +1,11 @@
 {
-  "rev": "refs/tags/v1.7.4",
-  "version": "1.7.4",
-  "hash": "SmF+heiktYdYsd88ndDooNPf2IHExfHjfNskNp+8Jxg=",
+  "rev": "refs/tags/v1.7.5",
+  "version": "1.7.5",
+  "hash": "9BCaCts1H304LyMZVWq0L3l+euuMF0HdLCKfxehByKc=",
   "paths": {
     "": ["."],
-    "deeptutor/skills/builtin": ["docx", "pdf", "pptx", "skill-creator", "xlsx"]
+    ".github/skills": ["contributor", "issue-maintainer", "pr-maintainer"],
+    "deeptutor/skills/builtin": ["docx", "pdf", "pptx", "skill-creator", "xlsx"],
+    "plugins/deeptutor/skills": ["deeptutor-cli", "deeptutor-knowledge-bases", "deeptutor-setup"]
   }
 }
