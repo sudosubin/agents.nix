@@ -1,10 +1,10 @@
 {
-  "rev": "c2a056deaf1f8895085c8a14a8d79e20233e949c",
-  "version": "0-unstable-2026-12-02",
-  "hash": "zw6aA0ZL12JJRMzRdORtaeYXqbXY2Y2USr3DDYPfrko=",
+  "rev": "4d6d7571e91e3adedcd9ac49c31042a19ef07770",
+  "version": "0-unstable-2026-12-03",
+  "hash": "snVnEOqjzT9lNaE/s+U6nRsfxDOf0pBWSYNtPWIMAVE=",
   "paths": {
     ".agents/skills": ["add-locale", "adr-check", "api-surface-review", "billing-review", "conventions-check", "docs-writing", "fix-sentry", "interview-task", "local-environment", "local-login", "local-logs", "open-pr", "polar-code-review", "render-env", "reuse-check", "ship-safety", "slop-check", "triage-advisories", "vercel-react-best-practices", "verifier-web"],
-    "sdk/python/polar/.agents/skills": ["polar-python-sdk"],
+    "sdk/python/src/polar/.agents/skills": ["polar-python-sdk"],
     "sdk/typescript/.agents/skills": ["polar-typescript-sdk"]
   }
 }
