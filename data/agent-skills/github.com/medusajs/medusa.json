@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v2.23.1",
-  "version": "2.23.1",
-  "hash": "1lStjf2Bam75+dqg51kTw2aBRmLeZwJZ+KBZAiE4AwM=",
+  "rev": "refs/tags/v2.23.2",
+  "version": "2.23.2",
+  "hash": "Bj4YM2pIiOu4iwdYCht5O1QnNt4OiF647kNBNnQmjOQ=",
   "paths": {
-    ".claude/skills": ["diagnosing-dependabot-alerts", "fixing-bugs", "generating-icons", "reviewing-prs", "triaging-issues", "updating-dependencies", "writing-docs", "writing-releases", "writing-tsdocs", "writing-tutorials"]
+    ".claude/skills": ["diagnosing-dependabot-alerts", "fixing-bugs", "generating-icons", "reviewing-prs", "triaging-issues", "updating-dependencies", "writing-docs", "writing-releases", "writing-tsdocs", "writing-tutorials"],
+    "www/apps/book": ["public"]
   }
 }
