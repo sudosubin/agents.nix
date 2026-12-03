@@ -1,11 +1,11 @@
 {
-  "rev": "63ffe3ca096483d630e3e524cd2b47bfcf0ddb66",
-  "version": "0-unstable-2026-12-01",
-  "hash": "JbjJSujv/xFaCO0CGw75OKkdZSoMpQFfYcEmcQ2vsqg=",
+  "rev": "b68e4f95d57295fcf2d9a035139564dacfa9e1c0",
+  "version": "0-unstable-2026-12-03",
+  "hash": "jhRYy2GEQZy5I518JNdhAyCLnuL/AvM5YljR2eBm6Jc=",
   "paths": {
     "": ["nvidia-official"]
   },
   "plugins": {
-    "nvidia-official": ["plugins/nvidia-doca", "plugins/nvidia-nvflare", "plugins/nvidia-skills", "plugins/nvidia-tao-toolkit"]
+    "nvidia-official": ["plugins/nvidia-bionemo", "plugins/nvidia-doca", "plugins/nvidia-nvflare", "plugins/nvidia-skills", "plugins/nvidia-tao-toolkit"]
   }
 }
