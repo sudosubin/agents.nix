@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v1.1.0",
+  "version": "1.1.0",
+  "hash": "bMRlCSFBsTgoNjrVnlo2dh3jKPru14DhCxeKd2QH+to=",
+  "paths": {
+    "": ["opentelemetry-agent-skills"]
+  },
+  "plugins": {
+    "opentelemetry-agent-skills": ["skills/otel-browser", "skills/otel-cicd", "skills/otel-collector", "skills/otel-collector-builder", "skills/otel-declarative-config", "skills/otel-dotnet", "skills/otel-go", "skills/otel-java", "skills/otel-js", "skills/otel-ottl", "skills/otel-profiles", "skills/otel-python", "skills/otel-ruby", "skills/otel-sdk-versions", "skills/otel-semantic-conventions", "skills/otel-span-events-to-logs-migration", "skills/otel-telemetry-emissions", "skills/otel-telemetrygen", "skills/otel-upgrade", "skills/otel-weaver"]
+  }
+}
