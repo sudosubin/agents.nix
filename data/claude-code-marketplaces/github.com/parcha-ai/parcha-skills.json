@@ -1,0 +1,13 @@
+{
+  "rev": "645036fe123bbb441ea7dae2abf0cc79b421325e",
+  "version": "0-unstable-2026-11-22",
+  "hash": "yiBP7Hxk5jKmiKALyvWCuO9nUKO1sa6vVsVIM1AOqyU=",
+  "paths": {
+    "": ["unc-skills"],
+    "parable": ["parable"]
+  },
+  "plugins": {
+    "parable/parable": ["parable"],
+    "unc-skills": ["autoqa", "blast-radius", "cascade", "desloppify", "hands-free", "parable", "precap", "recall", "recap", "review-loop", "tdd", "tether", "unslop", "verify-release"]
+  }
+}
