@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v1.0.47",
-  "version": "1.0.47",
-  "hash": "xIB8k5Gqe2A4Aytg63JKIFf5FjHQkdF6Y0F7Mt+EogI=",
+  "rev": "refs/tags/v1.0.49",
+  "version": "1.0.49",
+  "hash": "7jGVlcqxksGkYPFnpZj3cAqZXWtynj70ebWUahW6fd8=",
   "paths": {
+    ".agents/plugins/copybook/skills": ["codebase-tips", "copybook", "design-tips", "launch-tips", "long-run-tips", "model-tips", "review-tips", "writing-tips"],
     "plugins/coordinator/skills": ["coordinator", "parallel-goal-fleet"],
-    "plugins/copybook/skills": ["codebase-tips", "copybook", "design-tips", "launch-tips", "long-run-tips", "model-tips", "review-tips", "writing-tips"],
-    "plugins/skills/skills": ["find-root-cause", "optimize-react", "polish-video-motion", "review-my-changes", "ship-web-video", "test-in-browser", "test-ui-worst-case", "verify-work-done", "write-video-brief"],
-    "standalone/tips": ["add-agents-md-rules", "add-writing-rules", "check-before-launch", "clean-mac-disk", "coordinate-parallel-agents", "design-html-pages", "find-startup-ideas", "review-claude-md-rules", "stop-overengineering", "use-design-prompts"]
+    "plugins/skills/skills": ["add-pre-commit-checks", "build-throwaway-prototype", "check-current-docs", "check-live-deploy", "check-skill-before-install", "find-root-cause", "find-stale-docs", "optimize-hot-path", "optimize-react", "plan-fixes-for-agents", "polish-ui-details", "polish-video-motion", "review-my-changes", "run-affected-tests", "ship-web-video", "split-boolean-props", "stop-destructive-git", "test-in-browser", "test-ui-worst-case", "verify-work-done", "write-domain-glossary", "write-issue-briefs", "write-session-handoff", "write-video-brief"],
+    "standalone/tips": ["add-agents-md-rules", "add-writing-rules", "check-before-launch", "clean-mac-disk", "coordinate-parallel-agents", "design-html-pages", "find-startup-ideas", "review-agent-rules", "stop-overengineering", "use-design-prompts"]
   }
 }
