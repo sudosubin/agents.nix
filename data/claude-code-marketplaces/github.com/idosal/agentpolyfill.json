@@ -1,0 +1,13 @@
+{
+  "rev": "4e21f6b18f2074e21fd278a3ec5b49a78562aad8",
+  "version": "0-unstable-2026-12-02",
+  "hash": "GRoMk1hg8RLkuvSwDl+a/71qnkbpWGh2+B8XUNYdU1I=",
+  "paths": {
+    "": ["agent-polyfill"],
+    "polyfills/apps/claude-code/mod": ["mcp-apps-cli"]
+  },
+  "plugins": {
+    "agent-polyfill": ["plugins/agent-polyfill", "plugins/polyfill-author", "polyfills/ard/claude-code/mod", "polyfills/events/claude-code/mod", "polyfills/server-cards/claude-code/mod"],
+    "polyfills/apps/claude-code/mod/mcp-apps-cli": ["polyfills/apps/claude-code/mod"]
+  }
+}
