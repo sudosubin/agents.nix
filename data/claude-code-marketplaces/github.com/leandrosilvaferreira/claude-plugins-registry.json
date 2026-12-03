@@ -1,0 +1,13 @@
+{
+  "rev": "7da00ec7bee9d898875095e8466c5c4a458021de",
+  "version": "0-unstable-2026-11-17",
+  "hash": "kVn7fL7h+I+JTT/wJ8TdYENyyNCsgE3yFzsuYxRXms4=",
+  "paths": {
+    "": ["leandro-plugins-registry"],
+    "plugins/aia-harness": ["aia-harness"]
+  },
+  "plugins": {
+    "leandro-plugins-registry": ["github:leandrosilvaferreira/claude-plugins-registry"],
+    "plugins/aia-harness/aia-harness": ["plugins/aia-harness"]
+  }
+}
