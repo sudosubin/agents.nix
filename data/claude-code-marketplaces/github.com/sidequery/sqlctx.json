@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v0.14.0",
+  "version": "0.14.0",
+  "hash": "JeOBGs8ywhgZguiEH6A3pIMXgL/m+XRXOY4oEqlDfcE=",
+  "paths": {
+    "": ["sidequery"]
+  },
+  "plugins": {
+    "sidequery": ["plugins/sqlctx"]
+  }
+}
