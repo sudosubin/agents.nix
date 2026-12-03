@@ -1,0 +1,13 @@
+{
+  "rev": "refs/tags/v3.11.1",
+  "version": "3.11.1",
+  "hash": "0w3lhVLjIBoHNj0OTot2YgLPlnGK9QqYRLdTxYA90xc=",
+  "paths": {
+    "": ["switchbot"],
+    "packages/claude-code-plugin": ["switchbot"]
+  },
+  "plugins": {
+    "packages/claude-code-plugin/switchbot": ["packages/claude-code-plugin/plugins/switchbot"],
+    "switchbot": ["packages/claude-code-plugin/plugins/switchbot"]
+  }
+}
