@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v6.80.0",
-  "version": "6.80.0",
-  "hash": "rmTqd4mNh0NPXKeY6DambYkBOuuJt+MdHsMuCtvgWyg=",
+  "rev": "refs/tags/v6.81.0",
+  "version": "6.81.0",
+  "hash": "RzKMiZowyTd9naJBz1mp0HpMW68qshwDQI8TTbcW6xQ=",
   "paths": {
-    ".agents/skills": ["add-admin-api-endpoint", "add-private-feature-flag", "add-service", "admin7-feature-flags", "commit", "convert-internal-package-to-typescript", "create-database-migration", "format-number", "migrate-internal-package", "migrate-service", "shade-component-decision", "shade-dropdown-surface-contract", "shade-input-surface-recipe", "shade-new-component", "shade-shadcn-install", "tinybird", "tinybird-cli-guidelines", "verify-service-change"],
+    ".agents/skills": ["add-admin-api-endpoint", "add-private-feature-flag", "add-service", "admin7-feature-flags", "commit", "convert-internal-package-to-typescript", "create-database-migration", "format-number", "migrate-internal-package", "migrate-service", "orchestrate-project", "shade-component-decision", "shade-dropdown-surface-contract", "shade-input-surface-recipe", "shade-new-component", "shade-shadcn-install", "tinybird", "tinybird-cli-guidelines", "verify-service-change"],
     "clients/shade/dev-skill": ["ghost-app-ui-dev-setup"],
     "clients/shade/dev-skill/ghost-app-ui-dev-setup": ["build-ghost-app"],
     "clients/shade/skills": ["build-ghost-app-ui", "shade-imports", "shade-no-dark-variants", "shade-page-header", "shade-page-templates", "shade-tokens-not-hex", "shade-use-primitives"]
