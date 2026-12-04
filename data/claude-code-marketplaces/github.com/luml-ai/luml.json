@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.5.0",
-  "version": "0.5.0",
-  "hash": "yvymzlvwoagDYI5e/zIm6+LEotFxP+ysQ17f0K7OXeQ=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.6.0",
+  "version": "0.6.0",
+  "hash": "QfIkdE5oJ8ZzXTsYqg2iQoobtwXNCwqLoGZeI1OUrZI=",
+  "paths": {
+    "": ["luml"]
+  },
+  "plugins": {
+    "luml": ["skills/luml"]
+  }
 }
