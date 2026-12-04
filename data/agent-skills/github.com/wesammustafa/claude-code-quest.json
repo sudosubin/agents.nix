@@ -1,13 +1,14 @@
 {
-  "rev": "refs/tags/v2026.12",
-  "version": "2026.12",
-  "hash": "iAkDAfHrv0tCsvdw6JPUUjnHOqpUy20HaoPkLscXq44=",
+  "rev": "refs/tags/v2027.01",
+  "version": "2027.01",
+  "hash": "JJCuAvF8FoDrC+JjfjjHQ843suWyoTzCsrJlvpAe7cI=",
   "paths": {
+    "courses/real-world/solutions/i-1": ["description-first"],
+    "courses/real-world/solutions/i-1/dot-claude/skills": ["add-menu-item"],
     "examples/advanced/06-share-your-setup/plugins/team-kit/skills": ["onboard"],
-    "examples/intermediate/01-first-skill/dot-claude/skills": ["five-whys"],
     "solutions/a-6/team-marketplace/plugins/team-kit/skills": ["review-checklist"],
     "solutions/a-capstone/dot-claude/skills": ["team-review"],
-    "solutions/i-1/dot-claude/skills": ["tdd"],
+    "solutions/i-1/dot-claude/skills": ["five-whys", "tdd"],
     "solutions/i-3/dot-claude/skills": ["changelog"],
     "solutions/i-capstone/dot-claude/skills": ["check-links"]
   }
