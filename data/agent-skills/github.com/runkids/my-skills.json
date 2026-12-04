@@ -1,6 +1,11 @@
 {
-  "rev": "96aae62f0a969ad23387d864aaad18db27faf772",
-  "version": "0-unstable-2026-12-03",
-  "hash": "vN4GBfQbClonluZdmeBec1Z2MEfdMVnUxz/jiiwRaHE=",
-  "paths": {}
+  "rev": "f6d613257c434d31dffff5c4778efa7928bd18da",
+  "version": "0-unstable-2026-12-04",
+  "hash": "uREOFWjiy03jyZ1iKmrifLKG7q0Dy2AtYtRYoDGi1LM=",
+  "paths": {
+    "": ["agents-context-router", "modern-web-guidance", "orchestration", "rex", "security-audit", "skillshare"],
+    "agent-browser": ["agent-browser"],
+    "feature-radar": ["feature-radar", "feature-radar-archive", "feature-radar-learn", "feature-radar-ref", "feature-radar-scan", "feature-radar-validate"],
+    "frontend": ["animate", "animation-performance", "apple-design", "ask-sonner", "find-animation-opportunities", "gestures", "improve-animations", "improve-react", "mobile-native", "react-best-practices", "react-doctor", "remove-animations"]
+  }
 }
