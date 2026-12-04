@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.62.0",
-  "version": "0.62.0",
-  "hash": "lYlPDjjIMBXZ7lpHy16p/N57mPYNpi22z5zQ29a/jrs=",
+  "rev": "refs/tags/v0.63.0",
+  "version": "0.63.0",
+  "hash": "hVElk8TjdW7s49AFajY27eDeAGf0323bihKiFHupgkA=",
   "paths": {
+    "plugins/abstraction-discovery/skills": ["abstraction-discovery"],
     "plugins/agent-skill-init/skills": ["agent-skill-init"],
     "plugins/ai-friendly-cli/skills": ["ai-friendly-cli"],
     "plugins/anki-flashcards/skills": ["anki-flashcards"],
@@ -24,6 +25,7 @@
     "plugins/gogcli/skills": ["gogcli"],
     "plugins/handoff/skills": ["handoff"],
     "plugins/hledger/skills": ["hledger"],
+    "plugins/implementation-simplification/skills": ["implementation-simplification"],
     "plugins/jev/skills": ["jev"],
     "plugins/jj-hunk/skills": ["jj-hunk"],
     "plugins/jj/skills": ["jj"],
