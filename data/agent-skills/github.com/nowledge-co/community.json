@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.10.128",
-  "version": "0.10.128",
-  "hash": "JoSoZzEE6wheRenAqUyaEA7rhG3noRTlgfxtOfAzc1o=",
+  "rev": "refs/tags/v0.10.129",
+  "version": "0.10.129",
+  "hash": "uRs77ebfnej1jDb/3g/aUMGokN23ECEQb+LYKJG7qfc=",
   "paths": {
     "": ["nowledge-mem-openclaw-plugin"],
-    ".agents/skills": ["plugin-release"],
+    ".agents/skills": ["agent-hook-timeouts", "plugin-release"],
     "nowledge-mem-agent-plugin/skills": ["check-integration", "distill-memory", "explore-graph", "read-working-memory", "save-handoff", "save-thread", "search-memory", "status"],
     "nowledge-mem-browse-now-npx-skills/skills": ["browse-now"],
     "nowledge-mem-claude-code-plugin/skills": ["bridge"],
