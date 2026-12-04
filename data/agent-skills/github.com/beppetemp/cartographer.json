@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.30.1",
-  "version": "0.30.1",
-  "hash": "1ewKzmxSPm1v+oa9yyPUOUSKfZfDkrJTi6mgnfXs9XU=",
+  "rev": "refs/tags/v0.31.0",
+  "version": "0.31.0",
+  "hash": "8JCOkxIJ9yAGzbtGYeNt4UVYDPnlWFH0g1ncrKZbNew=",
   "paths": {
     ".claude/skills": ["cartographer-acceptance", "cartographer-audit-clients", "cartographer-develop-live", "cartographer-fix-issues", "cartographer-implement-plan", "cartographer-propose-plan", "cartographer-review-pr"],
     "demo/astronomy/skills": ["identify-object", "plan-observing-night"],
-    "internal/skillbundle/bundled": ["cartographer-cli", "cartographer-docs", "cartographer-feedback", "cartographer-kb-conflict-resolve", "cartographer-kb-create", "cartographer-kb-doctor", "cartographer-kb-import", "cartographer-kb-ingest", "cartographer-kb-ingest-plan", "cartographer-kb-source-author", "cartographer-ops", "cartographer-plugins"]
+    "internal/skillbundle/bundled": ["cartographer-cli", "cartographer-docs", "cartographer-feedback", "cartographer-kb-answer", "cartographer-kb-conflict-resolve", "cartographer-kb-correct", "cartographer-kb-create", "cartographer-kb-doctor", "cartographer-kb-import", "cartographer-kb-ingest", "cartographer-kb-ingest-plan", "cartographer-kb-source-author", "cartographer-ops", "cartographer-plugins"]
   }
 }
