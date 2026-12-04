@@ -1,10 +1,8 @@
 {
-  "rev": "e5ded70426aa420b25dfccbab7ff80b7728818c0",
-  "version": "0-unstable-2026-12-03",
-  "hash": "QtECMYh6JIJa5kxPrTiRDCdYIuR/gXGDB7Ikg+U3o4k=",
+  "rev": "000278c24ec7bd0b80c051d075f5408335e01545",
+  "version": "0-unstable-2026-12-04",
+  "hash": "kGVzrdRXsqYWRPqeZLSRtQ5bu0Rn8rqy6PVzctpIVW0=",
   "paths": {
-    ".agents/skills": ["allium", "distill", "elicit", "propagate", "tend", "weed"],
-    ".claude/skills": ["grain-command-handler", "grain-periodic-task", "grain-query-handler", "grain-read-model", "grain-schema", "grain-service", "grain-todo-processor", "nrepl-connect", "orc-evaluate", "orc-optimize", "orc-workflow", "qa", "test"],
-    "orc-skills": ["orc-blackboard-contracts", "orc-compose-specialists", "orc-decision-models", "orc-design-tree", "orc-grain-application", "orc-judges", "orc-model-sio", "orc-observe-debug", "orc-ontology-graph", "orc-prompt-caching", "orc-repl-researcher", "orc-researcher-pattern-reuse", "orc-runtime-bootstrap", "orc-tools"]
+    ".agents/skills": ["allium", "distill", "elicit", "grain-command-handler", "grain-periodic-task", "grain-query-handler", "grain-read-model", "grain-schema", "grain-service", "grain-todo-processor", "nrepl-connect", "orc-evaluate", "orc-optimize", "orc-workflow", "propagate", "qa", "tend", "test", "weed"]
   }
 }
