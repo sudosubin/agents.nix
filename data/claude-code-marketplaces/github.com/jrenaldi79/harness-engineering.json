@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v1.4.0",
+  "version": "1.4.0",
+  "hash": "pYR1t/owLgbn2y7cI86ppXp5SEs21Lf/O5/LvcuNa3w=",
+  "paths": {
+    "": ["harness-engineering"]
+  },
+  "plugins": {
+    "harness-engineering": [".", "plugins/documentation"]
+  }
+}
