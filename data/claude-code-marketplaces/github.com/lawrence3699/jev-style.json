@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v0.6.3",
+  "version": "0.6.3",
+  "hash": "Y3Xr1FyFf5x8L0Eogu9W4PCrvYo96dnWVkV/+t5pN9I=",
+  "paths": {
+    "": ["jev-style"]
+  },
+  "plugins": {
+    "jev-style": [".", "plugins/jev-style-guard"]
+  }
+}
