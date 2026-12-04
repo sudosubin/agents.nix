@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v2.9.0",
-  "version": "2.9.0",
-  "hash": "qAkIeVG1rP4ow8Lh0lCA6wIzqMpVaj8RUcL8RR0T5vc=",
+  "rev": "refs/tags/v3.0.0",
+  "version": "3.0.0",
+  "hash": "26emxE1D+4zTq9gZI1EE5hw+eK+d6xzqSedUswCBy3Q=",
   "paths": {
     "": ["arsenal"]
   },
   "plugins": {
-    "arsenal": ["plugins/arsenal", "plugins/brief", "plugins/issue", "plugins/next", "plugins/propose", "plugins/review", "plugins/ship", "plugins/trace", "plugins/websearch"]
+    "arsenal": ["plugins/arsenal", "plugins/brief", "plugins/issue", "plugins/nap", "plugins/next", "plugins/optimise", "plugins/propose", "plugins/review", "plugins/ship", "plugins/slim", "plugins/trace", "plugins/websearch"]
   }
 }
