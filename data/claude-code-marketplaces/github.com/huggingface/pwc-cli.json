@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/pwc-cli-0.4.9",
-  "version": "0.4.9",
-  "hash": "YK7tDnnZVtl+QIEbRRJBZHLi0UAJEL7JgPAbxBZJ1Fs=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/pwc-cli-0.4.10",
+  "version": "0.4.10",
+  "hash": "DSlWynmY0PrDW6gmMS2GZvS6DzAE6Ya2m2FJm1g1CNo=",
+  "paths": {
+    "": ["paperswithcode"]
+  },
+  "plugins": {
+    "paperswithcode": ["claude_plugin"]
+  }
 }
