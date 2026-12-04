@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v0.1.80",
-  "version": "0.1.80",
-  "hash": "sSlZPkTc82YjEMOepz9dF8yY47Nr4YIUIWeGn8HeuJo=",
+  "rev": "refs/tags/v0.1.81",
+  "version": "0.1.81",
+  "hash": "ZqXEHZwQBfe2zxrxB1maYjiKF9KU3e8NtuRyF47WqhE=",
   "paths": {
     ".agents/skills": ["animate", "animation-vocabulary", "apple-design", "find-animation-opportunities", "improve-animations", "prototype", "redesign-screen", "search"],
     ".claude/skills": ["feature-video", "release", "ship", "verify-anywhere"],
-    "packages/pocketd/internal": ["cliskill"]
+    "packages/pocketd/internal": ["cliskill"],
+    "packages/pocketd/internal/bots/plugin/skills": ["agency-process", "deploy", "mockups", "qa-report", "spec"]
   }
 }
