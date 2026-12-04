@@ -1,0 +1,11 @@
+{
+  "rev": "57af53c0ba2ec477b5ed8205917d5b6c05b86c8d",
+  "version": "0-unstable-2026-12-03",
+  "hash": "zZxSGEvt5kq73xJyYBAyO+6R2s4PJgOZJFECliTM6w4=",
+  "paths": {
+    "": ["hal-9000"]
+  },
+  "plugins": {
+    "hal-9000": ["plugins/hal-grammar-check", "plugins/hal-output-styles", "plugins/hal-session-auto-rename", "plugins/hal-shell-mode-auto-suggest", "plugins/hal-subagent-rows", "plugins/hal-voice", "skills"]
+  }
+}
