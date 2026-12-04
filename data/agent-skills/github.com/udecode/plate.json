@@ -1,9 +1,9 @@
 {
-  "rev": "a8a756784af97cbca75576ad9922b660d9404a08",
-  "version": "0-unstable-2026-12-04",
-  "hash": "bxaXH0fIHnkbTw3YhpFvoaSOIBOG7N6XFTpKoroq2c4=",
+  "rev": "refs/tags/v53.5.8",
+  "version": "53.5.8",
+  "hash": "lpfO+crMpUO5JIY56dPdbmU1vovxamoBMQMGffE6te8=",
   "paths": {
-    "skills": ["plate", "plate-contribute"],
-    "templates/plate-playground-template/.agents/skills": ["browser-debug-setup", "components", "react", "shadcn", "testing", "vercel-composition-patterns", "vercel-react-best-practices"]
+    ".agents/skills": ["benchmark", "best-api", "changeset", "chips", "cleanup", "issue-harvester", "maintainer", "plan-page", "plate-docs", "plate-next", "plate-plugins", "plate-ui", "redo", "release-lanes", "research", "shadcn", "sync-plate-ui", "sync-shadcn", "tanstack-virtual", "test-audit", "vercel-react-best-practices", "verdict", "verify", "video-transcripts", "walkthrough"],
+    "templates/plate-playground-template/.agents/skills": ["testing", "vercel-composition-patterns"]
   }
 }
