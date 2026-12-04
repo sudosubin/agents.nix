@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/4.8.0",
-  "version": "4.8.0",
-  "hash": "7dxh9u/uACT+HP3nAFMsrRNCo6iqrAXi8kRegwg6JTo=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/4.9.0",
+  "version": "4.9.0",
+  "hash": "untH4lYiTEPmCv/22WnFcJ+G/+lONyqTwxJlD5XP328=",
+  "paths": {
+    "": ["prometheus-proxy"]
+  },
+  "plugins": {
+    "prometheus-proxy": ["plugins/prometheus-proxy"]
+  }
 }
