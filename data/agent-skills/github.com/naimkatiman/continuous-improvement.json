@@ -1,6 +1,13 @@
 {
-  "rev": "refs/tags/v3.28.0",
-  "version": "3.28.0",
-  "hash": "0Nyf/geIkTVqMGVq1NoyKKZ+ZkqsdPXwFfXFhWDCHbY=",
-  "paths": {}
+  "rev": "refs/tags/v3.30.0",
+  "version": "3.30.0",
+  "hash": "sYb7YCNkIVndL3SsvkyBP2e3q9nrXYe3W1nrUF2YBU4=",
+  "paths": {
+    "": ["."],
+    "plugins/continuous-improvement/skills": ["audit", "be-ambitious", "deploy-receipt", "gateguard", "goal-monitor", "grill-me", "grill-with-docs", "handoff", "intent-driven-development", "model-forward", "proceed-with-the-recommendation", "recall", "reconcile", "roast", "ship", "simplicity-review", "skill-distillation", "superpowers", "tdd-workflow", "verification-loop", "wild-risa-balance"],
+    "third-party/addy-agent-skills/skills": ["api-and-interface-design", "browser-testing-with-devtools", "ci-cd-and-automation", "code-review-and-quality", "code-simplification", "context-engineering", "debugging-and-error-recovery", "deprecation-and-migration", "documentation-and-adrs", "frontend-ui-engineering", "git-workflow-and-versioning", "idea-refine", "incremental-implementation", "performance-optimization", "planning-and-task-breakdown", "security-and-hardening", "shipping-and-launch", "source-driven-development", "spec-driven-development", "test-driven-development", "using-agent-skills"],
+    "third-party/oh-my-claudecode/skills": ["ai-slop-cleaner", "ask", "ask-navigator", "autopilot", "autoresearch", "cancel", "configure-notifications", "debug", "deep-interview", "deepinit", "drydock", "execute", "external-context", "graph", "hud", "launch", "loft", "minimal-code-discipline", "omc-doctor", "omc-setup", "plan", "project-session-manager", "ralph", "ralplan", "release", "remember", "research", "review", "self-improve", "skill", "skillify", "team", "trace", "ultragoal", "verify", "visual-verdict", "wiki"],
+    "third-party/ruflo-swarm/skills": ["monitor-stream", "swarm-init"],
+    "third-party/superpowers/skills": ["brainstorming", "dispatching-parallel-agents", "executing-plans", "finishing-a-development-branch", "receiving-code-review", "requesting-code-review", "subagent-driven-development", "systematic-debugging", "using-git-worktrees", "using-superpowers", "verification-before-completion", "writing-plans", "writing-skills"]
+  }
 }
