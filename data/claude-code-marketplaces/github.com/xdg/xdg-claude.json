@@ -1,11 +1,11 @@
 {
-  "rev": "2f3f8be74679e47e12780341b6f79034a6317d39",
-  "version": "0-unstable-2026-11-12",
-  "hash": "rlpZXw7lUmj1goo96oBivEgHXvGmM9EiDi5Nj57a1NA=",
+  "rev": "012fad1a485c42e243c8be36fa0a8fbb91e5ed63",
+  "version": "0-unstable-2026-12-03",
+  "hash": "X7bFpUHO4TjxRDECG3slCoFwcJUUTDyEbWGhHyNE9jU=",
   "paths": {
     "": ["xdg-claude"]
   },
   "plugins": {
-    "xdg-claude": ["adversarial-implementation", "ask-codex", "ask-opencode", "avoid-ai-tells", "code-review-agent", "coding-best-practices", "comment-review", "context-efficient-tools", "decision-log", "design-docs", "elements-of-style", "enforce-lint-go", "git-commit-agent", "interview-user", "isolated-task-agent", "jira-cli", "pithy-communication", "plugin-authoring", "prioritize-skills", "refactoring-agent", "review-walkthrough", "todo-planner"]
+    "xdg-claude": ["adversarial-implementation", "ask-codex", "ask-opencode", "avoid-ai-tells", "code-review-agent", "coding-best-practices", "comment-review", "context-efficient-tools", "curated-system-prompt", "decision-log", "design-docs", "elements-of-style", "enforce-lint-go", "git-commit-agent", "interview-user", "isolated-task-agent", "jira-cli", "pithy-communication", "plugin-authoring", "prioritize-skills", "refactoring-agent", "review-walkthrough", "todo-planner"]
   }
 }
