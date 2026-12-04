@@ -1,12 +1,12 @@
 {
-  "rev": "refs/tags/v2.38.0",
-  "version": "2.38.0",
-  "hash": "k0E6531El4APVym/4HA/UXOIWDP2Z/QpKA/51FevKns=",
+  "rev": "refs/tags/v2.38.1",
+  "version": "2.38.1",
+  "hash": "zFYrkSHfpXLgSO473XH+rL7+rg6M10nxP8W7kZ79La0=",
   "paths": {
     "config/source": ["skills"],
     "markets/qianwen/entry": ["cloudbase-miniprogram"],
     "plugin/cloudbase-sites/skills": ["cloudbase-sites-runtime"],
-    "plugin/cloudbase/skills": ["ai-model-nodejs", "ai-model-web", "ai-model-wechat", "auth-nodejs-cloudbase", "auth-tool-cloudbase", "auth-web-cloudbase", "auth-wechat-miniprogram", "cloud-api-operations", "cloud-functions", "cloud-storage-web", "cloudbase", "cloudbase-agent", "cloudbase-cli", "cloudbase-code-review", "cloudbase-declarative-deploy", "cloudbase-document-database-in-wechat-miniprogram", "cloudbase-document-database-web-sdk", "cloudbase-mcp", "cloudbase-platform", "cloudbase-wechat-integration", "cloudrun-development", "http-api-cloudbase", "minimal-web-baas-demo", "miniprogram-development", "ops-inspector", "postgresql-best-practices-cloudbase", "postgresql-development-cloudbase", "relational-database-mcp-cloudbase", "relational-database-web-cloudbase", "spec-workflow", "ui-design", "web-development"],
+    "plugin/cloudbase/skills": ["ai-model-nodejs", "ai-model-web", "ai-model-wechat", "auth-nodejs-cloudbase", "auth-tool-cloudbase", "auth-web-cloudbase", "auth-wechat-miniprogram", "cloud-api-operations", "cloud-functions", "cloud-storage-web", "cloudbase", "cloudbase-cli", "cloudbase-code-review", "cloudbase-declarative-deploy", "cloudbase-document-database-in-wechat-miniprogram", "cloudbase-document-database-web-sdk", "cloudbase-mcp", "cloudbase-platform", "cloudbase-wechat-integration", "cloudrun-development", "http-api-cloudbase", "minimal-web-baas-demo", "miniprogram-development", "ops-inspector", "postgresql-best-practices-cloudbase", "postgresql-development-cloudbase", "relational-database-mcp-cloudbase", "relational-database-web-cloudbase", "spec-workflow", "ui-design", "web-development"],
     "skills": ["api-contract-review", "cloud-api-recipe-authoring", "codebase-audit", "codebuddy-ide-mcp-upgrade", "doc-freshness-review", "docs-workflows", "git-workflows", "manage-local-skills", "mcp-attribution-worktree", "planning-workflows", "pr-review-fix", "review-automation-orchestrator", "skill-authoring"]
   }
 }
