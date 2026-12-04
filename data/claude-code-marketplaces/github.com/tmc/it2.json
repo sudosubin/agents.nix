@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v0.0.1",
-  "version": "0.0.1",
-  "hash": "o+Jw9rU1UYv+azkuCtPMNs4cRAjlRHIV+GL0I5Mx5tY=",
+  "rev": "refs/tags/v0.1.0",
+  "version": "0.1.0",
+  "hash": "oaocTQdMrOLskhJHC1Y6QbWZNtGqeNGEc+G5VQY8UyY=",
   "paths": {
     "": ["it2"]
   },
   "plugins": {
-    "it2": ["integrations/claude-code/plugins/it2-claude-agent-development", "integrations/claude-code/plugins/it2-claude-automation", "integrations/claude-code/plugins/it2-claude-plugin-development", "integrations/claude-code/plugins/it2-core"]
+    "it2": ["integrations/claude-code/plugins/it2", "integrations/claude-code/plugins/it2-claude-agent-development", "integrations/claude-code/plugins/it2-claude-automation", "integrations/claude-code/plugins/it2-claude-irc", "integrations/claude-code/plugins/it2-claude-plugin-development", "integrations/claude-code/plugins/it2-core"]
   }
 }
