@@ -1,11 +1,11 @@
 {
-  "rev": "00b9a6db0b91860b1a8c3ddef72ece81bc248f41",
-  "version": "0-unstable-2026-11-29",
-  "hash": "rOCnTvayV17LUc9Wg3iTmPtqSVCmmMW6oUHTRU8FxL0=",
+  "rev": "11f645069722272c2d78e7a083f983ffd0295b7b",
+  "version": "0-unstable-2026-12-03",
+  "hash": "HKQXK0x2tw6fbjzm/DvENfybyqGyN1vUhAv+9r0vcgY=",
   "paths": {
     "": ["john-claude-skills"]
   },
   "plugins": {
-    "john-claude-skills": ["plugins/beads-planner", "plugins/context-analyzer", "plugins/hive", "plugins/john-skills"]
+    "john-claude-skills": ["plugins/beads-planner", "plugins/context-analyzer", "plugins/john-skills", "github:jbdamask/infinite-source"]
   }
 }
