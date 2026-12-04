@@ -1,8 +1,8 @@
 {
-  "rev": "refs/tags/v0.10.0",
-  "version": "0.10.0",
-  "hash": "Ma6sp684Py+GCDOBFK1ATXf5XYMVEx2AKGwnrDMwIdk=",
+  "rev": "4649ae89fad2b871652808a8fcdfecb5a1bcf8ed",
+  "version": "0-unstable-2026-12-04",
+  "hash": "pDeFdIBg2mHAPdSzus+6txJ0Z/7dbSUvfWeXjI22KBA=",
   "paths": {
-    ".agents/skills": ["report-failure-impact"]
+    ".agents/skills": ["create-verification-skill", "maintain-verification-skill", "report-failure-impact", "verify-cloudfield"]
   }
 }
