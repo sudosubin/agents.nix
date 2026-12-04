@@ -1,11 +1,11 @@
 {
-  "rev": "46087278d9a7da54ea8a7199c48fe349d4292eab",
-  "version": "0-unstable-2026-12-03",
-  "hash": "GDJmcLejXgHIaK/dt4sW5nTQwIiynCoXh59CCv8KwGI=",
+  "rev": "77b0b1335c7437759f77de1703d2c5e95d8c91f2",
+  "version": "0-unstable-2026-12-04",
+  "hash": "6M6vwr8pf0P54FscnQsPmkE26E1vwk5b/VKOuuWtMYY=",
   "paths": {
     "": ["community-plugins"]
   },
   "plugins": {
-    "community-plugins": ["plugins/autodesk-fusion", "plugins/grafana-observability", "plugins/pcba-engineering", "plugins/physical-engineering", "plugins/react-native-to-swiftui", "plugins/reviewops-auditor-benchmark"]
+    "community-plugins": ["plugins/autodesk-fusion", "plugins/grafana-observability", "plugins/local-review-workbench", "plugins/pcba-engineering", "plugins/physical-engineering", "plugins/react-native-to-swiftui", "plugins/reviewops-auditor-benchmark"]
   }
 }
