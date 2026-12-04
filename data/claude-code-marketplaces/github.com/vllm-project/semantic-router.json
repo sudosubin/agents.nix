@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.4.0",
-  "version": "0.4.0",
-  "hash": "vvNvehhmBpN8RkqxFsUelVzSH24qFr+6hkKRdfB3rtA=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.5.0",
+  "version": "0.5.0",
+  "hash": "1hraGuAqJLE49bZnl5MxEP12K2cJgLpluc1Bx08tBWM=",
+  "paths": {
+    "": ["vllm-sr"]
+  },
+  "plugins": {
+    "vllm-sr": ["src/agent-harness/claude-code"]
+  }
 }
