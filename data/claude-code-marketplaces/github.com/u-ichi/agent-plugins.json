@@ -1,11 +1,11 @@
 {
-  "rev": "2e62e5caf24061cf88bb9a759f12599941ce7ad6",
-  "version": "0-unstable-2026-12-02",
-  "hash": "nkI5OBhZ0JOFCMQlAo40WcQ1roTNZm5ev5cqIqVlI+M=",
+  "rev": "ff54015ccf906fd9bc88264dee7edce4c9ed2562",
+  "version": "0-unstable-2026-12-03",
+  "hash": "+cMtRnTQokFTwTK0u8u2R1AmieMAMmfKUp5PtuIsQsM=",
   "paths": {
     "": ["u-ichi"]
   },
   "plugins": {
-    "u-ichi": ["plugins/claude-compact-restore", "plugins/figure-docs", "plugins/projects-core", "plugins/referent-first"]
+    "u-ichi": ["plugins/claude-compact-restore", "plugins/figure-docs", "plugins/projects-core", "plugins/publicar", "plugins/referent-first"]
   }
 }
