@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v1.2.1",
+  "version": "1.2.1",
+  "hash": "44Fo85CESDsgLDpvMYX0IgZvTUJR95WXejjblvkq1uI=",
+  "paths": {
+    "": ["zero-lab"]
+  },
+  "plugins": {
+    "zero-lab": ["plugins/agent-security", "plugins/application-endpoint-security", "plugins/binary-forensics", "plugins/detection-validation", "plugins/engagement-operations", "plugins/identity-security", "plugins/ml-system-security", "plugins/network-protocol-security", "plugins/rag-security", "plugins/recon-operations"]
+  }
+}
