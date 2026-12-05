@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/3.527.0",
-  "version": "3.527.0",
-  "hash": "7I7PFLeQiRx1AbL7diYFYYJnyxBgzrTZI6FmTBILUSI=",
+  "rev": "refs/tags/3.532.0",
+  "version": "3.532.0",
+  "hash": "+Gja7ZfUZKY4F1SLv8WlSfTcSANIaxBVrZAUP7LJxWQ=",
   "paths": {
     ".agents/skills": ["rainbow-env"],
-    ".claude/skills": ["add-onboarding-tour", "add-scope-walkthrough", "add-warehouse-adapter", "breakup-pr", "creating-pull-requests", "deprecate-endpoint", "fix-vulnerability", "frontend-style-guide", "har-replay", "hydra", "renovate-pr"],
+    ".claude/skills": ["add-onboarding-tour", "add-scope-walkthrough", "add-warehouse-adapter", "breakup-pr", "creating-pull-requests", "deprecate-endpoint", "fix-vulnerability", "frontend-style-guide", "har-replay", "renovate-pr"],
     "packages/backend/src/ee/services/ManagedAgentService": ["lightdash-agent-slack-messaging"],
     "packages/backend/src/ee/services/ai/skills/builtInSkills": ["filter-expressions", "mcp-artifact-integration", "query-pipelines", "reading-source-code", "repository-writeback", "table-calculations", "using-the-app"],
     "packages/cli/src/handlers/apps/authoring": ["developing-chart-types-locally", "developing-data-apps-locally"],
