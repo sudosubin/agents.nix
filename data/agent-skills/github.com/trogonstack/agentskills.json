@@ -1,7 +1,7 @@
 {
-  "rev": "41cbde68baeb0170fb691783f824aa32e5960516",
-  "version": "0-unstable-2026-12-03",
-  "hash": "bDgoQITSieeG0fHU8pEAGimvgQUkQ1KN6SDrxN/NIDU=",
+  "rev": "9e9aae8b48cf34dc7e08094272d3360ee12c9421",
+  "version": "0-unstable-2026-12-04",
+  "hash": "JPhEuSFnd+7CHYo97UxckYO/6UkBMH44ep76rv20YV8=",
   "paths": {
     ".agents/skills": ["scaffold-plugin"],
     "plugins/trogonstack-ask/skills": ["ask-question"],
@@ -10,7 +10,7 @@
     "plugins/trogonstack-diataxis/skills": ["diataxis-gen-readme", "diataxis-organize-docs", "diataxis-write-docs"],
     "plugins/trogonstack-eda/skills": ["eda-bound-process-lifetime", "event-definition"],
     "plugins/trogonstack-elixir/skills": ["elixir-design-genserver"],
-    "plugins/trogonstack-engineering/skills": ["design-value-objects", "engineering-place-guardrails", "make-impossible-states-unrepresentable", "parse-dont-validate"],
+    "plugins/trogonstack-engineering/skills": ["design-value-objects", "engineering-place-guardrails", "make-impossible-states-unrepresentable", "parse-dont-validate", "run-controlled-experiments"],
     "plugins/trogonstack-eventmodeling/skills": ["eventmodeling-applying-conways-law", "eventmodeling-brainstorming-events", "eventmodeling-checking-completeness", "eventmodeling-designing-event-models", "eventmodeling-elaborating-scenarios", "eventmodeling-identifying-inputs", "eventmodeling-identifying-outputs", "eventmodeling-integrating-legacy-systems", "eventmodeling-optimizing-stream-design", "eventmodeling-orchestrating-event-modeling", "eventmodeling-plotting-events", "eventmodeling-slicing-event-models", "eventmodeling-storyboarding-events", "eventmodeling-translating-external-events", "eventmodeling-validating-event-models", "eventmodeling-validating-event-models-checklist"],
     "plugins/trogonstack-gh/skills": ["gh-enrich-pr-description"],
     "plugins/trogonstack-nats/skills": ["nats-design-subject"],
