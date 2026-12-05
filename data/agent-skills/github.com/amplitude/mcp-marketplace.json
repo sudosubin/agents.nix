@@ -1,10 +1,10 @@
 {
-  "rev": "556b195b54509d775c913f918a20d4943103adef",
-  "version": "0-unstable-2026-12-03",
-  "hash": "J6UqsGzuNLT/aee/9/bocENvuqOCQ/ljw0cxy0oMdts=",
+  "rev": "5d1fb449abddb8de2de00c57f3e9516bb484112c",
+  "version": "0-unstable-2026-12-05",
+  "hash": "WeWxEWkc68CioF/xx/alz3nKBoFMf/aEo9xD7E9QP8g=",
   "paths": {
-    "plugins/amplitude-experimental/skills": ["copy-tracking-plan-to-projects", "event-description-generator"],
+    "plugins/amplitude-experimental/skills": ["event-description-generator"],
     "plugins/amplitude-grok/skills": ["getting-started-with-amplitude"],
-    "plugins/amplitude/skills": ["add-analytics-instrumentation", "analyze-account-health", "analyze-ai-topics", "analyze-chart", "analyze-dashboard", "analyze-experiment", "analyze-experiment-consolidated", "analyze-feedback", "build-charts-with-typed-params", "chart-link-analysis", "compare-user-journeys", "create-chart", "create-dashboard", "daily-brief", "debug-replay", "diagnose-errors", "diff-intake", "discover-analytics-patterns", "discover-event-surfaces", "discover-opportunities", "edit-guides-surveys", "instrument-events", "investigate-ai-session", "live-data-forensics", "manage-amp-context", "monitor-ai-quality", "monitor-experiments", "monitor-experiments-consolidated", "monitor-reliability", "replay-ux-audit", "review-agent-insights", "scheduled-report-refresh", "taxonomy", "tracking-plan-audit", "use-mcp-analytics", "user-cohort-forensics", "weekly-brief"]
+    "plugins/amplitude/skills": ["add-analytics-instrumentation", "analyze-account-health", "analyze-ai-topics", "analyze-chart", "analyze-dashboard", "analyze-experiment", "analyze-experiment-consolidated", "analyze-feedback", "build-charts-with-typed-params", "chart-link-analysis", "compare-user-journeys", "copy-tracking-plan-to-projects", "create-chart", "create-dashboard", "daily-brief", "debug-replay", "diagnose-errors", "diff-intake", "discover-analytics-patterns", "discover-event-surfaces", "discover-opportunities", "edit-guides-surveys", "instrument-events", "investigate-ai-session", "live-data-forensics", "manage-amp-context", "monitor-ai-quality", "monitor-experiments", "monitor-experiments-consolidated", "monitor-reliability", "replay-ux-audit", "review-agent-insights", "scheduled-report-refresh", "taxonomy", "tracking-plan-audit", "use-mcp-analytics", "user-cohort-forensics", "weekly-brief"]
   }
 }
