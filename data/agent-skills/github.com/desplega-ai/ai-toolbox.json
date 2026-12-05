@@ -1,15 +1,9 @@
 {
-  "rev": "81611ca2de69dfd0bd57a49a4b34b74223f14944",
-  "version": "0-unstable-2026-10-28",
-  "hash": "dttf7v6i9SmPCU7yPbZBmYBgcInTDA9NtIRa9a5wE0s=",
+  "rev": "9a068cf6469d49edf3131a30760fafc65435b7ac",
+  "version": "0-unstable-2026-12-04",
+  "hash": "sSYjCOTAHEOBFniz0aJgl0mTsqCVdGpAAEhWei9SXm4=",
   "paths": {
-    "cc-plugin/base/skills": ["ask-user", "babysit-pr", "brainstorming", "code-reviewing", "comms", "delegate-work", "design-docs", "engineering-standards", "implementing", "improve-agents-md", "learning", "one-shot", "phase-running", "planning", "qa", "questioning", "researching", "reviewing", "script-builder", "step-running", "tackle-gh-comments", "tdd-planning", "v-implementing", "v-planning", "verifying"],
-    "cc-plugin/brain/skills": ["brain-expert"],
-    "cc-plugin/file-review/skills": ["file-review", "install", "process-review"],
-    "cc-plugin/oapi/skills": ["oapi-expert"],
-    "cc-plugin/radical-candor/skills": ["feedback"],
-    "cc-plugin/remarkable/skills": ["remarkable-expert"],
-    "cc-plugin/swarm/skills": ["swarm-expert"],
-    "cc-plugin/wts/skills": ["wts-expert"]
+    "cc-plugin/base/skills": ["ask-user", "babysit-pr", "brainstorming", "code-reviewing", "comms", "delegate-work", "engineering-standards", "feedback", "handoff", "implementing", "learning", "one-shot", "phase-running", "planning", "researching", "reviewing", "spike"],
+    "cc-plugin/file-review/skills": ["file-review", "install", "process-review"]
   }
 }
