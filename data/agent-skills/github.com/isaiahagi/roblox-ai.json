@@ -1,8 +1,10 @@
 {
-  "rev": "ff9640efb4667213666af75f68e57cd5b65c07b6",
-  "version": "0-unstable-2026-11-29",
-  "hash": "+pJXGfePv783AfmdLtBBguKgFvm1Pp+a9VxkE/zzAws=",
+  "rev": "3f54ed43849565a979f389af932920a451828fc1",
+  "version": "0-unstable-2026-12-05",
+  "hash": "HtDOP+JwBLYX+mfuSNnlDLcjtBXZi/fTV8HXzKAjm8w=",
   "paths": {
-    "": ["skill"]
+    "": ["skill"],
+    "agents": ["claude-code"],
+    "agents/opencode/skills": ["roblox-visual-refs"]
   }
 }
