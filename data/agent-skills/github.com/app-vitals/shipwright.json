@@ -1,9 +1,9 @@
 {
-  "rev": "542b35e64c2e8e948c9efd24066fe2689ba6733d",
-  "version": "0-unstable-2026-12-04",
-  "hash": "jJOqG2BlTbrGDpae4PbOw2iO6Bsdt3FkgHBiM61c8c4=",
+  "rev": "b5f7a963d128c7138d9be2f58b5fff8e09051eb3",
+  "version": "0-unstable-2026-12-05",
+  "hash": "oKYakXAKlnbb5Kgdkn1/Pn8OQIWot7roZYw/fnhLdQI=",
   "paths": {
     ".claude/skills": ["marketplace-dev", "shipwright-brand", "verify"],
-    "plugins/shipwright/skills": ["agent-readiness", "canary-execution", "duplication-fix", "duplication-scan", "entropy-fix", "entropy-scan", "environments-fix", "environments-scan", "error-fix", "error-resolve", "error-scan", "investigate-stuck", "learning-capture", "pull-requests", "repo-config", "review-staged", "security-fix", "security-scan", "speed-budgets", "task-store", "test-debt", "test-design", "test-fix", "test-inventory", "test-migration", "test-readiness", "test-roadmap"]
+    "plugins/shipwright/skills": ["agent-readiness", "canary-execution", "duplication-fix", "duplication-scan", "entropy-fix", "entropy-scan", "environments-fix", "environments-scan", "error-fix", "error-resolve", "error-scan", "investigate-stuck", "leak-scan", "learning-capture", "pull-requests", "repo-config", "review-staged", "security-fix", "security-scan", "speed-budgets", "task-store", "test-debt", "test-design", "test-fix", "test-inventory", "test-migration", "test-readiness", "test-roadmap"]
   }
 }
