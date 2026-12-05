@@ -1,6 +1,8 @@
 {
-  "rev": "refs/tags/v0.3.2",
-  "version": "0.3.2",
-  "hash": "5K4ed+RoFgsVBAF+WqyedVuwdZeoHijNHHXPzzfjRcI=",
-  "paths": {}
+  "rev": "8f6215e2b691e9006b8d80383419e512b205e571",
+  "version": "0.3.2-unstable-2026-12-03",
+  "hash": "Z40/DVOnKtPVeVOLDfGnCzkxVGNqoBlNraxS7EKk36Q=",
+  "paths": {
+    ".agents/skills": ["x-commit", "x-fix", "x-overhaul", "x-review", "x-tidy-code", "x-tidy-docs"]
+  }
 }
