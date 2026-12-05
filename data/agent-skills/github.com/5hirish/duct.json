@@ -1,11 +1,14 @@
 {
-  "rev": "a871e053042f7f4ba617a54e4dbc5902558ff4fe",
+  "rev": "b2abe2ee02154ee5b02186405c818a959b4bc688",
   "version": "0-unstable-2026-12-05",
-  "hash": "XUKr7qTOj2AfywOFbwUVotng3NmucwYoYHOYTlYDFHM=",
+  "hash": "rsQymBTs1KUk4U/uszzobS95Kh8SRNOiF7b/eEFE8gc=",
   "paths": {
     ".agents/skills": ["add-blog-post", "add-changelog-entry", "add-connector", "build-in-public", "component-preview", "feature", "launch-readiness-audit", "mosaic-panel", "new-page", "prioritize", "security-audit", "session-audit", "working-backwards"],
     ".claude/scheduled-tasks": ["duct-sprint-refresh"],
+    "app/src/artifacts/growth-overview/skills": ["fill-growth-overview"],
+    "app/src/artifacts/product-growth/skills": ["fill-product-growth"],
     "app/src/artifacts/search-growth/skills": ["fill-search-growth"],
+    "app/src/artifacts/social-posts/skills": ["fill-social-posts"],
     "skills": ["launch-check"]
   }
 }
