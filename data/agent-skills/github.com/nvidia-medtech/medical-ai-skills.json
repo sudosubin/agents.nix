@@ -1,7 +1,7 @@
 {
-  "rev": "1052e127c93416a38a75ad7f476f987a5424178c",
-  "version": "0-unstable-2026-12-04",
-  "hash": "7aX0GlrNmRZj8zwPrcpN3Hh4Jfxi96Eh6dy16ty8qP4=",
+  "rev": "5ed0110a5a43fb77bbea60376342d3635968ef22",
+  "version": "0-unstable-2026-12-05",
+  "hash": "ohD5aWBjCgrTgwVxmQalEnEIQ4XM3M0pbaFJpuHfxnU=",
   "paths": {
     "skills": ["dicom-metadata-extract", "dicom-series-preflight", "dicom-series-to-volume", "medtech-model-evidence-export", "nv-generate-ct-rflow", "nv-generate-mr", "nv-generate-mr-brain", "nv-generate-mr-brain-finetune", "nv-generate-vae-finetune", "nv-monai-autoresearch", "nv-reason-ct", "nv-reason-cxr", "nv-reason-pathwsi", "nv-segment-ct", "nv-segment-ct-finetune", "nv-segment-ctmr"],
     "verifiers": ["ct-segmentation-finetune-quality-v1", "ct-segmentation-quality-v1", "ct-synthesis-quality-v1", "dicom-metadata-quality-v1", "dicom-preflight-quality-v1", "dicom-volume-quality-v1", "mr-synthesis-quality-v1", "nv-reason-cxr-quality-v1", "skill-completeness-v1"]
