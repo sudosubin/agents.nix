@@ -1,7 +1,7 @@
 {
-  "rev": "fb22f859bc02f1ce8393dd41cf8323bbbbb39c4d",
-  "version": "0-unstable-2026-12-04",
-  "hash": "uPp2WNlSNfrK/cZH/GhjWsa9FOslONRg02kja4qgDxQ=",
+  "rev": "cda6a2ce5efa4f5fb2b7a60d6d3b266eab3a4c60",
+  "version": "0-unstable-2026-12-05",
+  "hash": "PMAUgLmIdB8W3qvohNkG1FSOyG8q+6ESfepOeNKXqgc=",
   "paths": {
     ".agents/skills": ["autumn", "cdp-verification", "db-migrations", "decide", "dev-doctor", "incident-triage", "mobile-android-verification", "mobile-demo-film", "mobile-demo-record", "mobile-eas-dev", "mobile-sim-verification", "redesign", "superset-settings", "ticket-format", "trpc-compat", "verify-sandbox-asleep"],
     "plugins/circleback/skills": ["find-in-circleback", "prep-with-circleback", "work-circleback-action-items"],
@@ -16,6 +16,7 @@
     "plugins/sentry/skills": ["debug-with-sentry", "find-in-sentry"],
     "plugins/stripe/skills": ["build-a-stripe-integration", "refund-and-dispute", "trace-a-payment"],
     "plugins/superhuman/skills": ["find-in-superhuman", "reply-from-superhuman", "schedule-with-superhuman", "triage-superhuman-inbox"],
+    "plugins/traceroot/skills": ["debug-with-traceroot", "query-traceroot-metrics", "triage-traceroot-findings"],
     "scripts/skills-repo/skills": ["paradev-mcp"]
   }
 }
