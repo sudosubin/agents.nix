@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.12.0",
-  "version": "0.12.0",
-  "hash": "x52Fxxv5h4Xgfi19izjHfeGpF3EhpVtrec23bSsPAQE=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.15.0",
+  "version": "0.15.0",
+  "hash": "4Cc8tImfPX6D4Spu1YW+ebgEouIbak2eb8B/Byj5gbM=",
+  "paths": {
+    "": ["agent-airlock"]
+  },
+  "plugins": {
+    "agent-airlock": ["plugins/agent-airlock"]
+  }
 }
