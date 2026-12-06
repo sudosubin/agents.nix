@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v5.0.0",
-  "version": "5.0.0",
-  "hash": "cU6C9mMzgEGZ4Fx0L0Ezj0JYVkxQuoWhO5w4XxDA/+I=",
+  "rev": "refs/tags/v6.0.0",
+  "version": "6.0.0",
+  "hash": "habQMYIMJaq6CsaILNSsb3PlGyUsX1PocdndPCa895s=",
   "paths": {
-    "skills": ["accelerate", "almanac", "autopsy", "blueprint", "certify", "chronicle", "confluence", "conjure", "deploy", "divine", "inscribe", "jira", "knowledge-graph", "magic", "manifest", "orchestrate", "portal", "scrutinize", "seal", "sentinel", "statusline", "transmute", "unravel", "ward", "weave"]
+    "extras/magician-atlassian/skills": ["atlassian"],
+    "skills": ["breakdown", "check", "ci-pipeline", "confluence", "critique", "deliver", "diagnose", "jira", "knowledge-graph", "land", "make-skill", "migrate", "perf", "postmortem", "remember", "research", "security-scan", "setup", "spec", "status-bar", "tdd", "worktree"]
   }
 }
