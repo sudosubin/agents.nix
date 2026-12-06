@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.0.15",
-  "version": "0.0.15",
-  "hash": "3Y4g+p07Lve/aLI5+qcPRWCqgbRQ+e4TLV0bu+whvfo=",
+  "rev": "refs/tags/v0.0.18",
+  "version": "0.0.18",
+  "hash": "lpV/cVRRinxnTYTYJ/s46RR2Olom/l/NKws3zd3CEZc=",
   "paths": {
+    ".agents/skills": ["omnixa-code-hygiene"],
     ".omnixa/skills": ["effect", "rtl-aware-development", "sample-skill"],
     "packages/core/test/config/fixture/skills/first-source": ["first"],
     "packages/core/test/config/fixture/skills/second-source": ["second"]
