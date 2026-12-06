@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.6.0",
-  "version": "0.6.0",
-  "hash": "PHQGMVD1J+iKm26AWx+Q2KloCIQPoY6rNO35Y55Cqwc=",
+  "rev": "refs/tags/v0.6.1",
+  "version": "0.6.1",
+  "hash": "tKzJggjJf8qtEOuKLFCRfSO0qf0wWeOLX1g4/zEPgEw=",
   "paths": {
     ".claude/skills": ["audit-harness", "harvest", "ideas", "init", "install-claude-dev", "install-harness-statusline", "install-opencode-dev", "install-vibe-dev", "materialize", "prepare-ship", "release-version", "review-harness", "run-eval", "update-diagrams", "update-history", "update-research", "upgrade-deps"],
-    "plugins/agent-team-generic/skills": ["adr-template", "audit-agents", "audit-docs", "change-grading", "code-quality-gate", "code-quality-review", "derive-briefs", "design-validation", "doc-sync", "doctor", "document-writing", "handoff-append", "handoff-board", "handoff-routing", "intake", "marketplace-setup", "new-feature", "next", "prd-authoring", "review-workflow", "security-checks", "ship", "tdd-workflow", "test-review"],
+    "plugins/agent-team-generic/skills": ["adr-template", "audit-agents", "audit-docs", "change-grading", "code-quality-gate", "code-quality-review", "derive-briefs", "design-validation", "doc-sync", "doctor", "document-writing", "handoff-append", "handoff-board", "handoff-routing", "intake", "marketplace-setup", "new-feature", "next", "prd-authoring", "review-workflow", "security-checks", "ship-it", "tdd-workflow", "test-review"],
     "plugins/agent-team-go/skills": ["goland", "goland-doctor"],
     "plugins/agent-team-spring-boot/skills": ["intellij-idea", "intellij-idea-doctor"],
     "tools/harness-stats/skills": ["cache-report"]
