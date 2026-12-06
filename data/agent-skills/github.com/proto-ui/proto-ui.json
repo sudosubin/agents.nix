@@ -1,6 +1,9 @@
 {
-  "rev": "refs/tags/v0.2.0",
-  "version": "0.2.0",
-  "hash": "7fXh+RaEqh6wfbgFEopmG55uEKPsNKgHal60eMBYUnE=",
-  "paths": {}
+  "rev": "refs/tags/v0.3.0",
+  "version": "0.3.0",
+  "hash": "YnBZZ/In4JuMD4wXyelzHEZSDmRwHKu1zL57gX3Iu98=",
+  "paths": {
+    ".agents/skills": ["pui-adapter", "pui-module", "pui-prototype", "pui-release-prep", "pui-review", "pui-spec", "pui-test"],
+    "benchmarks/interaction": ["knowledge-consumer"]
+  }
 }
