@@ -1,12 +1,13 @@
 {
-  "rev": "5f5029d592cc16c5b184853e3946e84be463a443",
-  "version": "0-unstable-2026-12-05",
-  "hash": "LKxnpG7zB9xQMAX68s2JyNN/08M2fb1gK1NXYZDxkJw=",
+  "rev": "876aec84c531069932fdf2cbfae22fde8e0f0d27",
+  "version": "0-unstable-2026-12-06",
+  "hash": "T+YeDmBthiDxQTKTgMu2zSn9O0Au18CAlHlQxAYJcwg=",
   "paths": {
     "core/src": ["computer_use", "gpu"],
     "core/src/mac": ["room-cli", "user-computer"],
     "core/src/preview": ["cloud-preview"],
     "core/src/secrets": ["cloud-secrets"],
+    "core/src/session": ["director-scan"],
     "gui/examples/plugins/agent-enrichment/skills": ["repo-conventions"],
     "gui/plugins/automations/skills": ["automations", "cyber-scan", "workflow-scan"],
     "gui/plugins/cloudroom-guide/skills": ["plugin-authoring", "skill-creator"],
