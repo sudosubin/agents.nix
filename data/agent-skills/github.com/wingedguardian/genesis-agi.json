@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v3.0b20",
-  "version": "3.0b20",
-  "hash": "OhwFiCy6EzRZnpKCzd7E+lvjIFALK4/S+yYGfhG6XOs=",
+  "rev": "refs/tags/v3.0b21",
+  "version": "3.0b21",
+  "hash": "rUyK/tqxDZgewg5Lq+/Dsuk2pxbmXu3HZm9Qr6gKvMM=",
   "paths": {
     ".agents/skills": ["genesis-external-client"],
-    ".claude/skills": ["build-session", "cc-update", "closing-session", "code-intelligence", "content-publish", "deliverable-builder", "genesis-development", "genesis-voice", "inbox-review", "shelve", "spec-session", "subsystem-map", "taste", "unshelve", "validating-merges", "voice-master", "web-research", "youtube-fetch"],
+    ".claude/skills": ["build-session", "cc-update", "closing-session", "code-intelligence", "content-publish", "deliverable-builder", "genesis-development", "genesis-voice", "inbox-review", "opportunity-scan", "revive-pr", "shelve", "spec-session", "subsystem-map", "taste", "unshelve", "validating-merges", "voice-master", "web-research", "youtube-fetch"],
     ".claude/skills/gitnexus": ["gitnexus-cli", "gitnexus-debugging", "gitnexus-exploring", "gitnexus-guide", "gitnexus-impact-analysis", "gitnexus-refactoring"],
     "src/genesis/skills": ["aws-fde-delivery", "browser-automation", "debugging", "evaluate", "forecasting", "integrate-module", "lead-generation", "linkedin-comment-strategy", "linkedin-content-calendar", "linkedin-dm-outreach", "linkedin-hook-writer", "linkedin-post-writer", "linkedin-profile-optimizer", "model-validation", "obstacle-resolution", "onboarding", "osint", "prospect-researcher", "research", "retrospective", "stealth-browser", "triage-calibration", "user_evaluate", "video-processing"]
   }
