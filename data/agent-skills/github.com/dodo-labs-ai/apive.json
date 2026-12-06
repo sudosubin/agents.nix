@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/apive-v0.3.0b1",
-  "version": "0.3.0b1",
-  "hash": "VyEBqNK9J6R5sWEUsUzgQRsaK6bpcRD2mlX+BoHnl54=",
+  "rev": "refs/tags/apive-v0.4.0b1",
+  "version": "0.4.0b1",
+  "hash": "Qs7/KltNvfFCoi/LOmVzQ8CI8eIzQCwMfSrOQkTYtAw=",
   "paths": {
-    ".agents/skills": ["admin-ui-design", "lifecycle-canary-convergence", "plugin-release-validation", "self-hosted-release-validation"],
+    ".agents/skills": ["admin-ui-design", "plugin-release-validation", "self-hosted-release-validation"],
     "integrations/claude-code/apive-memory/skills": ["apive-daemon-setup", "apive-setup"]
   }
 }
