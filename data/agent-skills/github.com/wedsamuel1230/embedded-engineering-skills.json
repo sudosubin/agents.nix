@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v2.0.0",
-  "version": "2.0.0",
-  "hash": "HHGpYhdOaZknecoV2tDyXCuPzA2d7SAttXI2nHVtnfg=",
+  "rev": "refs/tags/v3.0.0",
+  "version": "3.0.0",
+  "hash": "bai5dIpfY8NR+LujpjdPjkfYELwOUYZeZhJjyAjfKoY=",
   "paths": {
     ".agents/skills": ["cli-creator", "plugin-creator", "skill-creator"],
-    "skills": ["arduino-cli-skill", "arduino-code-generator", "arduino-project-builder", "arduino-serial-monitor", "arduino-workflow-router", "battery-selector", "board-selection", "board-support", "bom-generator", "boot-flash-recovery", "bus-debugging", "circuit-debugger", "code-review-facilitator", "datasheet-interpreter", "embedded-build-workflow", "embedded-project-loop", "enclosure-designer", "error-message-explainer", "fault-forensics", "field-power-and-connectivity-triager", "freertos-patterns", "hardware-tdd", "i2c-bringup-diagnostician", "library-selection", "memory-budgeting", "memory-timing-debugging", "mermaid-diagram-generator", "micropython-development", "non-blocking-patterns", "ota-deployment-guardian", "pico-sdk-development", "pin-assignment", "power-budget-calculator", "probe-debugging", "readme-generator", "realtime-control-design", "sensor-calibration-workbench", "sensor-signal-filtering", "stm32-development", "usb-debugging", "wireless-telemetry", "wiring-safety-check", "zephyr-development"]
+    "skills": ["analog-front-end-design", "arduino-cli-skill", "board-bringup-and-production-test", "bom-and-enclosure", "build-and-project-workflow", "connectivity-and-deployment", "documentation-and-diagrams", "embedded-project-router", "emc-precompliance", "fault-and-boot-recovery", "hardware-selection-and-layout", "industrial-fieldbus", "interface-and-bus-debugging", "linux-sbc-runtime", "micropython-development", "pico-sdk-development", "power-and-battery-systems", "power-rail-design", "quality-and-testing", "runtime-and-control", "runtime-and-error-diagnostics", "safety-hazard-analysis", "secure-update-and-keys", "sensing-and-measurement", "signal-integrity-review", "stm32-development", "zephyr-development"]
   }
 }
