@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.1.0.0",
-  "version": "0.1.0.0",
-  "hash": "UMWIQlZqxbZu6/wCfjqhWkRqbuMsMyIhtDvb5hNJ7jk=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.2.0.0",
+  "version": "0.2.0.0",
+  "hash": "1oNfZ0sZj6vuUl6vweTlDioNrIm62qjhOBn+v6eHMEU=",
+  "paths": {
+    "": ["pure-borrow"]
+  },
+  "plugins": {
+    "pure-borrow": ["agent-plugins/linear-haskell", "agent-plugins/pure-borrow"]
+  }
 }
