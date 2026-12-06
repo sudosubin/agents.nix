@@ -1,11 +1,9 @@
 {
-  "rev": "refs/tags/v5.1.8",
-  "version": "5.1.8",
-  "hash": "W9JB00NlFCxhhBFASIfskpq+sL5leAqpCNFep7Ikplg=",
+  "rev": "refs/tags/v5.1.9",
+  "version": "5.1.9",
+  "hash": "nTHaC2NuAswDZSqw4O8ILDneVvzDHRzHSEYj3czxCfY=",
   "paths": {
-    ".agents/skills": ["analyze-misfires", "announce", "audit-plugin", "diagnose-negatives", "eval-skills", "evolve-skill", "prune-sync-log", "release", "skillopt", "sync-from-repos", "triage-prs", "write-skill"],
-    ".claude/skills": ["skill-distiller"],
-    "distillery/generated-skills": ["code-review", "debugging", "linux-bash-scripting", "md-docs", "meta-prompting", "nodejs-backend", "php-laravel", "pinescript", "planning", "postgresql", "python-services", "react-frontend", "refine-prompt", "reflect", "simplifying-code", "tailwind-css", "terraform", "testing-laravel", "testing-react", "writing"],
-    "plugins/whetstone/skills": ["ia-agent-native-architecture", "ia-brainstorming", "ia-c-systems", "ia-code-review", "ia-cpp-systems", "ia-debugging", "ia-document-review", "ia-frontend-design", "ia-git-worktree", "ia-linux-bash-scripting", "ia-md-docs", "ia-meta-prompting", "ia-nodejs-backend", "ia-orchestrating-swarms", "ia-php-laravel", "ia-pinescript", "ia-planning", "ia-postgresql", "ia-python-services", "ia-react-frontend", "ia-receiving-code-review", "ia-reflect", "ia-rust-systems", "ia-simplifying-code", "ia-terraform", "ia-test-audit", "ia-verification-before-completion", "ia-writing", "ia-writing-tests"]
+    ".agents/skills": ["announce", "audit-plugin", "prune-sync-log", "release", "sync-from-repos", "write-skill"],
+    "claude-directory/whetstone/skills": ["ia-agent-native-architecture", "ia-brainstorming", "ia-c-systems", "ia-code-review", "ia-cpp-systems", "ia-debugging", "ia-document-review", "ia-frontend-design", "ia-git-worktree", "ia-linux-bash-scripting", "ia-md-docs", "ia-meta-prompting", "ia-nodejs-backend", "ia-orchestrating-swarms", "ia-php-laravel", "ia-pinescript", "ia-planning", "ia-postgresql", "ia-python-services", "ia-react-frontend", "ia-receiving-code-review", "ia-reflect", "ia-rust-systems", "ia-simplifying-code", "ia-terraform", "ia-test-audit", "ia-verification-before-completion", "ia-writing", "ia-writing-tests"]
   }
 }
