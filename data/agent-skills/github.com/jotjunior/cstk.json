@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v10.27.0",
-  "version": "10.27.0",
-  "hash": "8xhkqRwQ+WcFT0RYVMr1Wb7vXobsxoHTB6IYIYzzZ78=",
+  "rev": "refs/tags/v10.28.0",
+  "version": "10.28.0",
+  "hash": "9UnSJRMJ8Y8eb+/VIaRWRIhLXvjdwtXWUUPV/JAFjLQ=",
   "paths": {
     "adapters/codex/skills": ["agente-00c", "agente-00c-abort", "agente-00c-resume", "feature-00c", "feature-00c-abort", "feature-00c-resume"],
     "plugins/cstk-jira/skills": ["jira-convert", "jira-setup", "jira-sync"],
     "plugins/cstk-language-go/skills": ["commit", "go-add-consumer", "go-add-entity", "go-add-migration", "go-add-test", "go-review-pr", "go-review-service"],
-    "plugins/cstk/skills": ["advisor", "agente-00c-runtime", "analyze", "apply-insights", "briefing", "bugfix", "checklist", "clarify", "constitution", "converge", "create-tasks", "cstk-init", "e2e-integration-flow", "execute-task", "model-selector", "owasp-security", "plan", "presentation", "reconcile-docs", "review-features", "review-task", "specify", "validate-docs-rendered", "validate-documentation"]
+    "plugins/cstk/skills": ["advisor", "agente-00c-runtime", "analyze", "apply-insights", "briefing", "bugfix", "checklist", "clarify", "constitution", "converge", "create-tasks", "cstk-index", "cstk-init", "e2e-integration-flow", "execute-task", "model-selector", "owasp-security", "plan", "presentation", "reconcile-docs", "review-features", "review-task", "specify", "validate-docs-rendered", "validate-documentation"]
   }
 }
