@@ -1,8 +1,10 @@
 {
-  "rev": "014b40ef01d24cb756475eba47d0d73a876cb04d",
-  "version": "0-unstable-2026-12-05",
-  "hash": "pFrKA4q386Zz85/8nG+nLANRIa6nMSiKQ4GqTkESf84=",
+  "rev": "ca5a2737aa5d26c2240317a1e76b6656ff26e167",
+  "version": "0-unstable-2026-12-06",
+  "hash": "4e/ouCyF2fbgFHyUWkBKLsuU16grMKSsd6qF8rJ0OyY=",
   "paths": {
+    "plugins/grok-bot-events-cloud/skills": ["agentpolyfill-events-cloud"],
+    "plugins/grok-bot/skills": ["agentpolyfill"],
     "plugins/polyfill-author/skills": ["create-polyfill", "design-extension"],
     "polyfills/a2a/skills": ["connect-agents"],
     "polyfills/ard/antigravity/plugin/skills": ["ard-discovery"],
