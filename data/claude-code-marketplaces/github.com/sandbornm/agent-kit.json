@@ -1,0 +1,11 @@
+{
+  "rev": "77f802c69e5a9fe7b7968cc634370087af95383b",
+  "version": "0-unstable-2026-12-06",
+  "hash": "ZuoXhFLJJKLl6lb7vCfijTwZFZb8UacQya57Hu9VRis=",
+  "paths": {
+    "": ["my-claude-skills"]
+  },
+  "plugins": {
+    "my-claude-skills": ["angr-analyzer", "crash-triage", "frida-instrument", "pcap-analyzer", "unslop"]
+  }
+}
