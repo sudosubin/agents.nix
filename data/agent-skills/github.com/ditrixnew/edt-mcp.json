@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/v2.27.2",
+  "version": "2.27.2",
+  "hash": "X7WtglyT4OsLOd/4xjHhKebQnJADQn/3iEEvoUScndM=",
+  "paths": {
+    ".claude/skills": ["edt-mcp-architecture", "edt-mcp-autopilot", "edt-mcp-bilingual", "edt-mcp-build-test", "edt-mcp-e2e-testing", "edt-mcp-new-tool", "edt-mcp-ready-to-deploy", "edt-mcp-testing", "edt-mcp-tool-conventions", "edt-mcp-tool-descriptions", "edt-mcp-yaxunit"],
+    "agent/skills": ["edt-mcp-project-code-research", "edt-mcp-project-external-objects", "edt-mcp-project-forms", "edt-mcp-project-local-fix", "edt-mcp-project-maintenance", "edt-mcp-project-metadata", "edt-mcp-project-profiling", "edt-mcp-project-query-dcs", "edt-mcp-project-runtime-debug", "edt-mcp-project-session", "edt-mcp-project-translation", "edt-mcp-project-workmate", "edt-mcp-project-yaxunit"],
+    "tests": ["e2e"]
+  }
+}
