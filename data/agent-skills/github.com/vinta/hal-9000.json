@@ -1,10 +1,10 @@
 {
-  "rev": "57af53c0ba2ec477b5ed8205917d5b6c05b86c8d",
-  "version": "0-unstable-2026-12-03",
-  "hash": "zZxSGEvt5kq73xJyYBAyO+6R2s4PJgOZJFECliTM6w4=",
+  "rev": "710d1e2ab55142c703bfc68187655b03d169a3c8",
+  "version": "0-unstable-2026-12-06",
+  "hash": "mVLOvcvwv0/f9VJsKe4ocrjYLPT4Y55xeA+Cf9MqAyk=",
   "paths": {
-    ".claude/skills": ["publish-plugins", "upgrade-playbooks"],
+    ".agents/skills": ["publish-plugins", "upgrade-playbooks"],
     "plugins/evals/hal-skills/best-practices/sandbox-run-skill/fixture-plugin/skills": ["blackwall"],
-    "skills": ["audit-agent-settings", "best-practices", "blindspot", "commit", "difference", "fuck-over-engineering", "pr", "refactor-agents-md", "refactor-memory", "refactor-skill", "simple-english", "sync-local-repos", "write-like-me"]
+    "skills": ["audit-agent-settings", "best-practices", "blindspot", "commit", "difference", "enforce-agent-rules", "fuck-over-engineering", "pr", "refactor-agents-md", "refactor-memory", "refactor-skill", "same-page", "sync-local-repos", "write-like-me"]
   }
 }
