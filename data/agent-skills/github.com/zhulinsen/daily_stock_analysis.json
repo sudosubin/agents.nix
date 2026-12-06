@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v3.35.0",
-  "version": "3.35.0",
-  "hash": "DI9blk2BYvBVySI92UuJVByM0IR4qWotXP+rry6jYWo=",
+  "rev": "refs/tags/v3.36.0",
+  "version": "3.36.0",
+  "hash": "qydHouzb0fw1d/1FKVqdn2YRSh8L9jyZCUhe5z2kIP4=",
   "paths": {
     "": ["."],
-    ".claude/skills": ["analyze-issue", "analyze-pr", "fix-issue"],
-    "docs/examples": ["grok_bot"]
+    ".agents/skills": ["analyze-issue", "analyze-pr", "fix-issue"],
+    "docs/examples": ["grok_bot"],
+    "plugin/skills": ["stock_analyzer"]
   }
 }
