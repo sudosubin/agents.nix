@@ -1,8 +1,9 @@
 {
-  "rev": "8d3415ef57c0809bb779813b50bb787a26e3afc6",
-  "version": "0-unstable-2026-11-30",
-  "hash": "wO5JwNEjc+cHvV14ETg4Bv7iZLUIzPz/3I8CDJsYTns=",
+  "rev": "fedd865efe3aef6739024e6653ff9e170233e1b8",
+  "version": "0-unstable-2026-12-06",
+  "hash": "h0i8jjS+uyenu0df8m9G3ke+r+ae2DuzgHU5jPxKZHs=",
   "paths": {
-    "plugins/codex-security/skills": ["assess-patch-risk", "attack-path-analysis", "check-skills", "cloud-findings", "deep-security-scan", "define-security-policy", "finding-discovery", "fix-finding", "propose-security-hardening", "publish-findings", "resolve-dependency-alert", "security-diff-scan", "security-scan", "threat-model", "threat-model-visualize", "track-findings", "triage-finding", "validation", "verify-fix", "vulnerability-writeup"]
+    "plugins/codex-security/skills": ["assess-patch-risk", "attack-path-analysis", "check-skills", "cloud-findings", "deep-security-scan", "define-security-policy", "finding-discovery", "fix-finding", "propose-security-hardening", "publish-findings", "resolve-dependency-alert", "security-diff-scan", "security-scan", "threat-model", "threat-model-visualize", "track-findings", "triage-finding", "validation", "verify-fix", "vulnerability-writeup"],
+    "sdk/typescript/docs": ["dependency-exploitability", "dependency-repository"]
   }
 }
