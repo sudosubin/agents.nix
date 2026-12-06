@@ -1,6 +1,8 @@
 {
-  "rev": "refs/tags/v0.11.0",
-  "version": "0.11.0",
-  "hash": "gsrEDxNtT4hmHsrd8yLFVZkOfZGUIwKcnnb//w5P2es=",
-  "paths": {}
+  "rev": "refs/tags/v0.12.0",
+  "version": "0.12.0",
+  "hash": "iXoHHcc5aV3jpqG8hCN3hSyXnJngARUpCHk51BOAuWE=",
+  "paths": {
+    "packages/skills/skills": ["debug-runs", "migrate-to-routines", "review-routines", "write-routines", "write-webhook-gates"]
+  }
 }
