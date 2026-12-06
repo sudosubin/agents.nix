@@ -1,12 +1,12 @@
 {
-  "rev": "refs/tags/v1.126.0",
-  "version": "1.126.0",
-  "hash": "JlAz8Tadon1YAPU51qxF81ITkgLVSSsPYlkj3gfvoGk=",
+  "rev": "refs/tags/v1.127.0",
+  "version": "1.127.0",
+  "hash": "caz+zl1AOkCvVOd/mSSpSp4K2xvy+0fZpm1fvNUw9Rs=",
   "paths": {
     ".claude/skills": ["isolated-agent-eval", "writing-skills"],
     "docs/ryugi/skill-evals/2026-11-13-artifacts-single-entry-full/inputs": ["baseline-skill", "candidate-skill"],
     "docs/ryugi/skill-evals/2026-11-13-artifacts-slim/skills": ["baseline", "candidate"],
     "docs/ryugi/skill-evals/2026-11-13-verifying-slim/skills": ["candidate2"],
-    "skills": ["artifacts", "brainstorming", "design-system", "executing-specs", "interface-craft", "route", "systematic-debugging", "test-driven-development", "using-git-worktrees", "verifying"]
+    "skills": ["artifacts", "brainstorming", "design-system", "executing-specs", "interface-craft", "route", "using-git-worktrees", "verifying"]
   }
 }
