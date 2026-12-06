@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.24.0",
-  "version": "0.24.0",
-  "hash": "VjQ5SupdW1CxQDkDSq3mh+EUFv836+1XgWksrDLDxiM=",
+  "rev": "refs/tags/v0.25.0",
+  "version": "0.25.0",
+  "hash": "+86QEMd+8pOPdYwjZ6tlIc8WJFqyuUJ0m/RKz2UHVkA=",
   "paths": {
     ".claude/skills": ["eval-bench", "handoff", "live-hypervisor", "live-kernel", "merge-dependabot-prs", "release-rust-crates-io", "review-round", "tiers"],
-    "skills": ["msrc-patch-diff", "windbg-debugging"]
+    "skills": ["msrc-patch-diff", "windbg-debugging", "windbg-managed-code", "windbg-secure-kernel"]
   }
 }
