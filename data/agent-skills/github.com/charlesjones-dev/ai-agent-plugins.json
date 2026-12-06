@@ -1,11 +1,12 @@
 {
-  "rev": "refs/tags/v3.16.0",
-  "version": "3.16.0",
-  "hash": "epLqZvHXGAps2486l9U+TfHz8cz9OPnL5y4Q13EVSpY=",
+  "rev": "refs/tags/v3.17.0",
+  "version": "3.17.0",
+  "hash": "O0G6flXAAsl7L88cbbIEP8StlJkRUZSqdXBlxfCjlA4=",
   "paths": {
     "plugins/ai-accessibility/skills": ["accessibility-audit"],
     "plugins/ai-ado/skills": ["ado-create", "ado-init", "ado-log-story-work", "ado-timesheet-report"],
     "plugins/ai-compliance/skills": ["compliance-license-audit", "compliance-notice-generate"],
+    "plugins/ai-design/skills": ["design-taste"],
     "plugins/ai-git/skills": ["git-commit-push-pr", "git-init", "git-preflight"],
     "plugins/ai-improve/skills": ["improve-audit", "improve-execute", "improve-plan", "improve-reconcile"],
     "plugins/ai-knowledge/skills": ["kb-add", "kb-discover", "kb-init", "kb-learn", "kb-migrate", "kb-prune", "kb-query"],
