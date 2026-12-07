@@ -20,6 +20,7 @@ jobs:
       queue: max
       cancel-in-progress: false
     permissions:
+      actions: read
       contents: read
     strategy:
       fail-fast: false
@@ -47,13 +48,15 @@ jobs:
         run: uv run --script "ci/scripts/$KIND-scan.py" "$SITE" "scans/$SITE.json"
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CODE_SEARCH_MINUTES: "40"
 
       - uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: scan-${{ matrix.site }}
+          name: scan-${{ env.KIND }}-${{ env.SITE }}
           path: scans/
-          retention-days: 1
+          retention-days: ${{ matrix.site == 'github-code' && 14 || 1 }}
+          overwrite: true
 
   propose:
     name: Propose

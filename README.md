@@ -229,29 +229,13 @@ nix-repl> skills.vercel-labs.skills.find-skills
 nix build github:sudosubin/agents.nix#agent-skills.aarch64-darwin.github.vercel-labs.skills.find-skills
 ```
 
-## How it works
+## Catalog updates
 
-Three independent GitHub Actions workflows run on their own schedules and exchange data through committed JSON files in `data/`:
+The catalog is refreshed automatically. Packages are pinned to an upstream release
+or commit, and new versions become available after they pass the build checks.
+Renamed repositories keep an alias under their old name.
 
-### Agent Skills Fetch
-
-1. Fetches the latest skill listings from [skills.sh](https://skills.sh) and [skillsdirectory.com](https://www.skillsdirectory.com).
-2. Records which of them listed each repository in `data/agent-skills/sources.json`, admitting a new one once it has 10 stars.
-
-### Reconcile
-
-1. Asks GitHub for each repository's current name, and confirms the ones it no longer serves.
-2. Moves a renamed repository under the name it goes by now, keeping the old one as an alias that warns when built.
-
-### Agent Skills Update
-
-1. Reads the committed source list (`data/agent-skills/sources.json`) to determine which repositories to process.
-2. Splits the work across 16 parallel shards. For each repository, it resolves the revision to pin — the newest release, or the newest commit that touched a skill when there is no usable tag — then downloads the tarball, hashes it, and discovers all `SKILL.md` files.
-3. Stores the result in `data/agent-skills/<forge>/` as one JSON file per repository, and proposes each change as its own pull request that merges once the skills build.
-
-At evaluation time, Nix reads these JSON files and builds each skill using `fetchFromGitHub` with the pinned revision and hash. One file is read per repository, so only what you ask for is parsed.
-
-`aarch64-darwin`, `aarch64-linux`, and `x86_64-linux` are supported. [`ci/README.md`](ci/README.md) describes the workflows in more detail.
+Supported systems: `aarch64-darwin`, `aarch64-linux`, and `x86_64-linux`.
 
 ## License
 
