@@ -37,6 +37,38 @@ def is_gone(http: urllib3.PoolManager, url: str) -> bool:
     return response.status in frozenset({403, 404, 410, 451})
 
 
+def is_repository_gone(http: urllib3.PoolManager, owner_repo: str) -> bool:
+    """Confirm that a repository missing from GraphQL is unavailable."""
+    # The web page can return 200 even when GitHub disables the repository.
+    try:
+        response = http.request(
+            "GET",
+            f"https://api.github.com/repos/{owner_repo}",
+            redirect=False,
+            retries=False,
+            timeout=10.0,
+        )
+    except urllib3.exceptions.HTTPError as error:
+        log.warning("could not confirm access to %s: %s", owner_repo, error)
+        return False
+    if response.status in {404, 410, 451}:
+        return True
+    if response.status != 403 or "Retry-After" in response.headers:
+        return False
+    try:
+        body = json.loads(response.data)
+    except ValueError:
+        return False
+    match body:
+        case {"block": {"reason": "tos"}}:
+            log.info(
+                "GitHub blocked access to %s for a ToS violation", owner_repo
+            )
+            return True
+        case _:
+            return False
+
+
 def is_too_many_gone(missing: int, total: int) -> bool:
     # 5% of a small kind is none, so a handful may always go
     return missing > max(total * 0.05, 5)

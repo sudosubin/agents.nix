@@ -26,9 +26,9 @@ from agents.nix import (
     format_sources,
     github_token_headers,
     graphql,
-    is_gone,
     is_live,
     is_not_found,
+    is_repository_gone,
     is_too_many_gone,
     pool,
 )
@@ -84,8 +84,7 @@ def confirm(sources: list[str]) -> dict[str, str]:
     today = datetime.date.today().isoformat()
 
     def gone(source: str) -> bool:
-        url = f"https://github.com/{source.removeprefix('github:')}"
-        return is_gone(http, url)
+        return is_repository_gone(http, source.removeprefix("github:"))
 
     with ThreadPoolExecutor(max_workers=CONCURRENCY) as workers:
         answers = zip(sources, workers.map(gone, sources), strict=True)
