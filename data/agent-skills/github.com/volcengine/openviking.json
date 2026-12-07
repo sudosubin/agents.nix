@@ -1,12 +1,12 @@
 {
-  "rev": "refs/tags/v0.5.7",
-  "version": "0.5.7",
-  "hash": "Wft82RGhgTLQ8UWd+3USgG9pML11cJucLsyWPkf250o=",
+  "rev": "refs/tags/v0.5.8",
+  "version": "0.5.8",
+  "hash": "MyE2IB9impG9KswC8FV8ui11h3dcbdUwOI32FEOwzWU=",
   "paths": {
-    "agent-plugins/skills": ["openviking-memory", "openviking-rule-search", "openviking-skills", "ov-experience-memory", "ov-kanban", "ov-memory-troubleshoot", "ov-resources"],
+    "agent-plugins/skills": ["openviking-memory", "openviking-rule-search", "openviking-skills", "ov-experience-memory", "ov-kanban", "ov-live-context-arranger", "ov-memory-troubleshoot", "ov-resources"],
     "benchmark/tau2/train": ["experience_loader_template"],
     "bot/workspace/skills": ["cron", "github", "github-proxy", "opencode", "skill-creator", "summarize", "tmux", "weather"],
-    "examples/agent-hook-plugin/hosts/antigravity/skills": ["ov-memory-doctor"],
+    "examples/agent-hook-plugin/skills": ["ov-memory-doctor"],
     "examples/compile/ov-compile-skills": ["knowledge-graph"],
     "examples/openclaw-plugin/skills": ["install-openviking-memory", "openviking-context-database"],
     "examples/skills": ["add-rules", "ov-add-paper", "ov-server-operate", "ov-skills", "ov_dream"],
