@@ -1,6 +1,18 @@
 {
-  "rev": "refs/tags/v9.9.0",
-  "version": "9.9.0",
-  "hash": "72zOM67MOSWKnZ7juW5FL91kaqNf0JauAw0hlSumqkA=",
-  "paths": {}
+  "rev": "refs/tags/v9.10.0",
+  "version": "9.10.0",
+  "hash": "CKa5WP5KUoLpytRskOGlWe+rQcNySMHNCvXcuwLIrg0=",
+  "paths": {
+    ".github/skills/ai-systems": ["agent-memory-systems", "ai-agent-development", "ai-safety-and-red-teaming", "azure-foundry", "cognitive-architecture", "foundry-sdk", "iterative-retrieval", "mcp-apps-development", "mcp-server-development", "reasoning-models"],
+    ".github/skills/architecture": ["api-design", "core-principles", "cost-analysis", "infra-governance", "low-code-vs-pro-code", "security"],
+    ".github/skills/data": ["fabric-analytics", "fabric-data-agent", "fabric-forecasting", "powerbi"],
+    ".github/skills/design": ["anti-slop", "design-system-reasoning", "frontend-ui", "impeccable-integration", "prototype-audit", "prototype-craft", "usability-heuristics", "ux-ui-design", "working-prototype-app"],
+    ".github/skills/development": ["code-optimization", "code-review", "cowork-plugin-creator", "cowork-skill-creator", "documentation", "iterative-loop", "karpathy-guidelines", "no-ai-slop", "scrub", "skill-creator", "systematic-debugging", "testing", "token-optimizer"],
+    ".github/skills/diagrams": ["diagram-as-code"],
+    ".github/skills/domain": ["audit-assurance", "financial-services", "legal", "oil-and-gas", "tax"],
+    ".github/skills/low-code": ["canvas-app-yaml", "copilot-studio-agents", "dataverse-plugins", "dataverse-schema", "environment-variables", "model-driven-app", "pac-cli", "pcf-controls", "power-automate-desktop", "power-automate-flow-json", "power-pages", "security-roles", "solution-anatomy"],
+    ".github/skills/operations": ["yaml-pipelines"],
+    ".github/skills/product": ["prd"],
+    "examples/plugins/oracle-offering/skills": ["oracle-performance-tuning", "oracle-schema-design"]
+  }
 }
