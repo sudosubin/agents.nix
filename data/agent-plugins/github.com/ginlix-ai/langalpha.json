@@ -1,8 +1,9 @@
 {
-  "rev": "cebc2f1ef47a8a516a6c5f85371cc3cd1f3f323b",
-  "version": "0-unstable-2026-12-04",
-  "hash": "X7B+k+v3xtGOmWGlMxBHpnlG9QnjYyo9oR8+O+QlgjU=",
+  "rev": "be5ad38cb7f1180995c58ba5afa6d463554c5475",
+  "version": "0-unstable-2026-12-07",
+  "hash": "aubdAcgRO9vFkym+F62kWOBu62UIjSHqUoZtXBfzxKA=",
   "paths": {
+    "examples/packs/example/plugins": ["example_reading"],
     "plugins": ["alternative_data", "firecrawl", "langalpha_deliverables", "langalpha_market_data", "langalpha_research", "langalpha_service", "yfinance"]
   }
 }
