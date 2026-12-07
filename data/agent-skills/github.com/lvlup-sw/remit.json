@@ -1,6 +1,9 @@
 {
-  "rev": "refs/tags/v2.15.0",
-  "version": "2.15.0",
-  "hash": "ANAHqDi+y3aHxFnv/etVHL76NcIMEcDBkUgNelUDLMg=",
-  "paths": {}
+  "rev": "refs/tags/v3.0.1",
+  "version": "3.0.1",
+  "hash": "lQ2pVSbyYW9ogdriE5KWlIV+NxgUqY2kz2NrhVbFfko=",
+  "paths": {
+    ".agents/skills": ["simple-english", "write-pr"],
+    "skills": ["decompose", "execute-capsule", "test-campaign"]
+  }
 }
