@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v0.1.0",
+  "version": "0.1.0",
+  "hash": "Y7geOck0yfM4hLJGXxnljgjEeyimQ8H8ImtCHQ5z2dI=",
+  "paths": {
+    "": ["temporalstore"]
+  },
+  "plugins": {
+    "temporalstore": ["integrations/claude-plugin"]
+  }
+}
