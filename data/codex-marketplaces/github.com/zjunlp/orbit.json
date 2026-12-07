@@ -1,7 +1,11 @@
 {
-  "rev": "71dd639f06828ab6536eb9dbabfc9094571d2b29",
-  "version": "0-unstable-2026-09-30",
-  "hash": "kjwyQjG5WQ3OZmOl2deE8DleuEGapSb5gEpIOC51RIQ=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.2.1",
+  "version": "0.2.1",
+  "hash": "AHmpTaSx5YIwfoUEuoSM8L5T/YPus+E/TUfntYjNqog=",
+  "paths": {
+    "": ["orbit"]
+  },
+  "plugins": {
+    "orbit": ["plugin"]
+  }
 }
