@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v2026.11.6",
-  "version": "2026.11.6",
-  "hash": "ZnfTBHQgF2x2WAu39bbeKKHT87FiZvgdqq1KG7dU0pc=",
+  "rev": "refs/tags/v2026.12.1",
+  "version": "2026.12.1",
+  "hash": "lLLbaVqCFJpVF4ZNKqRbKqI1eVFZIHgCD6UdFBkNB9M=",
   "paths": {
     "certifications/claude/lessons/19-claude-code-memory-rules-skills-and-ci/outputs": ["migration-review-skill"],
     "phases/13-tools-and-protocols/22-skills-and-agent-sdks/outputs": ["skill-contract-reviewer"],
@@ -12,6 +12,7 @@
     "projects/skill-router/examples/skills": ["check-tests", "release-publish", "release-review"],
     "projects/skill-scanner/examples": ["benign", "reviewable"],
     "projects/skill-validator/examples": ["orchard-release"],
+    "site/agent-skills": ["ai-engineering-from-scratch"],
     "skills": ["blueprint-figure", "build-project", "check-understanding", "claude-certification", "course-guide", "course-style", "find-your-level", "interview-prep", "isometric-explainer", "learn", "learn-agent-skills", "learn-mcp", "learn-reverse-engineering", "lesson-screen", "mcpa-certification", "motion-figure", "start-learning", "write-manual"]
   }
 }
