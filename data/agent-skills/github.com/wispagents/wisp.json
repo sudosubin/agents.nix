@@ -1,10 +1,10 @@
 {
-  "rev": "8afc1c2ca62b51fee43800497573da5fa22ca976",
-  "version": "0-unstable-2026-11-26",
-  "hash": "Jzg/9RZjBxWfuZF/ZZYQXJo9srSQYf7v8VloZARzePA=",
+  "rev": "58673518f8f3137a8ed2c7b999200f551ae3870d",
+  "version": "0-unstable-2026-12-07",
+  "hash": "NLIqEBgEzruYgxr5yMVLdNt4JzcODwRf2achDEbOe3M=",
   "paths": {
     ".agents/skills": ["monoflow"],
     ".claude/skills": ["add-command", "add-migration", "add-plugin", "add-ui-extension", "change-a-contract", "record-decision", "release"],
-    "skills": ["wisp"]
+    "skills": ["wisp", "wisp-design"]
   }
 }
