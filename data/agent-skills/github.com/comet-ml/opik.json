@@ -1,8 +1,8 @@
 {
-  "rev": "refs/tags/2.4.7",
-  "version": "2.4.7",
-  "hash": "Rb2RMDcotSkdwG4WfY7MYAnd3YFfTAAHJ5q8DrCepd8=",
+  "rev": "refs/tags/2.4.8",
+  "version": "2.4.8",
+  "hash": "7NIZQUFcfHEcThMsUGeuzcMSKHGPGUGyZrLLnM/eBUw=",
   "paths": {
-    ".agents/skills": ["add-code-quality-hook", "analytics-instrumentation", "debugging-e2e-tests", "diagram-generation", "documentation", "explore-feature", "genui", "local-dev", "metrics-instrumentation", "opik-backend", "opik-external-integrations", "opik-frontend", "opik-integrations", "playwright-pom-discovery", "python-sdk", "query-performance", "reactive-threading", "typescript-sdk", "write-docs", "writing-e2e-tests", "writing-visual-tests"]
+    ".agents/skills": ["add-code-quality-hook", "add-e2e-test", "address-github-pr-comments", "analytics-instrumentation", "analyze-sentry-issue", "build-opik-external-integration", "build-opik-integration", "create-and-run-tests", "create-initiative-epic", "create-jira-ticket", "create-pr", "debugging-e2e-tests", "diagram-generation", "documentation", "explore-feature", "generate-code-review-slack-command", "genui", "investigate-e2e-failure", "local-dev", "metrics-instrumentation", "opik-backend", "opik-external-integrations", "opik-frontend", "opik-integrations", "playwright-pom-discovery", "pr-description-sync", "python-sdk", "query-performance", "reactive-threading", "review-github-pr", "send-code-review-slack", "share-diagram", "share-progress-in-jira", "typescript-sdk", "work-on-github-issue", "work-on-jira-ticket", "write-docs", "writing-e2e-tests", "writing-visual-tests"]
   }
 }
