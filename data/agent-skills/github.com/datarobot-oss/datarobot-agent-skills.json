@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v1.33.0",
-  "version": "1.33.0",
-  "hash": "+vgD8K3IjIwTKZysuYT8HkK7fZZkRaxYzXF6gw7YoKY=",
+  "rev": "refs/tags/v1.34.0",
+  "version": "1.34.0",
+  "hash": "5vfB83oxpZt31OLiaqRzPsRlaGokQ8p9mOIywdCh2JE=",
   "paths": {
     ".skills": ["progressive-disclosure"],
-    "skills": ["datarobot-agent-assist", "datarobot-agent-llm-selection", "datarobot-app-framework-cicd", "datarobot-connectivity-datastore-sql", "datarobot-connectivity-jdbc-sql", "datarobot-data-preparation", "datarobot-discover", "datarobot-external-agent-monitoring", "datarobot-feature-engineering", "datarobot-gap-analysis", "datarobot-model-deployment", "datarobot-model-explainability", "datarobot-model-monitoring", "datarobot-model-training", "datarobot-predictions", "datarobot-setup", "datarobot-workload-api"],
+    "skills": ["datarobot-agent-assist", "datarobot-agent-harden", "datarobot-agent-llm-selection", "datarobot-app-framework-cicd", "datarobot-connectivity-datastore-sql", "datarobot-connectivity-jdbc-sql", "datarobot-data-preparation", "datarobot-discover", "datarobot-external-agent-monitoring", "datarobot-feature-engineering", "datarobot-gap-analysis", "datarobot-model-deployment", "datarobot-model-explainability", "datarobot-model-monitoring", "datarobot-model-training", "datarobot-predictions", "datarobot-setup", "datarobot-workload-api"],
     "skills/datarobot-agent-assist": ["agent-assist-build", "agent-assist-deploy-workload", "agent-assist-simulate"]
   }
 }
