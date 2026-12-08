@@ -1,0 +1,18 @@
+{
+  "rev": "refs/tags/v0.2.0",
+  "version": "0.2.0",
+  "hash": "llRApeVeUY0PCE9U2qsupRPPqh8T8zPPpg0vWW5gYU4=",
+  "paths": {
+    "examples/tau2_custom/blackbox/seed_capability": ["my_skill"],
+    "examples/toy_skill": ["seed_capability"],
+    "skills/algorithms": ["agent-optimize", "evograph", "gepa", "hill-climb", "skillopt"],
+    "skills/capabilities": ["mcp-tool", "skill-package", "system-prompt", "tools"],
+    "skills/interventions/llm-proxies": ["blackbox"],
+    "skills/memory": ["wiki"],
+    "skills/optimizers": ["run-optimizer"],
+    "skills/orchestrate": ["orchestrate", "using-cap-evolve"],
+    "skills/phases": ["baseline", "diagnose", "evaluate", "finalize", "gate", "implement-and-check", "intake", "report"],
+    "templates": ["skill"],
+    "templates/adapters/spreadsheetbench/seed_capability_v2/skills": ["spreadsheet-helpers"]
+  }
+}
