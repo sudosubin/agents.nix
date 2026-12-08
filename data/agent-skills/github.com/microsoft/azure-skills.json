@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v1.2.145",
-  "version": "1.2.145",
-  "hash": "RTmCSrPP5KCv3A4hAJFd6olDMYk2CnEyY/Z0OJ5y36w=",
+  "rev": "refs/tags/v1.2.146",
+  "version": "1.2.146",
+  "hash": "GxXcoNEnEQ1VQiw4f7wcWtWdl7rwW2/k/gDCc7ZGU+w=",
   "paths": {
     ".github/plugins/aks-skills/skills": ["aks-cost-optimization", "aks-gpu-inference", "aks-known-issues", "aks-network-capture", "aks-troubleshooting", "azure-search-nav"],
     ".github/plugins/azure-advisor/skills": ["azure-advisor", "azure-advisor-actionability", "azure-advisor-cost-optimization"],
@@ -9,8 +9,9 @@
     ".github/plugins/azure-kusto-graph-skills/skills": ["azure-kusto-graph", "azure-kusto-irql", "azure-kusto-irql-graph"],
     ".github/plugins/azure-local-skills/skills": ["azure-local", "azure-local-multi-rack"],
     ".github/plugins/azure-observability/skills": ["assess-observability-health", "connect-observability", "troubleshoot-observability", "verify-observability-fix"],
+    ".github/plugins/azure-support/skills": ["azure-support"],
     ".github/plugins/foundry-iq-skills/skills": ["foundry-iq"],
-    "skills": ["airunway-aks-setup", "appinsights-instrumentation", "azure-ai", "azure-aigateway", "azure-app-onboard", "azure-app-onboard-prereq", "azure-cloud-migrate", "azure-compliance", "azure-compute", "azure-deploy", "azure-diagnostics", "azure-enterprise-infra-planner", "azure-kubernetes", "azure-kusto", "azure-messaging", "azure-prepare", "azure-quotas", "azure-reliability", "azure-resource-lookup", "azure-resource-visualizer", "azure-storage", "azure-upgrade", "azure-validate", "discover-azure-skills", "entra-agent-id", "entra-app-registration", "microsoft-foundry", "python-appservice-deploy"],
+    "skills": ["airunway-aks-setup", "appinsights-instrumentation", "azure-ai", "azure-aigateway", "azure-app-onboard", "azure-app-onboard-prereq", "azure-appservice-deploy", "azure-cloud-migrate", "azure-compliance", "azure-compute", "azure-deploy", "azure-diagnostics", "azure-enterprise-infra-planner", "azure-kubernetes", "azure-kusto", "azure-messaging", "azure-prepare", "azure-quotas", "azure-reliability", "azure-resource-lookup", "azure-resource-visualizer", "azure-storage", "azure-upgrade", "azure-validate", "discover-azure-skills", "entra-agent-id", "entra-app-registration", "microsoft-foundry"],
     "skills/azure-kubernetes": ["azure-kubernetes-app-deploy", "azure-kubernetes-automatic-readiness"],
     "skills/microsoft-foundry": ["finetuning"],
     "skills/microsoft-foundry/models": ["deploy-model"],
