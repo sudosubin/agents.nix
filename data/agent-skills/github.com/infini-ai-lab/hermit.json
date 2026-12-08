@@ -1,0 +1,12 @@
+{
+  "rev": "refs/tags/v0.2.0",
+  "version": "0.2.0",
+  "hash": "qfsSqrDujifsZihWC4LjZhvz292YTg7pjLoHFeqkEdY=",
+  "paths": {
+    ".agents/skills": ["post-pr-audit", "prepare-pr", "reproduce-method"],
+    "docs/_examples/file_adapter/skills": ["verify-output"],
+    "examples/lean_swarm/adapter/skills": ["good-leaf", "good-map", "kernel-check", "lean-workflow", "solving-together"],
+    "examples/officeqa/rrsi_adapter": ["texts"],
+    "hermit/agent/evolver/methods/mwm/materials/skills": ["audit-consumption-path", "author-knowledge", "author-tool", "create-subagent", "curate-brief", "decide-executable", "design-representation", "failure-discipline", "keep-journal"]
+  }
+}
