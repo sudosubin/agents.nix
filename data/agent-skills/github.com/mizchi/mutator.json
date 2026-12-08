@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/v0.5.7",
+  "version": "0.5.7",
+  "hash": "2+23NtO3eyIseCOmml7yj6ftEW1FuYbY/w2k8uQThR4=",
+  "paths": {
+    ".claude/skills": ["mutation-test-loop"],
+    "packages/cli/skills": ["mutator"],
+    "packages/playwright/skills": ["mutator-playwright"]
+  }
+}
