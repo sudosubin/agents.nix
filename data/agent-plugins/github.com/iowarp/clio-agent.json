@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v0.9.7.1",
-  "version": "0.9.7.1",
-  "hash": "VNZsiF4kgR+rzeNj+CZBEKohXJ5MYeyD2tppIiB76Q4=",
+  "rev": "refs/tags/v0.9.7.2",
+  "version": "0.9.7.2",
+  "hash": "iG2RX459aHAGKkZbFseBOn7NgMOOJaRb1uuy/LIFVeY=",
   "paths": {
     "scripts/live_verification/agents/task-subagent-testing/plugins": ["task-subagent-testing"],
     "scripts/live_verification/agents/task-testing/plugins": ["task-testing"],
@@ -9,6 +9,6 @@
     "scripts/live_verification/agents/v2ex-avenues/plugins": ["v2ex-avenues"],
     "scripts/live_verification/agents/v2ex-testing/plugins": ["v2ex-testing"],
     "scripts/live_verification/agents/web-testing/plugins": ["web-testing"],
-    "src/clio_agent/plugins/builtin": ["core", "fleet", "memory", "orchestration", "streaming"]
+    "src/clio_agent/plugins/builtin": ["builder", "core", "fleet", "guide", "memory", "orchestration", "streaming"]
   }
 }
