@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/selfhost-v0.2.0",
+  "version": "0.2.0",
+  "hash": "qkAraDoehmm/MKZV2j363SlXOS24btKyCTSGhL34SQM=",
+  "paths": {
+    ".agents/skills": ["running-agent-evals", "shadcn-components", "stripe-best-practices", "stripe-directory", "stripe-projects", "upgrade-stripe"],
+    "sandbox/skills": ["camelai-platform-faq", "communication-channels", "custom-domain-troubleshooting", "data-analysis", "deterministic-automations", "developing-software", "file-sharing", "testing-debugging"],
+    "workers": ["eval-reports"]
+  }
+}
