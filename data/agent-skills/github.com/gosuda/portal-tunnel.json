@@ -1,0 +1,9 @@
+{
+  "rev": "refs/tags/v2.8.0",
+  "version": "2.8.0",
+  "hash": "gmZ8gEVU7bRD8Tq+UbYgXFyC/UYk0t6JvTB2FEl1B54=",
+  "paths": {
+    "plugins/portal-deploy/skills": ["portal-connect", "portal-expose", "portal-relay"],
+    "plugins/portal-relay/skills": ["portal-relay-admin", "portal-relay-aws", "portal-relay-cloudflare", "portal-relay-diagnose", "portal-relay-hetzner", "portal-relay-oracle"]
+  }
+}
