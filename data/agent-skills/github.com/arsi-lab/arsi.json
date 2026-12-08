@@ -1,0 +1,12 @@
+{
+  "rev": "refs/tags/0.0.2",
+  "version": "0.0.2",
+  "hash": "lMpOKsXDWmLmwpXjgsSuhp4L8LVbnQyF5KLxGf5g3gI=",
+  "paths": {
+    ".github/review": ["skill"],
+    "examples/artifacts/inference/parameter-agent/skills": ["vllm-ascend-tuning"],
+    "examples/harness/dsh-gepa/baseline/plugins/office-base/skills": ["completion-checks"],
+    "skills": ["arsi"],
+    "src/policies/harness2/skills": ["harness-edit"]
+  }
+}
