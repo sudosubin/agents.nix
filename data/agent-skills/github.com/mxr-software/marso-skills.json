@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v0.3.8",
+  "version": "0.3.8",
+  "hash": "Q86dD+WIkZPun+orDUGma3Ty5RV1bPRx40w91Ry+g00=",
+  "paths": {
+    "skills/blender": ["marso-blender-asset", "marso-blender-blockout", "marso-blender-camera", "marso-blender-compose", "marso-blender-kit", "marso-blender-place-scene", "marso-blender-reference", "marso-blender-render", "marso-blender-scene-assets", "marso-blender-set-piece", "marso-blender-setup", "marso-blender-texture", "marso-blender-uv"],
+    "skills/core": ["marso", "marso-generate", "marso-image", "marso-library", "marso-scene", "marso-scene-decompose", "marso-scene-graph", "marso-set-piece"],
+    "skills/unreal": ["marso-blender-to-unreal", "marso-unreal-blockout", "marso-unreal-level", "marso-unreal-library", "marso-unreal-set-piece", "marso-unreal-setup", "marso-unreal-stage"],
+    "skills/workflows": ["marso-dress-level", "marso-make-asset", "marso-make-kit", "marso-make-realistic", "marso-make-set-piece", "marso-stage-set-piece"]
+  }
+}
