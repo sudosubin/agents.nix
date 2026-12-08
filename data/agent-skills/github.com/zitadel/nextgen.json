@@ -1,0 +1,22 @@
+{
+  "rev": "refs/tags/v0.10.0",
+  "version": "0.10.0",
+  "hash": "Mgx55mPnsOu4bsaKh+ocD9QJRxwRkIL1YwkYXo6FvCk=",
+  "paths": {
+    "apps/cli/skills": ["zitadel-cli"],
+    "apps/website/skills": ["zitadel-changelog-entries"],
+    "packages/sdk-angular/skills": ["zitadel-sdk-angular"],
+    "packages/sdk-next/skills": ["zitadel-sdk-next"],
+    "packages/sdk-nuxt/skills": ["zitadel-sdk-nuxt"],
+    "packages/sdk-qwik-router/skills": ["zitadel-sdk-qwik-router"],
+    "packages/sdk-qwik/skills": ["zitadel-sdk-qwik"],
+    "packages/sdk-react/skills": ["zitadel-sdk-react"],
+    "packages/sdk-solid-start/skills": ["zitadel-sdk-solid-start"],
+    "packages/sdk-solid/skills": ["zitadel-sdk-solid"],
+    "packages/sdk-svelte/skills": ["zitadel-sdk-svelte"],
+    "packages/sdk-sveltekit/skills": ["zitadel-sdk-sveltekit"],
+    "packages/sdk-tanstack-start/skills": ["zitadel-sdk-tanstack-start"],
+    "packages/sdk-vue/skills": ["zitadel-sdk-vue"],
+    "skills": ["zitadel", "zitadel-components"]
+  }
+}
