@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v0.90.0-cloud.25859",
+  "version": "0.90.0-cloud.25859",
+  "hash": "6UM879+UgCOk5RZtbZ4wKN6WzF6hG57TdAyFW/GGxyg=",
+  "paths": {
+    "packages/server/assets/skills": ["discovery", "project", "write-skill"],
+    "packages/server/assets/skills/packs": ["codebase-wiki", "entity-vault", "knowledge-base", "okf", "plain-notes", "software-lifecycle", "worldbuilding", "writing-pipeline"],
+    "packages/server/assets/skills/packs/knowledge-base": ["consolidate", "research"],
+    "packages/server/assets/skills/packs/software-lifecycle": ["frame-a-proposal", "record-a-decision", "review-a-design", "write-a-postmortem", "write-a-spec"]
+  }
+}
