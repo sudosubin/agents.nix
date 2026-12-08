@@ -1,0 +1,13 @@
+{
+  "rev": "refs/tags/v0.27.2",
+  "version": "0.27.2",
+  "hash": "m/tJOkcqODEnk/JUh929sItMHs3UTCqu+dA5SkwelbE=",
+  "paths": {
+    ".claude/skills": ["adding-eval-scorecard", "agent-hub-release", "analyzing-claude-sessions", "benchmarking-the-agent", "contributor-triage", "driving-the-tui", "gaia-build-agent", "gaia-executive-presentation", "gaia-release", "gaia-technical-presentation", "gaia-testing", "gaia-tui-manual", "github-issue-response", "integrate-hub-agent", "lemonade-client-patterns", "oss-dashboard", "pr-backlog-triage", "reviewing-agent-ui", "security-assessment", "testing-agent-ui-release", "testing-the-gaia-agent", "weekly-audit-patterns"],
+    "hub/agents/gaia": ["npm"],
+    "hub/agents/gaia/python/gaiapy/skills": ["document-extract", "gaia-harness-engineering", "gaia-voice"],
+    "hub/skills": ["analyze-recording", "automations", "browser-pane", "calculators", "calendar", "check-in", "coding", "daily-brief", "data-explore", "dictation", "document-brief", "file-ops", "github-triage", "guides", "image-gen", "inbox-triage", "log-triage", "meeting-actions", "music-gen", "office-docs", "price-watch", "recommendations", "report-from-sources", "research-report", "rss-digest", "send-email", "slide-decks", "source-watch", "summarize", "transcribe-meeting"],
+    "plugins/gaia-embed/skills": ["embed"],
+    "plugins/gaia/skills": ["tools"]
+  }
+}
