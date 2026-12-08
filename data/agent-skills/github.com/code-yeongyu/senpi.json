@@ -1,0 +1,13 @@
+{
+  "rev": "refs/tags/v2026.12.6",
+  "version": "2026.12.6",
+  "hash": "2r4qcH3BfAxSBqchiXKa4jwVkcRn//d8HynzpxbOfNk=",
+  "paths": {
+    ".agents/skills": ["senpi-qa"],
+    ".factory/skills": ["coding-agent-extension-worker", "tmux-manual-qa"],
+    ".github/agent/skills": ["merge-upstream", "release-publish"],
+    "packages/coding-agent/examples/extensions": ["dynamic-resources"],
+    "packages/coding-agent/src/core/extensions/builtin/imagegen": ["skill"],
+    "packages/senpi-codemode/src/skill": ["bun"]
+  }
+}
