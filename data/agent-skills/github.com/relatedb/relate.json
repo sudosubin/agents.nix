@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v1.5.0",
+  "version": "1.5.0",
+  "hash": "wTHAzNimsa2x7UvgY3G3nR8wjCJKyXU2VTUPAqTb3DE=",
+  "paths": {
+    ".agents/skills": ["accept-github-issue", "agent-backlog-autopilot", "rust-reviewer", "security-review", "stellar-review"],
+    "clients/javascript/.agents/skills": ["relate"],
+    "surfaces/relate-cli/src/skill": ["bundle"],
+    "testing/expand-workload": ["skill"]
+  }
+}
