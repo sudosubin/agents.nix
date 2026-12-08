@@ -1,0 +1,22 @@
+{
+  "rev": "refs/tags/v0.6.44",
+  "version": "0.6.44",
+  "hash": "L9Tpstf7oqSKIpVWuF/YiRYvsUGpQ/+eoSmy3eAXusQ=",
+  "paths": {
+    ".agents/skills": ["astravia-testing", "compose-component-design", "compose-state-and-effects", "design-taste-frontend", "diagnose", "expo-overview", "expo-project-structure", "expo-router", "find-skills", "frontend-design", "grill-me", "grill-with-docs", "handoff", "mobile-android-design", "web-design-guidelines", "zoom-out"],
+    "packages/coding-agent/examples/extensions": ["dynamic-resources"],
+    "packages/coding-agent/examples/runtime-agents/skills/researcher": ["evidence-review"],
+    "packages/coding-agent/examples/runtime-agents/skills/reviewer": ["release-checklist"],
+    "packages/plugins/externals/cowart-astravia/agent/skills": ["cowart-image-edit", "cowart-image-gen", "cowart-open-canvas"],
+    "packages/plugins/externals/global-slot-demo/agent/skills": ["fiction-outline"],
+    "packages/plugins/externals/mobile-ui-preview/agent/skills": ["mobile-ui-design"],
+    "packages/plugins/presets/astravia-actions/agent/skills": ["astravia-storage-cleanup"],
+    "packages/plugins/presets/astravia-ui-design/agent/skills": ["astravia-ui-design"],
+    "packages/plugins/presets/browser/agent/skills": ["browser-use"],
+    "packages/plugins/presets/chart-renderer/skills": ["chart-renderer"],
+    "packages/plugins/presets/content-creation/agent/skills": ["create-content-campaign", "develop-creative-concept", "direct-image-creation", "direct-video-creation", "operate-content-workflow", "review-content-quality"],
+    "packages/plugins/presets/plugin-workbench/agent/skills": ["plugin-workbench"],
+    "packages/plugins/presets/remotion-renderer/agent/skills": ["remotion-video"],
+    "packages/skill-presets": ["create-skill", "install-ability", "publish-ability"]
+  }
+}
