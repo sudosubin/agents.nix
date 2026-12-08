@@ -1,12 +1,12 @@
 {
-  "rev": "5b8966b9a9dd2a0acadca0d773d283955db53030",
-  "version": "0-unstable-2026-12-06",
-  "hash": "Md0cUbz0iobILAyJ7NlU9Hfby8FfoMADXb5p2uZdqjg=",
+  "rev": "162cd7aa7fdd417fa0961f6c8cf9760d91100b28",
+  "version": "0-unstable-2026-12-07",
+  "hash": "QE88iPnO+C3qFSBEGbXGLhFoCP/UsS3gVcye9saAyLs=",
   "paths": {
     "skills/accel": ["accel-init", "accel-platform-install", "accel-pytorch-code-porting", "accel-pytorch-python", "accel-skill-template", "model-datasets", "platform-environment-skill-audit"],
     "skills/base": ["agent-reach-install", "code-review", "consolidator", "deepseek-efficiency", "diagnosing-bugs", "discipline", "distill-project-kb", "domain-modeling", "editable-vector-slides", "goal-explore", "goal-first", "goal-run", "grilling", "image-gen", "load-mem", "migrate-mem", "multi-agent", "orca-plan-execute", "personal-ui-taste", "plan-brief", "problem-framing", "project-profile", "quick-do", "readable-docs", "save-mem", "steady-do", "t3-plan-execute", "tdd", "teach", "trust-pyramid", "unslop-changes", "verification", "verification-setup", "writing-skill"],
     "skills/kb": ["kb-8bit-quantization", "kb-accel-sdk"],
     "skills/ppt": ["nju-ppt"],
-    "skills/research": ["eval-time-estimate", "exp-batch", "exp-calibration", "exp-campaign", "exp-discuss", "exp-probe", "exp-workflow", "kernel-worker", "pytorch-perf-tuning", "research-evidence"]
+    "skills/research": ["eval-time-estimate", "exp-batch", "exp-calibration", "exp-campaign", "exp-discuss", "exp-probe", "exp-workflow", "gpu-idle-watch", "kernel-worker", "pytorch-perf-tuning", "research-evidence"]
   }
 }
