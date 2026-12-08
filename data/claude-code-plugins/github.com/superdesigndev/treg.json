@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.33.0",
-  "version": "0.33.0",
-  "hash": "n+DCkMB43a0EYxOXLuX0cIppLV8bBJnwxJrBTC6QiZ8=",
+  "rev": "refs/tags/v1.0.0",
+  "version": "1.0.0",
+  "hash": "NKGeR0cznq3u78vRx5AFuvMgRIWUwZdhKrb2CUlhx3g=",
   "paths": {
     "examples/claude-code-mods": ["jev-memory"],
-    "plugins": ["treg", "treg-claude"],
-    "plugins/workflows": ["ai-ugc-video", "doomscroll", "lead-signals", "make-ugc", "rea-growth", "rea-marketing", "recruit", "web-access"]
+    "plugins": ["openclaw", "treg", "treg-claude"],
+    "plugins/workflows": ["ai-ugc-video", "doomscroll", "follower-analysis", "lead-signals", "make-ugc", "rea-growth", "rea-marketing", "rea-seo", "recruit", "review-analysis", "web-access"]
   }
 }
