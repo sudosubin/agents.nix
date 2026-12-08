@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/vinext@1.4.7",
-  "version": "1.4.7",
-  "hash": "pqhm+woCE+qGt0XfRHVYy2J2MRs6Jah3W7UOhBEohmk=",
+  "rev": "refs/tags/vinext@1.4.8",
+  "version": "1.4.8",
+  "hash": "gc1DbKvMdtzx2jCOr7Nvdu3PLUPj9Lr8uLD285yUqUU=",
   "paths": {
-    ".agents/skills": ["fix", "migrate-to-vinext", "triage"]
+    ".agents/skills": ["fix", "migrate-to-vinext", "triage"],
+    ".alcora": ["merge-judge"]
   }
 }
