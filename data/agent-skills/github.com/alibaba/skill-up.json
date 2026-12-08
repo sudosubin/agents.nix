@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v0.16.0",
-  "version": "0.16.0",
-  "hash": "xDA8KbYFH02JKNc7ybNFb6Ix1LuhAIkRaQCz8TNe3QY=",
+  "rev": "refs/tags/v0.17.0",
+  "version": "0.17.0",
+  "hash": "28oKMRxkKbJwqCxW4im0OZM+mPwAIbV9OAcn6UtvPaQ=",
   "paths": {
     "examples": ["code-stats", "deepseek-harness", "user-simulator"],
+    "examples/routing-canary": ["skill", "translator"],
     "skills": ["skill-upper"]
   }
 }
