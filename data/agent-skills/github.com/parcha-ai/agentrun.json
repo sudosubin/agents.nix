@@ -1,0 +1,19 @@
+{
+  "rev": "ef021df62a53d744f89837af71eda2da501a4f84",
+  "version": "0-unstable-2026-12-08",
+  "hash": "W9+i6CdBBu/4Yh8vgc7ST3gL5rEF7jOb+cgXPXu+t1g=",
+  "paths": {
+    "": ["docs"],
+    ".agents/skills": ["code-review-knowledge", "gh-stack", "ship", "ship-pr"],
+    "packages/agentrun/skills": ["agentrun-cli"],
+    "packages/dsl/skills": ["author"],
+    "packages/serve/skills": ["agentrun-serve"],
+    "packages/serve/src/workspace/kind-skills": ["desktop", "phone"],
+    "packages/serve/templates/agent-scout/skills": ["scout"],
+    "packages/serve/templates/code-review-composio/skills": ["review"],
+    "packages/serve/templates/inbound-lead/skills": ["lead"],
+    "packages/serve/templates/kyb/skills": ["kyb"],
+    "packages/serve/templates/market-monitor/skills": ["monitor"],
+    "packages/serve/templates/release-notes/skills": ["release-notes"]
+  }
+}
