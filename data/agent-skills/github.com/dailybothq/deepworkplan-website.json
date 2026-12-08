@@ -1,0 +1,13 @@
+{
+  "rev": "refs/tags/v5.0.100",
+  "version": "5.0.100",
+  "hash": "8Hl/nDr01k8Sy8AuUmZxCm8PleZLF17fwqNfVS8Evpo=",
+  "paths": {
+    ".agents/skills": ["add-component", "add-diagram-component", "add-language", "add-page", "ai-diff-reviewer", "dailybot", "deepworkplan", "doc-edit", "fix-lint", "git-commit-push", "herdr-peers", "pr-review-lite", "quick-fix", "refactor-safe", "responsive-lighthouse-audit", "security-check", "translate-sync", "type-fix", "update-styles", "write-tests"],
+    ".agents/skills/ai-diff-reviewer": ["address-review", "apply-review", "generate-extension", "open-pr", "setup"],
+    ".agents/skills/dailybot": ["ask", "channels", "chat", "checkin", "conversation", "email", "env", "featured", "forms", "health", "kudos", "labels", "messages", "messenger", "report", "tasks", "teams", "workflow"],
+    ".agents/skills/dailybot/forms": ["_custom-template"],
+    ".agents/skills/deepworkplan": ["author", "create", "execute", "onboard", "refine", "resume", "status", "upgrade", "verify"],
+    ".agents/skills/deepworkplan/addons": ["agentkit", "dependency-upgrade", "design-system", "devcontainer", "herdr", "vim"]
+  }
+}
