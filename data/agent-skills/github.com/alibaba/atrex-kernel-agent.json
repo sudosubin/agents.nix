@@ -1,0 +1,12 @@
+{
+  "rev": "refs/tags/v0.4.1",
+  "version": "0.4.1",
+  "hash": "4T4csmT9pG/fufucj7Zi4oTZZQIpwt/EsbNu6qp/Edg=",
+  "paths": {
+    "gpu-wiki/skills": ["opt-trace-mining", "query_bridge_agent", "session-trace-mining", "wiki-gate"],
+    "plugins/micro-analysis/skills": ["micro-analysis"],
+    "skills": ["atrex-aka-light", "atrex-aka-light-dashboard", "atrex-aka-light-observability"],
+    "src/aka/execution/skills": ["aka-execution", "atrex-gpu-gateway", "autonomous-gpu-kernel-timeline", "ppu-acu-joint-profile"],
+    "src/aka/resources/skills": ["KernelWiki", "gpu-measurement", "runtime-records"]
+  }
+}
