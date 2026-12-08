@@ -1,0 +1,9 @@
+{
+  "rev": "a9cd596cedb6a580911f8a000d4dd85125273f62",
+  "version": "0-unstable-2026-12-03",
+  "hash": "BCn1Y+BEdnqyosMsXVabq8efrD5N84uFS14o1mxxT08=",
+  "paths": {
+    "evolving_infra/engine/decoupled_engine/multimodal_gen/.agents/skills": ["sglang-diffusion-add-model", "sglang-diffusion-benchmark-profile", "sglang-diffusion-cache-dit", "sglang-diffusion-modelopt-quant", "sglang-diffusion-performance"],
+    "skills": ["add-harness", "check-pr", "connect-agent", "connect-harness", "deploy-stack", "diagnose-run", "optimize-speculative-decoding", "run-benchmark"]
+  }
+}
