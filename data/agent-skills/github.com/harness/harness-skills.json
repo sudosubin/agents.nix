@@ -1,7 +1,7 @@
 {
-  "rev": "7e46ba1fcd1a69bc0a623cde37130d373b8ef707",
-  "version": "0-unstable-2026-11-30",
-  "hash": "J2meQTX6GDeRuQW4IsP0S/q1z0HCGB3J6Z32+kOgsNM=",
+  "rev": "ffc7c18daa53f5dca1813ed401d895221d877564",
+  "version": "0-unstable-2026-12-08",
+  "hash": "Apj1UqFASv1ETMh1JCXYw+Qkz9k4MDljwbAQhLlebsg=",
   "paths": {
     "skills/access-control": ["manage-roles", "manage-users"],
     "skills/agents": ["create-agent", "create-agent-template"],
@@ -10,7 +10,7 @@
     "skills/infrastructure": ["create-connector", "create-environment", "create-infrastructure", "create-secret", "create-service"],
     "skills/observability-governance": ["ai-operations", "analyze-costs", "audit-report", "chaos-code-risk-scan", "chaos-dr-test", "chaos-experiment", "create-policy", "deployment-readiness", "dora-metrics", "gitops-status", "incident-response", "manage-idp", "manage-slos", "optimize-pipeline", "pr-analysis", "scorecard-review", "security-report", "sei-analytics", "template-usage"],
     "skills/pipelines": ["create-pipeline", "create-pipeline-v1", "create-template", "create-trigger", "debug-pipeline", "enable-code-coverage", "manage-freeze-windows", "migrate-pipeline", "run-pipeline"],
-    "skills/platform": ["create-sbom", "enforce-sbom", "manage-artifacts", "manage-cde", "manage-delegates", "manage-iacm", "manage-pull-requests", "manage-supply-chain"],
+    "skills/platform": ["create-sbom", "discover-harness", "enforce-sbom", "manage-artifacts", "manage-cde", "manage-delegates", "manage-iacm", "manage-pull-requests", "manage-supply-chain"],
     "skills/security": ["approve-exempt", "configure-agent-pr-attestation", "configure-container-scan", "configure-dast-scan", "configure-repo-scan", "configure-secret-scan", "dependency-firewall", "enforce-slsa", "exempt-vuln", "generate-slsa", "sign-artifact", "verify-sign"],
     "skills/unified-data-platform": ["write-hql"]
   }
