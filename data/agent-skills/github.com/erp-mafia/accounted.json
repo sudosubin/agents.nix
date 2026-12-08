@@ -1,0 +1,12 @@
+{
+  "rev": "d1fdf155988c6c5c0716ec46463d28e2ca022721",
+  "version": "0-unstable-2026-11-19",
+  "hash": "7DDBiCwrwTOXjrjDgBo5ZaScBesEuYDvqJjwgdwbXus=",
+  "paths": {
+    ".claude/skills": ["sim-company", "swedish-accounting-compliance", "swedish-asset-accounting", "swedish-cash-register", "swedish-daily-bookkeeping", "swedish-e-invoicing", "swedish-ef-skatteplanering", "swedish-financial-reporting", "swedish-inventory", "swedish-invoice-compliance", "swedish-k3-k4-judgment", "swedish-payroll", "swedish-project-accounting", "swedish-sie-import-export", "swedish-sru-filing", "swedish-tax-planning", "swedish-travel-expenses", "swedish-vat", "swedish-year-end-closing"],
+    ".claude/skills/industry": ["bygg-hantverk", "e-handel", "konsult-it", "reklambyra-marknadsforing", "restaurang-cafe", "software-saas-ai", "vard-halsa"],
+    ".claude/skills/modifier": ["holding-ab", "mixed-verksamhet", "single-shareholder-ab-fmb"],
+    "packages/claude-plugin/skills": ["bookkeep", "check", "clients", "month-close", "payroll", "start", "vat", "year-end"],
+    "skills": ["accounted-api", "accounted-cli", "accounted-gather", "openapi-to-skill"]
+  }
+}
