@@ -1,0 +1,13 @@
+{
+  "rev": "refs/tags/v0.54.0",
+  "version": "0.54.0",
+  "hash": "yh5oy0w2HIsLm0Omxd5cE+i6K2MqSerDfQMYBLHAnLs=",
+  "paths": {
+    ".agents/skills": ["facet-icons", "maintenance", "manual-ui-testing", "process-issues", "ship", "tune-cli-help", "ui-screenshots"],
+    "examples/agents/triage/.agents/skills": ["investigate"],
+    "examples/serve/revenue-analyst/agent/skills": ["sql-style"],
+    "examples/skills": ["csv-analyzer", "hello-world"],
+    "plugins/resend/skills": ["resend"],
+    "skills": ["everruns"]
+  }
+}
