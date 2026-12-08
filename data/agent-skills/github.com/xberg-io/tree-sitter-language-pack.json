@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/v2.0.0",
+  "version": "2.0.0",
+  "hash": "D2trZk4HFDohD3Ibp/g4tBDO1cUgK3lEjSZGehViLfc=",
+  "paths": {
+    ".agents/skills": ["api", "cli", "mcp"],
+    ".ai-rulez/skills": ["e2e-fixtures"],
+    "skills": ["tree-sitter-language-pack", "tree-sitter-language-pack-chunking-for-llms", "tree-sitter-language-pack-detecting-languages", "tree-sitter-language-pack-extracting-code-structure", "tree-sitter-language-pack-managing-parsers", "tree-sitter-language-pack-parsing-source", "tree-sitter-language-pack-using-the-mcp-server"]
+  }
+}
