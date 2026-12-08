@@ -1,0 +1,14 @@
+{
+  "rev": "refs/tags/v20.0.0",
+  "version": "20.0.0",
+  "hash": "8CTjtknvA+ne2mxNJJvMwbocZ7jcCWRdoo6yDVlwbko=",
+  "paths": {
+    ".agents/skills": ["grill-me", "grill-with-docs", "retro", "to-spec", "to-tickets", "writing-for-agents"],
+    ".pi/skills": ["evaluate-code-tools", "pi-upgrade", "release", "update-package-readme"],
+    "packages/supi-debug/skills": ["gather-retrospectives", "session-analytics"],
+    "packages/supi-settings/skills": ["supi-setup"],
+    "skills": ["claude-md-improver", "claude-md-revision", "commit", "pi-tui-design"],
+    "skills/engineering": ["code-review", "codebase-design", "diagnosing-bugs", "domain-modeling", "implement", "implement-spec", "improve-codebase-architecture", "pr", "tdd"],
+    "skills/productivity": ["grilling"]
+  }
+}
