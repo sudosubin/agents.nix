@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.3.36",
-  "version": "0.3.36",
-  "hash": "mhcerNoAH+YtRcq5vhAUloN+K1XoqOkFF+MXs5qrZ9w=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.3.37",
+  "version": "0.3.37",
+  "hash": "+1+jp7RBCqSPMEhxc0IKJ63QTcVzK2++Abyx1nKthrY=",
+  "paths": {
+    "": ["atomic-mail"]
+  },
+  "plugins": {
+    "atomic-mail": ["integrations/claude-plugin"]
+  }
 }
