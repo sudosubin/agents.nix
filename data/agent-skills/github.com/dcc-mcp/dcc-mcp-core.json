@@ -1,0 +1,17 @@
+{
+  "rev": "refs/tags/v0.22.5",
+  "version": "0.22.5",
+  "hash": "N6+4jVW40R2xqxvFubxDQIcjhHziSKihRdh1o6fvzPg=",
+  "paths": {
+    ".agents/skills": ["dcc-mcp-core"],
+    "examples/rez-skills/asset_material_authoring/skills": ["asset-material-authoring"],
+    "examples/rez-skills/commercial_2d_layers/skills": ["commercial-2d-layers"],
+    "examples/rez-skills/commercial_3d_product_render/skills": ["commercial-3d-product-render"],
+    "examples/rez-skills/film_animation_blocking/skills": ["film-animation-blocking"],
+    "examples/rez-skills/film_fx_cache_review/skills": ["film-fx-cache-review"],
+    "examples/rez-skills/game_level_layout/skills": ["game-level-layout"],
+    "examples/skills": ["async-render-example", "cancellable-loop", "clawhub-compat", "dcc-diagnostics", "example-layered-skill", "ffmpeg-media", "git-automation", "hello-world", "imagemagick-tools", "maya-geometry", "maya-pipeline", "multi-script", "typed-schema-demo", "usd-tools", "workflow"],
+    "python/dcc_mcp_core/skills": ["media", "qt-ui-inspector", "ui-control", "verification"],
+    "skills": ["asset-source", "dcc-cua", "dcc-mcp", "dcc-mcp-creator", "dcc-mcp-skills-creator", "marketplace-create-extension", "marketplace-publish-extension", "mesh-ops", "spatial-interchange"]
+  }
+}
