@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/0.10.31",
-  "version": "0.10.31",
-  "hash": "Wtch9c8addBvNF6ZtdRP1IXfE2v3Q/IgkKcri0svmcg=",
+  "rev": "refs/tags/0.11.1",
+  "version": "0.11.1",
+  "hash": "sN5k7vBhbpddfvbOGtw6LhwH0cXe5u8W7vjsdEtOIv8=",
   "paths": {
     ".agents/skills": ["bun", "gh-commit", "gh-create-pr", "gh-stack", "prek", "publish-release", "release-docs", "typescript-advanced-types", "typescript-expert"],
     "packages/coding-agent/examples/extensions": ["dynamic-resources"],
     "packages/intercom/skills": ["intercom"],
-    "packages/subagents/skills": ["agent-browser", "agent-desktop", "bro", "create-spec", "feedback", "herdr", "how", "impeccable", "liteparse", "no-comments", "qlty", "research-codebase", "show-me", "skill-creator", "subagent", "tdd", "teach", "tmux", "why", "workflow"]
+    "packages/subagents/skills": ["agent-browser", "agent-desktop", "bro", "create-spec", "feedback", "herdr", "how", "impeccable", "liteparse", "no-comments", "qlty", "research-codebase", "show-me", "skill-creator", "subagent", "tdd", "teach", "technical-documentation", "tmux", "why", "workflow"]
   }
 }
