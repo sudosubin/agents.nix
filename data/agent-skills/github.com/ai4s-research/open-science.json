@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v0.7.3",
+  "version": "0.7.3",
+  "hash": "6AfUGYYeYGpDuuHtIgcf3LEXiKrganBqsOBbgFEzKkw=",
+  "paths": {
+    ".opencode/skills": ["my-skill"],
+    "apps/desktop/.claude/skills": ["verify"],
+    "examples/astabench-e2e/skills": ["scientific-discovery"],
+    "runtime/skills/core": ["computer-use", "domain-check", "large-file", "modal-run", "osd-agents", "publication-figures", "remote-compute", "stats-integrity", "traceability-review"]
+  }
+}
