@@ -1,0 +1,20 @@
+{
+  "rev": "refs/tags/v0.5.0",
+  "version": "0.5.0",
+  "hash": "WbYnAN2P3mj433qBaXbhGmvvd2NJgfp8ngJedYsIYS4=",
+  "paths": {
+    "plugins/abaqus/src/sim_plugin_abaqus/_skills": ["abaqus"],
+    "plugins/autodeskfusion/src/sim_plugin_autodeskfusion/_skills": ["autodeskfusion"],
+    "plugins/comsol/src/sim_plugin_comsol/_skills": ["comsol"],
+    "plugins/flotherm/src/sim_plugin_flotherm/_skills": ["flotherm"],
+    "plugins/fluent/src/sim_plugin_fluent/_skills": ["fluent"],
+    "plugins/hfss/src/sim_plugin_hfss/_skills": ["hfss"],
+    "plugins/hypermesh/src/sim_plugin_hypermesh/_skills": ["hypermesh"],
+    "plugins/mechanical/src/sim_plugin_mechanical/_skills": ["mechanical"],
+    "plugins/spaceclaim/skills": ["spaceclaim"],
+    "plugins/starccm/src/sim_plugin_starccm/_skills": ["starccm"],
+    "plugins/workbench/src/sim_plugin_workbench/_skills": ["workbench"],
+    "src/sim/_skills": ["external-solver-discovery", "sim-cli"],
+    "src/sim/_skills/sim-cli": ["gui"]
+  }
+}
