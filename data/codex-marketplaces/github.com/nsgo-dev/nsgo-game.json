@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.3.0",
-  "version": "0.3.0",
-  "hash": "tjw4zHe+fuJaUfecjVre20NCo3qJmhMj38gu5h/a8oo=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.4.3",
+  "version": "0.4.3",
+  "hash": "HyPDGZh8tYgE6ABJhrD98rT4kBOqqQie3RqczzFupCo=",
+  "paths": {
+    "": ["nsgo-dev"]
+  },
+  "plugins": {
+    "nsgo-dev": ["."]
+  }
 }
