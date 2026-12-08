@@ -1,0 +1,14 @@
+{
+  "rev": "refs/tags/v2.0.25",
+  "version": "2.0.25",
+  "hash": "gEFMjKJg6v7tk7S6zpkErciMgO8JOWA0QboEl7wMjIM=",
+  "paths": {
+    "plugins/agentlas-economic-data/skills": ["fetch-world-bank-indicator", "index"],
+    "plugins/agentlas-reach/skills": ["explore", "operate"],
+    "plugins/design/skills": ["app-context", "audit", "design-qa", "get-context", "hig-review", "ideate", "image-to-code", "motion", "research", "seed-design", "share", "url-to-code", "user-context"],
+    "plugins/finance/skills": ["analyst", "monitor", "planning", "portfolio", "report", "workspace"],
+    "plugins/flint-chart/skills": ["author"],
+    "plugins/office/skills": ["document", "sheet", "slides"],
+    "plugins/plugin-make/skills": ["draft", "install", "interview", "prove", "verify"]
+  }
+}
