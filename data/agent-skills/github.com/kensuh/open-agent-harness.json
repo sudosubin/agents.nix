@@ -1,0 +1,15 @@
+{
+  "rev": "refs/tags/v1.7.8",
+  "version": "1.7.8",
+  "hash": "J6qsRJIIOy1c1S9E9w5+8DHFSF5EgGb+fgAHX/BoSyg=",
+  "paths": {
+    "skills": ["computer-use", "orca-cli", "orchestration", "skill-creator", "typesafe-ai"],
+    "skills/codex-plugin-cc/skills": ["codex-cli-runtime", "codex-result-handling", "gpt-5-4-prompting"],
+    "skills/humanize-korean/skills": ["humanize", "humanize-korean", "humanize-redo", "humanize-scan"],
+    "skills/mattpocock-skills/engineering": ["ask-matt", "code-review", "codebase-design", "diagnosing-bugs", "domain-modeling", "grill-with-docs", "implement", "implement-spec", "improve-codebase-architecture", "pr", "prototype", "research", "retro", "setup-matt-pocock-skills", "tdd", "to-spec", "to-tickets", "triage", "wayfinder", "wizard"],
+    "skills/mattpocock-skills/in-progress": ["chief-of-staff", "claude-handoff", "loop-me", "perfect-docs", "setup-ts-deep-modules", "software-factory", "writing-beats", "writing-fragments", "writing-shape"],
+    "skills/mattpocock-skills/misc": ["git-guardrails-claude-code", "migrate-to-shoehorn", "scaffold-exercises", "setup-pre-commit"],
+    "skills/mattpocock-skills/productivity": ["grill-me", "grilling", "handoff", "teach", "to-questionnaire", "wait-what", "writing-for-agents"],
+    "skills/ponytail": ["ponytail", "ponytail-audit", "ponytail-debt", "ponytail-gain", "ponytail-help", "ponytail-review"]
+  }
+}
