@@ -1,0 +1,12 @@
+{
+  "rev": "refs/tags/v0.3.125",
+  "version": "0.3.125",
+  "hash": "LcNOBGwRoYofQ5V6X2aRODi5cOthqhyBj4yyvD40ars=",
+  "paths": {
+    "backend/agent/internal/server/skills_builtin": ["asset-inventory", "attack-surface-scan", "gpu-governance", "host-security", "image-registry-discovery", "inspect-app-web", "inspect-container-runtime", "inspect-crypto-mining", "inspect-database", "inspect-host", "inspect-k8s-cluster", "inspect-package-vuln", "inspect-proxy-evasion", "machine-workload-discovery"],
+    "plugins": ["dodns", "doemail"],
+    "skills": ["doops"],
+    "skills/agent": ["crowdsec-admin", "distill", "dosecurity", "dosql", "doweb", "image-build", "k8s", "security-baseline", "shell"],
+    "skills/system": ["run-workflow"]
+  }
+}
