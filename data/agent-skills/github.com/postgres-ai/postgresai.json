@@ -1,8 +1,8 @@
 {
-  "rev": "dc9965564e4c45727852f816daefe1109a2e9e4b",
-  "version": "0-unstable-2026-12-04",
-  "hash": "/UVOrPCTPA6n7tEuyJMqx7UND40fpnJWiXtjB2CVgCE=",
+  "rev": "refs/tags/4.0.0-pre11",
+  "version": "4.0.0-pre11",
+  "hash": "kE49fozY4YdAG6UfKOVZGmlSkejx2i6rOgN3u6zqEFw=",
   "paths": {
-    ".claude/skills": ["postgresai"]
+    "skills": ["postgres-hacking", "postgres-migrations", "postgres-operations", "postgres-query-tuning", "postgres-schema-design", "postgres-testing", "postgresai"]
   }
 }
