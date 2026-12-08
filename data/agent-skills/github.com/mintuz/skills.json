@@ -1,6 +1,16 @@
 {
-  "rev": "be234685a81a8ef5500328ca3f7adb19000de513",
-  "version": "0-unstable-2026-12-01",
-  "hash": "iw4Q50dAXBPTnRmqFj+Mo4Te2OSGwyGsbX/BtVvhIyE=",
-  "paths": {}
+  "rev": "1f404ae542ac5034ec4bdc857bd0eb3114605a4e",
+  "version": "0-unstable-2026-12-07",
+  "hash": "jPIxYDTpceM/9q1yVxleYiJVibdD3G/NpYojPVLnHrM=",
+  "paths": {
+    ".agents/skills": ["skill-doctor"],
+    "evals/adam-mode": ["prechange"],
+    "src/app/skills": ["app-intent-driven-development", "app-intents-whats-new-27", "app-resizability", "app-store-keyword-ops", "app-store-scraper", "asc-screenshots", "audit-xcode-security-settings", "building-document-based-swiftui-applications", "debug", "ios-localize-copy", "local-ai-models", "siri-app-integration", "siri-evaluations", "swift-testing", "swiftui-architecture", "swiftui-whats-new-27", "xcode-dev-loop", "xctrace", "xcuitest"],
+    "src/core/skills": ["acceptance-review", "adam-mode", "architect", "arena", "babysit", "benchmark-checklist", "blast-radius", "commit-messages", "correct", "create-formal-verification-skill", "create-verification-skill", "creative-seed", "double-check", "gauntlet-loop", "github-monitor", "graph-engineering", "how", "in-your-own-words", "lens-review", "maintain-formal-verification-skill", "maintain-verification-skill", "pr", "principles", "pseudocode", "recall", "record-lesson", "reducer", "refactoring", "reframe", "sharpen", "tdd", "teach", "test-seams", "visual-feedback", "why", "writing-for-agents", "writing-for-humans", "wtf", "yagni"],
+    "src/life/skills": ["gps-method"],
+    "src/product-management/skills": ["decision-trace", "design-handover", "meeting-to-action-brief", "status-updates", "story-pr-orchestrator"],
+    "src/system-design/skills": ["architecture-audit", "codebase-layout", "hexagonal-architecture", "mermaid-generator", "twelve-factor"],
+    "src/typescript/skills": ["typescript"],
+    "src/web/skills": ["browser-testing", "chatgpt-app-sdk", "css", "frontend-testing", "react", "react-testing", "tailwind", "web-design", "xstate"]
+  }
 }
