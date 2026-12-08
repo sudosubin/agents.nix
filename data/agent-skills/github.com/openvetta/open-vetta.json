@@ -1,0 +1,20 @@
+{
+  "rev": "refs/tags/v0.6.44",
+  "version": "0.6.44",
+  "hash": "XVmOBrvLFhk3NSXyda5dnnjRY4J7wJDEHc9JFA0ywzc=",
+  "paths": {
+    ".agents/skills": ["compose-component-design", "compose-state-and-effects", "design-taste-frontend", "diagnose", "find-skills", "frontend-design", "grill-me", "grill-with-docs", "handoff", "mobile-android-design", "vetta-release", "vetta-testing", "web-design-guidelines", "zoom-out"],
+    "packages/coding-agent/examples/extensions": ["dynamic-resources"],
+    "packages/coding-agent/examples/runtime-agents/skills/researcher": ["evidence-review"],
+    "packages/coding-agent/examples/runtime-agents/skills/reviewer": ["release-checklist"],
+    "packages/plugins/externals/cowart-vetta/agent/skills": ["cowart-image-edit", "cowart-image-gen", "cowart-open-canvas"],
+    "packages/plugins/externals/global-slot-demo/agent/skills": ["fiction-outline"],
+    "packages/plugins/externals/mobile-ui-preview/agent/skills": ["mobile-ui-design"],
+    "packages/plugins/presets/browser/agent/skills": ["browser-use"],
+    "packages/plugins/presets/content-creation/agent/skills": ["create-content-campaign", "develop-creative-concept", "direct-image-creation", "direct-video-creation", "operate-content-workflow", "review-content-quality"],
+    "packages/plugins/presets/remotion-renderer/agent/skills": ["remotion-video"],
+    "packages/plugins/presets/vetta-actions/agent/skills": ["vetta-storage-cleanup"],
+    "packages/plugins/presets/vetta-ui-design/agent/skills": ["vetta-ui-design"],
+    "packages/skill-presets": ["create-skill", "install-ability", "plugin-dev"]
+  }
+}
