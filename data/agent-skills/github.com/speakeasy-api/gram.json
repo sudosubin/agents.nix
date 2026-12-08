@@ -1,0 +1,10 @@
+{
+  "rev": "dfdccb1d9abc6368c13fdd47b0866d4533955f8c",
+  "version": "0-unstable-2026-12-08",
+  "hash": "rbcOmLQf4NEPjPvybvKDsYDWbJXMRXcsnox+rYc7rXo=",
+  "paths": {
+    ".agents/skills": ["admin-shadcn", "authoring-platform-mcp-skills", "benchmarking-prompt-injection", "clickhouse", "clickhouse-architecture-advisor", "clickhouse-best-practices", "datadog", "feature-flag", "frontend", "glint", "golang", "gram-audit-logging", "gram-demo-seed", "gram-functions", "gram-management-api", "gram-playwright-cli", "gram-pubsub", "gram-pubsub-python", "gram-rbac", "gram-telemetry-query-dimensions", "gram-temporal", "implementing-mcp-provider-setup", "maintaining-admin-mcp", "maintaining-command-palette", "maintaining-platform-mcp", "mise-tasks", "nomenclature", "page-toolbar", "pitchfork", "postgresql", "pull-request", "pull-request-demo", "testing-local-slack", "transactional-email", "vercel-react-best-practices", "writing-skills"],
+    ".claude/skills": ["datadog-insights"],
+    "server/internal/plugins/platform_mcp_skills": ["add-existing-mcp-servers", "add-mcp-from-catalog", "add-mcp-from-remote-url", "author-signals-and-sensors", "configure-private-mcp-access", "create-guardrail-from-description", "enable-enterprise-issuer", "explore-signal-patterns", "expose-tools-on-mcp", "improve-mcp-server-from-feedback", "manage-mcp-access", "manage-risk-policy-audience", "migrate-mcp-between-projects", "platform-sign-in", "review-shadow-mcp", "review-skill-suggestions", "share-coding-session", "summarize-critical-watchdog-findings"]
+  }
+}
