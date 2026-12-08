@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/v0.9.0",
+  "version": "0.9.0",
+  "hash": "bYBMwK5a4+KXDkUIUcYlAG3/FNxcpCWQM+Dcfgx+5Vw=",
+  "paths": {
+    ".agents/skills": ["dev-annotations", "flaky-watch", "latency-watch", "omnesis-review", "release-candidate", "source-review"],
+    "plugins/omnesis-claude/skills": ["connect-omnesis"],
+    "plugins/omnesis/skills": ["connect-omnesis-chatgpt", "connect-omnesis-codex", "omnesis", "omnesis-direct"]
+  }
+}
