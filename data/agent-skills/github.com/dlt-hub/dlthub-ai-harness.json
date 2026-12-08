@@ -1,22 +1,25 @@
 {
-  "rev": "refs/tags/v0.4.1",
-  "version": "0.4.1",
-  "hash": "zAn5gWTilnqMG7pgLHtEtDNKVdJfU1I9iiKdTO4irzA=",
+  "rev": "refs/tags/v0.5.0",
+  "version": "0.5.0",
+  "hash": "RbZBC/dgBXIMj4WcYwV4IiJX5Unwwc3tr+dbpZz/KD0=",
   "paths": {
-    ".claude/skills": ["create-eval", "rename-component", "run-eval", "validate-toolkits"],
+    ".claude/skills": ["commit", "create-eval", "rename-component", "review-pr", "run-eval", "validate-toolkits"],
     "workbench/data-exploration/skills": ["build-notebook", "explore-data"],
     "workbench/data-quality/skills": ["define-data-quality-checks", "review-data-quality", "run-data-quality", "setup-data-quality"],
+    "workbench/destination-snowflake/skills": ["collect-snowflake-context", "create-snowflake-dynamic-tables", "create-snowflake-semantic-view", "delegate-to-cortex-code", "migrate-existing-tables", "setup-snowflake-destination"],
     "workbench/dlthub-init-skills/skills": ["deploy-minimal-ingestion-pipeline"],
-    "workbench/dlthub-platform/skills": ["debug-deployment", "deploy-workspace", "prepare-deployment", "setup-runtime"],
+    "workbench/dlthub-platform/skills": ["add-environment-to-dlthub", "create-background-agent", "daily-workspace-health", "debug-workspace-deployment", "deploy-workspace", "maintain-dlthub-jobs", "new-pipeline-health", "schedule-batch-jobs", "serve-data-apps", "setup-remote-workspace", "size-job-instance"],
     "workbench/dlthub-setup/skills": ["setup-dlthub-workspace"],
     "workbench/filesystem-pipeline/skills": ["add-incremental-loading", "create-filesystem-pipeline", "optimize-filesystem-performance"],
-    "workbench/init/skills": ["create-background-agent", "dlthub-router", "improve-skills", "setup-secrets", "troubleshoot-pipeline-run"],
+    "workbench/init/skills": ["create-and-update-verified-source", "dlthub-router", "setup-profiles", "setup-secrets", "troubleshoot-pipeline-run", "troubleshoot-verified-source"],
+    "workbench/local-workspace/skills": ["configure-job-profiles", "define-and-debug-jobs-locally", "harden-workspace", "prepare-deployment", "setup-environment", "test-jobs-locally"],
     "workbench/one-shot/skills": ["deploy-run-sample-pipeline"],
     "workbench/payg-pricing/skills": ["pricing-estimation"],
     "workbench/performance/skills": ["optimize-performance"],
     "workbench/quick-start/skills": ["quick-start"],
     "workbench/rest-api-pipeline/skills": ["adjust-endpoint", "create-rest-api-pipeline", "debug-pipeline", "find-source", "new-endpoint", "optimize-rest-api-performance", "validate-data", "view-data"],
+    "workbench/snowflake-platform/skills": ["add-environment-to-snowflake", "admin-install-spcs-context-runner", "connect-dlthub-control-plane", "deploy-snowflake-workspace", "maintain-snowflake-jobs", "setup-snowflake-data-connection", "setup-snowflake-workspace"],
     "workbench/sql-database-pipeline/skills": ["add-table", "adjust-table", "create-sql-database-pipeline", "debug-sql-database-pipeline", "find-sql-database-source", "optimize-sql-performance", "validate-sql-database-data", "view-sql-database-data"],
-    "workbench/transformations/skills": ["annotate-sources", "create-ontology", "create-transformation", "debug-transformation", "generate-cdm", "incremental-transformation"]
+    "workbench/transformations/skills": ["annotate-sources", "connect-dbt-project", "create-dbt-models", "create-incremental-transformation", "create-ontology", "create-transformation", "debug-dbt-run", "debug-transformation", "generate-cdm", "run-transformations-in-jobs"]
   }
 }
