@@ -1,0 +1,12 @@
+{
+  "rev": "f65134e5b8c233f124cfa9ab15c31f741105a7f6",
+  "version": "0-unstable-2026-12-07",
+  "hash": "TKb+X9a/HRxCkUfgEe3HQyzj3kpUSIJDsW7OEQBGxrk=",
+  "paths": {
+    ".github/skills": ["code-review"],
+    "integrations/claude-code": ["kicad-pcb-review-skill"],
+    "integrations/cloud-directory-plugin/skills": ["cloud-project-review"],
+    "integrations/cursor/skills": ["kicad-pcb-review"],
+    "skills": ["drc-check", "fabrication-output", "kicad-design-review", "pcb-design", "schematic-review", "visual-excellence", "wired-subcircuit-design"]
+  }
+}
