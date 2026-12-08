@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v0.9.20",
-  "version": "0.9.20",
-  "hash": "SKYTB5LhuwbJ2I/EzP9r5vdPayk4My7M3RRARVAkZ1U=",
+  "rev": "refs/tags/v0.9.21",
+  "version": "0.9.21",
+  "hash": "AN6AywiMiOVxHFEJFFc9twXL0H2jdpztVi86mlHMaCM=",
   "paths": {
     ".claude/skills": ["meerkat-architecture", "meerkat-cli-reference", "meerkat-dogma-inquisition", "meerkat-platform", "meerkat-support", "meerkat-wasm", "rct-methodology", "rust-cicd-pipeline", "skill-creator"],
     "crates/meerkat-comms/skills": ["mob-communication", "multi-agent-comms"],
@@ -11,7 +11,7 @@
     "crates/meerkat-schedule/skills": ["schedule-workflow"],
     "crates/meerkat-session/skills": ["session-management"],
     "crates/meerkat-tools/skills": ["builtin-utilities-workflow", "shell-patterns", "skill-discovery-workflow", "task-workflow"],
-    "crates/meerkat-workgraph/skills": ["workgraph-workflow"],
+    "crates/meerkat-workgraph/skills": ["work-orders", "workgraph-workflow"],
     "meta/.claude/skills": ["meerkat-meta"]
   }
 }
