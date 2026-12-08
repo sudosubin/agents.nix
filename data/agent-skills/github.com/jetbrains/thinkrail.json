@@ -1,0 +1,13 @@
+{
+  "rev": "refs/tags/v0.5.0",
+  "version": "0.5.0",
+  "hash": "ARihKUhHJiFRWOePpy8A9TdPcBvWyJuUC+BK0OozWPI=",
+  "paths": {
+    ".agents/skills": ["upgrading-core-dependencies"],
+    "packages/pi-thinkrail-workflow/skills": ["asking-user-questions", "brainstorming", "choosing-a-workflow", "importing-a-codebase", "reviewing-a-pr", "setting-up-a-project", "shipping-a-pr", "starting-a-new-project", "writing-specs", "writing-workflow-skills"],
+    "packages/pi-todos/skills": ["todos"],
+    "packages/server/skills": ["making-thinkrail-extensions", "managing-mcp-servers"],
+    "packages/spec-graph/skills": ["spec-graph"],
+    "thinkrail-extensions/web-access/skills": ["librarian"]
+  }
+}
