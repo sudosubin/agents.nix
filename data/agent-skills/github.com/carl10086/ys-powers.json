@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/2.0.0",
+  "version": "2.0.0",
+  "hash": "oPrhG+EC2B4zkjZ2SQKkN09hq3/T8F9ok+6fBL9TZ4c=",
+  "paths": {
+    "external/opencli/skills": ["opencli-adapter-author", "opencli-autofix", "opencli-browser", "opencli-browser-sitemap", "opencli-sitemap-author", "opencli-usage", "smart-search"],
+    "skills": ["eli"],
+    "skills/engineering": ["ask-matt", "browser-testing-with-devtools", "code-review", "codebase-design", "diagnosing-bugs", "domain-modeling", "grill-with-docs", "implement", "implement-spec", "improve-codebase-architecture", "pr", "prototype", "research", "retro", "setup-matt-pocock-skills", "tdd", "to-spec", "to-tickets", "triage", "wayfinder", "wizard"],
+    "skills/productivity": ["bro", "grill-me", "grilling", "handoff", "teach", "to-questionnaire", "wait-what", "writing-for-agents"]
+  }
+}
