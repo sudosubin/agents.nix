@@ -1,9 +1,11 @@
 {
-  "rev": "refs/tags/v1.23.4",
-  "version": "1.23.4",
-  "hash": "I2Fb0TUcizInLYqgPrpjKXWvRh1THU88FN7ZqqEtXPk=",
+  "rev": "refs/tags/v1.24.0",
+  "version": "1.24.0",
+  "hash": "KqCaLOcLotWZrkRL4D+lDLFxrFDo0jLuBq4NsUI2k+8=",
   "paths": {
-    ".agents/skills": ["agent-restart", "build-machine", "build-reference", "cli-contributor", "crate-split", "dev-run", "dev-testing", "gap-analysis", "gates", "github-release", "lane-cleanup", "orchestration", "prompt-evaluator", "prompts", "provider-authoring", "pty-delivery", "qa-peers", "release-signing", "review", "style", "testing", "utility-shell-reports", "voice-testing"],
+    ".agents/skills": ["agent-restart", "build-machine", "build-reference", "cli-contributor", "crate-split", "dev-run", "dev-testing", "first-party-apps", "gap-analysis", "gates", "github-release", "lane-cleanup", "orchestration", "prompt-evaluator", "prompts", "provider-authoring", "pty-delivery", "qa-peers", "release-signing", "review", "style", "testing", "utility-shell-reports", "voice-testing"],
+    "apps": ["canvas"],
+    "apps-src": ["audio-studio", "video-studio"],
     "evals": ["cli-agent"],
     "skills": ["domios"]
   }
