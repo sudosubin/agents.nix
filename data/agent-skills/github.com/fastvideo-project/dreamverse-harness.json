@@ -1,0 +1,19 @@
+{
+  "rev": "851099203c27ae7993e0d0001060b3e9fdd98dd0",
+  "version": "0-unstable-2026-12-03",
+  "hash": "tXHKPWmrGHwRZjZB7x0iiO5Zg9eZp1N2t997bBgySIU=",
+  "paths": {
+    ".agents/skills": ["agent-experience", "dreamverse-dgx-spark-setup", "dsh-archive-agent-notes", "dsh-ci-test-reliability", "dsh-client-ui-ux", "dsh-code-review", "dsh-doc", "dsh-find-simplifications", "dsh-merging-stacked-prs", "dsh-pre-push-checks", "dsh-prose-standard", "dsh-speed-up-perf", "dsh-translate-docs", "dsh-trim-cot-leakage", "dv-add-model-provider", "record-browser-gif"],
+    "packages/bundle/dv/skills": ["video-directing"],
+    "packages/dv/character/skills": ["character"],
+    "packages/dv/location/skills": ["location"],
+    "packages/dv/minimax-skills/assets/skills": ["3d-animation-short-generator", "brand-promo-video-generator", "co-op-game-intro-generator", "h3-prompt-writing", "handdrawn-live-video-generator", "minimalist-product-ad-generator", "music-video-subtitle-generator", "paper-collage-explainer-generator", "papercraft-stop-motion-explainer"],
+    "packages/dv/style/skills": ["style"],
+    "packages/dv/text-node/skills": ["text-node"],
+    "packages/dv/timeline/skills": ["timeline-editing"],
+    "packages/dv/workflow-story/skills": ["ad-making", "documentary-making", "story-directing"],
+    "packages/preset/agent-preset/skills": ["cordis-composition-reference", "cordis-plugin-development", "editing-cordis-compositions"],
+    "packages/skill/skill-office/assets": ["office-docx", "office-pptx", "office-xlsx"],
+    "snapshots/session/skill-load/workspace/.dsh/skills": ["model-only-skill", "snapshot-skill", "user-only-skill"]
+  }
+}
