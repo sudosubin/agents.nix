@@ -1,11 +1,12 @@
 {
-  "rev": "6f3041aa8a84e0f9663917bea0e6a87a3fdf62bb",
-  "version": "0-unstable-2026-12-02",
-  "hash": "gQIhiQ93OMi2r6x1iU5xjkEYfT2c3Wr9yaOu6DX7ozg=",
+  "rev": "6dd8de07f101a334d9f3701240ab117cedf02614",
+  "version": "0-unstable-2026-12-07",
+  "hash": "/aOwRwb03DjQNISjgAiHNuEAm44TdLDqIOBe7DZ+rNo=",
   "paths": {
+    "design/youtube-thumbnails": ["youtube-thumbnail-style"],
     "game-dev": ["creature-animation", "game-art-reference-packs", "game-model-cleanup", "humanoid-animation", "meshy-asset-production", "rig-it", "unity-asset-integration"],
     "point-and-click-adventure": ["art-requests", "look-gate", "memory-reveals", "new-adventure", "paint-room", "painted-hero", "ship-check", "skinned-npc", "story-track", "voice-cast"],
     "skills": ["anti-slop-checklist", "auto-grill", "cozy-image", "cut-it", "github-to-origin", "grond", "intro-video", "living-backdrop", "orc-me", "shadscan-pre-commit", "war-boss-review"],
-    "video-editing": ["excalidraw-drawing", "logo-reveal", "short-format-video", "talking-head-intro"]
+    "video-editing": ["excalidraw-drawing", "logo-reveal", "long-format-video", "short-format-video", "talking-head-intro"]
   }
 }
