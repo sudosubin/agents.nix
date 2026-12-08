@@ -1,0 +1,13 @@
+{
+  "rev": "refs/tags/v0.42.3",
+  "version": "0.42.3",
+  "hash": "wT2FlkceX7inaCGNfwBthqlqbteYkLyq3Ba2a1SuoJU=",
+  "paths": {
+    "": ["waza-runner"],
+    ".copilot/skills": ["squad-commands"],
+    ".github/skills": ["agent-collaboration", "azd-publish", "coordinator-init-mode", "coordinator-response-mode", "coordinator-source-of-truth", "cross-squad", "cross-squad-communication", "error-recovery", "git-workflow", "iterative-retrieval", "reflect", "reviewer-protocol", "secret-handling", "session-recovery", "squad", "squad-help", "squad-version-check"],
+    "examples": ["evidence-judge"],
+    "examples/harbor-export/skills": ["write-report"],
+    "skills": ["code-explainer", "waza", "waza-interactive"]
+  }
+}
