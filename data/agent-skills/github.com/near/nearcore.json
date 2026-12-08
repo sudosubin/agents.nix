@@ -1,8 +1,8 @@
 {
-  "rev": "refs/tags/2.14.1",
-  "version": "2.14.1",
-  "hash": "PF8o/pqpt77cmKqViHuZxRW0Euij969IFwCWbTDoqsE=",
+  "rev": "refs/tags/2.15.0",
+  "version": "2.15.0",
+  "hash": "hvNTpUCCkIrXkNH5tTv5jf77v7F5hN7li++3X9STixg=",
   "paths": {
-    ".claude/skills": ["migrate-pytest", "pr", "pr-review"]
+    ".claude/skills": ["cleanup-old-protocol-version", "migrate-pytest", "pr", "pr-review", "update-generated"]
   }
 }
