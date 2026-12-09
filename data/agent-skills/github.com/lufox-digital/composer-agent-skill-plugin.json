@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v2.1.1",
+  "version": "2.1.1",
+  "hash": "BK/wBj1yHp2RN+c7yf+zQ69iIMfv2Azfx3O9dTkDpKU=",
+  "paths": {
+    "examples": ["database-analyzer-skill"],
+    "tests/Fixtures": ["invalid-frontmatter", "library-with-skill", "malformed-yaml", "valid-single-skill"],
+    "tests/Fixtures/direct-skills": ["dup-a", "dup-b"],
+    "tests/Fixtures/duplicate-names": ["package-a", "package-b"]
+  }
+}
