@@ -1,0 +1,12 @@
+{
+  "rev": "refs/tags/v1.2.0",
+  "version": "1.2.0",
+  "hash": "jv60T3HkBGI+04rF2JfHdq0B5VsXQXNDw1hp2GKLU38=",
+  "paths": {
+    "extensions/browser/skills": ["devshell-browser"],
+    "extensions/computer/skills": ["devshell-computer"],
+    "extensions/instance/src/builtin/skills": ["devshell-remote"],
+    "extensions/secret/src/builtin/skills": ["devshell-secret"],
+    "extensions/web/skills": ["devshell-web"]
+  }
+}
