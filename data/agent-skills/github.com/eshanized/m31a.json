@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/v0.2.4",
+  "version": "0.2.4",
+  "hash": "xHc3Thxnsox3klx08QQi/c2L1IjjpZ9918gusDrvlZw=",
+  "paths": {
+    ".m31a/skills": ["agent-tui", "async-pr-review", "behavioral-evals", "ci", "code-reviewer", "docs-changelog", "docs-writer", "github-issue-creator", "pr-address-comments", "pr-creator", "review-duplication", "string-reviewer", "tui-tester"],
+    "packages/cli/src/commands/extensions/examples/skills/skills": ["greeter"],
+    "packages/core/src/skills/builtin": ["skill-creator"]
+  }
+}
