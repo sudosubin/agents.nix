@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/v0.4.9",
+  "version": "0.4.9",
+  "hash": "617bMxaVW3xSbnhjk6dEDKRWZx2+pRX9rGN8toX5sRw=",
+  "paths": {
+    ".claude/skills": ["rigor-add-reference", "rigor-adr-author", "rigor-builtin-import", "rigor-dependency-update", "rigor-docs-review", "rigor-ffi-plugin-author", "rigor-lane", "rigor-prior-art", "rigor-regression-sweep", "rigor-release-prep", "rigor-reviewer", "rigor-ruby-version-bump", "rigor-type-coverage-uplift", "rigor-worktree"],
+    "agents/pi-harness/skills": ["rigor-architect", "rigor-docs", "rigor-orchestrator", "rigor-queue-release", "rigor-queue-survey"],
+    "skills": ["rigor-ask", "rigor-baseline-reduce", "rigor-ci-setup", "rigor-doctor", "rigor-editor-setup", "rigor-mcp-setup", "rigor-monkeypatch-resolve", "rigor-next-steps", "rigor-plugin-author", "rigor-plugin-review", "rigor-plugin-tune", "rigor-project-init", "rigor-protection-uplift", "rigor-rbs-contract", "rigor-rbs-setup", "rigor-type-oracle", "rigor-unused-adjudicate", "rigor-upgrade"]
+  }
+}
