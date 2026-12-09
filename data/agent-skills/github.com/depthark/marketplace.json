@@ -1,8 +1,12 @@
 {
-  "rev": "14ec640f27cd1c3caf36dde12c735febc661302e",
-  "version": "0-unstable-2026-10-27",
-  "hash": "Gz+hWYPuOH0ymdjWbmWNJWZhBNYSgUsaI2kWet/hCls=",
+  "rev": "6d4e2beb6bea35d4a1bf02a9f2c29a0f1e5325d6",
+  "version": "0-unstable-2026-12-09",
+  "hash": "97fMexG0WyPfijDI5+H5reSNV7jUANzzvKbMRb9iNYM=",
   "paths": {
-    "": ["."]
+    "plugins/blender/skills": ["furniture-to-sketchup"],
+    "plugins/css/skills": ["css-first"],
+    "plugins/general/skills": ["show-agentic-setup"],
+    "plugins/mkv-tools/skills": ["mkv-subtitle-translate", "mkv-tracks"],
+    "plugins/notion/skills": ["notion-desktop", "notion-edit", "notion-jira-triage"]
   }
 }
