@@ -1,6 +1,9 @@
 {
-  "rev": "refs/tags/v1.0.1",
-  "version": "1.0.1",
-  "hash": "lCxHSU9f2f02lcMPUH02EpHybXc826M9tbOzLblt+1w=",
-  "paths": {}
+  "rev": "4a0a508299778ce7491a93b66c499c78a3cce82f",
+  "version": "1.0.1-unstable-2026-12-08",
+  "hash": "gvYXoqmZsBpbqyizZraVboQVywP5o95mH7Tg2D1dVEM=",
+  "paths": {
+    ".agents/skills": ["devinggo-generator", "devinggo-project-init", "golang-benchmark", "golang-cli", "golang-code-style", "golang-concurrency", "golang-context", "golang-continuous-integration", "golang-data-structures", "golang-database", "golang-dependency-injection", "golang-dependency-management", "golang-design-patterns", "golang-documentation", "golang-error-handling", "golang-google-wire", "golang-gopls", "golang-graphql", "golang-grpc", "golang-how-to", "golang-lint", "golang-modernize", "golang-naming", "golang-observability", "golang-performance", "golang-pkg-go-dev", "golang-popular-libraries", "golang-project-layout", "golang-refactoring", "golang-safety", "golang-samber-do", "golang-samber-hot", "golang-samber-lo", "golang-samber-mo", "golang-samber-oops", "golang-samber-ro", "golang-samber-slog", "golang-security", "golang-spf13-cobra", "golang-spf13-viper", "golang-stay-updated", "golang-stretchr-testify", "golang-structs-interfaces", "golang-swagger", "golang-testing", "golang-troubleshooting", "golang-uber-dig", "golang-uber-fx", "impeccable", "open-code-review", "open-code-review-delegate"],
+    ".codex/skills": ["generator"]
+  }
 }
