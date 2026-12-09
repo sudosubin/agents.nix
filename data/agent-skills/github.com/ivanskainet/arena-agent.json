@@ -1,0 +1,13 @@
+{
+  "rev": "refs/tags/v4.172.0",
+  "version": "4.172.0",
+  "hash": "yrwUiinVQwZ8c/Z45qVrZhQWsgIdyeJLejrq7jWH7A0=",
+  "paths": {
+    "skills": ["arena-bridge", "book-of-eternity", "browseract"],
+    "skills/core": ["build-capability", "cleanup", "digest", "health", "snapshot"],
+    "skills/dev": ["auto-fix"],
+    "skills/superpowers/skills": ["brainstorming", "dispatching-parallel-agents", "executing-plans", "finishing-a-development-branch", "receiving-code-review", "requesting-code-review", "subagent-driven-development", "systematic-debugging", "test-driven-development", "using-git-worktrees", "using-superpowers", "verification-before-completion", "writing-plans", "writing-skills"],
+    "skills/system": ["sys-snapshot"],
+    "skills/web": ["research"]
+  }
+}
