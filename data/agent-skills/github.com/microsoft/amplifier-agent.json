@@ -1,0 +1,15 @@
+{
+  "rev": "refs/tags/v0.31.2",
+  "version": "0.31.2",
+  "hash": "tJz4P3/twGsWwtqEObW3GPaXBrV9/G5Ha5I5c5oXBec=",
+  "paths": {
+    ".agents/skills": ["amplifier-agent-bugfix", "amplifier-agent-new-feature"],
+    ".amplifier/evaluation/tasks/amplifier-agent-capabilities/skill-arguments-passthrough/workspace/.amplifier/skills": ["echo-args"],
+    ".amplifier/evaluation/tasks/amplifier-agent-capabilities/skill-tool-invocation/workspace/.amplifier/skills": ["tool-probe"],
+    "evaluations/tasks/tools/delegate_fork_skill/workspace/.agents/skills": ["py-count"],
+    "evaluations/tasks/tools/skill/workspace/.agents/skills": ["status-report"],
+    "examples/python/llm-wiki/skills": ["wiki-maintainer"],
+    "packages/engine/src/amplifier_agent_engine/_smart_tools/skill": ["amplifier-smart-tools"],
+    "skills": ["amplifier-agent"]
+  }
+}
