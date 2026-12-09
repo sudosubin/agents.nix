@@ -1,14 +1,14 @@
 {
-  "rev": "20ba82480463d705987a033feb0d6aabf7b54956",
-  "version": "0-unstable-2026-12-02",
-  "hash": "6zIXeJk1YW4uI6/ooEDvzRIoz5xGvPphz4WZfCSal+g=",
+  "rev": "435903f1e4b526ecdbbabe807f143cf9d53cf5ed",
+  "version": "0-unstable-2026-12-09",
+  "hash": "lw9oDqApWyuhomwr/4OVI9baZIALGzspVY75a5kQdtE=",
   "paths": {
     "": ["apex", "database-cloud-services", "db", "fusion", "graal", "oci"],
     "apex": ["apexlang-26-1-example-applications", "apexlang-26-1-inventory", "apexlang-26-2-example-applications", "apexlang-26-2-inventory", "apexlang-compile", "apexlang-deploy", "apexlang-router"],
     "database-cloud-services": ["exacc"],
     "db": ["data-guard"],
     "oci": ["enterprise-ai", "iot-platform"],
-    "oci/database-cloud-services": ["basedb", "exadb-xs"],
+    "oci/database-cloud-services": ["basedb", "exadb-d", "exadb-xs"],
     "oci/functions": ["oci-functions-deploy", "oci-functions-troubleshoot"],
     "oci/oci-landing-zone-terraform-module": ["terraform-oci-module-security-zone-skill", "terraform-oci-modules-exadata-database-skill", "terraform-oci-modules-iam-skill", "terraform-oci-modules-networking-skill"],
     "oci/oke/skills": ["oke-cluster-generator", "oke-gva-deployer", "oke-multihome-deployer", "oke-troubleshooter"]
