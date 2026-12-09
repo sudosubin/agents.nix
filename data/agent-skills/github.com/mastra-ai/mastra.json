@@ -1,14 +1,14 @@
 {
-  "rev": "refs/tags/mastra@1.41.0",
-  "version": "1.41.0",
-  "hash": "0jjjqkDCLyh7XZT4woZr8b18H36cMblEzsvVW3qhiLI=",
+  "rev": "refs/tags/mastra@1.42.0",
+  "version": "1.42.0",
+  "hash": "rvofscqu2cfna5Qg+vn57kF0HcVUlyaGDJcIchTOMKs=",
   "paths": {
     ".agents/skills": ["label-core-bugs", "real-world-testing", "testing-core-processors"],
     ".claude/skills": ["builder-smoke-test", "debugging-difficult-bugs", "docs-audit", "docs-diagrams", "e2e-tests-studio", "live-mastracode-instrumentation", "mastra-docs", "mastra-frontend", "mastra-smoke-test", "playground-msw-tests", "pr-explainer", "pr-splitter", "ralph-plan", "react-best-practices", "smoke-test", "tailwind-v4", "testing-mastracode-tui", "update-slack-users"],
     ".mastracode/skills": ["gh-bulk-issues", "gh-review", "herdr-kit-workflows", "herdr-manager-query", "playground-snapshot-release", "pr-snapshot-release", "triage-issue", "understand-issue", "understand-pr"],
     "examples/agent/src/mastra/agents/weather-fs/skills": ["severe-weather"],
     "examples/agent/src/mastra/public/workspace/.agents/skills": ["find-skills", "frontend-design"],
-    "mastracode/factory/factory-skills": ["configure-factory-rules", "factory-build", "factory-gitlab-rereview", "factory-gitlab-review", "factory-plan", "factory-rereview", "factory-review", "factory-self-review", "factory-triage"],
+    "mastracode/factory/factory-skills": ["alert-triage", "configure-factory-rules", "factory-build", "factory-gitlab-rereview", "factory-gitlab-review", "factory-plan", "factory-rereview", "factory-review", "factory-self-review", "factory-triage"],
     "packages/codemod/.claude/skills": ["codemod-patterns"],
     "packages/core/skills": ["mastra"],
     "packages/editor/src/ee/workspace/skills": ["agent-prompt-quality-bar", "coding-agent", "content-writer-agent", "customer-support-agent", "generic-assistant", "ops-automation-agent", "research-agent", "spreadsheet-agent"],
