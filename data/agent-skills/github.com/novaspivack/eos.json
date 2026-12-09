@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v1.4.0",
-  "version": "1.4.0",
-  "hash": "nBAeDAOq7knonqDfKT041gmMDGHgbJ590Pswtrtkqm8=",
+  "rev": "refs/tags/v1.7.0",
+  "version": "1.7.0",
+  "hash": "j80Wh41gOCrWMLf/6+kfsQ8vfQhJCZ20vI5pUtEYJaU=",
   "paths": {
-    ".agents/skills": ["eos-workflow"]
+    ".agents/skills": ["eos-workflow"],
+    "plugins/agent-plugin/skills": ["eos", "eos-audit", "eos-bug", "eos-card", "eos-crucible", "eos-harden", "eos-next", "eos-plan", "eos-rewind", "eos-ship", "eos-status", "eos-top"]
   }
 }
