@@ -1,13 +1,13 @@
 {
-  "rev": "ea0418c866bae4223c23531ae9f7bf1dba7d9f86",
+  "rev": "a481983a5ad54bb81ee50493a266e98e39ebe838",
   "version": "0-unstable-2026-12-09",
-  "hash": "mu7fs3KS3LhqaAu0DpHXeHXGPksZoQ0S5c4mhmpD/Ys=",
+  "hash": "eUTTCSV3ZtD7lQFLoHT67wstyR+pTWZN0IcawvGrQ/8=",
   "paths": {
     "skills": ["_template"],
     "skills/appsec": ["api-mitmproxy", "api-spectral", "dast-ffuf", "dast-nuclei", "dast-zap", "payloads-allthethings", "sast-bandit", "sast-semgrep", "sca-blackduck"],
-    "skills/compliance": ["cspm-prowler", "policy-opa"],
-    "skills/devsecops": ["container-grype", "container-hadolint", "iac-checkov", "sca-trivy", "secrets-gitleaks", "vuln-defectdojo"],
-    "skills/incident-response": ["detection-sigma", "forensics-osquery", "ir-velociraptor"],
+    "skills/compliance": ["cspm-prowler", "hardening-openscap", "policy-opa"],
+    "skills/devsecops": ["container-grype", "container-hadolint", "iac-checkov", "k8s-falco", "k8s-kube-bench", "sca-trivy", "secrets-gitleaks", "vuln-defectdojo"],
+    "skills/incident-response": ["detection-sigma", "detection-zeek", "forensics-osquery", "ir-velociraptor"],
     "skills/offsec": ["analysis-tshark", "crack-hashcat", "network-netcat", "ot-security-assessment", "pentest-metasploit", "privesc-linpeas", "recon-nmap", "webapp-nikto", "webapp-sqlmap"],
     "skills/secsdlc": ["reviewdog", "sast-horusec", "sbom-syft", "supply-chain-cosign"],
     "skills/threatmodel": ["pytm"]
