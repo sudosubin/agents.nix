@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/nsh-ota-1131",
-  "version": "1131",
-  "hash": "EjX//hPKk8NxOfscSjJfmVVud+68J58Do0LlVFhoJ2o=",
+  "rev": "refs/tags/nsh-ota-1141",
+  "version": "1141",
+  "hash": "aBlsL9Ncll4m6zvR5jbdo1AS734mEjPBYZYe4fDLgZg=",
   "paths": {
     ".agents/skills": ["clack-cli-patterns", "desktop-shell", "drag-to-reorder", "locale-ui-patterns", "performance-engineering", "relay-transport", "scroll-anchoring", "serve-sim", "settings-ui-patterns", "sync-state-invariants", "theme-system", "ui-api-decoupling", "yuri-change-discipline"],
-    "packages/web/server/lib/gui-customization": ["skill"]
+    "packages/gateway/src/domains/gui-customization": ["skill"]
   }
 }
