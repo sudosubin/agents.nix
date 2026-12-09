@@ -1,12 +1,11 @@
 {
-  "rev": "refs/tags/1.149.1",
-  "version": "1.149.1",
-  "hash": "8hsAHknwD1/9n9Jm29GI0HkByFQWUBCoFRoRtEoPOFg=",
+  "rev": "refs/tags/1.150.0",
+  "version": "1.150.0",
+  "hash": "4xBcPCsfiEbNkWK6HN7JZAHzBeBy4cM5fKE4D3Forxw=",
   "paths": {
     ".agents/skills": ["launch"],
-    ".github/skills": ["accessibility", "agent-host-chat-contributions", "agent-host-e2e-tests", "agent-host-logs", "author-contributions", "auto-perf-optimize", "azure-pipelines", "build-champ-triage", "chat-customizations-editor", "chat-perf", "chat-pet-sprite-creation", "ci-artifact-testing", "code-oss-logs", "code-review", "codenotify", "component", "component-fixtures", "context-menus", "cpu-profile-analysis", "customizations-in-the-agent-host", "design-system", "doc-comments", "endgame-status", "experiments", "feature-tryouts", "feedback-learning", "fix-ci-failures", "fixissueno", "flaky-smoke-tests", "heap-snapshot-analysis", "hover", "integrated-browser", "integration-tests", "issue-grouping", "memory-leak-audit", "migrate-issues", "otel", "policy-and-managed-settings", "sessions", "setting-names", "setup-environment", "smoke-tests", "sweeper-implement", "sweeper-plan", "sweeper-query", "symbolicate-crash-dump", "unit-tests", "update-instructions", "update-screenshots", "ux-css-layout", "ux-theming", "validate-ui-scenario", "vscode-dev-workbench"],
-    "extensions/copilot/.agents/skills": ["github-copilot-upgrader"],
+    ".github/skills": ["accessibility", "agent-host-chat-contributions", "agent-host-e2e-tests", "agent-host-logs", "author-contributions", "auto-perf-optimize", "azure-pipelines", "build-champ-triage", "bump-copilot-sdk", "chat-customizations-editor", "chat-perf", "chat-pet-sprite-creation", "ci-artifact-testing", "code-oss-logs", "code-review", "codenotify", "component", "component-fixtures", "context-menus", "cpu-profile-analysis", "customizations-in-the-agent-host", "design-system", "doc-comments", "endgame-status", "experiments", "feature-tryouts", "feedback-learning", "fix-ci-failures", "fixissueno", "flaky-smoke-tests", "heap-snapshot-analysis", "hover", "integrated-browser", "integration-tests", "issue-grouping", "memory-leak-audit", "migrate-issues", "otel", "policy-and-managed-settings", "sessions", "setting-names", "setup-environment", "smoke-tests", "sweeper-implement", "sweeper-plan", "sweeper-query", "symbolicate-crash-dump", "unit-tests", "update-instructions", "update-screenshots", "ux-css-layout", "ux-theming", "validate-ui-scenario", "vscode-dev-workbench"],
     "extensions/copilot/assets/prompts/skills": ["agent-customization", "chronicle", "create-agent", "create-canvas", "create-hook", "create-instructions", "create-prompt", "create-skill", "init", "migrate-customizations", "record-video", "troubleshoot"],
-    "src/vs/sessions/skills": ["act-on-feedback", "automate", "commit", "create-draft-pr", "create-pr", "dev-container-handoff", "fix-ci", "generate-chat-background", "generate-run-commands", "html-preview", "merge", "sync", "sync-upstream", "update-pr", "update-skills", "vscode-ui"]
+    "src/vs/sessions/skills": ["act-on-feedback", "automate", "commit", "create-draft-pr", "create-pr", "dev-container-handoff", "fix-ci", "generate-chat-background", "generate-run-commands", "html-preview", "merge", "present-work", "sync", "sync-upstream", "update-pr", "update-skills", "vscode-ui"]
   }
 }
