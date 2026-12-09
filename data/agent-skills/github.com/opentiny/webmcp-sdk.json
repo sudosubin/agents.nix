@@ -1,0 +1,12 @@
+{
+  "rev": "refs/tags/v0.4.12",
+  "version": "0.4.12",
+  "hash": "YQzC8yhpkETf0SypTPXmqJtvbWhVI3wQVtyz8YuGPU4=",
+  "paths": {
+    "packages/doc-ai-angular/remoter/src/skills": ["product-guide"],
+    "packages/doc-ai/src/skills": ["inventory", "orders", "price-protection", "sales"],
+    "packages/next-sdk/skills": ["page-agent"],
+    "packages/next-wxt/skills": ["drawer-expert", "month-report-expert"],
+    "packages/webmcp-cli-skill": ["cdp", "wxt"]
+  }
+}
