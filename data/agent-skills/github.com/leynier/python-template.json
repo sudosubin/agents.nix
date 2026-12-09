@@ -1,0 +1,9 @@
+{
+  "rev": "refs/tags/v0.5.1",
+  "version": "0.5.1",
+  "hash": "6MQdL1ifFziyZmOchp6EPmppKI+kae9TERBivLQtStA=",
+  "paths": {
+    "skills": ["compose-python-stack", "maintain-python-template", "validate-python-stack"],
+    "template/skills": ["project-workflow", "{% if ai_capabilities != 'none' %}operate-ai-stack{% endif %}", "{% if deploy_target != 'none' %}deploy-python-project{% endif %}"]
+  }
+}
