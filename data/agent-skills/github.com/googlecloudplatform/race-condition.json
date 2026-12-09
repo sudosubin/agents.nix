@@ -1,0 +1,13 @@
+{
+  "rev": "49e15d2e628f4a9211f3dbc360e35c86d14aad37",
+  "version": "0-unstable-2026-12-08",
+  "hash": "m5DrNlDNVLD/AjeUDAd30G4oO4op1e6ZzCbjiwym0RE=",
+  "paths": {
+    ".claude/skills": ["contributing", "deploying", "exploring-the-codebase", "getting-started"],
+    "agents/planner/skills": ["directing-the-event", "gis-spatial-engineering", "insecure-financial-modeling", "mapping", "secure-financial-modeling"],
+    "agents/runner/skills": ["managing-hydration", "running"],
+    "agents/simulator/skills": ["advancing-race-ticks", "completing-the-race", "preparing-the-race"],
+    "agents/simulator_with_failure/skills": ["simulating-pre-race-failure"],
+    "agents/skills": ["a2ui-rendering"]
+  }
+}
