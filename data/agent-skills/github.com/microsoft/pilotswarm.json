@@ -1,0 +1,21 @@
+{
+  "rev": "refs/tags/v0.8.24",
+  "version": "0.8.24",
+  "hash": "U42FRiWS4H86w5SAS2CrsyHK3Y+WCWM921NeVhAjK40=",
+  "paths": {
+    ".agents/skills": ["duroxide-orchestration-versioning"],
+    ".github/skills": ["add-activity", "add-event", "add-test", "add-tool", "agent-versioning", "azure-ps-test-runner-vm", "debug-orchestration", "debug-test", "horizon-facts-eval-sweep", "horizondb-idiosyncrasies", "investigate-duroxide-runtime", "pilotswarm-aks-deploy", "pilotswarm-aks-reset", "pilotswarm-new-env-deploy", "pilotswarm-perf", "pilotswarm-portal-app-reg", "pilotswarm-portal-auth-assignments", "pilotswarm-release", "pilotswarm-vpn-client-profile", "portal-ux-testing", "schema-migration", "tla-formal-validation"],
+    "agent-packages/agent-manager/skills": ["agent-repair-loop"],
+    "examples/agent-packages/editorial-desk/skills": ["editorial-standards"],
+    "examples/agent-packages/finance-research-lab/skills": ["finance-research-standards", "valuation-methods"],
+    "examples/agent-packages/pilotswarm-tour-guide/skills": ["pilotswarm-architecture"],
+    "examples/devops-command-center/plugin/skills": ["deployment-safety", "incident-response"],
+    "packages/sdk/examples/repo-workspaces/seed/home/.github/skills": ["notes"],
+    "packages/sdk/examples/repo-workspaces/seed/shared/.github/skills": ["share-a-file"],
+    "packages/sdk/plugins/mgmt/skills": ["cost-latency-analysis", "graph-debug", "orchestration-session-lifecycle", "resourcemgr", "sweeper"],
+    "packages/sdk/plugins/system/skills": ["canvas-apps", "html-visuals"],
+    "packages/sdk/plugins/workflow/skills": ["workflow-approval", "workflow-authoring", "workflow-carry", "workflow-decision", "workflow-limits", "workflow-long-agent", "workflow-patterns", "workflow-polling", "workflow-reference", "workflow-rerun", "workflow-schedules", "workflow-tools"],
+    "packages/sdk/plugins/workflow/test-mode-skills": ["workflow-testing"],
+    "templates/builder-agents/skills": ["pilotswarm-agent-versioning", "pilotswarm-aks-identity", "pilotswarm-azure-deployer", "pilotswarm-azure-lessons", "pilotswarm-cli-builder", "pilotswarm-duroxide-versioning", "pilotswarm-hybrid-datastore", "pilotswarm-knowledge-harvester", "pilotswarm-portal-builder", "pilotswarm-sdk-builder", "pilotswarm-three-tier"]
+  }
+}
