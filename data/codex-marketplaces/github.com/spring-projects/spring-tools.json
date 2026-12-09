@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v2.4.0",
-  "version": "2.4.0",
-  "hash": "5jaO7xLSKeD9iMLaKL6VRfjl8/DgrP4Nu2LIgWP0VpQ=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v2.5.0",
+  "version": "2.5.0",
+  "hash": "58UZURW3Ba58dMiZLof/1H0kEbntbjLoDCUAc6xouHY=",
+  "paths": {
+    "": ["spring-tools-local"]
+  },
+  "plugins": {
+    "spring-tools-local": ["agent-plugins/spring-tools"]
+  }
 }
