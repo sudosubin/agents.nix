@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v1.7.8",
-  "version": "1.7.8",
-  "hash": "J6qsRJIIOy1c1S9E9w5+8DHFSF5EgGb+fgAHX/BoSyg=",
+  "rev": "refs/tags/v1.7.9",
+  "version": "1.7.9",
+  "hash": "EMLNX+SRs1xnVQOaEfvz1z7iz1xvRZlmlkU5t83EjL4=",
   "paths": {
+    "crates/oah-core/src": ["bridge"],
     "skills": ["computer-use", "orca-cli", "orchestration", "skill-creator", "typesafe-ai"],
     "skills/codex-plugin-cc/skills": ["codex-cli-runtime", "codex-result-handling", "gpt-5-4-prompting"],
     "skills/humanize-korean/skills": ["humanize", "humanize-korean", "humanize-redo", "humanize-scan"],
