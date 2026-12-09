@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.1.194",
-  "version": "0.1.194",
-  "hash": "ey+Lqt3Y6koj8/w8+K2BnoxXtSo0SIOoPE9I+9Ma8gc=",
+  "rev": "refs/tags/v0.1.201",
+  "version": "0.1.201",
+  "hash": "D9cvSKG6mswQLQrYIe7jr8eFbhddVGJKDHHuvLDboDU=",
   "paths": {
     ".claude/skills": ["ducter-ui"],
-    "design/flow-repo/neo-corp/auto": ["neo-corp-auto"],
+    "examples/autos": ["access-requests", "expense-check", "mem-pr-review", "mem-release", "pr-babysitter"],
     "skills": ["ducter-deploy", "ducter-operate", "ducter-troubleshoot"]
   }
 }
