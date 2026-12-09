@@ -1,15 +1,14 @@
 {
-  "rev": "refs/tags/v6.13.12",
-  "version": "6.13.12",
-  "hash": "iIUHdH5X75vfAIWd/GRtuehpV5/ZGhQrFXyIloqcyfo=",
+  "rev": "refs/tags/v6.16.0",
+  "version": "6.16.0",
+  "hash": "XcvD4x7QOZNR9CT5LuU2dhRCAybr4XmRHTYYqRxA8X0=",
   "paths": {
-    ".codex/plugins/brewcode/skills": ["agents", "convention-setup", "rules", "superreview-setup", "teams-setup"],
-    ".codex/plugins/brewdoc/skills": ["md-to-pdf"],
-    ".codex/plugins/brewtools/skills": ["manager-setup", "task-board-setup", "text-human", "text-optimize"],
-    ".codex/skills": ["brewcode-review", "claude-plugin-guide", "docs", "eurodns", "memory-sync", "superreview"],
-    "brewcode/skills": ["e2e", "semble-setup", "setup-status", "skills"],
-    "brewdoc/skills": ["docsync-setup", "memory-sync-setup", "my-claude", "publish"],
-    "brewtools/skills": ["agent-deadline-setup", "agent-return-setup", "agent-router-setup", "context-slim", "deploy", "plugin-update", "provider-switch", "secrets-scan", "ssh"],
+    ".codex/plugins/brewcode/skills": ["convention-setup", "superreview-setup", "teams-setup"],
+    ".codex/plugins/brewtools/skills": ["task-board-setup", "text-human", "text-optimize"],
+    ".codex/skills": ["brewcode-review", "claude-plugin-guide", "docs", "memory-sync", "superreview"],
+    "brewcode/skills": ["e2e", "semble-setup", "setup-status"],
+    "brewdoc/skills": ["docsync-setup", "memory-sync-setup", "publish"],
+    "brewtools/skills": ["agent-deadline-setup", "agent-router-setup", "plugin-update"],
     "skills": ["brewpage-publish", "brewpage-publish-safe"]
   }
 }
