@@ -1,10 +1,9 @@
 {
-  "rev": "refs/tags/v2.0.1",
-  "version": "2.0.1",
-  "hash": "EYQZdM1Wzkkl2xMNoJ5RDL4STNSA51GKpCWiSeaaYqg=",
+  "rev": "refs/tags/v2.0.2",
+  "version": "2.0.2",
+  "hash": "OTmN2WnycHvpLKgS79ofPbd0JiGzfQhY/di6bQIKFpk=",
   "paths": {
-    "potpie/cli/templates/agent_bundle/.agents/skills": ["potpie-cli"],
-    "potpie/cli/templates/claude_plugin/skills": ["potpie-change-timeline", "potpie-debug-memory", "potpie-graph", "potpie-infra-architecture", "potpie-project-preferences", "potpie-repo-baseline", "potpie-source-ingestion"],
+    "potpie/cli/templates/agent_bundle/.agents/skills": ["potpie-change-timeline", "potpie-cli", "potpie-debug-memory", "potpie-graph", "potpie-infra-architecture", "potpie-project-preferences", "potpie-repo-baseline", "potpie-resource-document", "potpie-source-ingestion"],
     "potpie/context-engine/src/potpie_context_engine/adapters/outbound/reconciliation/skills": ["backfill-enumerate-drain", "graph-mutation-plan"]
   }
 }
