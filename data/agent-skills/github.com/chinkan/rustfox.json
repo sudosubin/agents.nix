@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v1.0.10",
+  "version": "1.0.10",
+  "hash": "aq8tOfNOM519T00EGBCLcMycmRd2ebX+HHuibNOiRz8=",
+  "paths": {
+    ".agents/skills": ["ask-matt", "brainstorming", "cavecrew", "caveman", "caveman-commit", "caveman-compress", "caveman-help", "caveman-review", "caveman-stats", "code-review", "codebase-design", "design-an-interface", "diagnosing-bugs", "dispatching-parallel-agents", "domain-modeling", "executing-plans", "finishing-a-development-branch", "git-guardrails-claude-code", "grill-me", "grill-with-docs", "grilling", "handoff", "implement", "implement-spec", "improve-codebase-architecture", "loop-me", "prototype", "receiving-code-review", "requesting-code-review", "research", "resolving-merge-conflicts", "setup-matt-pocock-skills", "subagent-driven-development", "systematic-debugging", "tdd", "teach", "test-driven-development", "to-questionnaire", "to-spec", "to-tickets", "triage", "using-git-worktrees", "using-superpowers", "verification-before-completion", "wait-what", "wayfinder", "wizard", "writing-for-agents", "writing-great-skills", "writing-plans", "writing-skills"],
+    ".claude/skills": ["playwright-cli"],
+    ".cursor/skills": ["verify-rustfox"],
+    "skills": ["code-interpreter", "codebase-gap-analysis", "coding-assistant", "creating-agents", "creating-skills", "memory-manager", "news-fetcher", "problem-solver", "soul-keeper", "sup-coding", "sup-general", "sup-ops", "sup-research", "sup-writing"]
+  }
+}
