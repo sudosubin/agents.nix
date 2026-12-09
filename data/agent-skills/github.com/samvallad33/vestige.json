@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v7.1.1",
-  "version": "7.1.1",
-  "hash": "D0AAZiES0ZdVEZwNuO0sLZ/4aG8/edXecTJIRKWy9XM=",
+  "rev": "refs/tags/v7.2.0",
+  "version": "7.2.0",
+  "hash": "augaMSRfkCH0L98ljnVoosbn5Ut2U1jYWhfWBJ10cL0=",
   "paths": {
-    "packages/vestige-init/hooks/agy-plugin/skills": ["vestige-protocol"]
+    "packages/vestige-init/hooks/agy-plugin/skills": ["vestige-protocol"],
+    "skills": ["vestige-causal-debug", "vestige-guardrails", "vestige-proof-pr"]
   }
 }
