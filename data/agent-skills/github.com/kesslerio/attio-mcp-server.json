@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v2.5.0",
-  "version": "2.5.0",
-  "hash": "82+wOSQNp5EysZJsu5uFoRduq9k/fEpS8+OZWmZl+j0=",
+  "rev": "refs/tags/v3.0.0",
+  "version": "3.0.0",
+  "hash": "A4wdHmPX9AOxikoGkKah4zbq/AP8R8PZraKPS7vsnnU=",
   "paths": {
+    ".claude/skills": ["verify-attio"],
     "skills": ["attio-mcp-usage", "attio-skill-generator"]
   }
 }
