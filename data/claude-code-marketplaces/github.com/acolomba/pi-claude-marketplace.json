@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.23.0",
-  "version": "0.23.0",
-  "hash": "WBrh9ekEI65XBwzP7I0aWLjX3+GkzekR0XJ5g9wldEQ=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.24.0",
+  "version": "0.24.0",
+  "hash": "QwD2p6GyBNPFO41T1smN9dNKbqNgY93sOCABAoUB6Cc=",
+  "paths": {
+    ".planning/debug/artifacts/real-child-mcp-automation/fixture/marketplace": ["fixtures"]
+  },
+  "plugins": {
+    ".planning/debug/artifacts/real-child-mcp-automation/fixture/marketplace/fixtures": [".planning/debug/artifacts/real-child-mcp-automation/fixture/marketplace/plugins/demo"]
+  }
 }
