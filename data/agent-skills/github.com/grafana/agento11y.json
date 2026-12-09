@@ -1,0 +1,13 @@
+{
+  "rev": "refs/tags/plugins/agento11y/v0.58.0",
+  "version": "0.58.0",
+  "hash": "DzS5to8WoyuTn4Q5exJUidJbISs+nQW4mbLjpm3Y0ag=",
+  "paths": {
+    "examples/experiments/claude-plugin-evals/commit-messages/skills": ["commit-message"],
+    "plugins/agento11y/internal/skills/content": ["setup-coding-agent", "setup-local-guards"],
+    "plugins/hermes/.agents/skills": ["e2e-test"],
+    "plugins/opencode/skills": ["agento11y"],
+    "python/skills": ["agento11y-experiments"],
+    "skills": ["agento11y-eval-starter"]
+  }
+}
