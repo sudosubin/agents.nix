@@ -1,10 +1,10 @@
 {
-  "rev": "64c3e153d026c59937c963e0e01e9f329949d2f5",
-  "version": "0-unstable-2026-11-30",
-  "hash": "mYb+iH1vcyQsXowxnCdwW2Ma05XFWCxEvNreXBUXLoU=",
+  "rev": "df9fcd6ff733a70c6304d31f1e45761b3d79ff40",
+  "version": "0-unstable-2026-12-08",
+  "hash": "71nHM3iMVBsna8sCXI2nx2FSVspcqMjtBlLj4xWdqV8=",
   "paths": {
     "skills": ["onboarding"],
-    "skills/agentcontrol": ["agent-graphs", "aiconfig-agent-graphs", "aiconfig-ai-metrics", "aiconfig-create", "aiconfig-custom-metrics", "aiconfig-migrate", "aiconfig-online-evals", "aiconfig-projects", "aiconfig-snippets", "aiconfig-targeting", "aiconfig-tools", "aiconfig-update", "aiconfig-variations", "built-in-metrics", "configs-create", "configs-targeting", "configs-update", "configs-variations", "custom-metrics", "legacy-sdk-migrate", "migrate", "online-evals", "projects", "snippets", "tools"],
+    "skills/agentcontrol": ["agent-graphs", "built-in-metrics", "configs-create", "configs-targeting", "configs-update", "configs-variations", "custom-metrics", "legacy-sdk-migrate", "migrate", "online-evals", "projects", "snippets", "tools"],
     "skills/aws-devops-agent": ["experiment-orchestration"],
     "skills/experiments": ["launchdarkly-experiment-guide", "launchdarkly-experiment-hypothesis-builder", "launchdarkly-experiment-setup"],
     "skills/feature-flags": ["flag-and-release-change", "flag-release", "launchdarkly-approval-requests", "launchdarkly-flag-cleanup", "launchdarkly-flag-command", "launchdarkly-flag-create", "launchdarkly-flag-discovery", "launchdarkly-flag-drift", "launchdarkly-flag-qualitative-feedback-setup", "launchdarkly-flag-targeting", "launchdarkly-guarded-rollout", "should-auto-approve", "should-flag-change"],
