@@ -1,0 +1,24 @@
+{
+  "rev": "54712a4f080f1331785699a3b6947e25767cb852",
+  "version": "0-unstable-2026-12-09",
+  "hash": "BW7ldkle5ufp6ZXVsRzqPtZLtXZhcHLNk1PclE7z7zE=",
+  "paths": {
+    "": ["templates"],
+    ".claude/skills": ["contributing-a-plugin-component", "releasing-a-plugin-change"],
+    "plugins/tsh-core/skills": ["authoring-claude-extensions", "init", "managing-claude-context", "managing-decision-records", "managing-git-worktrees", "writing-technical-documents"],
+    "plugins/tsh-platform-engineering/skills": ["deploying-to-kubernetes", "designing-multi-cloud-architecture", "implementing-ci-cd-pipelines", "implementing-observability", "implementing-terraform-modules", "managing-secrets", "optimizing-cloud-cost"],
+    "plugins/tsh-product-engineering/skills": ["auditing-application-security", "capturing-project-checks", "capturing-ui-evidence", "creating-implementation-plans", "debugging-code", "discovering-technical-context", "orchestrating-feature-implementation", "reviewing-code", "reviewing-ui", "verifying-ui"],
+    "plugins/tsh-product-management/skills": ["adding-project-context-workspace", "analyze-materials", "analyzing-discovery-context", "domain-dictionary", "explore-materials", "extracting-epics-and-stories", "formatting-jira-issues", "initializing-project-context", "managing-domain-dictionaries", "navigating-project-context", "orchestrating-business-analysis", "planning-delivery-roadmaps", "processing-workshop-transcripts", "repairing-project-context-links", "reviewing-backlog-quality", "writing-project-knowledge"],
+    "plugins/tsh-product-testing/skills": ["auditing-accessibility", "writing-playwright-e2e-tests"],
+    "plugins/tsh-stack-aws/skills": ["auditing-aws-cost", "implementing-aws-terraform"],
+    "plugins/tsh-stack-azure/skills": ["auditing-azure-cost", "implementing-azure-terraform"],
+    "plugins/tsh-stack-frontend/skills": ["configuring-typescript-for-frontend", "ensuring-accessibility", "implementing-frontend"],
+    "plugins/tsh-stack-gcp/skills": ["auditing-gcp-cost", "implementing-gcp-terraform"],
+    "plugins/tsh-stack-mysql/skills": ["designing-mysql-schemas", "migrating-mysql-schemas", "optimizing-mysql-queries"],
+    "plugins/tsh-stack-nodejs/skills": ["configuring-typescript-for-nodejs", "implementing-nestjs-api", "modelling-types-for-nodejs"],
+    "plugins/tsh-stack-php/skills": ["architecting-php-code", "implementing-symfony-applications"],
+    "plugins/tsh-stack-postgresql/skills": ["designing-postgresql-schemas", "migrating-postgresql-schemas", "optimizing-postgresql-queries"],
+    "plugins/tsh-stack-python/skills": ["writing-data-models", "writing-modern-python"],
+    "plugins/tsh-stack-serverless/skills": ["configuring-serverless-service", "configuring-typescript-for-serverless", "implementing-lambda-functions"]
+  }
+}
