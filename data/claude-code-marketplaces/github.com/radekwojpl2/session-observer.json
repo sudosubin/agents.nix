@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v0.30.0",
-  "version": "0.30.0",
-  "hash": "HSwQN5XqjtQjxeXRg7tFIN3JtAsiGl727TROo0HB3Jo=",
+  "rev": "refs/tags/v0.31.1",
+  "version": "0.31.1",
+  "hash": "cQc7YMyovOZyhe8VHid7OeFRjdWYFfafsx+oVPx2cYg=",
   "paths": {
     "": ["session-observer-marketplace"]
   },
   "plugins": {
-    "session-observer-marketplace": ["."]
+    "session-observer-marketplace": [".", "github:radekwojpl2/session-observer"]
   }
 }
