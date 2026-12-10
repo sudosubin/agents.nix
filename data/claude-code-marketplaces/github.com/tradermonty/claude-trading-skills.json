@@ -1,0 +1,11 @@
+{
+  "rev": "b3d4b4a9e021e16c183904df3de4367925f99e47",
+  "version": "0-unstable-2026-12-09",
+  "hash": "kJpI29dx4oCxvXcrxLhawLdTJU1YwQz+CLy9CGm53ao=",
+  "paths": {
+    "": ["claude-trading-skills"]
+  },
+  "plugins": {
+    "claude-trading-skills": ["plugins/analysis", "plugins/backtesting", "plugins/portfolio", "plugins/screeners"]
+  }
+}
