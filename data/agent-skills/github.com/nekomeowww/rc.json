@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.34.2",
-  "version": "0.34.2",
-  "hash": "ou2NbbKO0/ajAuiu5bXkk4tw9kYg4sOKf6AQS2uxrqw=",
+  "rev": "refs/tags/v0.36.0",
+  "version": "0.36.0",
+  "hash": "+90TkZ+bGU4Pp86dE9GoWv2c6cbGdV2aDa0nl4H8EnI=",
   "paths": {
     ".agents/skills": ["alint-style-miner", "create-pr", "use-buf", "use-buf-plugins", "use-distribution-as-oci-registry", "use-docker-buildx-for-building", "use-testify", "use-uber-fx"],
-    "skills": ["setup-lobehub-cli", "setup-rc", "setup-rc-locally", "use-cloudflared-for-remote-access", "use-op-for-secret-access", "use-rc"]
+    "skills": ["setup-lobehub-cli", "setup-rc", "setup-rc-locally", "use-cloudflared-for-remote-access", "use-op-for-secret-access", "use-rc", "use-rcctl-for-environments"]
   }
 }
