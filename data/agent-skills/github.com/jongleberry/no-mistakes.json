@@ -1,9 +1,8 @@
 {
-  "rev": "refs/tags/v0.109.134",
-  "version": "0.109.134",
-  "hash": "aNR7mLm8sD1MVUw8T4hq6+LBZfXbY1qvF5Gj9oQpYJY=",
+  "rev": "refs/tags/v0.109.135",
+  "version": "0.109.135",
+  "hash": "ABJ4kh9LWBnytSLREwiTp4sPLIqWgKaw6oCu1yXgDHA=",
   "paths": {
-    "evals/variants": ["general-plus-register", "nm-load-before", "nm-load-plan", "real-register", "register-plus-queues", "register-plus-queues-v2", "register-plus-signature", "register-plus-validate"],
     "plugins/no-mistakes-rules/skills": ["dependency-rules", "github-actions-rules", "infra-rules", "integrations-rules", "native-app-rules", "observability-rules", "playwright-rules", "postgresql-rules", "queue-rules", "react-rules", "rollout-rules", "rust-rules", "security-rules", "testing-rules", "typescript-rules"],
     "plugins/no-mistakes/skills": ["no-mistakes"],
     "test-cases/changes-diff/symlinks/base/shared": ["x"]
