@@ -1,9 +1,9 @@
 {
-  "rev": "2af37d506d47d9d8b6652ef174afffeda5cf316a",
-  "version": "0-unstable-2026-12-09",
-  "hash": "BxMVpksoLbn9EZYo82nDcx0SzJwGVUtyJRTJu/up/GI=",
+  "rev": "ccc4d00d5c1fdc9eebbd4f46ab586c8260e5e0e7",
+  "version": "0-unstable-2026-12-10",
+  "hash": "tYh+z2YzOgQvAmqjYdLlBsTG09BWD9y1t3qCUJhjFFI=",
   "paths": {
-    ".agents/skills": ["cosmos-automl", "cosmos-framework-docs", "cosmos3-codebase-nav", "cosmos3-env-troubleshoot", "cosmos3-failuregen-yam-bimanual", "cosmos3-inference", "cosmos3-post-train-bonsai-vineyard-lora", "cosmos3-post-train-simulation", "cosmos3-post-train-simulation-auto", "cosmos3-post-train-simulation-bimanual", "cosmos3-post-train-simulation-transfer", "cosmos3-post-training", "cosmos3-quantization", "cosmos3-qwen3-vl-robovqa-sft", "cosmos3-setup", "cosmos3-skill-authoring"],
+    ".agents/skills": ["cosmos-automl", "cosmos-framework-docs", "cosmos3-codebase-nav", "cosmos3-edge-worker-safety", "cosmos3-env-troubleshoot", "cosmos3-failuregen-yam-bimanual", "cosmos3-inference", "cosmos3-post-train-bonsai-vineyard-lora", "cosmos3-post-train-simulation", "cosmos3-post-train-simulation-auto", "cosmos3-post-train-simulation-bimanual", "cosmos3-post-train-simulation-transfer", "cosmos3-post-training", "cosmos3-quantization", "cosmos3-qwen3-vl-robovqa-sft", "cosmos3-setup", "cosmos3-sim-transfer-biotrove-habitat", "cosmos3-skill-authoring"],
     ".github/scripts/skill_eval": ["cosmos3-ci-smoke"]
   }
 }
