@@ -1,10 +1,9 @@
 {
-  "rev": "refs/tags/v10.25.5",
-  "version": "10.25.5",
-  "hash": "lj0lmJohyiTSnPkDCkTujzMqDZFqJNkslUn2con5fXw=",
+  "rev": "refs/tags/v11.0.1",
+  "version": "11.0.1",
+  "hash": "jE/mmyvxgiNQSGRvk+5Ddzjwui+RxkTXEGdEMQpn0Ng=",
   "paths": {
     "plugins/ork-codex/skills": ["ork-assess", "ork-brainstorm", "ork-commit", "ork-create-pr", "ork-explore", "ork-glyph", "ork-implement", "ork-review-pr", "ork-verify"],
-    "plugins/ork-extras/skills": ["distributed-systems", "swarm-migrate"],
-    "plugins/ork/skills": ["analytics", "api-design", "architecture-decision-record", "architecture-patterns", "assess", "auto", "brainstorm", "browser-tools", "business-case", "chain-patterns", "ci-debug", "code-review-playbook", "commit", "competitive-analysis", "component-search", "configure", "cover", "create-pr", "database-patterns", "demo-producer", "design-context-extract", "design-system-tokens", "design-to-code", "dev", "devops-deployment", "disk-cleanup", "doctor", "dream", "emulate-seed", "error-analysis", "errors", "expect", "explore", "fix-issue", "github-operations", "glyph", "help", "implement", "issue-progress-tracking", "market-sizing", "mcp-visual-output", "memory", "page-serve", "paired-probe", "performance", "prd-to-goal", "product-frameworks", "python-backend", "quality-gates", "react-server-components-framework", "release-sync", "review-pr", "scope-appropriate-architecture", "security-patterns", "setup", "telemetry-inspect", "testing-e2e", "testing-integration", "testing-llm", "testing-perf", "testing-unit", "verify", "visualize-plan", "web-research-workflow", "write-prd"]
+    "plugins/ork/skills": ["analytics", "api-design", "assess", "auto", "brainstorm", "browser-tools", "business-case", "chain-patterns", "ci-debug", "code-review-playbook", "commit", "component-search", "configure", "cover", "create-pr", "database-patterns", "demo-producer", "design-context-extract", "design-to-code", "dev", "devops-deployment", "disk-cleanup", "distributed-systems", "doctor", "dream", "emulate-seed", "expect", "explore", "fix-issue", "github-operations", "glyph", "help", "implement", "mcp-visual-output", "memory", "page-serve", "paired-probe", "performance", "prd-to-goal", "product-frameworks", "python-backend", "quality-gates", "release-sync", "review-pr", "scope-appropriate-architecture", "security-patterns", "setup", "swarm-migrate", "telemetry-inspect", "testing-e2e", "testing-integration", "testing-llm", "testing-perf", "testing-unit", "verify", "visualize-plan", "web-research-workflow", "write-prd"]
   }
 }
