@@ -1,7 +1,7 @@
 {
-  "rev": "54712a4f080f1331785699a3b6947e25767cb852",
-  "version": "0-unstable-2026-12-09",
-  "hash": "BW7ldkle5ufp6ZXVsRzqPtZLtXZhcHLNk1PclE7z7zE=",
+  "rev": "890e94821f0cb92ee9b0c67035082782a3d698e5",
+  "version": "0-unstable-2026-12-10",
+  "hash": "5X7gVYyKi5JU3OA0hJQ7FCaiHns8iZPRfnVV9GyBJyQ=",
   "paths": {
     "": ["templates"],
     ".claude/skills": ["contributing-a-plugin-component", "releasing-a-plugin-change"],
@@ -19,6 +19,7 @@
     "plugins/tsh-stack-php/skills": ["architecting-php-code", "implementing-symfony-applications"],
     "plugins/tsh-stack-postgresql/skills": ["designing-postgresql-schemas", "migrating-postgresql-schemas", "optimizing-postgresql-queries"],
     "plugins/tsh-stack-python/skills": ["writing-data-models", "writing-modern-python"],
+    "plugins/tsh-stack-react-native/skills": ["ensuring-react-native-accessibility", "implementing-react-native"],
     "plugins/tsh-stack-serverless/skills": ["configuring-serverless-service", "configuring-typescript-for-serverless", "implementing-lambda-functions"]
   }
 }
