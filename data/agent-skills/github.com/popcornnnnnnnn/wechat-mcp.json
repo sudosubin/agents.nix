@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.6.0",
-  "version": "0.6.0",
-  "hash": "2Sldfi2lKFgJSNMJWqeSJLr//VLfAIXCgB1YtTovJiY=",
+  "rev": "refs/tags/v0.7.0",
+  "version": "0.7.0",
+  "hash": "8HftPoeo2U/cZKohOWa0zgMZcUXsOGZtlrhhsDSN5Og=",
   "paths": {
+    ".agents/skills": ["verify-wechat-mcp"],
     "skills": ["wechat-mcp", "wechat-mcp-setup"]
   }
 }
