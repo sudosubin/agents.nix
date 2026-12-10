@@ -1,6 +1,8 @@
 {
-  "rev": "refs/tags/2.4.1",
-  "version": "2.4.1",
-  "hash": "H9e33nleTk5SR6t3M/DQGO+z/LM+CAPSD95cCPr0Ht8=",
-  "paths": {}
+  "rev": "e183787b8932b266d54891e1c95b7fb72b18143e",
+  "version": "2.4.1-unstable-2026-12-08",
+  "hash": "kstwmxtK3FfghAa98p0Fs1IPdNK6CMCW9tvW0elwUbw=",
+  "paths": {
+    ".claude/skills": ["bsv-import", "drug-shortage", "frontend-css", "linkedin", "odba-data-repair", "ops-cron-apache", "rss-feeds", "sdif-interactions", "search-console-5xx", "swissmedic-registrations", "swiyu-login"]
+  }
 }
