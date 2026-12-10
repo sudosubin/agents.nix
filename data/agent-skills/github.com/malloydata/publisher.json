@@ -1,11 +1,13 @@
 {
-  "rev": "refs/tags/v0.22.2",
-  "version": "0.22.2",
-  "hash": "8cdUSVZ0poj3HLfQmKSlt1J08vIzGTM4PJK66X3Rlhk=",
+  "rev": "refs/tags/v0.23.0",
+  "version": "0.23.0",
+  "hash": "nPfeBwJk7ndi4kVZJ4ZSQ2sGNjG4bfpJMTL1j44ctd8=",
   "paths": {
     ".claude/skills": ["fix-scan-finding", "publisher-release"],
     "examples/storefront/skill_sets/analyst": ["analyst-conventions"],
     "examples/storefront/skill_sets/default": ["storefront-conventions"],
-    "skills": ["dlt-sync", "eval-answer", "eval-diagnose", "eval-import", "eval-improve", "eval-judge", "eval-loop", "eval-report", "malloy-analysis", "malloy-analysis-report", "malloy-charts", "malloy-classify", "malloy-compliance-review", "malloy-dashboards", "malloy-define", "malloy-define-workflow", "malloy-discover", "malloy-document", "malloy-excel-review", "malloy-getting-started", "malloy-gotchas-modeling", "malloy-html-data-apps", "malloy-lookml-review", "malloy-materialization", "malloy-model", "malloy-model-as-you-go", "malloy-modeling", "malloy-notebooks", "malloy-phrase-detection", "malloy-powerbi-review", "malloy-publish", "malloy-queries", "malloy-reports", "malloy-review", "malloy-run-workflow", "malloy-source-unreachable"]
+    "examples/storefront/skill_sets/latency-cost-optimizer": ["latency-cost-optimizer"],
+    "examples/storefront/skill_sets/quality-optimizer": ["quality-optimizer"],
+    "skills": ["dlt-sync", "eval-answer", "eval-diagnose", "eval-import", "eval-improve", "eval-judge", "eval-loop", "eval-report", "eval-transcript-review", "malloy-analysis", "malloy-analysis-report", "malloy-charts", "malloy-classify", "malloy-compliance-review", "malloy-dashboards", "malloy-define", "malloy-define-workflow", "malloy-discover", "malloy-document", "malloy-excel-review", "malloy-getting-started", "malloy-gotchas-modeling", "malloy-html-data-apps", "malloy-lookml-review", "malloy-materialization", "malloy-model", "malloy-model-as-you-go", "malloy-modeling", "malloy-notebooks", "malloy-phrase-detection", "malloy-powerbi-review", "malloy-publish", "malloy-queries", "malloy-reports", "malloy-review", "malloy-run-workflow", "malloy-source-unreachable"]
   }
 }
