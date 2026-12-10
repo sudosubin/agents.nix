@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v0.4.0",
+  "version": "0.4.0",
+  "hash": "r4RlDLDBg9E5cEfihKrMvbM3FJ4gK5BZX/w9fdCBQG4=",
+  "paths": {
+    "": ["claude-kit"]
+  },
+  "plugins": {
+    "claude-kit": ["plugins/flow", "plugins/unslop"]
+  }
+}
