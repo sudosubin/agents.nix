@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/expo@58.1.2",
-  "version": "58.1.2",
-  "hash": "oLxBeJCXUKDLqRzqaQvKtEKTE1AJWFFkbMnh0I+ny4s=",
+  "rev": "efa6cfab30a842b6ebe3861dc5909415edfa6298",
+  "version": "0-unstable-2026-12-04",
+  "hash": "OYZsw5BH9Unntq9qqeNVPXykJqoBLqE49tHtqG/UE4o=",
   "paths": {
-    ".claude/skills": ["deep-code-review", "expo-api-docs", "expo-review", "updating-expo-config"],
+    ".claude/skills": ["bump-rn", "deep-code-review", "expo-api-docs", "expo-review", "updating-expo-config"],
+    "docs/public/.well-known/agent-skills": ["expo"],
     "packages/expo-app-intents/skills": ["expo-app-intents"],
     "packages/expo-sqlite/skills": ["expo-sqlite"]
   }
