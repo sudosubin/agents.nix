@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v1.14.1",
-  "version": "1.14.1",
-  "hash": "/a8ehljHhP4HZnUnvXrzg8rO0i+on79gLRHb3CPfUKw=",
+  "rev": "refs/tags/v1.14.3",
+  "version": "1.14.3",
+  "hash": "VqgFpQJH4fjoEETdFQTa+XUBVieqpexfa1xHvjJRELo=",
   "paths": {
-    ".agents/skills": ["joycraft-cleanup", "joycraft-context", "joycraft-decompose", "joycraft-entry", "joycraft-implement", "joycraft-retro", "joycraft-session-end", "joycraft-testing", "joycraft-ui-slice", "joycraft-verify", "release-docs-sync"]
+    ".agents/skills": ["joycraft-cleanup", "joycraft-context", "joycraft-decompose", "joycraft-entry", "joycraft-implement", "joycraft-retro", "joycraft-session-end", "joycraft-testing", "joycraft-ui-slice", "joycraft-verify", "release-docs-sync"],
+    "payload/.agents/skills": ["joycraft-wave"]
   }
 }
