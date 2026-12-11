@@ -1,10 +1,9 @@
 {
-  "rev": "refs/tags/v0.43.1",
-  "version": "0.43.1",
-  "hash": "Zjjo6isGZULX3rUnsM4ir1ZRZgqt/k2+/rqtGPMobKs=",
+  "rev": "refs/tags/v0.43.2",
+  "version": "0.43.2",
+  "hash": "IuJFChyAYX56i/u1a/VgcfluRYu4oB+v5rlKyW5oxn8=",
   "paths": {
-    "examples/deep-research-agent/skills": ["synthesis-report"],
-    "examples/incident-triage-agent/skills": ["incident-runbook"],
-    "examples/pr-review-agent/skills": ["code-review"]
+    "examples/github-repo-agent/skills": ["ci-triage", "issue-sweep", "pr-review"],
+    "examples/x-growth-agent/skills": ["brand-voice", "fastagent-positioning", "mention-triage", "trend-radar"]
   }
 }
