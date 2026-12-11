@@ -1,19 +1,17 @@
 {
-  "rev": "4d8c750b395e72c46280ed2209910360314e3008",
-  "version": "0-unstable-2026-12-08",
-  "hash": "EE5oc1Ye4YzjDIYU2wMnO4h371le1PlbSZr3MleZ9NU=",
+  "rev": "20d25243978c3414415f0c34affdecd00a6fbb53",
+  "version": "0-unstable-2026-12-11",
+  "hash": "JMkPNLT78aFDKk5F2yyZVLvSPQSxM7tUtyfAU3XXVEU=",
   "paths": {
     "": ["cc-skin-pro"],
     "plugins/filetree": ["claude-code-filetree"],
-    "plugins/mod-store": ["mod-store"],
     "plugins/paste-preview": ["paste-preview"],
     "plugins/redgreen": ["redgreen"],
     "plugins/skins": ["hellosverre-mods"]
   },
   "plugins": {
-    "cc-skin-pro": ["plugins/after", "plugins/cc-band-pro", "plugins/cc-dsh-like", "plugins/filetree", "plugins/mod-store", "plugins/paste-preview", "plugins/redgreen", "plugins/session-meter", "plugins/sidebar-clear", "plugins/skins", "plugins/transcript-bookmarks"],
+    "cc-skin-pro": ["plugins/after", "plugins/cc-band-pro", "plugins/cc-dsh-like", "plugins/filetree", "plugins/paste-preview", "plugins/redgreen", "plugins/session-meter", "plugins/sidebar-clear", "plugins/skins", "plugins/transcript-bookmarks"],
     "plugins/filetree/claude-code-filetree": ["plugins/filetree"],
-    "plugins/mod-store/mod-store": ["plugins/mod-store"],
     "plugins/paste-preview/paste-preview": ["plugins/paste-preview"],
     "plugins/redgreen/redgreen": ["plugins/redgreen"],
     "plugins/skins/hellosverre-mods": ["plugins/skins", "github:hellosverre/mod-store", "github:hellosverre/redgreen", "github:hellosverre/smart-compact"]
