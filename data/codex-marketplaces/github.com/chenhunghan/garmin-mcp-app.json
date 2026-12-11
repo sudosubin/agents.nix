@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/garmin-mcp-app-v0.13.0",
-  "version": "0.13.0",
-  "hash": "d1dhhbkkYWcyzhP9+tPDlwo1iDP04/nivlUgnqik12M=",
+  "rev": "refs/tags/garmin-mcp-app-v0.13.1",
+  "version": "0.13.1",
+  "hash": "K3bV4AuaiPQmNtsTShkRsMFSuVFn6MSuGEJFgmesnUQ=",
   "paths": {
-    "": ["garmin-mcp"]
+    "": ["garmin-mcp-app"]
   },
   "plugins": {
-    "garmin-mcp": ["github:chenhunghan/garmin-mcp-app"]
+    "garmin-mcp-app": ["github:chenhunghan/garmin-mcp-app"]
   }
 }
