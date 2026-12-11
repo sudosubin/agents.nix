@@ -1,6 +1,8 @@
 {
-  "rev": "refs/tags/v1.7.9",
-  "version": "1.7.9",
-  "hash": "nm49VIXJ4K55dEM9U0xd6r2wR4ndGH3fmQ9McH/6WNE=",
-  "paths": {}
+  "rev": "refs/tags/v1.7.10",
+  "version": "1.7.10",
+  "hash": "aSGdllRVFXsay0fihvUCWnEQv/lyQjKyi790lxAAOyM=",
+  "paths": {
+    "plugins/crossdesk/skills": ["crossdesk", "crossdesk-build", "crossdesk-cli", "crossdesk-mcp"]
+  }
 }
