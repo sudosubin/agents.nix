@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v0.16.521",
-  "version": "0.16.521",
-  "hash": "+KTjC7p90LFG2cITxR32BOTU5Re2ZJ7oFigz5Q0LOrA=",
+  "rev": "refs/tags/v0.16.607",
+  "version": "0.16.607",
+  "hash": "ML7t/vDxy07zx4o4U4KV+xbSthoAlC5UXdjRlfaE3m4=",
   "paths": {
     "docs/apps/cashback/skills": ["cashback-picks"],
     "docs/apps/deck-lint/skills": ["deck-fixes"],
@@ -9,7 +9,7 @@
     "docs/apps/standup/skills": ["run-standup"],
     "docs/apps/task-pulse/skills": ["task-pulse"],
     "skills/upstream/agent-skills/plugins/boards/skills": ["boards"],
-    "skills/upstream/agent-skills/plugins/harnessly/skills": ["apps", "design-kit", "harnessly"],
+    "skills/upstream/agent-skills/plugins/harnessly/skills": ["apps", "design-kit", "harnessly", "metis", "watchers", "widgets"],
     "skills/upstream/artifacts/skills": ["artifacts"]
   }
 }
