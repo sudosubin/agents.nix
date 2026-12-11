@@ -1,7 +1,7 @@
 {
-  "rev": "894ce9cb95e1e11dff2ff9c4c0d3d0b6e716252e",
-  "version": "0-unstable-2026-12-10",
-  "hash": "8HTxqJzHidEeYU7AoV531Fp34VbfkgPtRfW9K5xMyNw=",
+  "rev": "0334119a189578e02d151f3155f9079e3e2b1a2c",
+  "version": "0-unstable-2026-12-11",
+  "hash": "cSJd97rZBaEzj2RDtW98hkPwxPn54FlEBgfJoaRcQUU=",
   "paths": {
     "": ["."],
     "skills/agent-tools": ["gitcode-merge-flow", "github-issue-rca", "github-issue-summary", "tech-docs-guard", "vllm-daily-pr-issue-tracker"],
@@ -10,7 +10,7 @@
     "skills/inference/diffusers-ascend": ["diffusers-ascend-env-setup"],
     "skills/inference/inference-precision": ["inference-precision-tensor-dump-compare"],
     "skills/ops": ["ascend-opplugin", "ascendc", "npu-op-benchmark", "torch-op-validation", "triton-ascend-migration"],
-    "skills/profiling": ["mindspeed-llm-train-profiler", "mindspeed-mm-train-profiler", "pytorch-profiling-collection", "request-batch-tracing", "training-mfu-calculator"],
+    "skills/profiling": ["fusion-operator-identification-and-replacement", "mindspeed-llm-train-profiler", "mindspeed-mm-train-profiler", "pytorch-profiling-collection", "request-batch-tracing", "training-mfu-calculator"],
     "skills/training": ["hccl-test", "rl-msprobe", "torch-npu-comm-test", "verl-quickstart"]
   }
 }
