@@ -1,0 +1,14 @@
+{
+  "rev": "refs/tags/v0.1.0",
+  "version": "0.1.0",
+  "hash": "1FtWkNVcq8TZqRgUYzcFUzhPVdUB2JB+zyu2/D0wU0U=",
+  "paths": {
+    "fde-ai/skills": ["agent-action-safety", "ai-evaluation"],
+    "fde-core/skills": ["access-and-onboarding", "adoption-plan", "blast-radius", "change-control-navigation", "characterization-tests", "context-strategy", "delivery-plan", "deploy-runbook", "enablement-handoff", "env-bootstrap", "escalation-and-renegotiation", "estimation", "fde-orient", "feasibility-probe", "git-archaeology", "handover-pack", "incident-triage", "knowledge-interview", "nfr-baseline", "nfr-validation", "outcome-measurement", "ownership-map", "release-readiness", "repo-recon", "requirements-to-spec", "safe-change", "security-compliance-check", "solution-design", "stakeholder-brief", "test-data-strategy", "trace-the-flow", "use-case-selection", "verification-plan", "workflow-discovery"],
+    "fde-data/skills": ["data-archaeology", "data-pipeline-work", "db-change-management"],
+    "fde-migration/skills": ["cutover-plan", "decommission-plan", "dependency-upgrade", "refactor-seams"],
+    "fde-operate/skills": ["ci-forensics", "observability-gap", "post-deploy-watch"],
+    "fde-platform/skills": ["contract-design", "cots-configuration", "integration-adapter"],
+    "fde-product/skills": ["field-to-product"]
+  }
+}
