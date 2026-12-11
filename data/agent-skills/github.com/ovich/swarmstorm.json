@@ -1,21 +1,12 @@
 {
-  "rev": "refs/tags/swarmstorm--v2.5.2",
-  "version": "2.5.2",
-  "hash": "RY8wrWCNzt0zB7oS3OUKMnWXuZnAJ/YtOibxuEo5deo=",
+  "rev": "refs/tags/swarmstorm--v2.5.3",
+  "version": "2.5.3",
+  "hash": "bz/4wqbfESZN91ZhTp0S431isKh+tx0c0OPWmM6Nzpk=",
   "paths": {
     ".claude/skills": ["guide-product-map", "workbench-codebase"],
-    "skills": ["orchestrate", "swarm"],
-    "skills/alignment": ["brainstorm", "brainswarm", "interview", "sketch", "whiteboard-defense"],
-    "skills/architecture": ["complexity-rework", "deepen-module", "dependency-graph", "screaming-architecture-rework", "simplify", "simplify-rework", "write-diagrams"],
-    "skills/companions": ["aiview", "swarm-board"],
-    "skills/execute": ["execute-plan", "long-horizon", "orchestrate-plan", "pair-experiment"],
-    "skills/guides": ["guide-complexity", "guide-create", "guide-deepen-module", "guide-screaming-architecture"],
-    "skills/help": ["help", "next-step"],
-    "skills/plan": ["cold-read", "write-plan"],
-    "skills/project": ["roadmap", "technical-writing", "write-conventions"],
-    "skills/review": ["pr-review", "recurring-review-findings"],
-    "skills/ui": ["design-prototype", "point-at"],
-    "skills/verify": ["validate-delivery", "verification-skill-create"],
-    "skills/workbench": ["create-workbench"]
+    "skills/agent": ["aiview", "cold-read", "orchestrate", "orchestrate-plan", "point-at", "swarm-board", "write-diagrams"],
+    "skills/align": ["brainstorm", "brainswarm", "deepen-module", "design-prototype", "guide-create", "interview", "roadmap", "sketch", "whiteboard-defense", "write-conventions"],
+    "skills/check": ["complexity-rework", "dependency-graph", "pr-review", "recurring-review-findings", "screaming-architecture-rework", "simplify", "simplify-rework", "verification-skill-create"],
+    "skills/guides": ["guide-complexity", "guide-deepen-module", "guide-screaming-architecture"]
   }
 }
