@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v2026.12.09-f07be0b",
-  "version": "2026.12.09-f07be0b",
-  "hash": "lWZjDGFaDqcTt1N7QbIe6K2C5CuAlxdLqIGZ1AmyLak=",
+  "rev": "refs/tags/v2026.12.11-a41125b",
+  "version": "2026.12.11-a41125b",
+  "hash": "TTr9V2ThTOh3FDAA6ZDh9aWHhGViSmwRidErXg04A6Q=",
   "paths": {
-    "": ["ma-agent-teams", "ma-data-extraction", "ma-diagnostic-accuracy", "ma-end-to-end", "ma-fulltext-management", "ma-manuscript-quarto", "ma-meta-analysis", "ma-network-meta-analysis", "ma-peer-review", "ma-publication-quality", "ma-screening-quality", "ma-search-bibliography", "ma-topic-intake"],
-    ".claude/skills": ["brainstorm-topic", "module-management", "post-to-discussion", "readme-hex-wall"],
+    "": ["ma-agent-teams", "ma-data-extraction", "ma-diagnostic-accuracy", "ma-end-to-end", "ma-fulltext-management", "ma-manuscript-quarto", "ma-meta-analysis", "ma-network-meta-analysis", "ma-peer-review", "ma-publication-quality", "ma-screening-quality", "ma-search-bibliography", "ma-submission-prep", "ma-topic-intake"],
+    ".claude/skills": ["api-keys", "brainstorm-topic", "module-management", "post-to-discussion", "readme-hex-wall"],
     "tooling": ["skill"]
   }
 }
