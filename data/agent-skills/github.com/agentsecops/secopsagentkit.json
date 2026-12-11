@@ -1,12 +1,12 @@
 {
-  "rev": "a481983a5ad54bb81ee50493a266e98e39ebe838",
-  "version": "0-unstable-2026-12-09",
-  "hash": "eUTTCSV3ZtD7lQFLoHT67wstyR+pTWZN0IcawvGrQ/8=",
+  "rev": "49182029a702a4a4d0f82e3f7f9df58acdff9159",
+  "version": "0-unstable-2026-12-10",
+  "hash": "A6MBqWYS9oE96hLZUcDl6lMGGoHZCkzG2Bce4puvji0=",
   "paths": {
     "skills": ["_template"],
-    "skills/appsec": ["api-mitmproxy", "api-spectral", "dast-ffuf", "dast-nuclei", "dast-zap", "payloads-allthethings", "sast-bandit", "sast-semgrep", "sca-blackduck"],
+    "skills/appsec": ["api-mitmproxy", "api-spectral", "dast-ffuf", "dast-nuclei", "dast-zap", "llm-promptfoo", "mcp-agent-scan", "payloads-allthethings", "review-whitebox", "sast-bandit", "sast-semgrep", "sca-blackduck"],
     "skills/compliance": ["cspm-prowler", "hardening-openscap", "policy-opa"],
-    "skills/devsecops": ["container-grype", "container-hadolint", "iac-checkov", "k8s-falco", "k8s-kube-bench", "sca-trivy", "secrets-gitleaks", "vuln-defectdojo"],
+    "skills/devsecops": ["container-grype", "container-hadolint", "iac-checkov", "k8s-falco", "k8s-kube-bench", "sca-slopsquat", "sca-trivy", "secrets-gitleaks", "vuln-defectdojo"],
     "skills/incident-response": ["detection-sigma", "detection-zeek", "forensics-osquery", "ir-velociraptor"],
     "skills/offsec": ["analysis-tshark", "crack-hashcat", "network-netcat", "ot-security-assessment", "pentest-metasploit", "privesc-linpeas", "recon-nmap", "webapp-nikto", "webapp-sqlmap"],
     "skills/secsdlc": ["reviewdog", "sast-horusec", "sbom-syft", "supply-chain-cosign"],
