@@ -1,0 +1,9 @@
+{
+  "rev": "refs/tags/v0.3.0",
+  "version": "0.3.0",
+  "hash": "3ivOttl8ymJqBQP3LSImnuarh0JB+mQbyjwbKgBlMV0=",
+  "paths": {
+    ".agents/skills": ["clean-worktree", "deliver-issue", "issue-create", "issue-read", "repair-pr-conflict", "review-pr", "triage-ci", "validate-framekit", "validate-mcp", "verify-final-cut-native", "verify-release"],
+    "plugins/framekit/skills": ["framekit"]
+  }
+}
