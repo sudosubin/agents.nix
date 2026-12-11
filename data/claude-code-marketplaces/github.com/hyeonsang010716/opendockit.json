@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v0.4.1",
-  "version": "0.4.1",
-  "hash": "yvBisEx51HDCy4hRFCCvq1z/Nx4UtFMn/CjuDtse9wI=",
+  "rev": "refs/tags/v0.4.2",
+  "version": "0.4.2",
+  "hash": "ptMWrroIJlr8UNCiEHDd07FKdqZ3kvd4LK6FKSVJuXA=",
   "paths": {
     "": ["opendockit"]
   },
   "plugins": {
-    "opendockit": ["claude-plugin"]
+    "opendockit": ["plugins/claude-plugin"]
   }
 }
