@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v0.107.0",
-  "version": "0.107.0",
-  "hash": "4HriRmOLl8cDdUaWKppSJmVuWF0jyMV6APHyVFgNsfY=",
+  "rev": "refs/tags/v0.108.0",
+  "version": "0.108.0",
+  "hash": "SuTlBT5NQK7hEbWIKs0mBzl/nSY5dlc56zuR7tL8POE=",
   "paths": {
     ".agents/skills": ["acp-debug", "add-integration", "clean-branches", "code-review", "commit", "context-engineering", "create-kandev-plugin", "debug", "diagram-design", "docs-maintainer", "e2e", "fix", "harness-improvement", "interview-me", "mobile-parity", "plan", "planner-orchestration", "playwright-cli", "pr", "pr-fixup", "pr-walkthrough", "product-demo-seeding", "product-video-capture", "push", "qa", "record", "release", "retro", "runtime-feature-flags", "simplify", "spec", "spec-driven-development", "tdd", "using-agent-skills", "verify"],
     "apps/backend/internal/mcp/canvasskill": ["files"],
-    "apps/backend/internal/office/configloader/skills": ["kandev-approvals", "kandev-config-sync", "kandev-escalation", "kandev-projects", "kandev-protocol", "kandev-routines", "kandev-step-decision", "kandev-task-ops", "kandev-team-admin", "memory"]
+    "apps/backend/internal/office/configloader/skills": ["kandev-approvals", "kandev-config-sync", "kandev-escalation", "kandev-projects", "kandev-protocol", "kandev-routines", "kandev-step-decision", "kandev-task-ops", "kandev-team-admin", "memory"],
+    "skills": ["kandev-external"]
   }
 }
