@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v3.3.2",
-  "version": "3.3.2",
-  "hash": "ofqL4MLXoITdGEyJIJc0fN6oCDJMGYmk2Hqfg/avsSU=",
+  "rev": "refs/tags/v3.3.3",
+  "version": "3.3.3",
+  "hash": "9LCMYMpsprr5u0HVRJN2BKyWoVaENlDuzN8veOxaXJk=",
   "paths": {
     "cookbook/02_agents/16_skills/sample_skills": ["code-review", "git-workflow"],
     "cookbook/05_agent_os/23_skills/sample_skills": ["system-info"],
     "cookbook/frameworks/antigravity/example_agent/skills": ["haiku"],
-    "libs/agno/agno/company/skills": ["intake", "refresh", "summary"]
+    "libs/agno/agno/company/skills": ["intake", "propose-task", "refresh", "scan-sources", "summary"]
   }
 }
