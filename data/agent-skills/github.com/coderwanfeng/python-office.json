@@ -1,0 +1,21 @@
+{
+  "rev": "refs/tags/1.1.0",
+  "version": "1.1.0",
+  "hash": "49OhH/5V8LInUeBu+yW939nblXgWKy6wH+dwCUM1fQ8=",
+  "paths": {
+    "skills/excel": ["excel2csv", "excel2json", "excel2pdf", "excel_column_stats", "excel_dedupe", "excel_diff", "fake2excel", "find_excel_data", "merge2excel", "merge2sheet", "sheet2excel", "split_excel_by_column"],
+    "skills/file": ["add_line_by_type", "batch_rename_by_excel", "file_name_add_postfix", "file_name_add_prefix", "file_name_insert_content", "get_files", "group_by_name", "output_file_list_to_excel", "replace4filename", "search_specify_type_file"],
+    "skills/finance": ["t0"],
+    "skills/image": ["add_watermark", "compress_image", "decode_qrcode", "del_watermark", "down4img", "image2gif", "img2Cartoon", "pencil4img", "txt2wordcloud"],
+    "skills/markdown": ["excel2markdown"],
+    "skills/ocr": ["VatInvoiceOCR2Excel"],
+    "skills/pdf": ["add_img_water", "add_mark", "add_text_watermark", "add_watermark_by_parameters", "decrypt4pdf", "del4pdf", "encrypt4pdf", "merge2pdf", "pdf2docx", "pdf2imgs", "split4pdf", "txt2pdf"],
+    "skills/ppt": ["merge4ppt", "ppt2img", "ppt2pdf"],
+    "skills/ruiming": ["change_label_in_xml", "screen_unmarked_image", "screen_without_label_json_file"],
+    "skills/tools": ["course", "create_article", "lottery8ticket", "net_speed_test", "passwordtools", "pwd4wifi", "qrcodetools", "transtools", "url2ip", "weather"],
+    "skills/video": ["audio2txt", "mark2video", "txt2mp3", "video2mp3", "video_edit"],
+    "skills/web": ["url2ebook"],
+    "skills/wechat": ["chat_by_keywords", "chat_robot", "group_send", "receive_message", "send_file", "send_message", "send_message_by_time"],
+    "skills/word": ["doc2docx", "docx2doc", "docx2pdf", "docx4imgs", "merge4docx"]
+  }
+}
