@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.1.0",
-  "version": "0.1.0",
-  "hash": "1To2qxjAtjy8SEsGe8juoSYGz31JwcnZjaMwpyzgSrI=",
+  "rev": "refs/tags/v0.2.0",
+  "version": "0.2.0",
+  "hash": "9Ui1+J6ArHj2v5EdgDU8v00QYzKpuzSs8jJhGRXMK04=",
   "paths": {
     ".agents/skills": ["dataset-lifecycle-safety", "public-communication-safety", "react-doctor", "ui-capabilities"],
-    "agent-plugins/packages/visionset/skills": ["annotate", "explore", "export", "ingest", "release", "report", "setup"]
+    "agent-plugins/packages/visionset/skills": ["annotate", "explore", "export", "inference", "ingest", "release", "report", "setup"]
   }
 }
