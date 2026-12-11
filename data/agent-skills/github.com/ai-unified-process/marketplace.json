@@ -1,7 +1,7 @@
 {
-  "rev": "adf0c044e889bbba8d361caa7bff36a88f92911c",
-  "version": "0-unstable-2026-12-08",
-  "hash": "O5Jg81bbACR/PqS7ZllRjSjL0Js5nYpJWjXYnPMPZJ4=",
+  "rev": "refs/tags/v1",
+  "version": "1",
+  "hash": "a+pn4FvFaVjXgKoDHFNzNLipk8aEtRc9jpw4d42fSqI=",
   "paths": {
     "aiup-angular-jpa/skills": ["coverage-check", "flyway-migration", "implement", "playwright-test", "spring-boot-test", "vitest-test"],
     "aiup-angular/skills": ["angular-ui", "angular-ui-test"],
@@ -15,6 +15,7 @@
     "aiup-nestjs/skills": ["nest-rest", "nest-rest-test", "nest-service", "nest-service-test"],
     "aiup-nextjs/skills": ["nextjs-ui", "nextjs-ui-test"],
     "aiup-playwright/skills": ["playwright-e2e-test"],
+    "aiup-shadleaf/skills": ["shadleaf-e2e-test", "shadleaf-ui", "shadleaf-ui-test"],
     "aiup-spring-boot/skills": ["spring-client", "spring-client-test", "spring-rest", "spring-rest-test", "spring-service", "spring-service-test"],
     "aiup-vaadin-jooq/skills": ["browserless-test", "hilla-test", "implement-hilla", "karibu-test"],
     "aiup-vaadin/skills": ["hilla-ui", "hilla-ui-test", "vaadin-e2e-test", "vaadin-flow-ui", "vaadin-flow-ui-test"]
