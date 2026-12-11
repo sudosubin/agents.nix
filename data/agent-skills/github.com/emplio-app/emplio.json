@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v1.4.61",
-  "version": "1.4.61",
-  "hash": "A33LNMzBLdyCToO1rS628Hjf2yEvuV9193/NOdCihUk=",
+  "rev": "refs/tags/v1.4.69",
+  "version": "1.4.69",
+  "hash": "Jvq9giZqjUK0ugFwYGg+TQ53IQ5sWkNAfbYGfWLqWqc=",
   "paths": {
-    ".claude/skills": ["evals", "new-integration"]
+    ".claude/skills": ["evals", "new-integration"],
+    "backend/skillset": ["agent-roles", "brand", "charts", "client-work", "documents", "google-files", "pdfs", "pictures", "skill-writing", "slides", "spreadsheets"]
   }
 }
