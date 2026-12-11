@@ -1,11 +1,13 @@
 {
-  "rev": "f9f28cdccbeb98bbdde010042ea9f525ca427c72",
-  "version": "0-unstable-2026-10-19",
-  "hash": "aR3hcqhK5HgxF3cxsUYYEj8se+9mlLZuiX1dGh8d4Wo=",
+  "rev": "9363a808805d1970ffafada6e5a7a3fae310b895",
+  "version": "0-unstable-2026-12-11",
+  "hash": "Y1Tu9g+UYMhzxNWq+ITWius+7N3pjDC2NG9UFSzXmdA=",
   "paths": {
-    "": ["lawve-ai"]
+    "": ["lawve-ai"],
+    "plugins/eu-ai-governance-werner-plutat": ["lexbeam"]
   },
   "plugins": {
-    "lawve-ai": ["."]
+    "lawve-ai": [".", "plugins/ai-governance-legal-anthropic", "plugins/arretiste-judiciaire-amaury-fouret", "plugins/bettercallclaude-federico-cesconi", "plugins/cocounsel-thomson", "plugins/commercial-legal-anthropic", "plugins/corporate-legal-anthropic", "plugins/droit-etrangers-social-el-ouertani-faouzi", "plugins/employment-legal-anthropic", "plugins/eu-ai-governance-werner-plutat", "plugins/hallinto-oikeus-aku-nikkola", "plugins/immateriaalioikeus-aku-nikkola", "plugins/insolvenssi-aku-nikkola", "plugins/ip-legal-anthropic", "plugins/julkiset-hankinnat-aku-nikkola", "plugins/juristi-aku-nikkola", "plugins/kaksikielisyys-aku-nikkola", "plugins/kiinteistot-ja-asuminen-aku-nikkola", "plugins/kilpailuoikeus-aku-nikkola", "plugins/kuluttajaoikeus-aku-nikkola", "plugins/lainvalmistelu-aku-nikkola", "plugins/lausunnot-aku-nikkola", "plugins/law-student-anthropic", "plugins/legal-builder-hub-anthropic", "plugins/legal-clinic-anthropic", "plugins/legal-data-hunter-skills-zacharie-laik", "plugins/legal-project-management-scott-margetts", "plugins/litigation-legal-anthropic", "plugins/mediation-competition-toolkit-seth-chandler", "plugins/outside-counsel-management-scott-margetts", "plugins/pankki-ja-rahoitus-aku-nikkola", "plugins/perhe-ja-perinto-aku-nikkola", "plugins/privacy-legal-anthropic", "plugins/product-legal-anthropic", "plugins/recherche-juridique-librejustice", "plugins/regulatory-legal-anthropic", "plugins/riidanratkaisu-aku-nikkola", "plugins/rikosoikeus-aku-nikkola", "plugins/rikosprosessi-aku-nikkola", "plugins/sopimukset-aku-nikkola", "plugins/tekoalysaantely-aku-nikkola", "plugins/tietosuoja-aku-nikkola", "plugins/tyooikeus-aku-nikkola", "plugins/ulkomaalaisoikeus-aku-nikkola", "plugins/verotus-aku-nikkola", "plugins/yhtiooikeus-aku-nikkola", "plugins/ymparisto-ja-kaavoitus-aku-nikkola"],
+    "plugins/eu-ai-governance-werner-plutat/lexbeam": ["plugins/eu-ai-governance-werner-plutat"]
   }
 }
