@@ -1,7 +1,7 @@
 {
-  "rev": "e08b7041a5e09890efba6bc9d1d273adc6515839",
-  "version": "0-unstable-2026-12-07",
-  "hash": "RAHqeRUJu5cN3vfY2cuGyyBLstE8hIoDEhLY5rWT93Y=",
+  "rev": "f45c7292c5f64009a3217e203c1174d50e4879ef",
+  "version": "0-unstable-2026-12-11",
+  "hash": "SlBlJzeslHDlewrEZ3YKdBQk44zknGxBl+HeGMhGsLk=",
   "paths": {
     ".claude/skills": ["acts", "acts-manager", "agent-skills", "assertions", "block-manager", "content-modules", "data-units", "effectors", "event-handlers", "events-manager", "general-coding", "globals-manager", "kernel", "kernel-lock", "linters", "modules", "multimodal-manager", "roles", "serialization", "snapshots", "sync-primitives", "tool-rights", "tools", "writing-guides"],
     "modules/archives/.skills": ["archives-basics", "archives-safety"],
@@ -13,6 +13,7 @@
     "modules/images/.skills": ["images-animation", "images-basics", "images-choosing-a-door", "images-color-diagnostics", "images-looking", "images-vector"],
     "modules/literature/.skills": ["fiction-anti-slop", "fiction-author-interiority", "fiction-causality", "fiction-chapter-room", "fiction-editorial-room", "fiction-events", "fiction-form-novel", "fiction-form-novella-turn", "fiction-form-poetry", "fiction-form-povest", "fiction-form-short-story", "fiction-line-edit", "fiction-page-style", "fiction-plot", "fiction-project", "fiction-psychology", "fiction-revision", "fiction-social-life", "fiction-voice", "fiction-world"],
     "modules/mcp_tools/.skills": ["mcp"],
+    "modules/roles/.skills": ["team-conflict-resolution"],
     "modules/skills/.skills": ["color-and-light", "naming", "python-scripting", "skill-sample", "writing-skills"],
     "modules/universal_access/.skills": ["universal-access-research"],
     "modules/video_audio/.skills": ["audio-reading-spectrogram", "audio-reading-text-spectrogram", "video-audio-basics", "video-audio-synthesis"]
