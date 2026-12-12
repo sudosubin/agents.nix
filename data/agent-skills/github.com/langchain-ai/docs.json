@@ -1,10 +1,10 @@
 {
-  "rev": "373e892c7ed5c738f52cc6073773917ad074ea0b",
+  "rev": "3fd3d8a0f74af89f8d8a466d0c6ce56887541e7a",
   "version": "0-unstable-2026-12-11",
-  "hash": "NW4F3IyZ93IwDI5fcbCfkwtgKyC4kf3Zu8rXdzzSPmg=",
+  "hash": "tIvkALf9hvowd0VfX1v63l6FY/FUPaq4TKznG4f5Vr4=",
   "paths": {
     ".agents/skills": ["add-docs-page", "docs-code-samples", "docs-edit", "docs-restructure", "docs-review", "docs-team-voice", "docs-tooling-notion", "submit-integration", "update-example-models", "update-integrations-prs", "verify-against-source"],
-    "docs-release-watch/skills": ["deepagents", "deepagents-code", "deepagentsjs", "openwiki", "release-research", "ship-docs-update"],
+    "docs-release-watch/skills": ["changelog-research", "deepagents", "deepagents-changelog", "deepagents-code", "deepagentsjs", "deepagentsjs-changelog", "langchain-changelog", "langchainjs-changelog", "langgraph-changelog", "langgraphjs-changelog", "managed-agents-changelog", "openwiki", "release-research", "ship-changelog-update", "ship-docs-update"],
     "src/.mintlify/skills": ["deep-agents", "langchain", "langgraph", "langsmith"],
     "src/code-samples/deepagents/skills": ["langgraph-docs", "write-timestamp"],
     "src/code-samples/langchain/skills": ["pandas-patterns"]
