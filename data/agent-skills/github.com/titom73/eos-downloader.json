@@ -1,0 +1,9 @@
+{
+  "rev": "refs/tags/v0.16.0",
+  "version": "0.16.0",
+  "hash": "U1q4F8F8lorpnSNYI5Uz6Rw9foy6U34e4r2x9meIGyw=",
+  "paths": {
+    ".agents/skills": ["bump-release", "run-checks"],
+    ".claude/skills": ["openspec-apply-change", "openspec-archive-change", "openspec-explore", "openspec-propose", "openspec-sync-specs", "openspec-update-change"]
+  }
+}
