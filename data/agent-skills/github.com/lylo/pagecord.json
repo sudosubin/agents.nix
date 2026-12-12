@@ -1,6 +1,8 @@
 {
-  "rev": "refs/tags/v1.0.0",
-  "version": "1.0.0",
-  "hash": "T5fXSyq4X53bGIaTvnbYFW/iJvbI0t2OpQ9w3718FU4=",
-  "paths": {}
+  "rev": "8819a3c29de6c19c4a5e1c0e94d01255a4746612",
+  "version": "1.0.0-unstable-2026-12-11",
+  "hash": "luGcoZESVw1tOsL0TsnHe+Ntyjhr0hhLwE9ux1lPEBg=",
+  "paths": {
+    ".agents/skills": ["ci", "code-review", "rails-best-practices-core"]
+  }
 }
