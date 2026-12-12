@@ -1,0 +1,24 @@
+{
+  "rev": "refs/tags/v0.6.4",
+  "version": "0.6.4",
+  "hash": "8wsJGrUmzspgpG99M/MVUNW0noJCd6bZo3Qm2HVpbfQ=",
+  "paths": {
+    ".agents/skills": ["android-build-windows", "browser-pixel-testing"],
+    ".claude/skills": ["console-test-data", "figma-cache", "local-pptx-source"],
+    "docs/integration/examples/feishu/skills": ["agenda-brief", "extract-action-items"],
+    "packages/automation/skills": ["automation-tasks"],
+    "packages/plugins/src/modules/authoring/agent-creator/skills": ["agent-creator"],
+    "packages/plugins/src/modules/authoring/agent-optimizer/skills": ["agent-optimizer"],
+    "packages/plugins/src/modules/authoring/authoring-guidance/skills": ["authoring-delivery", "authoring-evaluation", "authoring-requirements", "authoring-resources"],
+    "packages/plugins/src/modules/authoring/skill-creator/skills": ["skill-creator"],
+    "packages/plugins/src/modules/authoring/skill-optimizer/skills": ["skill-optimizer"],
+    "packages/plugins/src/modules/authoring/skills": ["create-agent", "create-plugin", "create-skill", "create-workflow", "keeco-creation", "keeco-package-assembly", "optimize-agent", "optimize-plugin", "optimize-skill", "optimize-workflow"],
+    "packages/plugins/src/modules/coding/skills": ["coding-development", "coding-git", "coding-requirements", "coding-review"],
+    "packages/plugins/src/modules/klein/compiler": ["engine"],
+    "packages/plugins/src/modules/klein/skills": ["web-app-workflow"],
+    "packages/plugins/src/modules/knowledge-subscription/skills": ["knowledge-subscription"],
+    "packages/plugins/src/modules/meeting/skills": ["meeting-actions", "meeting-issues", "meeting-requirements", "meeting-review"],
+    "packages/plugins/src/modules/memory/skills": ["linkeemem"],
+    "packages/plugins/src/modules/office/skills": ["excel-table", "finished-check", "official-doc", "report-pptx", "template-pptx", "theme-guide", "word-report"]
+  }
+}
