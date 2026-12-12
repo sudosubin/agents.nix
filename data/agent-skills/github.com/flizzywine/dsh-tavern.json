@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v3.5",
-  "version": "3.5",
-  "hash": "c8BGAUEwqtoZpw+d+7uJfUBRszcJX+OH5iCXgqJsx2w=",
+  "rev": "refs/tags/v3.6",
+  "version": "3.6",
+  "hash": "z5bszRP61oaElkeoqfFmGbge4/YjOW5aTu55879gcB8=",
   "paths": {
-    "presets/tavern-background/skills": ["character-design"],
-    "presets/tavern/skills": ["advanced-capabilities", "card-to-mvu", "create-card", "create-dsh-card", "create-skill", "create-writing-skill", "debug-card", "edit-card", "gentle-rewrite", "polish-card", "script-play", "stage", "tavern-plugin", "user-profile"],
-    "tavern-plugin/packages/dsh-tavern-image-bundled/skills": ["character-authoring", "image-prompt"]
+    "plugins/dsh-tavern/skills": ["dsh-card-workbench-setup", "dsh-tavern-cli", "dsh-tavern-contribute", "dsh-tavern-mods", "dsh-tavern-playtest", "dsh-tavern-plugin"],
+    "presets/tavern/skills": ["card-to-mvu", "card-to-program-driven", "create-card", "create-dsh-card", "create-skill", "create-writing-skill", "debug-card", "edit-card", "polish-card", "script-play", "stage", "tavern-plugin"],
+    "tavern-plugin/packages/dsh-tavern-STcontext/lib/skills": ["stcontext-preset"],
+    "tavern-plugin/packages/dsh-tavern-image-bundled/skills": ["image-prompt"]
   }
 }
