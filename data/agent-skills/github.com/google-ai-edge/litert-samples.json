@@ -1,0 +1,11 @@
+{
+  "rev": "d9eed32dae19a6a5770a2d675973811cea944033",
+  "version": "0-unstable-2026-12-11",
+  "hash": "r1fk/kmDShO/PEf0PVtPsjMGsq6HbaKS29WsXkdIjMk=",
+  "paths": {
+    "samples/litert/flutter/assets/seed_skills": ["current-time", "device-info"],
+    "skills": ["accuracy-safe-quantization", "benchmark-on-ddp", "compiled-model-app-scaffolding", "gpu-clean-conversion", "litert-compiled-model-migration", "litert-conversion-workflow", "litert-google-tensor", "omni", "on-device-verification"],
+    "skills/android": ["litert-lm", "litert-runtime"],
+    "skills/flutter": ["litert-flutter-app", "litert-flutter-tflite"]
+  }
+}
