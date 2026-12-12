@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v1.10.0",
-  "version": "1.10.0",
-  "hash": "UL6UAU/a8MZGcI3sjlFJDLdnZiakEUivMNIXj4clRKQ=",
+  "rev": "refs/tags/v1.11.0",
+  "version": "1.11.0",
+  "hash": "zxktBpTgjGVmTCkr3vlbwBLPwx9jfqMjGDCOyynUBfc=",
   "paths": {
     "": ["volcengine-skills"]
   },
   "plugins": {
-    "volcengine-skills": ["plugins/volcengine-ark", "plugins/volcengine-containers-middleware", "plugins/volcengine-core", "plugins/volcengine-database", "plugins/volcengine-identity-access-control", "plugins/volcengine-network", "plugins/volcengine-security", "plugins/volcengine-service-support", "plugins/volcengine-storage"]
+    "volcengine-skills": ["plugins/volcengine-ark", "plugins/volcengine-containers-middleware", "plugins/volcengine-core", "plugins/volcengine-database", "plugins/volcengine-ecs-compute", "plugins/volcengine-identity-access-control", "plugins/volcengine-network", "plugins/volcengine-opc", "plugins/volcengine-security", "plugins/volcengine-service-support", "plugins/volcengine-storage"]
   }
 }
