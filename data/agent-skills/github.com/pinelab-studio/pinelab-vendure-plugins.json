@@ -1,6 +1,8 @@
 {
-  "rev": "refs/tags/v7.2.6",
-  "version": "7.2.6",
-  "hash": "VbPZAC6SIgCarxEub14iXP7DZB4ltvsSGFlou97DbkQ=",
-  "paths": {}
+  "rev": "c9affac1f68376c61606f4700dd40b6079d3da7c",
+  "version": "7.2.6-unstable-2026-12-12",
+  "hash": "1bB9v8spGuNxclx82WCRw8Co+tP3nIP8BQR6WsTUFXw=",
+  "paths": {
+    ".agents/skills": ["pl-best-practices", "pl-implement", "pl-refine", "pl-retro", "pl-review"]
+  }
 }
