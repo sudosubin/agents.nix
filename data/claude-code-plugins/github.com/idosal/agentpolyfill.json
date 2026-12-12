@@ -1,8 +1,9 @@
 {
-  "rev": "51c68cb2b5df798fcb29b7167b05470ceae1abb4",
+  "rev": "ad4af118bc15d6649c8344aedcf9738f817f964d",
   "version": "0-unstable-2026-12-10",
-  "hash": "H/THtKfizuYc3xIe7oTtwckCnMobqkuDhw5RkHzxfsA=",
+  "hash": "IbeiDbZHblbvgZ6EFc9KbS+4qRPSUgCzTRuGBGt1iSw=",
   "paths": {
+    "examples/plugin-with-polyfill": ["claude-code"],
     "plugins": ["agent-polyfill", "grok-bot", "grok-bot-events-cloud", "polyfill-author"],
     "polyfills/apps/claude-code": ["mod"]
   }
