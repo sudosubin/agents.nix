@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v1.23.0",
-  "version": "1.23.0",
-  "hash": "naZltn6aQijF0JUJ+Dw6SoeYRkzKbkkJBWcOsfnHaK0=",
+  "rev": "refs/tags/v1.24.0",
+  "version": "1.24.0",
+  "hash": "phj7w3TvhtlGCGdLoCcZxs3OQClSRoy9E/o8lU4Gkpg=",
   "paths": {
     ".agents/skills": ["spectra-apply", "spectra-archive", "spectra-ask", "spectra-audit", "spectra-debug", "spectra-discuss", "spectra-ingest", "spectra-propose"],
-    "plugin/skills": ["archive-event", "calendar-management", "troubleshoot-tcc"]
+    "plugin/skills": ["archive-event", "calendar-management", "event-modules", "itinerary-check", "quota", "troubleshoot-tcc"]
   }
 }
