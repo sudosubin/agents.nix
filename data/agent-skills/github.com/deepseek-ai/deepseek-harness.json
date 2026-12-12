@@ -1,17 +1,19 @@
 {
-  "rev": "da0d9842537f4ce472691d53ad9467eaa5a0b0a8",
-  "version": "0-unstable-2026-12-05",
-  "hash": "jg4NGpc3MJT919GAw75h5g9BPLPAgf2VxPPyLK330tg=",
+  "rev": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90",
+  "version": "0-unstable-2026-12-11",
+  "hash": "vuviwCd0iCV/vj0y4ZZ0Rm2yfRy9kJBCrc3skBuStcg=",
   "paths": {
-    ".agents/skills": ["agent-experience", "cordis-styling-nitpicking", "dsh-archive-agent-notes", "dsh-ci-test-reliability", "dsh-client-ui-ux", "dsh-code-review", "dsh-create-upgrade-guide", "dsh-cua-macos-signing", "dsh-doc-writing", "dsh-error-handling", "dsh-find-simplifications", "dsh-merging-stacked-prs", "dsh-official-plugin-artwork", "dsh-pr-description", "dsh-pre-push-checks", "dsh-prose-standard", "dsh-responsive-ui", "dsh-session-projection", "dsh-speed-up-perf", "dsh-translate-docs", "dsh-trim-cot-leakage", "record-browser-gif"],
+    ".agents/skills": ["agent-experience", "cordis-styling-nitpicking", "dsh-archive-agent-notes", "dsh-ci-test-reliability", "dsh-client-ui-ux", "dsh-code-review", "dsh-create-upgrade-guide", "dsh-cua-macos-signing", "dsh-doc-writing", "dsh-error-handling", "dsh-find-simplifications", "dsh-merging-stacked-prs", "dsh-official-plugin-artwork", "dsh-pr-description", "dsh-pre-push-checks", "dsh-prose-standard", "dsh-public-content-check", "dsh-responsive-ui", "dsh-session-projection", "dsh-speed-up-perf", "dsh-translate-docs", "dsh-trim-cot-leakage", "record-browser-gif"],
     "packages/connector/dingtalk/skills": ["dingtalk"],
     "packages/connector/feishu/skills": ["feishu"],
     "packages/connector/tencent-meeting/skills": ["tencent-meeting"],
     "packages/connector/wecom/skills": ["wecom"],
+    "packages/experimental/inspector/skills": ["inspector-trace"],
     "packages/preset/agent-preset/skills": ["dsh-doc", "dsh-upgrade-plugin"],
     "packages/sandbox/sandbox-windows-acl/assets": ["diagnose-windows-sandbox-acl"],
     "packages/skill/skill-office/assets": ["office"],
     "snapshots/session/dingtalk-skills/workspace/dws-skills": ["dingtalk-shared"],
+    "snapshots/session/host-named-context/workspace/.agents/skills": ["host-notes"],
     "snapshots/session/skill-load/workspace/.dsh/skills": ["editing-cordis-compositions", "model-only-skill", "snapshot-skill", "user-only-skill"]
   }
 }
