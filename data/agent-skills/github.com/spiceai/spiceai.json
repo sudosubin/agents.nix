@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v2.4.3",
-  "version": "2.4.3",
-  "hash": "GX+Yg6Spk9wKDsEqlVHKswPD2HelsXS4QVP6A0wD9wU=",
+  "rev": "refs/tags/v2.4.4",
+  "version": "2.4.4",
+  "hash": "xVLBBZQUnt6X4FEPyi9O/peYbZ0zkfthmzuST1A1xWE=",
   "paths": {
-    ".agents/skills": ["verify-cayenne-fts-restart", "verify-cli-tls", "verify-refresh-request-body", "verify-tls-reload"],
+    ".agents/skills": ["verify-cayenne-fts-restart", "verify-cli-tls", "verify-debezium-change-decode", "verify-flightsql-result-schema", "verify-fts-and-not", "verify-fts-searcher-at-exec", "verify-refresh-request-body", "verify-secret-error-redaction", "verify-tls-reload", "verify-v1-sql-json-body"],
     ".cursor/skills": ["verify-cayenne-concurrent-update"]
   }
 }
