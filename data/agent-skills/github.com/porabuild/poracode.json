@@ -1,0 +1,18 @@
+{
+  "rev": "0115f05f48d115f2ce0412b2f87fc487906c6a86",
+  "version": "0-unstable-2026-12-12",
+  "hash": "PuVdx78VbonZWOgnXWEm61rH7Cga53xpRe3SwQSNVzU=",
+  "paths": {
+    ".agents/skills": ["add-provider", "address-pr-feedback", "android-design-foundations", "android-foldable-design", "android-phone-design", "android-tablet-design", "app-controls-parity", "apple-hig-foundations", "apple-ios-design", "apple-ipados-design", "apple-iphone-duo-design", "commit", "finalize", "heroui-react", "interactive-testing", "mobile-apps", "news-line", "provider-chat-smoke", "pull-request", "release-notes", "supported-version-update", "verify"],
+    "resources/plugins/app-controls/skills": ["app-controls", "create-pr"],
+    "resources/plugins/browser-tools/skills": ["browser-control", "web-app-verification"],
+    "resources/plugins/chrome-tools/skills": ["chrome-control", "signed-in-research"],
+    "resources/plugins/computer-use/skills": ["computer-use", "desktop-app-testing"],
+    "resources/plugins/devices/skills": ["device-control"],
+    "resources/plugins/github/skills": ["ci-debug", "github", "publish-changes", "review-follow-up"],
+    "resources/plugins/outlook/skills": ["meeting-prep", "outlook-calendar", "outlook-email"],
+    "resources/plugins/subagent-delegation/skills": ["parallel-review", "subagent-delegation"],
+    "resources/plugins/terminal/skills": ["terminal-inspection"],
+    "resources/skills": ["skill-creator-poracode"]
+  }
+}
