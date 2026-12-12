@@ -1,0 +1,12 @@
+{
+  "rev": "refs/tags/v0.0.1",
+  "version": "0.0.1",
+  "hash": "l7NQGe2au1F1Qaglaz5g3QyIqVGF2X9CBkMJ/XLH5J8=",
+  "paths": {
+    "packages/host/src/test-fixtures/claude-plugin/skills": ["claude-canary"],
+    "packages/host/src/test-fixtures/codex-plugin/skills": ["codex-canary"],
+    "packages/host/src/test-fixtures/wevir-plugin/skills": ["package-canary"],
+    "prompts/plugins": ["chrome", "computer-use", "in-app-browser"],
+    "prompts/skills": ["imagegen", "skill-creator"]
+  }
+}
