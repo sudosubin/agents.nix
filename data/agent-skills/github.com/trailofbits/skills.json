@@ -1,7 +1,7 @@
 {
-  "rev": "149d7b21f4067765b82e67029730b42d228ef4b4",
-  "version": "0-unstable-2026-11-12",
-  "hash": "8NBnk9sFW1IMkd+qmTvLKweh3CkeJaALEZBLs3GaxlM=",
+  "rev": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+  "version": "0-unstable-2026-12-10",
+  "hash": "ew/kU7S/xbXe/7GNb1caiPRzaKhKahKYVgowDgnuzZI=",
   "paths": {
     "plugins/agentic-actions-auditor/skills": ["agentic-actions-auditor"],
     "plugins/audit-context-building/skills": ["audit-context-building"],
@@ -24,6 +24,7 @@
     "plugins/github-triage/skills": ["github-triage"],
     "plugins/goal-prompt/skills": ["goal-prompt"],
     "plugins/let-fate-decide/skills": ["let-fate-decide"],
+    "plugins/migrate-orjson-to-meteorjson/skills": ["migrate-orjson-to-meteorjson"],
     "plugins/modern-cpp/skills": ["modern-cpp"],
     "plugins/modern-python/skills": ["modern-python"],
     "plugins/mutation-testing/skills": ["mutation-testing"],
