@@ -1,10 +1,9 @@
 {
-  "rev": "refs/tags/@westpac/ui@1.21.0",
-  "version": "1.21.0",
-  "hash": "rqosCu2DUwsP4/tc0S1yEUlLdhAqogxKYSDxTU1pAHo=",
+  "rev": "refs/tags/@westpac/ui@1.22.2",
+  "version": "1.22.2",
+  "hash": "PysD7wBimessT7Yma5YTdltov7Z1Zu9lf3rG080WZkY=",
   "paths": {
-    ".agents/skills": ["vercel-react-best-practices", "web-design-guidelines"],
-    ".agents/skills/consumer": ["installing-westpac-ui", "migrating-to-westpac-ui-v1", "using-westpac-ui"],
-    "packages/ui/.agents/skills": ["creating-gel-component", "reviewing-gel-component", "writing-gel-tests"]
+    "packages/ui/.agents/skills": ["creating-gel-component", "reviewing-gel-component", "writing-gel-tests"],
+    "packages/ui/skills": ["installing-westpac-ui", "migrating-to-westpac-ui-v1", "using-westpac-ui"]
   }
 }
