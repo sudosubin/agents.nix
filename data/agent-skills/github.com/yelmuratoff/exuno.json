@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/0.50.2",
-  "version": "0.50.2",
-  "hash": "OPVI9LwXhtYZOGOzZAA3dQ23MLpheHEoxjwUFNaIUIk=",
+  "rev": "refs/tags/0.51.1",
+  "version": "0.51.1",
+  "hash": "cUbf7C/WanPQlMaicusFK247j5nyTCfR+L4R+9v8+oo=",
   "paths": {
     ".ai/src/skills": ["add-tool", "comments", "commit", "debug", "fix-issue", "prompt-engineering", "refactor", "release", "review"],
     "lib/templates/base-src/skills": ["exuno", "memory-review"],
-    "lib/templates/skills": ["humanizer"]
+    "lib/templates/skills": ["humanizer"],
+    "lib/templates/tasks/src/skills": ["long-task"]
   }
 }
