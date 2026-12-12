@@ -1,6 +1,10 @@
 {
-  "rev": "refs/tags/v2.0.0",
-  "version": "2.0.0",
-  "hash": "ZdEOnNJC/1qg/rgxA2Nk5HujP/zrpB71x4bHXqefR1k=",
-  "paths": {}
+  "rev": "8aaf932e449c62186fc1ee5fde0939cc60b3c86c",
+  "version": "2.0.0-unstable-2026-12-11",
+  "hash": "sFNw3d5h1pvMRFTcTFiUojMyE5qGQcTlbqMP5N8wkzc=",
+  "paths": {
+    ".agents/skills": ["dotfiles", "dotfiles-tasks", "nvim", "openspec", "openspec-apply-change", "openspec-archive-change", "openspec-explore", "openspec-propose", "openspec-sync-specs"],
+    "packages/agents/skills": ["agent-browser", "agents-sdk", "cloudflare", "cloudflare-email-service", "commit-message", "commit-shape", "copy-for-slack", "durable-objects", "fastmail-email", "ham2k-issue", "jj", "jj-commit", "jj-pr", "leaf", "leaf-config", "leaf-plan", "leaf-review", "leaf-sim", "pr-description", "pr-land", "pr-review", "pr-stack-maintain", "repo-setup", "rex", "rtk-evaluate", "rwjblue-mode", "sandbox-sdk", "severity-scale", "task", "turnstile-spin", "web-perf", "workers-best-practices", "wrangler"],
+    "packages/codex/skills": ["release-jj-workflows"]
+  }
 }
