@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v1.10.8",
-  "version": "1.10.8",
-  "hash": "4784m5UVtGLIP7HW6r2CodftT9d3u1hr5ZFyeP/DYTU=",
+  "rev": "refs/tags/v1.10.9",
+  "version": "1.10.9",
+  "hash": "1PmSVE2k8yfyqzHyKAaTm0onsgC+ALV87fe3Uai1xRk=",
   "paths": {
-    ".agents/skills": ["stack-preview", "verify-vicoa"],
+    ".agents/skills": ["stack-preview", "trim-comments", "verify-vicoa"],
     "skills": ["live-preview", "vicoa-cli", "vicoa-plugins"]
   }
 }
