@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v0.6.0",
-  "version": "0.6.0",
-  "hash": "LdZsnZX3SBdKim8MmFUAOUlN2ty8ZaY8djZwl4vqMxA=",
+  "rev": "refs/tags/v0.7.0",
+  "version": "0.7.0",
+  "hash": "p+QNxlW2M5vO3OTOFN1Lc25P0T8PlrNapkWI7MxgAeA=",
   "paths": {
     ".agents/skills": ["selune"],
     "plugins": ["moonbit-agentic-skill"],
-    "skills": ["coordinator", "crypto-assurance", "halmos", "humanizer", "moonbit", "selunecraftqa", "spec", "warden"],
+    "skills": ["bootstrap", "coordinator", "crypto-assurance", "halmos", "humanizer", "mars-drafting", "moonbit", "selunecraftqa", "spec", "warden"],
     "skills/jenevelle-v4": ["anim-blocking-to-polish", "anim-camera-cinematography", "anim-director", "anim-lighting-lookdev", "anim-locomotion", "anim-principles", "anim-secondary-physics", "anim-spacing-curves", "blender-pipeline", "facial-lipsync", "mocap-cleanup-retarget", "moonbit-webgpu-engine", "rig-and-skin", "vfx-particles-tsl", "voxel-stylized-anim", "web-runtime-capture"]
   }
 }
