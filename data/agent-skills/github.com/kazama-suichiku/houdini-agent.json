@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v3.1.4",
-  "version": "3.1.4",
-  "hash": "sY03CWzJCp9ctlJtWiTB1DMyRpfHgxPrxhGYswqqDUk=",
+  "rev": "refs/tags/v3.1.5",
+  "version": "3.1.5",
+  "hash": "bPKcutLE2qf1QKPOEgovqxCjYmodNVCac2eplYIvwGc=",
   "paths": {
     "houdini_agent/plugins/core/skills": ["agent-runtime", "community-publish", "memory-consolidate", "meshy-3d-workflow"],
     "houdini_agent/plugins/houdini/skills": ["copernicus", "crowds", "curves-sweep", "dop-simulation", "expressions-channels", "flip-ocean", "game-asset-pipeline", "game-engine-export", "groom", "hda-authoring", "houdini-python-common", "kinefx", "labs-geometry-fx", "labs-nodes", "labs-photogrammetry", "labs-render-materials", "labs-terrain-biome", "labs-tops-pipeline", "labs-uv-texturing", "ml-tools", "muscles-tissue", "pyro", "rbd-destruction", "render-preview", "scene-panel", "shading-materials", "solaris-usd", "sop-attributes", "sop-deform-animation", "sop-modeling", "sop-particles", "sop-scatter-copy", "sop-volumes-vdb", "terrain-heightfield", "tops-pdg", "uv-native", "vellum", "vex-language"],
+    "houdini_agent/plugins/unity/skills": ["unity-animation", "unity-build", "unity-debug", "unity-editor-core", "unity-import", "unity-lighting", "unity-materials", "unity-scripting", "unity-shaders", "unity-terrain", "unity-timeline", "unity-ui", "unity-vfx"],
     "houdini_agent/plugins/unreal/skills": ["ue-3c", "ue-animation", "ue-blueprint", "ue-cpp", "ue-debug", "ue-editor-core", "ue-geometry-script", "ue-import", "ue-landscape", "ue-lighting-render", "ue-materials", "ue-mesh", "ue-niagara", "ue-pcg", "ue-render-debug", "ue-scene-panel", "ue-sequencer", "ue-umg", "ue-world"]
   }
 }
