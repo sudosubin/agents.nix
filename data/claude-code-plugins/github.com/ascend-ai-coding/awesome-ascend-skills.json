@@ -1,16 +1,16 @@
 {
-  "rev": "dc662c0f2300fef05a386557afe29a2857fff78a",
-  "version": "0-unstable-2026-12-11",
-  "hash": "xZaGeu/bmtkDKP2Duw/JOO7eJrCwepYsuXBz6qVKFsM=",
+  "rev": "53ffa5805a389e4dfaf225d2ea41b7aaeda24bfc",
+  "version": "0-unstable-2026-12-12",
+  "hash": "/ehMszZ8vFMfnO/SF1eC0VZhBv7hIj9pSlDG+8tb/GY=",
   "paths": {
     "": ["."],
     "skills/agent-tools": ["gitcode-merge-flow", "github-issue-rca", "github-issue-summary", "tech-docs-guard", "vllm-daily-pr-issue-tracker"],
-    "skills/base": ["ascend-avi-vnpu", "ascend-dmi", "ascend-docker", "ascend-env-doctor", "npu-docker-launcher", "npu-smi", "remote-npu-test", "remote-server-guide", "torch_npu"],
-    "skills/inference": ["ais-bench", "ascend-migration-analysis", "ascend-pure-p-slo-tuning", "atc-model-converter", "decode-min-concurrency", "inferencex-report", "migration-ascend-torchnpu-skills", "npu-torchair-infer", "pure-decode-slo-tuning", "vllm-ascend", "vllm-ascend-server", "vllm-bench-serve", "wan-ascend-adaptation"],
+    "skills/base": ["ascend-avi-vnpu", "ascend-dma-diagnose", "ascend-dmi", "ascend-docker", "ascend-env-doctor", "npu-docker-launcher", "npu-smi", "remote-npu-test", "remote-server-guide", "torch_npu"],
+    "skills/inference": ["ais-bench", "ascend-migration-analysis", "ascend-pure-p-slo-tuning", "atc-model-converter", "decode-min-concurrency", "fp8-kv-runtime-triage", "inferencex-report", "migration-ascend-torchnpu-skills", "npu-torchair-infer", "pure-decode-slo-tuning", "vllm-ascend", "vllm-ascend-server", "vllm-bench-serve", "wan-ascend-adaptation"],
     "skills/inference/diffusers-ascend": ["diffusers-ascend-env-setup"],
     "skills/inference/inference-precision": ["inference-precision-tensor-dump-compare"],
     "skills/ops": ["ascend-opplugin", "ascendc", "npu-op-benchmark", "torch-op-validation", "triton-ascend-migration"],
     "skills/profiling": ["fusion-operator-identification-and-replacement", "mindspeed-llm-train-profiler", "mindspeed-mm-train-profiler", "msprof-collection", "pytorch-profiling-collection", "request-batch-tracing", "training-mfu-calculator"],
-    "skills/training": ["hccl-test", "rl-msprobe", "torch-npu-comm-test", "verl-quickstart", "verl-veomni-multinode"]
+    "skills/training": ["hccl-test", "rl-msprobe", "tcpstore-debug", "torch-npu-comm-test", "verl-quickstart", "verl-veomni-multinode"]
   }
 }
