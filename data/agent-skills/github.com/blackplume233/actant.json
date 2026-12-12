@@ -1,0 +1,9 @@
+{
+  "rev": "refs/tags/v0.5.0",
+  "version": "0.5.0",
+  "hash": "2H3MomIbKneXe3cu9STtuUtEvYABCtwCmje5PqjRv04=",
+  "paths": {
+    ".agents/skills": ["canvas-manager", "codex-loop", "git-commit", "issue-manager", "pr-handler", "pr-watcher", "project-reviewer", "qa-engineer", "qa-monitor", "trellis-command-router", "wiki-updater"],
+    "examples/actant-hub/skills": ["asset-registry", "capacity-monitor", "cleanup-policy", "code-generation", "context-assessment", "contribution-policy", "conversation-management", "evolution-report", "guided-setup", "intent-routing", "interactive-tutorial", "knowledge-synthesis", "lifecycle-policy", "memory-governance", "migration-engine", "pr-management", "resource-scan", "rollback-strategy", "self-bootstrap", "self-diagnosis", "self-repair", "source-evaluation", "task-delegation", "version-check", "web-research"]
+  }
+}
