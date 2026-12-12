@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v1.5.0",
-  "version": "1.5.0",
-  "hash": "EWOagy11l7GHrDrBpDYCMlmrPYMEi0OzAI1RUj/n77Y=",
+  "rev": "refs/tags/v1.5.1",
+  "version": "1.5.1",
+  "hash": "iZtraxA8hOCX2oPt2nlZUXPQABsDKIKKbT5CwuSY6LQ=",
   "paths": {
-    ".agents/skills": ["webcrawl-crawl", "webcrawl-deal-watch", "webcrawl-jobs-leads", "webcrawl-learn-topic", "webcrawl-protected-sites", "webcrawl-real-estate", "webcrawl-research-corpus", "webcrawl-ticket-watch"],
+    ".agents/skills": ["webcrawl-aeo-audit", "webcrawl-agent-readiness", "webcrawl-broken-links", "webcrawl-competitor-research", "webcrawl-crawl", "webcrawl-deal-watch", "webcrawl-docs-ingest", "webcrawl-jobs-leads", "webcrawl-learn-topic", "webcrawl-llms-txt", "webcrawl-page-monitor", "webcrawl-pq-readiness", "webcrawl-protected-sites", "webcrawl-real-estate", "webcrawl-research-corpus", "webcrawl-seo-audit", "webcrawl-site-compliance", "webcrawl-ticket-watch", "webcrawl-web-search"],
     "plugins/chatgpt/skills": ["get-started"]
   }
 }
