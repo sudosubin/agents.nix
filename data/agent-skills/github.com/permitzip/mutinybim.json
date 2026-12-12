@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.2.272",
-  "version": "0.2.272",
-  "hash": "lxaxYVz2Spb4DMuuo7DScwaLu3NQ+AgH76HeZgb/QSI=",
+  "rev": "refs/tags/v0.2.282",
+  "version": "0.2.282",
+  "hash": "RS3R6vDk9+nwRRQrb+JSTmpawDraFU/cepM/+LprTmE=",
   "paths": {
+    ".agents/skills": ["feature-qc", "kernel-lens"],
     "packages/bim-plugin/skills": ["mutinybim", "mutinybim-calcs", "mutinybim-coordination", "mutinybim-drafting", "mutinybim-ducts-pipes", "mutinybim-electrical", "mutinybim-groups-phases", "mutinybim-model", "mutinybim-parts", "mutinybim-plumbing", "mutinybim-schedules", "mutinybim-views-sheets"]
   }
 }
