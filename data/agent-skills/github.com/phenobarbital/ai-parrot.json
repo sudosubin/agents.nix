@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/2.3.0",
-  "version": "2.3.0",
-  "hash": "i3qEAyR8Qhj1X4CoPRwB1THfbMMQ2fRo4711MvZwoPs=",
+  "rev": "refs/tags/3.0.0",
+  "version": "3.0.0",
+  "hash": "KEupwHr7nQW1QN6lJG21GuGlnvYYJFRl4m87skcL0U8=",
   "paths": {
     ".agent/skills": ["agent-browser", "bookstore", "budget-dashboard", "budget-narrative", "code-review", "codex-specifications", "cython-extensions", "data-storytelling", "database-schema-validator", "docstring", "git-commit-formatter", "json-to-pydantic", "license-header-adder", "meta-prompting", "parrot-scaffold-tool", "parrot-wiki", "production-dockerfile", "python-standards", "reverse-engineering-api", "rust-pyo3-function", "skill-creator", "worktree-management"],
     ".agent/skills/meta-prompting": ["analyze-complexity", "assess-quality", "extract-context", "meta-prompt-iterate"],
@@ -10,8 +10,10 @@
     "agents/fireflies_insights/skills": ["meeting-insights"],
     "agents/flex_dashboard/skills": ["flex-narrative", "infographic", "widget"],
     "agents/odoo_agent/skills": ["install-odoo-module", "structured-operation-response"],
+    "agents/ontology_agent/skills": ["employee-directory", "finance-analysis", "jira-operations", "labor-management"],
     "agents/pokemon_finance/skills": ["pnl_contract_summary"],
     "packages/ai-parrot-server/ui/docs": ["svelte5-structural"],
+    "packages/ai-parrot-tools/src/parrot_tools/a2ui_authoring/skills": ["parrot-a2ui-authoring"],
     "packages/ai-parrot/src/parrot/bots/studio/skills": ["agent-builder", "kb-writer", "skill-writer"]
   }
 }
