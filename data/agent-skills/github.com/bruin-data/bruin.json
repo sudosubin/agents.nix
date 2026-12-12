@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.11.850",
-  "version": "0.11.850",
-  "hash": "l1lgy5e0SH+Iej6PJCxtf7zb4mPA3HZaFlTRCGbgwak=",
+  "rev": "refs/tags/v0.11.851",
+  "version": "0.11.851",
+  "hash": "YES1tHyXPLsArEK+5ZA+Nxn/6B55y3XyYnwLzi7JzxE=",
   "paths": {
     ".agents/skills": ["add-ingestr-source", "create-dashboard", "humanizer", "record-vhs-demo", "ultra-review"],
-    "skills": ["bruin-semantic-layer", "duplicate-investigate", "freshness-check", "maintenance-action", "pipeline-diagnose", "quality-check-investigate", "schema-drift-check"],
+    "skills": ["bruin-semantic-layer", "duplicate-investigate", "freshness-check", "maintenance-action", "move-secrets-to-1password", "pipeline-diagnose", "quality-check-investigate", "schema-drift-check"],
     "templates/migration-fivetran/.agents/skills": ["bruin-fivetran-migrator"]
   }
 }
