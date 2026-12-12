@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v0.46.1",
+  "version": "0.46.1",
+  "hash": "D3gijabL+XwjTstMTF+jO+cGfusAZ/y76fZykhBPHwo=",
+  "paths": {
+    ".agents": ["rust-guidelines"],
+    ".agents/skills": ["contribute", "coordinate", "deliver-issue", "gates", "github-workflow", "merge-advance", "milestone", "milestone-review", "plan-phase", "pr-handoff", "release"],
+    "crates/knowledge/src": ["agent_skill"],
+    "runtime-packages/hermes/operator/skills": ["pohunek"]
+  }
+}
