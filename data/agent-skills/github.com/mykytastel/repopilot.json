@@ -1,8 +1,8 @@
 {
-  "rev": "refs/tags/v0.29.0",
-  "version": "0.29.0",
-  "hash": "GSQsJPMbtHlTesc/rEBi78XdvSPxhhv//sdXbW12TZU=",
+  "rev": "refs/tags/v0.30.0",
+  "version": "0.30.0",
+  "hash": "k5i8SXv6rk7DAV2OCTEKAltRwfGN26Zv/OZrcoycETU=",
   "paths": {
-    "integrations/claude-code/repopilot/skills": ["review-session"]
+    "integrations/claude-code/repopilot/skills": ["handoff-change", "prepare-change", "review-session", "verify-change"]
   }
 }
