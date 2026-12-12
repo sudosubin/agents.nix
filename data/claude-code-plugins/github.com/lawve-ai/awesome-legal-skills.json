@@ -1,8 +1,10 @@
 {
-  "rev": "f9f28cdccbeb98bbdde010042ea9f525ca427c72",
-  "version": "0-unstable-2026-10-19",
-  "hash": "aR3hcqhK5HgxF3cxsUYYEj8se+9mlLZuiX1dGh8d4Wo=",
+  "rev": "9363a808805d1970ffafada6e5a7a3fae310b895",
+  "version": "0-unstable-2026-12-11",
+  "hash": "Y1Tu9g+UYMhzxNWq+ITWius+7N3pjDC2NG9UFSzXmdA=",
   "paths": {
-    "": ["."]
+    "": ["."],
+    "plugins": ["ai-governance-legal-anthropic", "arretiste-judiciaire-amaury-fouret", "bettercallclaude-federico-cesconi", "cocounsel-thomson", "commercial-legal-anthropic", "corporate-legal-anthropic", "droit-etrangers-social-el-ouertani-faouzi", "employment-legal-anthropic", "eu-ai-governance-werner-plutat", "hallinto-oikeus-aku-nikkola", "immateriaalioikeus-aku-nikkola", "insolvenssi-aku-nikkola", "ip-legal-anthropic", "julkiset-hankinnat-aku-nikkola", "juristi-aku-nikkola", "kaksikielisyys-aku-nikkola", "kiinteistot-ja-asuminen-aku-nikkola", "kilpailuoikeus-aku-nikkola", "kuluttajaoikeus-aku-nikkola", "lainvalmistelu-aku-nikkola", "lausunnot-aku-nikkola", "law-student-anthropic", "legal-builder-hub-anthropic", "legal-clinic-anthropic", "legal-data-hunter-skills-zacharie-laik", "legal-project-management-scott-margetts", "litigation-legal-anthropic", "mediation-competition-toolkit-seth-chandler", "outside-counsel-management-scott-margetts", "pankki-ja-rahoitus-aku-nikkola", "perhe-ja-perinto-aku-nikkola", "privacy-legal-anthropic", "product-legal-anthropic", "recherche-juridique-librejustice", "regulatory-legal-anthropic", "riidanratkaisu-aku-nikkola", "rikosoikeus-aku-nikkola", "rikosprosessi-aku-nikkola", "sopimukset-aku-nikkola", "tekoalysaantely-aku-nikkola", "tietosuoja-aku-nikkola", "tyooikeus-aku-nikkola", "ulkomaalaisoikeus-aku-nikkola", "verotus-aku-nikkola", "yhtiooikeus-aku-nikkola", "ymparisto-ja-kaavoitus-aku-nikkola"],
+    "plugins/droit-etrangers-social-el-ouertani-faouzi": ["com.anthropic.claude-code"]
   }
 }
