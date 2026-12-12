@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.7.5",
-  "version": "0.7.5",
-  "hash": "zIr37Q230JzN9LvyOU/7kNpotwAHrcLIjqLc9mRhScI=",
+  "rev": "refs/tags/v0.8.2",
+  "version": "0.8.2",
+  "hash": "JY3qiOnEscZnkgH4hAhAX4efJkWpVDEfRT34XJEnWTo=",
   "paths": {
+    "extensions/delivery/templates/skill-resources": ["code-simplifier", "playwright-cli", "tdd"],
     "skills": ["archify", "fireworks-tech-graph", "sd", "speckit-delivery"]
   }
 }
