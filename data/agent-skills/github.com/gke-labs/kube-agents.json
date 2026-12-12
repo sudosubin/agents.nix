@@ -1,14 +1,6 @@
 {
-  "rev": "refs/tags/0.55.0",
-  "version": "0.55.0",
-  "hash": "9JdPTWSfrGpoRHbYhNeGoHdt+58sX9fX23xZHQPNuEk=",
-  "paths": {
-    ".agents/skills": ["edit-mirrored-skill", "eval-fix-loop", "install-kube-agents", "review-address-feedback", "review-adversarial", "review-chat-ux", "review-docs-drift", "review-preflight", "review-security-k8s-admission", "review-security-k8s-agents-audit-logs", "review-security-k8s-agents-credentials", "review-security-k8s-agents-data-exfil", "review-security-k8s-agents-firewall", "review-security-k8s-agents-main", "review-security-k8s-agents-prompt-injection", "review-security-k8s-agents-sandbox", "review-security-k8s-gateway", "review-security-k8s-main", "review-security-k8s-namespaces", "review-security-k8s-network", "review-security-k8s-nodes", "review-security-k8s-pod", "review-security-k8s-rbac", "review-security-k8s-service-accounts", "review-security-k8s-storage", "review-security-k8s-understand", "skill-review", "uninstall-kube-agents", "update-kubectl-cost-table", "upgrade-kube-agents"],
-    "a2a/persona/platform/skills": ["a2a-topics"],
-    "agentplugins/gke-stockout-investigator/files/skills": ["gke-stockout-investigator"],
-    "agents/cluster/skills": ["gke-load-bearing-change", "gke-rightsizing-checks", "gke-stall-detection", "pod-container-creating", "pod-crashloop-oom", "pod-pending-scheduling", "service-connectivity", "topology-drift", "workload-triage-scan"],
-    "agents/platform/skills": ["alert-history", "capacity-obtainability", "chat-delivery", "cluster-agent-lifecycle", "cron-runs", "decision-memory", "first-run-report", "fleet-audit", "fleet-audit-reports", "fleet-upgrade-verification", "gce-compute-fleet-audit", "gcp-config-connector", "gcp-networking-fabric-audit", "gcp-terraform", "github-issue-resolver", "gitops-helm-chart", "inspect-repository", "kube-agents-feedback", "kube-agents-observability", "manage-cluster", "pr-conversation", "submit-suggestion", "upgrade-readiness-brief", "version-control", "workload-rebalancing"],
-    "agents/tse/skills": ["support-escalation-bundle"],
-    "third_party/google-skills": ["gke-ai-troubleshooting-handle-disruption-gpu-tpu", "gke-ai-troubleshooting-jobset-interruption", "gke-ai-troubleshooting-tpu-vbar-oom", "gke-alert-configuration", "gke-app-onboarding", "gke-backup-dr", "gke-basics", "gke-batch-hpc", "gke-cluster-autoscaler", "gke-cluster-creation", "gke-compute-classes", "gke-cost-analysis", "gke-cost-optimization", "gke-golden-path", "gke-inference", "gke-kueue-troubleshooting", "gke-manifest-generation", "gke-multitenancy", "gke-networking", "gke-observability", "gke-platform-security", "gke-productionize", "gke-reliability", "gke-service-networking", "gke-storage", "gke-tpu-dynamic-slices-monitoring", "gke-tpu-metrics-monitoring", "gke-upgrades", "gke-workload-identity", "gke-workload-scaling", "gke-workload-security", "gke-workload-troubleshooting"]
-  }
+  "rev": "refs/tags/0.56.0",
+  "version": "0.56.0",
+  "hash": "59uVS3pqikZy4XPsBTvf3E5CHg7zoQt+wIvTt12ro+k=",
+  "paths": {}
 }
