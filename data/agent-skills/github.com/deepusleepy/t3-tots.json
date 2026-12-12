@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v1.5.1",
-  "version": "1.5.1",
-  "hash": "f2pqw/YWk2TPbNVDSmqriLvqtn4G9/jslHL3utKS6ac=",
+  "rev": "refs/tags/v1.5.9",
+  "version": "1.5.9",
+  "hash": "F9WdWxJnkK42kDu0is/IVDfCVEsGvVO+sSbUUxJvNJ8=",
   "paths": {
+    ".agents/skills": ["verify-t3-tots"],
     "skills": ["t3-checkup", "t3-cleanup", "t3-digest", "t3-event", "t3-get-output", "t3-getting-started", "t3-handoff", "t3-install-tools", "t3-new-thread", "t3-phone-answers", "t3-pm-thread", "t3-project-report", "t3-project-tracker", "t3-reference", "t3-routes", "t3-save-learnings", "t3-status", "t3-sync", "t3-templates", "t3-thread-actions", "t3-tots-rules", "t3-update", "t3-usage", "t3-waiting", "t3-watch"]
   }
 }
