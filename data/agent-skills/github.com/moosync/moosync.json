@@ -1,6 +1,8 @@
 {
-  "rev": "refs/tags/v11.0.1",
-  "version": "11.0.1",
-  "hash": "p+lUjnukVGwoVPyzF2UphI38Q1RuX1ZY6NijAbQvAms=",
-  "paths": {}
+  "rev": "5fd4bfa8fd15f40d82ad1fb63e9a9378cb59f0cd",
+  "version": "11.0.2-unstable-2026-12-07",
+  "hash": "r7jV/T1T1tBeXTxfx4lsMj1wWazGpdnHeHUql9KNpZw=",
+  "paths": {
+    ".agents/skills": ["bazel", "instrumentation", "jj", "moosync", "problem-solving", "rust", "slint", "tests"]
+  }
 }
