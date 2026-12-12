@@ -1,7 +1,7 @@
 {
-  "rev": "6cf1a0b7d8be539749c2c28f27ca2fbcdd6cb931",
-  "version": "0-unstable-2026-12-11",
-  "hash": "xfG0xN3FDMNGiZDvqoC3Sfq3CZZXW+QjzYICCG1Vf4Y=",
+  "rev": "faaca92d38d3d7e4e96c4ab9e2f8657b84b2019d",
+  "version": "0-unstable-2026-12-12",
+  "hash": "PbOKaox3OcGMU6WjXHmxelUGWmmLYFeRlEQDx7b6U94=",
   "paths": {
     ".agents/skills": ["agent-browser", "ai-sdk", "apple-parity-next", "ask-matt", "code-review", "codebase-design", "create-new-in-sokosumi", "debugging-with-ably-cli", "diagnosing-bugs", "domain-modeling", "grill-me", "grill-with-docs", "grilling", "handoff", "implement", "implement-spec", "improve-codebase-architecture", "modern-web-guidance", "polar-integration", "polar-migration", "polar-testing", "portless", "pr", "prototype", "research", "retro", "sentry-cli", "setup-matt-pocock-skills", "setup-polar", "tdd", "teach", "to-questionnaire", "to-spec", "to-tickets", "triage", "turborepo", "using-ably", "wait-what", "wayfinder", "wizard", "writing-for-agents"],
     ".cursor/skills": ["verify-sokosumi"],
@@ -11,6 +11,6 @@
     "apps/web/.agents/skills": ["better-accessibility", "better-colors", "better-interface", "better-layout", "better-typography", "better-ui", "better-writing", "break", "explain-interface", "interface-review", "next-cache-components-adoption", "next-cache-components-optimizer", "next-dev-loop", "next-partial-prefetching-adoption", "shadcn-add", "variant", "vercel-composition-patterns", "vercel-react-best-practices", "vercel-react-view-transitions", "web-design-guidelines"],
     "packages/database/.agents/skills": ["prisma-cli", "prisma-database-setup", "prisma-driver-adapter-implementation", "prisma-orm-setup", "prisma-postgres"],
     "packages/email/.agents/skills": ["react-email"],
-    "skills": ["linear-requirement", "steward", "translations"]
+    "skills": ["steward", "translations"]
   }
 }
