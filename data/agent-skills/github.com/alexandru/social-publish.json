@@ -1,6 +1,8 @@
 {
-  "rev": "refs/tags/v0.4.0",
-  "version": "0.4.0",
-  "hash": "rAYMefbmQYTn80utT51TyYhz9ZMD9yJo6AvgOInQv5w=",
-  "paths": {}
+  "rev": "24e84813f739884dc8267c12b37eaed2fd0959a7",
+  "version": "0.4.0-unstable-2026-09-29",
+  "hash": "5OvkBa9qpxwWi4okt7O4hjbTKgSzM1VETGvCxTgihfE=",
+  "paths": {
+    ".agents/skills": ["arrow-resource", "arrow-typed-errors", "compose-state-hoisting", "kotlin-context-parameters", "simplify"]
+  }
 }
