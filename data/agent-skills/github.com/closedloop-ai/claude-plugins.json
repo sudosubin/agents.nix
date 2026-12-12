@@ -1,7 +1,7 @@
 {
-  "rev": "37e8d9baab964ac0d6bdf9ca378cee3fac2cfe60",
+  "rev": "920538b1234d7691b2ff1b0439f711297eede6d7",
   "version": "0-unstable-2026-12-11",
-  "hash": "iH0an24XFTx7DbP0s/N/Jx1bKwgwSt1O8Dejf6FhVA0=",
+  "hash": "r5+6gveVhWTjgXGGzSpXD9Zeg92eexq/AEyGv8fyWQI=",
   "paths": {
     ".agents/skills": ["vibe-bench"],
     "plugins/closedloop-core/skills": ["closedloop-intel", "decision-table", "erd-diagram", "gh-monitor-pr", "guided-manual-qa", "measurement-discipline", "mermaid-visualizer", "plan-structure", "prd-dependency-graph", "prevent-recurrence", "repo-hardening", "workflow-code-review"],
@@ -9,6 +9,6 @@
     "plugins/code/skills": ["build-status-cache", "closedloop-env", "codex-review", "critic-cache", "cross-repo-cache", "design-inventory", "extract-plan-md", "find-plugin-file", "iterative-retrieval", "orchestrator-sequences", "plan-editing-conventions", "plan-validate", "prd-creator"],
     "plugins/platform/skills": ["claude-creator", "upload-artifact"],
     "plugins/self-learning/skills": ["learning-quality", "toon-format"],
-    "plugins/vibe/skills": ["cl-analyze", "cl-execute", "cl-find-related-tickets", "cl-policy", "cl-split", "cl-sweep", "cl-work-report", "codex-fleet-monitor", "fleet-orchestrator", "handoff", "pr-takeover", "vibe", "vibe-pipeline-backend", "vibe-pipeline-docs-config", "vibe-pipeline-trivial-ui", "vibe-pipeline-ui-feature", "vibe-seed-refresh"]
+    "plugins/vibe/skills": ["cl-analyze", "cl-execute", "cl-find-related-tickets", "cl-policy", "cl-split", "cl-sweep", "cl-work-report", "codex-fleet-monitor", "fleet-orchestrator", "handoff", "pixel-parity", "pr-takeover", "vibe", "vibe-pipeline-backend", "vibe-pipeline-docs-config", "vibe-pipeline-trivial-ui", "vibe-pipeline-ui-feature", "vibe-seed-refresh"]
   }
 }
