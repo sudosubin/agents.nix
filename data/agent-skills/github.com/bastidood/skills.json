@@ -1,0 +1,19 @@
+{
+  "rev": "f38fb256e627898ba4fde036bb526c990a86eae3",
+  "version": "0-unstable-2026-12-11",
+  "hash": "Zyb3WIJ6HozAQE7I7J8lqjxp+nu53lUxu4TNrg2i7ks=",
+  "paths": {
+    "plugins/architecture/skills": ["bulletproof-functions", "code-style", "testing-guidelines", "vertically-sliced-feature-modules"],
+    "plugins/dependabump/skills": ["bump-dependencies", "clean-dependencies", "dependency-resolution-commands"],
+    "plugins/drizzle/skills": ["drizzle-orm-best-practices"],
+    "plugins/meta/skills": ["agent-skills-best-practices", "plugin-best-practices"],
+    "plugins/observability/skills": ["otel-best-practices"],
+    "plugins/presentations/skills": ["presentation-creator", "presentation-planner"],
+    "plugins/python/skills": ["python-best-practices"],
+    "plugins/react/skills": ["react-best-practices", "tanstack-react-query-best-practices", "tanstack-react-table-best-practices"],
+    "plugins/reviews/skills": ["adversarial-diff-review", "code-quality-review", "performance-review", "review-loop", "spec-compliance-review"],
+    "plugins/svelte/skills": ["shadcn-svelte-best-practices", "svelte-best-practices", "tanstack-svelte-query-best-practices", "tanstack-svelte-table-best-practices"],
+    "plugins/typescript/skills": ["better-all-best-practices", "typescript-best-practices", "valibot-best-practices", "zod-best-practices"],
+    "plugins/workflows/skills": ["git-commit", "github-pull-request", "github-pull-request-comments"]
+  }
+}
