@@ -1,0 +1,9 @@
+{
+  "rev": "refs/tags/v1.3.0",
+  "version": "1.3.0",
+  "hash": "b96vOPqEtGDt9z1RuyxQ7f2MAPfiNe8YZDb637c1eXU=",
+  "paths": {
+    ".agents/skills": ["hotsheet", "hotsheet-design-review", "hotsheet-dispatcher", "hotsheet-integrator", "hotsheet-planner", "hotsheet-worker", "hs-bug", "hs-feature", "hs-investigation", "hs-issue", "hs-requirement-change", "hs-task", "note-repair"],
+    ".claude/skills": ["analyze-code-quality", "check-code-hygiene", "check-requirements-against-code", "glassbox", "prep-major-release", "technical-changelog"]
+  }
+}
