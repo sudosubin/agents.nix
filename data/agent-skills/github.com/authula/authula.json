@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/v1.51.0",
+  "version": "1.51.0",
+  "hash": "/YKjiLicG9nK10CLwrQ1yhhirv+nO5aDxqTwKiSxlq0=",
+  "paths": {
+    ".agents": ["skills"],
+    ".agents/skills": ["dependency-injection", "handlers-and-http", "plugin-architecture", "repositories-and-data-access", "service-registry", "services-and-interfaces", "tdd-unit-testing", "use-cases-and-orchestration"],
+    ".agents/skills/productivity": ["dont-waffle", "grill-me", "grilling", "handoff"]
+  }
+}
