@@ -1,9 +1,11 @@
 {
-  "rev": "refs/tags/v0.2.1",
-  "version": "0.2.1",
-  "hash": "wGlATpVeOzgHmWLRD7bMQZCnvxk2bBUYfkrT/QB8L2c=",
+  "rev": "refs/tags/v0.2.2",
+  "version": "0.2.2",
+  "hash": "6hZQaWzPNpLfxaXothRwH/GTGWvv3xfcBassxB0gx5c=",
   "paths": {
+    "actions/publish-skills/tests/fixture/skills": ["example"],
     "bench/terminal_bench/tasks/project-skill/environment/app/.claude/skills": ["release-notes"],
+    "factory": ["ci-flake-fixer", "pr-babysitter"],
     "skills": ["smart-router"]
   }
 }
