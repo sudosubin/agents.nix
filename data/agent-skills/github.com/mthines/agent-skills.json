@@ -1,15 +1,14 @@
 {
-  "rev": "b7190efa88cbd0739f47ceb0812cfaf563c9ff7f",
-  "version": "0-unstable-2026-12-11",
-  "hash": "jPqe2t5emNKlJYbRf91ukdhA2khLk73dScN+68UoQnY=",
+  "rev": "63b84b1ca62ce1ab88c9ca2088cfda0d79d1d07c",
+  "version": "0-unstable-2026-12-12",
+  "hash": "gY4Vq7FtlnJUSOSHA2lkwYLlar8Co+26NMB3vT2iMhA=",
   "paths": {
     "skills/analysis": ["ideate", "interview", "playwright-trace-analyzer", "profile-optimizer", "rum-tracking", "screencast", "video-analyser", "youtube-transcript"],
     "skills/authoring": ["create-skill", "docs", "handoff", "optimize-claude-md", "persistent-memory"],
     "skills/delivery": ["attach-media", "ci-auto-fix", "create-pr", "github-actions-author", "prepare", "resolve-conflicts", "ticket"],
     "skills/design": ["animations", "animations-native", "behavioral-design", "charting", "storybook", "ux", "visual-design"],
-    "skills/quality": ["ai-engineering", "confidence", "critical", "fit", "impact-map", "jev-assert", "measurable", "polish", "pr-review", "review-loop", "tdd", "verify-behavior"],
+    "skills/quality": ["ai-engineering", "confidence", "critical", "fit", "impact-map", "measurable", "polish", "pr-review", "review-loop", "tdd", "verify-behavior"],
     "skills/testing": ["aw-verify", "deployment-verify", "e2e-testing", "e2e-testing-mobile", "telemetry-verify", "ui-verify"],
-    "skills/workflow": ["atelier", "autonomous-workflow", "aw-create-plan", "aw-create-walkthrough", "fix-bug", "implement-suggestion", "improve", "intent"],
-    "skills/workflow/autonomous-workflow": ["aw", "aw-tester-chrome"]
+    "skills/workflow": ["atelier", "aw", "implement-suggestion", "improve", "intent"]
   }
 }
