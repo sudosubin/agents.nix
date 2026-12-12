@@ -1,10 +1,10 @@
 {
-  "rev": "68e66e8f69f4a266ead618cc99f5ffcd7bf50248",
-  "version": "0-unstable-2026-12-10",
-  "hash": "E4RjbccMkmOsmGL8DmGEJKdsoQxbHBiC42tvrq+2s4w=",
+  "rev": "325071a0551723350b3500bcfdf94b226f5fbba2",
+  "version": "0-unstable-2026-12-11",
+  "hash": "OAL8ExOaChR7M2liJ/5ewBjZKr8uca65QSjkj3xnRJA=",
   "paths": {
     ".agents/skills": ["admin-shadcn", "authoring-catalogue-entries", "authoring-platform-mcp-skills", "benchmarking-prompt-injection", "clickhouse", "clickhouse-architecture-advisor", "clickhouse-best-practices", "datadog", "feature-flag", "frontend", "glint", "golang", "gram-audit-logging", "gram-demo-seed", "gram-functions", "gram-management-api", "gram-playwright-cli", "gram-pubsub", "gram-pubsub-python", "gram-rbac", "gram-telemetry-query-dimensions", "gram-temporal", "implementing-mcp-provider-setup", "maintaining-admin-mcp", "maintaining-command-palette", "maintaining-platform-mcp", "mise-tasks", "nomenclature", "page-toolbar", "pitchfork", "postgresql", "pull-request", "pull-request-demo", "testing-local-slack", "transactional-email", "vercel-react-best-practices", "writing-skills"],
     ".claude/skills": ["datadog-insights"],
-    "server/internal/plugins/platform_mcp_skills": ["add-existing-mcp-servers", "add-mcp-from-catalog", "add-mcp-from-remote-url", "author-signals-and-sensors", "configure-private-mcp-access", "create-guardrail-from-description", "enable-enterprise-issuer", "explore-signal-patterns", "expose-tools-on-mcp", "improve-mcp-server-from-feedback", "manage-mcp-access", "manage-risk-policy-audience", "migrate-mcp-between-projects", "platform-sign-in", "review-shadow-mcp", "review-skill-suggestions", "share-coding-session", "summarize-critical-watchdog-findings"]
+    "server/internal/plugins/platform_mcp_skills": ["add-existing-mcp-servers", "add-mcp-from-catalog", "add-mcp-from-remote-url", "author-signals-and-sensors", "configure-private-mcp-access", "create-guardrail-from-description", "enable-enterprise-issuer", "explore-signal-patterns", "expose-tools-on-mcp", "get-started-with-platform-mcp", "improve-mcp-server-from-feedback", "manage-mcp-access", "manage-risk-policy-audience", "migrate-mcp-between-projects", "platform-sign-in", "review-shadow-mcp", "review-skill-suggestions", "share-coding-session", "summarize-critical-watchdog-findings"]
   }
 }
