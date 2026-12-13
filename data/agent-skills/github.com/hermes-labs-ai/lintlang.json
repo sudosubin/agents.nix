@@ -1,13 +1,10 @@
 {
-  "rev": "refs/tags/v0.9.1",
-  "version": "0.9.1",
-  "hash": "A1HneU/qurD87vcFJiSlahOoCSRoCreXHjqkszsGa+A=",
+  "rev": "refs/tags/v0.10.0",
+  "version": "0.10.0",
+  "hash": "dlXMR08utZR6OO4xI3niqiJC7CKa+nem9CuGW1y86Qk=",
   "paths": {
     ".agents/skills": ["lintlang-release"],
-    "examples/real-world/skill-empty-description/broken": ["release-notes-drafter"],
     "integrations/claude-code/skills": ["lintlang-audit"],
-    "samples/frontmatter-boundary": ["missing-description", "missing-trigger"],
-    "samples/h45-context/skills": ["main"],
     "skills": ["lintlang"]
   }
 }
