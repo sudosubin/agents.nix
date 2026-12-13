@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.0.152",
-  "version": "0.0.152",
-  "hash": "Cwl0CQPSM7TWNYLlRlimq1bDalsQyGYWnmjbiorgGro=",
+  "rev": "refs/tags/v0.0.153",
+  "version": "0.0.153",
+  "hash": "/IeKfdXUSHDJbNPQ95hfHRpjUBZ0XrLprjGCNccapFQ=",
   "paths": {
     ".agents/skills": ["openagi-audit-improve", "openagi-cron-spine-hardening", "openagi-data-dir-boot", "openagi-hosted-event-bridge", "openagi-inbound-trust-boundary", "openagi-sqlite-test-isolation"],
-    "examples/skills": ["aiseo-daily-manager", "connect-mcp", "customer-report-verifier", "deploy-update-node", "diagnose-agent-tool-errors", "diagnose-no-imessage-replies", "drive-computer-use", "exhaustive-goal-loop", "fleet-supervisor", "morning-brief", "onboarding-setup", "recap", "remind", "schedule-recurring-check", "session-cleanup", "setup-computer-use-node", "setup-imessage-node", "setup-proactive-outreach"],
+    "examples/skills": ["aiseo-daily-manager", "connect-mcp", "customer-report-verifier", "deploy-update-node", "diagnose-agent-tool-errors", "diagnose-no-imessage-replies", "drive-computer-use", "exhaustive-goal-loop", "fleet-supervisor", "morning-brief", "onboarding-setup", "openagi-advisor", "openagi-background-agent", "openagi-handoff", "openagi-supervisor-triage", "recap", "remind", "schedule-recurring-check", "session-cleanup", "setup-computer-use-node", "setup-imessage-node", "setup-proactive-outreach"],
     "skills": ["openagi-setup"]
   }
 }
