@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/v0.2.9",
+  "version": "0.2.9",
+  "hash": "jvLaZEOq39yH1SN97u6r9lwp3ZJOlma6pPS9qiZ9Ve8=",
+  "paths": {
+    ".agents/skills": ["context-profile", "trace-analysis"],
+    "plugin/claude/skills": ["trajectory-eval", "trajectory-view"],
+    "skill": ["trajectory-query"]
+  }
+}
