@@ -1,7 +1,7 @@
 {
-  "rev": "8d0381ad8efba59f9d72b640c1658bbd945eb9af",
-  "version": "0-unstable-2026-12-12",
-  "hash": "hyDPQmNzhxVVInvXXCN2T/nv1c3CFzXXN+nuezhJScg=",
+  "rev": "0e893a1d2770c450c700ea857bafe21d37212560",
+  "version": "0-unstable-2026-12-13",
+  "hash": "AdZHirQH7PLyPLKLRmLap+d+3d0U7qftdNtFKmMJ4JA=",
   "paths": {
     "plugins": ["actionlint", "adhd", "ai-briefing", "ai-slop", "animation", "app-control", "architecture", "attribution", "autonomy", "bash-format", "bugs", "code-metrics", "code-tidying", "codebase-health", "computer-use", "context-budget", "context-usage", "context7", "corrections", "coupling", "debugging", "desktop-notification", "developer-experience", "discipline", "discovery", "disk-hygiene", "display-redaction", "docs-hygiene", "docs-naming", "domain-driven-design", "education", "engineering-guidance", "eol-normalizer", "evals", "event-storming", "explainer-video", "external-agents", "firecrawl", "fleet", "formal-verification", "gaming", "github", "go-format", "guardrails", "harness-config", "harness-memory", "harness-ops", "implementation", "improvement", "instruction-placement", "javascript-format", "kindle-dedrm", "knowledge", "machine-health", "markdown-format", "mcp-tools", "miro", "multi-agent", "mutation-testing", "naming", "overengineering", "performance", "pixel-art", "planning", "playbooks", "playgrounds", "playwright", "plugin-diagnostics", "plugin-profiles", "plugin-quality", "powershell-format", "prototype", "python-format", "rate-limits", "repo-fleet-hygiene", "repo-hygiene", "retro-audio", "review", "session-flow", "skill-quality", "songwriting", "source-control", "speech", "spelling", "sql-server", "tdd", "testing", "testing-hooks", "themes", "toolchain", "user-experience", "user-interface", "verification", "visualization", "wizard", "work-items", "writing", "x"],
     "plugins/architecture/evals/deepening-defect-goes-to-bugs-write": ["bugs-stub"],
@@ -11,6 +11,7 @@
     "plugins/docs-hygiene/evals/wfa-every-time-rule-hands-to-codify": ["corrections-stub"],
     "plugins/explainer-video/evals/pr-narrated-writes-script-calls-narrate": ["speech-stub"],
     "plugins/implementation/evals/im-mutation-advisory-when-enabled": ["mutation-testing-stub"],
+    "plugins/implementation/evals/im-ready-plan-proceeds": ["planning-stub"],
     "plugins/multi-agent/evals/ro-vendor-image-recommend": ["external-agents-path"],
     "plugins/planning/evals/interview-adr-handoff-auto": ["architecture-stub"],
     "plugins/playgrounds/evals/use-absent-install-scope": ["playground-stub"],
