@@ -1,10 +1,13 @@
 {
-  "rev": "refs/tags/v0.1.880-insider",
-  "version": "0.1.880-insider",
-  "hash": "nY1g4JrtyaznwYyHj5oxfAUAXasQAP7Ic98yqOr0kgI=",
+  "rev": "refs/tags/v0.1.899-insider",
+  "version": "0.1.899-insider",
+  "hash": "nBS36f/Y/co0sTnFOW8EDDgUoSA5Nh3i4NdCCbV6qgk=",
   "paths": {
     "apps/runner/agent-skills/skills": ["automations", "browser", "computer-use", "computers", "devices", "home-setup", "interface", "memory", "plugins", "skills", "tasks"],
     "packages/plugin-engine/app-templates/pluginEngine/skills": ["app-authoring", "code-mode", "pluginEngine"],
-    "packages/plugin-engine/apps/reference-example/skills": ["inbox"]
+    "packages/plugin-engine/apps/reference-example/skills": ["inbox"],
+    "packages/plugin-framework/example/skills": ["notes"],
+    "packages/plugin-framework/samples/skills": ["items"],
+    "packages/plugin-framework/test-apps/app-source/fixture/skills": ["triage"]
   }
 }
