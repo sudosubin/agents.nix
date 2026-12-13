@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v0.2.213",
-  "version": "0.2.213",
-  "hash": "ghCNVLC+T2H8+iOjL3lPKCo6q71UiAcmW5s0CuUtDrI=",
+  "rev": "refs/tags/v0.3.5",
+  "version": "0.3.5",
+  "hash": "JpIpzsxcYLPUJbIuaYUDaXRzHHK2RbKznM2t/zOMdCM=",
   "paths": {
     "cursor-plugin/skills": ["revyl-ci-sync", "revyl-cloud-agent", "revyl-proof-automation", "revyl-proof-ci"],
     "examples": ["omnara"],
@@ -9,6 +9,6 @@
     "plugins/revyl-claude/skills": ["revyl-workspace"],
     "plugins/revyl-openai/skills": ["revyl-cloud-app"],
     "plugins/revyl/skills": ["revyl-build", "revyl-build-ci-upload", "revyl-build-config", "revyl-dev-loop", "revyl-device", "revyl-find-build", "revyl-github", "revyl-headless", "revyl-proof", "revyl-setup", "revyl-status", "revyl-stop", "revyl-test"],
-    "skills": ["revyl-artifacts", "revyl-cli", "revyl-cli-analyze", "revyl-cli-atlas", "revyl-cli-atlas-review", "revyl-cli-auth-bypass", "revyl-cli-create", "revyl-cli-cross-platform-review", "revyl-cli-dev-loop", "revyl-cli-figma-review", "revyl-cli-import-tests", "revyl-cli-optimize-tests", "revyl-mcp", "revyl-mcp-analyze", "revyl-mcp-create", "revyl-mcp-dev-loop"]
+    "skills": ["revyl-artifacts", "revyl-cli", "revyl-cli-analyze", "revyl-cli-atlas", "revyl-cli-atlas-review", "revyl-cli-auth-bypass", "revyl-cli-create", "revyl-cli-cross-platform-review", "revyl-cli-dev-loop", "revyl-cli-figma-review", "revyl-cli-import-tests", "revyl-cli-optimize-tests", "revyl-mcp", "revyl-mcp-analyze", "revyl-mcp-artifacts", "revyl-mcp-create", "revyl-mcp-dev-loop"]
   }
 }
