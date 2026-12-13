@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.9.22",
-  "version": "0.9.22",
-  "hash": "MQGFF0n4SWXle4Ow0FsEYSGoQ+VjJl6TaV/iwVrdK6s=",
+  "rev": "refs/tags/v0.9.23",
+  "version": "0.9.23",
+  "hash": "6xGSMraF9vTUSHdb2/Eueb0eAMwi5Nsv8ScvbOcKRkA=",
   "paths": {
-    ".claude/skills": ["meerkat-architecture", "meerkat-cli-reference", "meerkat-dogma-inquisition", "meerkat-platform", "meerkat-support", "meerkat-wasm", "rct-methodology", "rust-cicd-pipeline", "skill-creator"],
-    "crates/meerkat-comms/skills": ["mob-communication", "multi-agent-comms"],
+    ".claude/skills": ["meerkat-architecture", "meerkat-cli-reference", "meerkat-dogma-inquisition", "meerkat-platform", "meerkat-support", "meerkat-team-provisioning", "meerkat-wasm", "rct-methodology", "rust-cicd-pipeline", "skill-creator"],
+    "crates/meerkat-comms/skills": ["mob-communication", "mob-communication-core", "multi-agent-comms"],
     "crates/meerkat-hooks/skills": ["hook-authoring"],
     "crates/meerkat-mcp/skills": ["mcp-server-setup"],
     "crates/meerkat-memory/skills": ["memory-retrieval"],
