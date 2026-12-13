@@ -1,9 +1,9 @@
 {
-  "rev": "ed670027e231e9dd40fce2f5e176aad4b39a459c",
-  "version": "0-unstable-2026-12-12",
-  "hash": "jLzHZhJ2rm4WwXpWQPoXQHNXpqUvzuX9d1r/K9ypRvU=",
+  "rev": "2a44b14d630a5549eb773fadd7d29cbda4b6448a",
+  "version": "0-unstable-2026-12-13",
+  "hash": "tl3YlMkYb7ZLSMlr7RM+K6Ie+fdJL0rJCWAh3thmv7o=",
   "paths": {
-    ".agents/skills": ["building-myco-discipline", "debug-capture", "dogfood-worktree"],
-    "plugins/myco/skills": ["myco", "myco-handoff", "myco-okf", "myco-outcome-tasks", "myco-rules", "myco-server-debugging", "myco-server-provisioning", "myco-settings", "myco-setup"]
+    ".agents/skills": ["building-myco-discipline", "debug-capture", "dogfood-worktree", "myco-outcome-tasks", "myco-server-debugging", "myco-server-provisioning", "myco-settings"],
+    "plugins/myco/skills": ["myco", "myco-handoff", "myco-okf", "myco-rules", "myco-setup"]
   }
 }
