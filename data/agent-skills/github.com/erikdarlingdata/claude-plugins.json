@@ -1,9 +1,10 @@
 {
-  "rev": "2aad56e60522cb99c5684cedd2c6e338a9c0f4e6",
-  "version": "0-unstable-2026-12-12",
-  "hash": "rlqN1nTdEln9s5Ccc3FRT/4wbg+SMEr+iHwLKqnvaHY=",
+  "rev": "5b65b9b2560d1f53b1a96d537a66339e6a0d9ede",
+  "version": "0-unstable-2026-12-13",
+  "hash": "ieCET/w3IfM76p1Q4jA5eqLC0p1sa6KzwiIZo5D71iw=",
   "paths": {
     "plugins/agent-evals/skills": ["agent-evals"],
+    "plugins/postgres-before-you-ship/skills": ["postgres-before-you-ship"],
     "plugins/sqlserver-before-you-ship/skills": ["before-you-ship"],
     "plugins/sqlserver-query-plans/skills": ["query-plan-analysis"],
     "plugins/sqlserver-tune-a-query/skills": ["tune-a-query"]
