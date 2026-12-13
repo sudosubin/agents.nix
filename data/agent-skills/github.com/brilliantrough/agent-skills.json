@@ -1,10 +1,10 @@
 {
-  "rev": "234d3c122ada036fc7e3ba43444ed3e706c169c8",
-  "version": "0-unstable-2026-12-12",
-  "hash": "M4EDbaEU9JchTWjoyk+hD8RuoZcOCWKBjzJW8rOAa/c=",
+  "rev": "9a242af6f4cec009379fc4e563a376c5f0d0623d",
+  "version": "0-unstable-2026-12-13",
+  "hash": "dRIag+UJSGWVAwHLKkZEUqVq4zzvRRRQh8e0+ofc5sU=",
   "paths": {
     "skills/accel": ["accel-init", "accel-platform-install", "accel-pytorch-code-porting", "accel-pytorch-python", "accel-skill-template", "model-datasets", "platform-environment-skill-audit"],
-    "skills/base": ["agent-reach-install", "code-review", "consolidator", "deepseek-efficiency", "diagnosing-bugs", "discipline", "distill-project-kb", "domain-modeling", "editable-vector-slides", "goal-explore", "goal-first", "goal-run", "grilling", "image-gen", "load-mem", "migrate-mem", "multi-agent", "orca-plan-execute", "personal-ui-taste", "plan-brief", "problem-framing", "project-profile", "quick-do", "readable-docs", "save-mem", "steady-do", "t3-plan-execute", "tdd", "teach", "trust-pyramid", "unslop-changes", "verification", "verification-setup", "writing-skill"],
+    "skills/base": ["agent-reach-install", "code-review", "consolidator", "deepseek-efficiency", "diagnosing-bugs", "discipline", "distill-project-kb", "domain-modeling", "editable-vector-slides", "goal-explore", "goal-first", "goal-run", "grilling", "image-gen", "load-mem", "migrate-mem", "multi-agent", "orca-plan-execute", "personal-ui-taste", "plan-brief", "problem-framing", "project-profile", "project-rules-setup", "quick-do", "readable-docs", "save-mem", "steady-do", "t3-plan-execute", "tdd", "teach", "trust-pyramid", "unslop-changes", "verification", "verification-setup", "writing-skill"],
     "skills/kb": ["kb-8bit-quantization", "kb-accel-sdk"],
     "skills/ppt": ["nju-ppt"],
     "skills/research": ["eval-time-estimate", "exp-batch", "exp-calibration", "exp-campaign", "exp-discuss", "exp-probe", "exp-workflow", "gpu-idle-watch", "kernel-worker", "pytorch-perf-tuning", "research-evidence"]
