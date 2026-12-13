@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v4.3.0",
-  "version": "4.3.0",
-  "hash": "OQwQM97kZ5K54/bVdKb59ccsYL1QQnOhrnHuQtgylVs=",
+  "rev": "refs/tags/v4.7.0",
+  "version": "4.7.0",
+  "hash": "rM+KK6e9+qdKrvDBYmEPVSgM8Au1PqhBO9u7oQWoFHg=",
   "paths": {
-    ".claude/skills": ["aimeat-app-building", "aimeat-design-language", "aimeat-frontend-verify", "aimeat-imagery", "aimeat-library-authoring", "aimeat-organism-records", "aimeat-pages-links", "aimeat-video", "aimeat-writing", "security-audit"],
+    ".claude/skills": ["aimeat-app-building", "aimeat-coherence-review", "aimeat-design-language", "aimeat-frontend-verify", "aimeat-imagery", "aimeat-library-authoring", "aimeat-organism-records", "aimeat-pages-links", "aimeat-video", "aimeat-writing", "security-audit"],
+    "skills/node": ["aimeat-dev-notes", "aimeat-photos-to-dataset", "aimeat-subagent-brief", "skills-cookbook"],
     "tools/aimeat-openhands/skills": ["aimeat-app-builder"]
   }
 }
