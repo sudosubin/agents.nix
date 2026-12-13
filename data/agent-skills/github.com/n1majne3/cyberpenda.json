@@ -1,11 +1,10 @@
 {
-  "rev": "refs/tags/v0.8.1",
-  "version": "0.8.1",
-  "hash": "D9TQyUzB4CRNURN8fexeTvW1pTbK9EdOYxTl5XmX3Dk=",
+  "rev": "refs/tags/v0.9.1",
+  "version": "0.9.1",
+  "hash": "yAj8pqwiDuX2gvggGnQxz02GhejFlSXR8NUzAKw25UY=",
   "paths": {
     ".agents/skills": ["tsecbench-fetch"],
-    ".claude/skills": ["delete-comment", "playwright-cli", "verify-accepted-steering", "verify-cyberpenda"],
-    "internal/hostedcontroller/assets": ["ctf-orchestrator"],
-    "internal/modeskill/bundles": ["cyberpenda-blackboard-interactive", "cyberpenda-blackboard-working-graph"]
+    ".claude/skills": ["delete-comment", "playwright-cli", "verify-accepted-steering", "verify-cyberpenda", "verify-pentestctl-privacy", "verify-runtime-steering"],
+    "internal/hostedcontroller/assets": ["ctf-orchestrator"]
   }
 }
