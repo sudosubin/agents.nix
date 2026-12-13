@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/v0.44.0",
+  "version": "0.44.0",
+  "hash": "KOAmBAPqU9H/G9Wxg5yj217ch0hb5q69MOWu0NYyyak=",
+  "paths": {
+    ".claude/skills": ["docs-sync"],
+    "apps/server/skills": ["browser-qa", "building", "chat", "code-review", "debug-production", "demo", "dependency-impact", "fixing", "issue-answer", "issue-comment", "issue-triage", "pr-comment", "pr-review", "qa-test", "repo-health", "security-feedback", "security-review", "verify"],
+    "plugins/lastlight/skills": ["lastlight-client", "lastlight-debug", "lastlight-evals", "lastlight-evals-loop", "lastlight-guide", "lastlight-overlay", "lastlight-server"]
+  }
+}
