@@ -1,11 +1,11 @@
 {
-  "rev": "8d5171900d00f74072c39422d37bb0093948e35c",
+  "rev": "4ca982b71bd680e5c8c9ed44eb15ff1829a432cc",
   "version": "0-unstable-2026-12-12",
-  "hash": "SHQvxLVzMfA5OdkGa89/1j6AFq8C7ZjI3Ee2j/E5BEU=",
+  "hash": "0TdGB0znESFPRZEa4I/KVNTSG/zjhzLg79TShOGDxeQ=",
   "paths": {
     ".claude/skills": ["acts", "acts-manager", "agent-skills", "assertions", "block-manager", "content-modules", "data-units", "effectors", "event-handlers", "events-manager", "general-coding", "globals-manager", "kernel", "kernel-lock", "linters", "modules", "multimodal-manager", "roles", "serialization", "snapshots", "sync-primitives", "tool-rights", "tools", "writing-guides"],
     "modules/archives/.skills": ["archives-basics", "archives-safety"],
-    "modules/documents/.skills": ["documents-making", "documents-qr", "documents-reading"],
+    "modules/documents/.skills": ["documents-design", "documents-making", "documents-qr", "documents-reading"],
     "modules/files/.skills": ["files", "files-read"],
     "modules/graphics3d/.skills": ["threed-cad", "threed-camera", "threed-detailing", "threed-diagnostics", "threed-lighting", "threed-looking", "threed-materials", "threed-modeling", "threed-rendering"],
     "modules/graphs/.skills": ["how-to-make-static-graph"],
