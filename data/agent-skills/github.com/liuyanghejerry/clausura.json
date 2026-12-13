@@ -1,0 +1,14 @@
+{
+  "rev": "refs/tags/v2.0.0",
+  "version": "2.0.0",
+  "hash": "BMUlLPPuREo6L7lDs7YHUYVsaf8cV9Jwk/Yt/lYGUV4=",
+  "paths": {
+    ".clausura/skills": ["clausura-rust-review"],
+    "eval/scenarios/context-stress/workspace/.clausura/skills": ["secret-scan"],
+    "eval/scenarios/legacy-refactor/workspace/.clausura/skills": ["python-review"],
+    "eval/scenarios/rust-service/workspace/.clausura/skills": ["rust-review"],
+    "eval/scenarios/secret-sweep/workspace/.clausura/skills": ["secret-sweep-scan"],
+    "eval/scenarios/web-monorepo/workspace/.clausura/skills": ["ts-review"],
+    "examples/skills": ["code-review-with-lsp", "i18n-check", "security-review", "vue-best-practices"]
+  }
+}
