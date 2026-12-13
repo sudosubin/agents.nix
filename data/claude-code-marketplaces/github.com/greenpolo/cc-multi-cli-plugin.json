@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v0.5.0",
-  "version": "0.5.0",
-  "hash": "t7nSWQUZ08D5Qd1ELVx6wlNsxjR7CPTYZ9alAqaOL0Q=",
+  "rev": "refs/tags/v0.6.0",
+  "version": "0.6.0",
+  "hash": "EsYhisatMw8/qwKDlKKlf0Ev9J+c8vW0s7wqF7GJsbA=",
   "paths": {
     "": ["cc-multi-cli-plugin"]
   },
   "plugins": {
-    "cc-multi-cli-plugin": [".", "plugins/multi-antigravity", "plugins/multi-cursor", "plugins/multi-grok", "plugins/multi-openai", "plugins/multi-zen"]
+    "cc-multi-cli-plugin": [".", "plugins/multi-antigravity", "plugins/multi-grok", "plugins/multi-openai", "plugins/multi-zen"]
   }
 }
