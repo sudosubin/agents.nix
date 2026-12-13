@@ -1,8 +1,8 @@
 {
-  "rev": "refs/tags/v12.0.1",
-  "version": "12.0.1",
-  "hash": "8Vl0TpIVq/rpmsrqz70GQdFFsZ0oCl9s7mP6PSGYJP0=",
+  "rev": "refs/tags/v13.0.1",
+  "version": "13.0.1",
+  "hash": "yF/BypSu7VPAVHjJXz8yvt2UpKoaXJ51DibSXgKsmYo=",
   "paths": {
-    "src": ["skf-analyze-source", "skf-audit-skill", "skf-brief-skill", "skf-campaign", "skf-create-skill", "skf-create-stack-skill", "skf-drop-skill", "skf-export-skill", "skf-forger", "skf-quick-skill", "skf-refine-architecture", "skf-rename-skill", "skf-setup", "skf-test-skill", "skf-update-skill", "skf-verify-stack"]
+    "skills": ["bmod-skf", "skf-analyze-source", "skf-audit-skill", "skf-brief-skill", "skf-campaign", "skf-create-skill", "skf-create-stack-skill", "skf-drop-skill", "skf-export-skill", "skf-forger", "skf-init-forge", "skf-quick-skill", "skf-refine-architecture", "skf-rename-skill", "skf-test-skill", "skf-update-skill", "skf-verify-stack"]
   }
 }
