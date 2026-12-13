@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v2.5.0",
-  "version": "2.5.0",
-  "hash": "eyexB5qM4gqM648mxihPfO3UEu5+LA/mgEU4LBKW+0o=",
+  "rev": "refs/tags/v2.7.0",
+  "version": "2.7.0",
+  "hash": "84L699nau9UdV9emH2AF7dxIME4c0lsx9aw3MlYwFss=",
   "paths": {
+    ".claude/skills": ["update-docs"],
     "skills": ["nestjs-architecture-principles", "nestjs-code-audit", "nestjs-feature-audit", "nestjs-features-performance", "nestjs-git-commit-pr-message", "nestjs-oop-design-patterns", "nestjs-professional-software-engineering"]
   }
 }
