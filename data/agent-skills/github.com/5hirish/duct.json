@@ -1,7 +1,7 @@
 {
-  "rev": "b8cef547e9d3e1bd73083fd69d410f36a2e87282",
-  "version": "0-unstable-2026-12-12",
-  "hash": "qRbxZlbA9vOCJeM2J4IocpHn0VezfsCCJwsH28yKsD8=",
+  "rev": "44d98ee83238a581c1b90652b5600d4e676eb41d",
+  "version": "0-unstable-2026-12-13",
+  "hash": "DdloEcmXece7QGrUwHNFuHFznHQnohfxCUWKwVXcjAI=",
   "paths": {
     ".agents/skills": ["add-blog-post", "add-changelog-entry", "add-connector", "build-in-public", "component-preview", "feature", "launch-readiness-audit", "mosaic-panel", "new-page", "prioritize", "security-audit", "session-audit", "working-backwards"],
     ".claude/scheduled-tasks": ["duct-sprint-refresh"],
@@ -9,7 +9,8 @@
     "app/src/artifacts/product-growth/skills": ["fill-product-growth"],
     "app/src/artifacts/search-growth/skills": ["fill-search-growth"],
     "app/src/artifacts/social-posts/skills": ["fill-social-posts"],
-    "backend/agents/skills/library": ["content-planner", "post-writer", "visuals"],
+    "backend/agents/skills/library": ["accessibility", "app", "content-planner", "dashboard", "document", "post-writer", "readability", "report", "ui-ux", "video-editor", "visuals"],
+    "backend/tests/eval/qa/skills": ["behaviour-adversarial", "behaviour-impatient", "behaviour-uncooperative", "behaviour-vague", "judge-conversation", "judge-design", "judge-engineer", "judge-facts", "judge-security", "judge-specialist", "judge-story", "judge-usability", "persona-marketer", "persona-solo", "persona-team"],
     "skills": ["launch-check"]
   }
 }
