@@ -1,0 +1,12 @@
+{
+  "rev": "25558251afccd0e6185a04e8ecf7a91e44880ae5",
+  "version": "0-unstable-2026-12-13",
+  "hash": "6Z+p1wMtopOj3dV+LizCtsC03Uyoq+RjBD4fKo7vLm4=",
+  "paths": {
+    ".claude/skills": ["conciv-publish", "conciv-review"],
+    ".github/skills": ["code-review"],
+    "packages/client/skills/client": ["sign-in", "solid-query"],
+    "packages/harness/plugins/claude/skills": ["react-introspection"],
+    "packages/skills/skills": ["conciv-debug", "conciv-develop", "conciv-harness", "conciv-setup"]
+  }
+}
