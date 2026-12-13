@@ -1,0 +1,12 @@
+{
+  "rev": "refs/tags/v1.3.0",
+  "version": "1.3.0",
+  "hash": "4HYWs9YvRk3pOYCc4r+lLmBXVOrfCU2bZu2uhUOCtp0=",
+  "paths": {
+    "plugins/sno-agent-skills-standalone/skills": ["agentic-walkthrough", "charter", "e2e-environment-preflight", "e2e-red-triage", "first-principles-review", "less-is-more", "owner-intent-audit", "python-coder", "rust-coder", "shellscript-coder", "test-writer", "ts-coder"],
+    "skills/H-reporting-and-visibility/agentic-time-estimate": ["skill"],
+    "skills/M-build-and-rollout/codex-coder/overlay": ["claude", "codex"],
+    "skills/T-delegation-and-work-orders/cos/skills": ["cos", "cos-evolve", "cos-review", "cos-watch"],
+    "skills/T-delegation-and-work-orders/pl/skills": ["pl", "pl-analyze", "pl-audit", "pl-dispatch", "pl-env", "pl-watch"]
+  }
+}
