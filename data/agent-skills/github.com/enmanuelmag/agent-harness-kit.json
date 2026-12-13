@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v3.7.0",
-  "version": "3.7.0",
-  "hash": "qSbWiDKYQUUbg10J7jEbAMKPffIF24uQOmpHEBQMQ5Y=",
+  "rev": "refs/tags/v4.1.0",
+  "version": "4.1.0",
+  "hash": "oVWcHJldsgvCe23F3jjAYCt1MAgvojR9colyPYDYe64=",
   "paths": {
-    ".agents/skills": ["ahk-ask", "ahk-consultant", "ahk-review", "ahk-test", "ahk-triage"],
+    ".agents/skills": ["ahk-ask", "ahk-consultant", "ahk-explore", "ahk-implement", "ahk-review", "ahk-test", "ahk-triage", "ahk-verify"],
     "src/core/materializer/skills": ["ahk-docs", "ahk-feature", "ahk-fix", "ahk-spec", "ahk-spec-tech", "ahk-use-case"]
   }
 }
