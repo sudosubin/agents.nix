@@ -1,9 +1,9 @@
 {
-  "rev": "541d983820f35ae4e6ffc4b98353575dfd4765c0",
-  "version": "0-unstable-2026-12-12",
-  "hash": "xHG/HNvqfKggZf89gyXpnXN0Yad2lKq2rfxx7dA89cA=",
+  "rev": "b6c9dfb0f8dc67e155bf4bb17f606513b908c845",
+  "version": "0-unstable-2026-12-13",
+  "hash": "fOU0SETfYvBPxjLL4aygGm8E11ANsEVbnn1et1gco6g=",
   "paths": {
-    "easyboard/skills": ["easyboard"],
+    "easyboard/skills": ["easyboard", "easyboard-layout", "easyboard-route", "easyboard-schematic"],
     "easyboard/skills/third_party": ["easyeda-cli", "easyeda-schematic-review"]
   }
 }
