@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/0.127.0",
-  "version": "0.127.0",
-  "hash": "hP8R6scXbYq4atCxCyYSXGaDIsEbjVIxWovABhLeW7k=",
+  "rev": "refs/tags/0.128.0",
+  "version": "0.128.0",
+  "hash": "gKsRVBUDcxrrkWMwnpbx4EQCJCKlyAv1aHy4kYpbJeg=",
   "paths": {
     ".agents/skills": ["redteam-plugin-development", "search-params"],
     ".claude/skills": ["promptfoo-evals"],
@@ -9,6 +9,6 @@
     "examples/claude-agent-sdk/skills/sample-project/.claude/skills": ["code-review"],
     "examples/openai-agents/skills": ["discount-review"],
     "examples/openai-codex-sdk/skills/sample-project/.agents/skills": ["token-skill"],
-    "plugins/promptfoo/skills": ["promptfoo-provider-setup", "promptfoo-redteam-run", "promptfoo-redteam-setup"]
+    "plugins/promptfoo/skills": ["promptfoo-enterprise-scan-template", "promptfoo-enterprise-setup", "promptfoo-enterprise-target", "promptfoo-provider-setup", "promptfoo-redteam-run", "promptfoo-redteam-setup"]
   }
 }
