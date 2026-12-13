@@ -1,16 +1,17 @@
 {
-  "rev": "refs/tags/v0.10.135",
-  "version": "0.10.135",
-  "hash": "fr1a4RDtZoXqrTzSAM5ZvSRX9zAmURUWtjbMkjl8/BQ=",
+  "rev": "refs/tags/v0.10.137",
+  "version": "0.10.137",
+  "hash": "OjAugFeGbn+Gk/B2wjaG3WSmuE5CGy4eyc/K9oBnOXo=",
   "paths": {
     "": ["nowledge-mem-openclaw-plugin"],
-    ".agents/skills": ["plugin-release"],
+    ".agents/skills": ["agent-hook-timeouts", "plugin-release"],
     "nowledge-mem-agent-plugin/skills": ["check-integration", "distill-memory", "explore-graph", "read-working-memory", "save-handoff", "save-thread", "search-memory", "status"],
     "nowledge-mem-browse-now-npx-skills/skills": ["browse-now"],
-    "nowledge-mem-claude-code-plugin/skills": ["bridge"],
+    "nowledge-mem-claude-code-plugin/skills": ["bridge", "claude-memory-graph", "identity-from-session"],
     "nowledge-mem-codebuddy-plugin/skills": ["nowledge-mem"],
     "nowledge-mem-codex-plugin/skills": ["working-memory"],
     "nowledge-mem-openclaw-plugin/skills": ["memory-guide"],
+    "shared/bridge": ["nowledge-bridge-mcp"],
     "skills": ["nowledge-mem-docker"]
   }
 }
