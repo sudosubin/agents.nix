@@ -1,6 +1,10 @@
 {
-  "rev": "refs/tags/v0.2.11",
-  "version": "0.2.11",
-  "hash": "vCBcPFso5xKJpwt9jOfozVAoPYVXA8yMuT+jleEfwTY=",
-  "paths": {}
+  "rev": "refs/tags/v1.2.2",
+  "version": "1.2.2",
+  "hash": "kUo8IheFz2t2as8kKyANZknVMSjFTVqdDFOjoMcej1w=",
+  "paths": {
+    "harness_base_pme/skills": ["analista-dados", "criador-de-skills"],
+    "mira-templates/authoring": ["plugin-exemplo"],
+    "skills": ["cientista_de_dados"]
+  }
 }
