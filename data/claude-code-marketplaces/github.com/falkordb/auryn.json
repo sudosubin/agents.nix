@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.8.21",
-  "version": "0.8.21",
-  "hash": "Y0T1tYX65BN8o/B/seURn0DQWurJH4cFi+o1MblJkzM=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v1.0.0",
+  "version": "1.0.0",
+  "hash": "eriE1QTM0K8SSZgkPU7K7e7zkIGPfgWmmUzeoctyMLI=",
+  "paths": {
+    "": ["auryn"]
+  },
+  "plugins": {
+    "auryn": ["claude-plugin"]
+  }
 }
