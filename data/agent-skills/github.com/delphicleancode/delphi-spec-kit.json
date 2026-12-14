@@ -1,8 +1,9 @@
 {
-  "rev": "dc0c9e56bec8cde3092d8674650d98ddb2e3a17f",
-  "version": "0-unstable-2026-03-25",
-  "hash": "hKIbW6GfK6fFtbIxyfjJRUTuKLVax6FAh9NTabBk/HM=",
+  "rev": "77e35cc5b71843eb8c30a5c229428240ea14cef8",
+  "version": "0-unstable-2026-12-14",
+  "hash": "hS/tWv8Lt5MYwKHbFCQ7YIPoxgyIV8yhWl+ymO8vGfQ=",
   "paths": {
+    ".agents/skills": ["delphi-analyze", "delphi-clarify", "delphi-constitution", "delphi-implement", "delphi-plan", "delphi-specify", "delphi-tasks", "delphi-verify"],
     ".claude/skills": ["acbr-components", "clean-code", "code-review", "delphi-memory-exceptions", "delphi-patterns", "design-patterns", "devexpress-components", "dext-framework", "dmvc-framework", "dunitx-testing", "firebird-database", "horse-framework", "intraweb-framework", "mysql-database", "postgresql-database", "refactoring", "tdd-dunitx", "threading"]
   }
 }
