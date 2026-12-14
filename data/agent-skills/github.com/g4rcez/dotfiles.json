@@ -1,6 +1,9 @@
 {
-  "rev": "03b42bbbc04e62a9cd32fc8e0598b1fce72f6b05",
-  "version": "0-unstable-2026-12-11",
-  "hash": "2nZw4EGfhn84gOVOu3jgBLvJu5x0ARP2UOb+45T5tko=",
-  "paths": {}
+  "rev": "e9cb2e2f14abefb6a440ddf5401bbbd15cec2860",
+  "version": "0-unstable-2026-12-14",
+  "hash": "zqlebZwX62637KIRwsoG92QY3ketaYD9rKwHWo4lTQ8=",
+  "paths": {
+    ".ai/skills": ["biome", "github-cli", "neovim-lua", "react-typescript", "refactor", "shell-bash", "shell-zsh", "typescript-master", "web-design-guidelines", "worktree-workflow"],
+    "config/claude/skills": ["dedupe-refactor", "formal-verification", "humanwritting", "viral-product-strategist"]
+  }
 }
