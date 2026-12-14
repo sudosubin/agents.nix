@@ -1,10 +1,10 @@
 {
-  "rev": "81c3d2155d6af715a21238f4613b8a5590755dad",
-  "version": "0-unstable-2026-12-08",
-  "hash": "BN7FIOzjdDLwkrAnsqqAsJOWDZjcUDGbImQLn40k+Sk=",
+  "rev": "c181b29c0b47b867356d6293f611474b6e918c77",
+  "version": "0-unstable-2026-12-14",
+  "hash": "3wjaih8pzSCbwjYJhALXQgH4Ko+ZiQmznSXgWaLIX1g=",
   "paths": {
     ".agents/skills": ["scaffold-plugin"],
-    "plugins/trogonstack-ask/skills": ["ask-question"],
+    "plugins/trogonstack-ask/skills": ["ask-question", "socratic-tutor"],
     "plugins/trogonstack-concurrency/skills": ["concurrency-find-toctou"],
     "plugins/trogonstack-datadog/skills": ["datadog-check-metric-cost", "datadog-design-dashboard"],
     "plugins/trogonstack-diataxis/skills": ["diataxis-gen-readme", "diataxis-organize-docs", "diataxis-write-docs"],
