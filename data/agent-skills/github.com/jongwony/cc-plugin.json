@@ -1,7 +1,7 @@
 {
-  "rev": "9032ff85943a1cae5cbb64a9e13b55bdb5a1d270",
-  "version": "0-unstable-2026-12-13",
-  "hash": "Z8USA1k/G+89EdNAv4tjK/B88xN+ZhrjfDgYO4h1Ut8=",
+  "rev": "668afa7a95a68764ff1ea57bba80e7219662971b",
+  "version": "0-unstable-2026-12-14",
+  "hash": "Abk6hfXslhwjlyAcrBFVvPqMWszzrvBZAvgF6rh631M=",
   "paths": {
     ".claude/skills": ["cdp-bootstrap"],
     "agent-device-preflight/skills": ["agent-device-preflight"],
@@ -21,6 +21,7 @@
     "media-download/skills": ["media-download"],
     "morning-brief/skills": ["daily", "morning-brief", "refresh-brief"],
     "motion/skills": ["motion"],
+    "muse/skills": ["muse"],
     "ntfy-checkpoint/skills": ["ntfy-checkpoint"],
     "pdf-split/skills": ["pdf-split"],
     "residue/skills": ["residue"],
