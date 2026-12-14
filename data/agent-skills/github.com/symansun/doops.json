@@ -1,12 +1,12 @@
 {
-  "rev": "refs/tags/v0.3.161",
-  "version": "0.3.161",
-  "hash": "AjdAqY2TYhkclzKZ8LzbysdeuYgc//xHGF2gjqAzRzc=",
+  "rev": "refs/tags/v0.3.200",
+  "version": "0.3.200",
+  "hash": "o2r1KRUtYc1HTIgs/NUNNhzuXrCyeZG33012R2GJLpI=",
   "paths": {
-    "backend/agent/internal/server/skills_builtin": ["asset-inventory", "attack-surface-scan", "gpu-governance", "host-security", "image-registry-discovery", "inspect-app-web", "inspect-backup-health", "inspect-container-runtime", "inspect-crypto-mining", "inspect-database", "inspect-host", "inspect-k8s-cluster", "inspect-package-vuln", "inspect-proxy-evasion", "machine-workload-discovery"],
-    "plugins": ["dodns", "doemail"],
+    "backend/agent/internal/server/skills_builtin": ["asset-inventory", "attack-surface-scan", "gpu-governance", "host-security", "image-registry-discovery", "inspect-app-web", "inspect-backup-health", "inspect-container-runtime", "inspect-database", "inspect-host", "inspect-k8s-cluster", "inspect-package-vuln", "inspect-proxy-evasion", "machine-workload-discovery"],
+    "plugins": ["cnb", "dodns", "doemail"],
     "skills": ["doops"],
-    "skills/agent": ["crowdsec-admin", "distill", "docker-runtime", "dosecurity", "dosql", "doweb", "image-build", "java-ops", "k8s", "middleware-ops", "security-baseline", "shell", "vm-deploy"],
+    "skills/agent": ["crowdsec-admin", "distill", "docker-runtime", "dosecurity", "dosql", "image-build", "java-ops", "k8s", "middleware-ops", "nginx-ops", "security-baseline", "shell", "vm-deploy"],
     "skills/system": ["run-workflow"]
   }
 }
