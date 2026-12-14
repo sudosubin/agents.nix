@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v1.3.0",
-  "version": "1.3.0",
-  "hash": "C7GcQD3QkCPgMFnUhjQG3en9Yn2/uHcDZFGV0N4FKlg=",
+  "rev": "refs/tags/v1.8.0",
+  "version": "1.8.0",
+  "hash": "iGfjkqkqW0hkz52gbI+h4fV4haOg+KbivWB9Ue0QEv0=",
   "paths": {
     "skills/coordinator": ["grill-me", "orch-execute", "orch-plan", "orch-verify"],
+    "skills/planner": ["plan-protocol"],
     "skills/worker": ["karpathy-guidelines", "refactor"]
   }
 }
