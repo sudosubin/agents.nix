@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v3.22.0",
-  "version": "3.22.0",
-  "hash": "SHeIS0Y/MQCo+jWC6GurNT5QbhLNOSz2Kws8e39yFtM=",
+  "rev": "refs/tags/v3.23.0",
+  "version": "3.23.0",
+  "hash": "iii9ubo+3EZc7PK9dbI73igvnsubJcpiON2N3Iw98fY=",
   "paths": {
     "plugins/ai-accessibility/skills": ["accessibility-audit"],
     "plugins/ai-ado/skills": ["ado-create", "ado-init", "ado-log-story-work", "ado-timesheet-report"],
@@ -12,6 +12,7 @@
     "plugins/ai-knowledge/skills": ["kb-add", "kb-discover", "kb-init", "kb-learn", "kb-migrate", "kb-prune", "kb-query"],
     "plugins/ai-modernize/skills": ["modernize-audit"],
     "plugins/ai-performance/skills": ["performance-audit", "performance-ci"],
+    "plugins/ai-prompt/skills": ["prompt-reframe", "prompt-sharpen"],
     "plugins/ai-route/skills": ["route-task"],
     "plugins/ai-rules/skills": ["rules-cleanup", "rules-setup"],
     "plugins/ai-security/skills": ["security-audit", "security-cvp-audit", "security-init", "security-scan-dependencies", "security-supply-chain"],
