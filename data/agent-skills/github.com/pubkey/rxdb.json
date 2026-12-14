@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/17.6.0",
-  "version": "17.6.0",
-  "hash": "YpyJMKlwLGJdg9+WmASz+AIn8sgqmwmUYRXw8wY6+H0=",
+  "rev": "refs/tags/17.7.0",
+  "version": "17.7.0",
+  "hash": "dGjDHfdd/LC8KtZTsUuJevNECa5DR2o39EC18zy8pns=",
   "paths": {
-    ".agent/skills": ["verify"]
+    ".agent/skills": ["verify"],
+    ".claude/skills": ["bug-hunter"]
   }
 }
