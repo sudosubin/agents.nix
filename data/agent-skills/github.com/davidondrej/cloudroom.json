@@ -1,7 +1,7 @@
 {
-  "rev": "df5d848eeeb80e1e4dcad836a25915d631150935",
-  "version": "0-unstable-2026-12-12",
-  "hash": "apzivs1kNjsXPXUgrqgZWSCsOma9hliothmgV0gr0mY=",
+  "rev": "31ed71620917b05bc30344ee12067d6671e75562",
+  "version": "0-unstable-2026-12-13",
+  "hash": "ZMG2cJbJqn9nu2WgFHdrvfnebNpXiC35qufHb1yv4tw=",
   "paths": {
     "core/src": ["computer_use", "gpu"],
     "core/src/mac": ["room-cli", "user-computer"],
@@ -24,6 +24,6 @@
     "gui/plugins/tasks/skills": ["tasks"],
     "gui/plugins/theme-preview/skills": ["theme-authoring"],
     "gui/plugins/workflows/skills": ["workflows"],
-    "skills": ["adr-verbatim", "browser-harness", "create-loop", "decisions", "deepapi", "file-tree", "malware-scan", "risky-changes", "self-archive", "setup-help"]
+    "skills": ["adr-verbatim", "browser-harness", "create-loop", "decisions", "deepapi", "file-tree", "hosting", "malware-scan", "risky-changes", "self-archive", "setup-help"]
   }
 }
