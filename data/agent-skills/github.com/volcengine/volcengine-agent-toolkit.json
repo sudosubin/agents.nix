@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v1.11.0",
-  "version": "1.11.0",
-  "hash": "zxktBpTgjGVmTCkr3vlbwBLPwx9jfqMjGDCOyynUBfc=",
+  "rev": "refs/tags/v1.12.0",
+  "version": "1.12.0",
+  "hash": "rwusJOgK0nEXsblseBjKhSF+Bwp1ktmWxPE4w9BDPyQ=",
   "paths": {
     "plugins/volcengine-opc/skills": ["volcengine-app-deploy", "volcengine-app-ops", "volcengine-app-prepare", "volcengine-app-verify", "volcengine-calculator-cost", "volcengine-cp-api", "volcengine-infra-deploy", "volcengine-infra-prepare", "volcengine-infra-validate"],
     "plugins/volcengine-opc/skills/volcengine-app-prepare": ["volcengine-cloud-security-detection"],
@@ -10,7 +10,7 @@
     "skills/core": ["volcengine-billing-and-cost-management", "volcengine-cli", "volcengine-feedback", "volcengine-find-skills", "volcengine-knowledge-search", "volcengine-troubleshooting"],
     "skills/specialized/ark": ["volcengine-ark", "volcengine-ark-cua-harness"],
     "skills/specialized/containers-middleware": ["volcengine-vefaas"],
-    "skills/specialized/database": ["volcengine-context-search", "volcengine-db-supabase", "volcengine-rds-mysql"],
+    "skills/specialized/database": ["volcengine-bytehouse-answer", "volcengine-bytehouse-diagnose", "volcengine-bytehouse-query", "volcengine-context-search", "volcengine-db-supabase", "volcengine-mem0-memory-management", "volcengine-rds-mysql", "volcengine-redis"],
     "skills/specialized/ecs-compute": ["volcengine-ecs-consultation", "volcengine-ecs-diagnosis", "volcengine-ecs-instance-selection", "volcengine-task-orchestration"],
     "skills/specialized/identity-access-control": ["volcengine-landing-zone"],
     "skills/specialized/network": ["volcengine-na-diagnose", "volcengine-nat-gateway", "volcengine-nlb-operations", "volcengine-vpc-network-path", "volcengine-vpc-quota-capacity"],
