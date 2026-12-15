@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.154.0",
-  "version": "0.154.0",
-  "hash": "+58RYUIW5g6cEmtlhOV8ybtlRAfUJJsI3DTilGdGfRA=",
+  "rev": "refs/tags/v0.154.1",
+  "version": "0.154.1",
+  "hash": "HKjYZo4ks3Iw9jrjdSlhEGId3iD8RyNea2WW3YcR+5I=",
   "paths": {
     ".claude/skills": ["authz-configurator", "sbshot-visual-diff", "signoz-page-story"],
-    "frontend/.claude/skills": ["migrate-state-management", "scaffold-feature"]
+    "frontend/.claude/skills": ["add-dashboard-control", "migrate-page-to-dashboard-entity", "migrate-state-management", "scaffold-feature"]
   }
 }
