@@ -1,0 +1,9 @@
+{
+  "rev": "refs/tags/v0.9.1",
+  "version": "0.9.1",
+  "hash": "CgVByi7y2jUjRWdDImr8eXTRQ9Mvu98dXGzzUZEMBlo=",
+  "paths": {
+    ".claude/skills": ["eval-judge", "judge-output", "lvkit-codegen-freeform", "lvkit-eval", "lvkit-resolve-primitive", "lvkit-resolve-vilib", "trace-bug"],
+    "src/lvkit/skill_templates": ["lvkit", "lvkit-convert", "lvkit-describe", "lvkit-document", "lvkit-query", "lvkit-resolve", "lvkit-review"]
+  }
+}
