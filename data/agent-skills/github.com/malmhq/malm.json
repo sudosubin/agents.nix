@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.2.9",
-  "version": "0.2.9",
-  "hash": "e8tnOscuRrhBa7wESESj+lUsbhSG3/jTTY8ARQI9UAo=",
+  "rev": "refs/tags/v0.3.4",
+  "version": "0.3.4",
+  "hash": "2Kidy+kexOUn7d3AYxFsR+CmP0SlhHlJ2hG1QiXg/qw=",
   "paths": {
-    "apps/cli/skills": ["malm-cli-management", "malm-eval-setup", "malm-evaluation"]
+    "apps/cli/skills": ["malm-cli-management", "malm-eval-setup", "malm-evaluation"],
+    "tests/acceptance/canary/evals/claude-plugin-folder/plugin/skills": ["canary-phrase"]
   }
 }
