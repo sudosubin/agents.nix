@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/switch-box-v0.7.3",
-  "version": "0.7.3",
-  "hash": "UsYP3P2L5r/6DUCDz5/I5Sgync95pM6zSVpvj/RDNVQ=",
+  "rev": "refs/tags/switch-v0.33.4",
+  "version": "0.33.4",
+  "hash": "OhpeKDTOX4VH3IVHoP10g6psc8NFPPUnd9MdiCBL+pk=",
   "paths": {
     "console/packages/plugins/src": ["switch-skill"],
     "core/switch_core/connections/catalog/airtable": ["skill"],
-    "core/switch_core/connections/catalog/google-drive/skill": ["drive-file"],
+    "core/switch_core/connections/catalog/google-workspace/skill": ["drive-file"],
     "core/switch_core/official_templates/switch-buddy/skills": ["switch-buddy", "switch-buddy-channels", "switch-buddy-connectors", "switch-buddy-console", "switch-buddy-first-agent", "switch-buddy-hosting", "switch-buddy-onboarding"]
   }
 }
