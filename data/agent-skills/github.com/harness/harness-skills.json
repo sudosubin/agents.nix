@@ -1,14 +1,14 @@
 {
-  "rev": "232ebb48266c9052f0447dcb03a29dfc76f67715",
-  "version": "0-unstable-2026-12-10",
-  "hash": "rT/Vmyjj2onGRlA/j9++V/WoKTxvieqUDehGz1z+2kE=",
+  "rev": "c71f27f9d57b6c65431685784e902ab5f1b49298",
+  "version": "0-unstable-2026-12-15",
+  "hash": "iALH3+VLHXgJtZ3utgAJxPf1Ckgi7858sQTd3hIrAsE=",
   "paths": {
     "skills/access-control": ["manage-roles", "manage-users"],
     "skills/agents": ["create-agent", "create-agent-template"],
     "skills/database": ["dbops-changeset"],
     "skills/fme": ["choose-metric", "cleanup-feature-flags", "create-experiment", "create-feature-flag", "create-metric", "discover-feature-flags", "explain-flag", "feature-flag-onboarding", "fme-pipeline", "instrument-feature-flag", "instrument-metric", "manage-experiments", "manage-flag-lifecycle", "manage-segments", "review-experiment-results", "update-flag-targeting"],
     "skills/infrastructure": ["create-connector", "create-environment", "create-infrastructure", "create-secret", "create-service"],
-    "skills/observability-governance": ["ai-operations", "analyze-costs", "audit-report", "chaos-code-risk-scan", "chaos-dr-test", "chaos-experiment", "create-policy", "deployment-readiness", "dora-metrics", "gitops-status", "incident-response", "manage-idp", "manage-slos", "optimize-pipeline", "pr-analysis", "scorecard-review", "security-report", "sei-analytics", "template-usage"],
+    "skills/observability-governance": ["ai-operations", "analyze-costs", "audit-report", "chaos-code-risk-scan", "chaos-dr-test", "chaos-experiment", "create-policy", "deployment-readiness", "dora-metrics", "gitops-status", "incident-response", "manage-idp", "manage-slos", "migrate-policy-rego-v1", "optimize-pipeline", "pr-analysis", "scorecard-review", "security-report", "sei-analytics", "template-usage"],
     "skills/pipelines": ["create-pipeline", "create-pipeline-v1", "create-template", "create-trigger", "debug-pipeline", "enable-code-coverage", "manage-freeze-windows", "migrate-pipeline", "run-pipeline"],
     "skills/platform": ["create-sbom", "discover-harness", "enforce-sbom", "manage-artifacts", "manage-cde", "manage-delegates", "manage-iacm", "manage-pull-requests", "manage-supply-chain", "migrate-artifacts", "onboard-artifact-registry"],
     "skills/security": ["approve-exempt", "configure-agent-pr-attestation", "configure-container-scan", "configure-dast-scan", "configure-repo-scan", "configure-secret-scan", "dependency-firewall", "enforce-slsa", "exempt-vuln", "generate-slsa", "sign-artifact", "verify-sign"],
