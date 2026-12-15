@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.7.0",
-  "version": "0.7.0",
-  "hash": "ReUjfZvuUlkbFFAFni9cBSfkTEpK7aRkOtwqu68y48c=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.8.0",
+  "version": "0.8.0",
+  "hash": "XrD2EjzE3nx2ofgLFfuxcoTAM1ugeJK29inX5EnE+sk=",
+  "paths": {
+    "": ["silicon-canvas"]
+  },
+  "plugins": {
+    "silicon-canvas": ["plugins/silicon-canvas"]
+  }
 }
