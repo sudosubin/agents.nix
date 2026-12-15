@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v2.1.56",
-  "version": "2.1.56",
-  "hash": "//v45D72X2IC7i6m/mJESCnDdYY0nHMl5+LuugEJRVo=",
+  "rev": "refs/tags/v2.1.57",
+  "version": "2.1.57",
+  "hash": "MYZx5Q8SIJvPZSc8p53J6tPCyknHMk34cIEiIJGwRJY=",
   "paths": {
-    ".claude": ["skills"],
+    ".agents/skills": ["api-endpoint", "babysit-pr", "self-review"],
     ".context": ["sync"],
     ".cursor/skills": ["apitest", "arch", "compose", "devenv", "gh", "godev", "openapi", "pr"]
   }
