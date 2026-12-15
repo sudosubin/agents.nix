@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/doca-3.6",
+  "version": "3.6",
+  "hash": "szpeEBvXOoyAvUwBqx4KNFf3j0kLIXu6obJY0FpXqes=",
+  "paths": {
+    "skills": ["doca-bare-metal-deployment", "doca-bf3-deployment", "doca-bf4-deployment", "doca-container-deployment", "doca-debug", "doca-hardware-safety", "doca-programming-guide", "doca-public-knowledge-map", "doca-setup", "doca-structured-tools-contract", "doca-upgrade", "doca-version"],
+    "skills/libs": ["doca-aes-gcm", "doca-argp", "doca-comch", "doca-common", "doca-compress", "doca-devemu", "doca-dma", "doca-dpa", "doca-dpdk-bridge", "doca-erasure-coding", "doca-eth", "doca-flow", "doca-gpunetio", "doca-mgmt", "doca-pcc", "doca-rdma", "doca-rmax", "doca-sha", "doca-sta", "doca-telemetry", "doca-telemetry-exporter", "doca-urom", "doca-verbs"],
+    "skills/services": ["doca-argus", "doca-dms", "doca-dts", "doca-firefly", "doca-urom-svc"],
+    "skills/tools": ["doca-bench", "doca-caps", "doca-comm-channel-admin", "doca-flow-tune", "doca-ngauge", "doca-pcc-counters", "doca-perftest", "doca-pipeline-language-developer-tools", "doca-sha-offload-engine", "doca-socket-relay", "doca-spcx-cc", "doca-telemetry-traceback-application", "doca-telemetry-utils"]
+  }
+}
