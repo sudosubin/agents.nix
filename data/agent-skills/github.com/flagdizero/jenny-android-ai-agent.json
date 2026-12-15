@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v2.1.0",
-  "version": "2.1.0",
-  "hash": "iv0X3L5EK2ZFcS2Q9g+ev53Zr0SBfb+UbW0u+1AwLgc=",
+  "rev": "refs/tags/v3.0.0",
+  "version": "3.0.0",
+  "hash": "LYsX7dS3QmM4ozdGXlQE+yeOpe9BX+0238lHAmU+Tzg=",
   "paths": {
-    "jenny/skills": ["app-creator", "cron", "data-processing", "http-client", "llm-wiki", "memory", "my", "skill-creator", "ssh"]
+    "jenny/skills": ["app-creator", "cron", "data-processing", "http-client", "llm-wiki", "manual", "memory", "my", "skill-creator", "ssh"],
+    "tests/store/pieces/jenny.conversazione": ["payload"]
   }
 }
