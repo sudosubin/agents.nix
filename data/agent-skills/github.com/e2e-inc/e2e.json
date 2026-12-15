@@ -1,11 +1,11 @@
 {
-  "rev": "3ae4c65842d7bd7bde5f82824332ca9a205ce213",
-  "version": "0.26.1-unstable-2026-12-14",
-  "hash": "2IVdyY/e7zrpPgkPoGkvCXowQBHDgZrBNAmp9OGkMH0=",
+  "rev": "9c962eab38c440daa2861002067071e7d33fd6ef",
+  "version": "0.26.1-unstable-2026-12-15",
+  "hash": "FuS2RDOWYpXitJ/ULMrVPtBmIwVTHaLZJ7f92WwHI7s=",
   "paths": {
     ".claude/skills": ["unbox-ai", "unslop"],
     ".dev/skills": ["authoring-docs", "babysit", "pr-review", "pr-walkthrough", "ship-pr", "writing-changesets", "writing-pr"],
-    "skills": ["create-verification-skill", "desktop-computer-use", "e2e", "migrate-to-e2e"]
+    "skills": ["create-verification-skill", "e2e"]
   },
   "at": {
     "skills/e2e": {"rev": "refs/tags/e2e@0.26.1", "version": "0.26.1", "hash": "Jk1O+h9173F9yCs5xgQY69UeO4grD51LyAZ4stOsiqQ="}
