@@ -1,0 +1,21 @@
+{
+  "rev": "refs/tags/v0.2.1",
+  "version": "0.2.1",
+  "hash": "bJzd6H7EMq7NCUPcC29ecrpqrIhsbjG5+OAId6TBTVU=",
+  "paths": {
+    "packs/design/skills": ["design"],
+    "packs/devops/skills": ["devops"],
+    "packs/pm/skills": ["pm"],
+    "skills": ["factory-config"],
+    "spikes/arr/rendered/dev/claude-code/.claude/skills": ["dev-checklist"],
+    "spikes/arr/rendered/sre/claude-code/.claude/skills": ["sre-checklist"],
+    "spikes/harness-isolation/canary/devhome/.agents/skills": ["canary-dev-codex-skill"],
+    "spikes/harness-isolation/canary/devhome/.claude/skills": ["canary-dev-skill"],
+    "spikes/harness-isolation/canary/extra/.claude/skills": ["canary-adddir-skill"],
+    "spikes/harness-isolation/canary/factory/claude-config-dir/skills": ["canary-factory-skill"],
+    "spikes/harness-isolation/canary/factory/codex-skills": ["canary-factory-codex-skill"],
+    "spikes/harness-isolation/canary/factory/skillpack/skills": ["canary-plugin-skill"],
+    "spikes/harness-isolation/canary/repo/.agents/skills": ["canary-repo-codex-skill"],
+    "spikes/harness-isolation/canary/repo/.claude/skills": ["canary-repo-skill"]
+  }
+}
