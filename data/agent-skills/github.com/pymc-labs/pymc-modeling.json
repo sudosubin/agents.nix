@@ -1,8 +1,11 @@
 {
-  "rev": "refs/tags/v6.4.0",
-  "version": "6.4.0",
-  "hash": "VraQae7gtJWgc4wQ+gAwGyzUrdQ5ZlukTdTFMLXY09w=",
+  "rev": "refs/tags/v6.5.0",
+  "version": "6.5.0",
+  "hash": "1R5YrtTWSlqOkb9pmoapz5g4quKvQuTJdEJgVwIA5qk=",
   "paths": {
-    "skills": ["arviz-diagnostics", "prior-elicitation", "pymc-mlflow", "pymc-modeling", "pytensor-workflows"]
+    "plugins/causalpy/skills": ["causalpy-inference"],
+    "plugins/pymc-core/skills": ["arviz-diagnostics", "bambi-modeling", "nutpie-sampling", "prior-elicitation", "pymc-extras", "pymc-modeling", "pytensor-workflows"],
+    "plugins/pymc-marketing/skills": ["pymc-marketing-causal", "pymc-marketing-choice", "pymc-marketing-clv", "pymc-marketing-mmm"],
+    "plugins/pymc-mlops/skills": ["pymc-mlflow"]
   }
 }
