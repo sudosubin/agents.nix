@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v2.0.2",
-  "version": "2.0.2",
-  "hash": "OTmN2WnycHvpLKgS79ofPbd0JiGzfQhY/di6bQIKFpk=",
+  "rev": "refs/tags/v2.1.0",
+  "version": "2.1.0",
+  "hash": "bM396rDftbAjE8VYhox6sS2uqE+VPm4vM/ix/GqcUkA=",
   "paths": {
+    ".agents/skills": ["verify-graph-write", "verify-idempotency-key", "verify-plan-commit"],
     "potpie/cli/templates/agent_bundle/.agents/skills": ["potpie-change-timeline", "potpie-cli", "potpie-debug-memory", "potpie-graph", "potpie-infra-architecture", "potpie-project-preferences", "potpie-repo-baseline", "potpie-resource-document", "potpie-source-ingestion"],
     "potpie/context-engine/src/potpie_context_engine/adapters/outbound/reconciliation/skills": ["backfill-enumerate-drain", "graph-mutation-plan"]
   }
