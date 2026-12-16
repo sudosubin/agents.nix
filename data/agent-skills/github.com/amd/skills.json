@@ -1,9 +1,9 @@
 {
-  "rev": "4a2db88c434c4698c14c915fb70f260af4fd4963",
-  "version": "0-unstable-2026-12-14",
-  "hash": "9ucZRPa0OxFYEXqDsUOCTvz1sS15COFx7cvoZ5Qe1fg=",
+  "rev": "02a6a226674601968d273f3eec659fcab7cc40bd",
+  "version": "0-unstable-2026-12-15",
+  "hash": "u3TymerIu5IEZH9BiwRkj3LskjyIQHexG4IuAIG2D7Q=",
   "paths": {
-    "skills": ["aim-llm-inference", "eaiapps-guided-install", "flydsl-kernel-authoring", "flydsl-kernel-trace-analysis", "hyperloom-workload-optimizer", "intellikit-accordo-validation", "intellikit-kerncap-isolate", "intellikit-linex-profiling", "intellikit-metrix-profiling", "intellikit-nexus-trace", "lemonade-router-builder", "local-ai-app-integration", "local-ai-use", "magpie-kernel-evaluator", "moat-cuda-to-rocm", "quark-install", "quark-torch-llm-ptq", "rocm-doctor", "rocprof-compute-kernel-bottleneck", "rocprof-compute-memory", "rocprof-compute-pc-sampling", "rocprof-compute-roofline", "rocprof-compute-speed-of-light", "rocprof-compute-torch-trace", "rocprofiler-pc-sampling", "rocprofiler-systems-choosing-a-profiling-preset", "rocprofiler-systems-discovering-profiling-options", "rocprofiler-systems-instrumenting-binaries", "serving-llms-on-epyc", "serving-llms-on-instinct", "tracelens-analysis-orchestrator"],
+    "skills": ["aim-llm-inference", "eaiapps-guided-install", "flydsl-kernel-authoring", "flydsl-kernel-trace-analysis", "geak-kernel-optimizer", "geak-workload-optimizer", "hyperloom-workload-optimizer", "intellikit-accordo-validation", "intellikit-kerncap-isolate", "intellikit-linex-profiling", "intellikit-metrix-profiling", "intellikit-nexus-trace", "lemonade-router-builder", "local-ai-app-integration", "local-ai-use", "magpie-kernel-evaluator", "moat-cuda-to-rocm", "quark-install", "quark-torch-llm-ptq", "rocm-doctor", "rocprof-compute-kernel-bottleneck", "rocprof-compute-memory", "rocprof-compute-pc-sampling", "rocprof-compute-roofline", "rocprof-compute-speed-of-light", "rocprof-compute-torch-trace", "rocprofiler-pc-sampling", "rocprofiler-systems-choosing-a-profiling-preset", "rocprofiler-systems-discovering-profiling-options", "rocprofiler-systems-instrumenting-binaries", "serving-llms-on-epyc", "serving-llms-on-instinct", "tracelens-analysis-orchestrator"],
     "skills/tracelens-analysis-orchestrator/evals/skills": ["eval-post-processing", "quality-llm-eval", "workflow-llm-eval"],
     "staging": ["apu-memory-tuner"]
   }
