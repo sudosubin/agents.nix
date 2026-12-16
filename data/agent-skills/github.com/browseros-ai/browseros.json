@@ -1,12 +1,12 @@
 {
-  "rev": "016c897ed62ac9e9b4b48935bbb11c3a7c7ad440",
+  "rev": "8748f36cc8e6f080a7bbda9ce894fbca02baed6d",
   "version": "0-unstable-2026-12-15",
-  "hash": "HSxUpzqdUy/KuKQezzsIhBQJjhusn7zBiinckf8ubMo=",
+  "hash": "MkhoJkM123n0GpyK1h13MpnQxUxxGo9moZI26AgaAqY=",
   "paths": {
     ".claude/skills": ["write-docs", "writing-plans"],
-    "packages/browseros-agent/.agents/skills": ["ai-sdk"],
-    "packages/browseros-agent/.claude/skills": ["test-ui"],
-    "packages/browseros-agent/resources/skills": ["browserclaw"],
+    "agent/.agents/skills": ["ai-sdk"],
+    "agent/.claude/skills": ["test-ui"],
+    "agent/resources/skills": ["browserclaw"],
     "skills": ["browseros-neo"]
   }
 }
