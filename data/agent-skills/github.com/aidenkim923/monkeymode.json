@@ -1,0 +1,14 @@
+{
+  "rev": "refs/tags/v0.1.0",
+  "version": "0.1.0",
+  "hash": "AMtU4tUX38OO0Aj7wl0B0uqxqozvS3P6VYiTi/W2YD8=",
+  "paths": {
+    "plugins/mm-agents/skills": ["mm-agent-analyst", "mm-agent-game-architect", "mm-agent-game-designer", "mm-agent-game-dev", "mm-agent-game-solo-dev", "mm-agent-pm", "mm-agent-tech-writer", "mm-agent-ux-designer", "mm-party-mode"],
+    "plugins/mm-art-tools/skills": ["mm-cli-blender", "mm-cli-nsight-graphics", "mm-cli-renderdoc", "mm-concept-art"],
+    "plugins/mm-bevy/skills": ["mm-bevy"],
+    "plugins/mm-core/skills": ["mm-advanced-elicitation", "mm-brainstorm-game", "mm-brainstorming", "mm-check-implementation-readiness", "mm-clarify-ambiguous-request", "mm-code-review", "mm-correct-course", "mm-create-epics-and-stories", "mm-create-game-brief", "mm-create-narrative", "mm-create-story", "mm-customize", "mm-decision-picker", "mm-dev-story", "mm-document-project", "mm-e2e-scaffold", "mm-forge-idea", "mm-game-architecture", "mm-gdd", "mm-generate-project-context", "mm-help", "mm-investigate", "mm-performance-test", "mm-playtest-plan", "mm-prd", "mm-present-alternatives", "mm-prfaq", "mm-quick-dev", "mm-quick-dev-auto", "mm-research", "mm-retrospective", "mm-review", "mm-setup", "mm-spec", "mm-sprint-planning", "mm-sprint-status", "mm-test-automate", "mm-test-design", "mm-test-framework", "mm-test-review", "mm-ux", "mm-walkthrough", "mm-write-handoff"],
+    "plugins/mm-godot/skills": ["mm-godot"],
+    "plugins/mm-unity/skills": ["mm-unity"],
+    "plugins/mm-unreal/skills": ["mm-unreal"]
+  }
+}
