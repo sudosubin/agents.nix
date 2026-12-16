@@ -1,9 +1,10 @@
 {
-  "rev": "38b195edda5590f35fff020bdafd121df8c961d2",
-  "version": "0-unstable-2026-11-25",
-  "hash": "TgnINUyR/cYzjSPJ0ac/xTR/K4ALnYPEf7qtJjI8oDc=",
+  "rev": "153073e61f305e5480813968246624a13e0fd958",
+  "version": "0-unstable-2026-12-16",
+  "hash": "fQQwgbw3ztBPJHtSX0lsmJaWzLN/swdFZRQ6ou44xl0=",
   "paths": {
     ".claude/skills": ["qa", "release-sync", "tester", "ui-sweep"],
-    "a2ui": ["skills"]
+    "a2ui": ["skills"],
+    "kits/app-skills/skills/claude-code": ["iii-backend", "iii-database", "iii-native-ui", "iii-storage"]
   }
 }
