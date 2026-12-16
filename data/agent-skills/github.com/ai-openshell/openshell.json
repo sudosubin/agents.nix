@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v0.1.12",
-  "version": "0.1.12",
-  "hash": "60jQVGYOa7CeOIbO9hTiN9cx4wB09ANyk9GFYdu+LRQ=",
+  "rev": "refs/tags/v0.1.13",
+  "version": "0.1.13",
+  "hash": "k6DD07pxrYLQEqlcE8J7ersvwi4VgKQmCx5Lufa1dO0=",
   "paths": {
     ".agents/agents/gator/skills": ["gator-gate"],
     ".agents/agents/labeler/skills": ["label-issue"],
-    ".agents/skills": ["apply-triage-action", "build-from-issue", "build-openshell-mxc-windows", "create-github-issue", "create-github-pr", "create-rfc", "create-security-advisory", "create-spike", "fix-security-issue", "helm-dev-environment", "launch-openshell-gator", "omit-needless-words", "release-captain", "release-openshell", "review-github-pr", "review-security-issue", "review-triage-queue", "sbom", "sync-agent-infra", "test-release-canary", "triage-issue", "tui-development", "update-docs", "watch-github-actions"],
+    ".agents/skills": ["apply-triage-action", "build-from-issue", "build-openshell-mxc-windows", "create-github-issue", "create-github-pr", "create-rfc", "create-security-advisory", "create-spike", "fix-security-issue", "helm-dev-environment", "launch-openshell-gator", "omit-needless-words", "release-captain", "release-openshell", "review-github-pr", "review-security-issue", "review-triage-queue", "sbom", "sync-agent-infra", "triage-issue", "tui-development", "update-docs", "watch-github-actions"],
     "crates/openshell-supervisor-process/src/skills": ["policy-advisor"],
     "skills": ["debug-inference", "debug-openshell-cluster", "generate-sandbox-policy", "openshell-cli"]
   }
