@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v2.6.0",
-  "version": "2.6.0",
-  "hash": "2KsPMP6P+AatkRmjSHqWtf9UFsdPN/OEu7N/GfW5sNs=",
+  "rev": "refs/tags/v2.7.0",
+  "version": "2.7.0",
+  "hash": "FMEbzg8MJ6EYQmgB35LlgAMoWPqIRVXV/QP7v+iBPJ4=",
   "paths": {
-    "packages/agent/node/skills": ["block-content", "create-skill", "imagery", "plugin-recommendations", "visual-design", "visual-polish"],
-    "plugins/wp-studio/skills": ["annotate", "build-site", "edit-manage-remote-site", "edit-manage-site", "feedback", "hosting-plans-helper", "liberate", "need-for-speed", "rank-me-up", "taxonomist", "wordpress-studio"],
+    ".agents/skills": ["rich-review"],
+    "packages/agent/node/skills": ["block-content", "create-skill", "edit-manage-ssh-site", "imagery", "plugin-recommendations", "visual-design", "visual-polish"],
+    "plugins/wp-studio/skills": ["annotate", "build-site", "domains", "edit-manage-remote-site", "edit-manage-site", "feedback", "hosting-plans-helper", "liberate", "need-for-speed", "rank-me-up", "taxonomist", "wordpress-studio"],
     "scripts": ["ai-translations"],
     "skills": ["studio-cli"],
     "tools": ["capture-harness"]
