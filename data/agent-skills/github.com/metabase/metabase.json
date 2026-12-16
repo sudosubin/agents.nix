@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.65.10",
-  "version": "0.65.10",
-  "hash": "G08zYc43Op+96rmXbGW+q2tB+2r2Wmi3BXw9ejSVq0o=",
+  "rev": "refs/tags/v0.66.1.1",
+  "version": "0.66.1.1",
+  "hash": "LGfOwzba3jI93FBF8Ts7LwBCP7fdpDR2b/ZB7Khz94w=",
   "paths": {
-    ".claude/skills": ["add-malli-schemas", "add-tracing", "analytics-events", "api-changelog", "app-db-migrations", "backend-module-conventions", "clojure-eval", "clojure-review", "clojure-write", "docs-review", "docs-write", "e2e-test", "e2e-test-create", "e2e-test-review", "emotion-migrate", "fe-modularization", "metabase-ui-component-from-figma", "mutation-testing", "name-module-cycle", "playwright-mcp-metabase", "serdes-workflow", "serdes-yaml-edit", "typescript-review", "typescript-write"],
+    ".claude/skills": ["add-malli-schemas", "add-tracing", "analytics-events", "api-changelog", "app-db-migrations", "backend-model-rules", "backend-module-conventions", "backend-worktree-rules", "clojure-eval", "clojure-review", "clojure-write", "docs-diagram", "e2e-test", "e2e-test-create", "e2e-test-review", "fe-modularization", "metabase-docs", "metabase-ui-component-from-figma", "mutation-testing", "name-module-cycle", "playwright-mcp-metabase", "serdes-workflow", "serdes-yaml-edit", "typescript-review", "typescript-write"],
     "resources/mcp/v2/skills": ["dashboard-filters", "dashboard-layout", "documents", "native-parameters", "query-dialect", "visualization-settings"]
   }
 }
