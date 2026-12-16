@@ -1,14 +1,17 @@
 {
-  "rev": "44c89515180e3368a00b1ab2576022e7da2e00e1",
-  "version": "0-unstable-2026-12-12",
-  "hash": "f54isIjHxmXODC7AjB+iSHYFhINm7/VOYFQfhiUxWOU=",
+  "rev": "bd3da73420f8a12de586c2af2f0070c7cfcc8989",
+  "version": "0-unstable-2026-12-16",
+  "hash": "SYLyquaL9HGnJjf+jFEsvofliij2kBE8JdJoMtDo56Q=",
   "paths": {
-    "plugins/coder-loop/skills": ["coder-loop"],
+    "archive/coder-loop/skills": ["coder-loop"],
     "plugins/codex-app-link/skills": ["codex-app-link"],
     "plugins/codex-voice-optimizer/skills": ["codex-voice-optimizer"],
+    "plugins/hillclimb/skills": ["hillclimb"],
     "plugins/msl/skills": ["msl"],
+    "plugins/mss/skills": ["mss"],
     "plugins/msw/skills": ["msw"],
     "plugins/t3-app-link/skills": ["t3-app-link"],
-    "plugins/timebox/skills": ["timebox"]
+    "plugins/timebox/skills": ["timebox"],
+    "plugins/triad/skills": ["triad"]
   }
 }
