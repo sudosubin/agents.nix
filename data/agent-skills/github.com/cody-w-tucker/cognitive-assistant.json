@@ -1,6 +1,12 @@
 {
-  "rev": "88cba3aeec3aeffd966512c87ad9216c9c890afb",
-  "version": "0-unstable-2026-12-15",
-  "hash": "R/Y0c8lDmetAr9YqToRVt3O5jOM6CiSv1jE98myyudg=",
-  "paths": {}
+  "rev": "099e143b569c6499ebb3c4f314fc113e814e8637",
+  "version": "0-unstable-2026-12-16",
+  "hash": "5ZOFDrkO6ug8XQ9wADL8a2afJR0IbC37paocCZmKO68=",
+  "paths": {
+    ".agents/skills": ["persona-interview"],
+    "harness/skills": ["experiment", "inbox"],
+    "langfuse/fixture/skills": ["trial-run"],
+    "playbook/skills": ["playbook-bootstrap", "playbook-coherence", "playbook-evaluate", "playbook-extract", "playbook-prune", "playbook-report-issue", "playbook-request-feature", "playbook-update", "playbook-verify", "playbook-workarounds"],
+    "playbook/src/astro/.agents/skills": ["publishing-astro-websites"]
+  }
 }
