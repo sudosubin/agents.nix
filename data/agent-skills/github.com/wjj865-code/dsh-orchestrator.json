@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v1.9.2",
-  "version": "1.9.2",
-  "hash": "lgC8BHbNLLJPk0TaaZBuCEKJ0N8Sn/7HIX9TmE6ZCmA=",
+  "rev": "refs/tags/v1.10.0",
+  "version": "1.10.0",
+  "hash": "OsorHCfHUTCOatCVCRFv1efTCG3ghtmMSN/dJ6BhA8A=",
   "paths": {
-    "skills/coordinator": ["grill-me", "orch-execute", "orch-plan", "orch-verify"],
+    "skills/coordinator": ["grill-me", "orch-execute", "orch-memory", "orch-plan", "orch-verify"],
     "skills/planner": ["plan-protocol"],
-    "skills/worker": ["karpathy-guidelines", "refactor"]
+    "skills/worker": ["executor-protocol", "karpathy-guidelines", "refactor"]
   }
 }
