@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v2.6.0",
-  "version": "2.6.0",
-  "hash": "iG+kDjhuRJD6UYslxt6GHtESa+OUjTGP43yzK1s41Pg=",
+  "rev": "refs/tags/v2.7.0",
+  "version": "2.7.0",
+  "hash": "zTZoGj3ocbgvPK1lzsbcMK3a2+3c0nIyw5J42PzVQWY=",
   "paths": {
     ".agents/skills": ["beads"],
-    ".claude/skills": ["release", "steward"],
-    "plugins/kraft-lite/skills": ["build-slice", "gate", "init", "next", "run-slices", "start"],
+    ".claude/skills": ["blog-post", "release", "steward"],
+    "plugins/kraft-lite/skills": ["build-slice", "chain-status", "gate", "init", "next", "run-slices", "start"],
     "plugins/kraft/skills": ["board", "check", "doctor", "gates", "handoff", "onboard", "prepare", "review", "status", "steer", "triage"],
     "src/kraft/skills": ["chain-review", "code-review", "fix-loop-judge", "gate-review", "merge-queue-repair", "mr-metadata", "mr-metadata-repair", "plan", "review-brief", "review-feedback", "security-review", "spec", "work-brief"]
   }
