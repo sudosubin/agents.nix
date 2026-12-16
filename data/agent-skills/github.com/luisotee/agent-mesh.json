@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/v0.5.8",
+  "version": "0.5.8",
+  "hash": "OM6KHMlgeM8/h2NdBxDuevmz2RDoBMU75LIQS+G0TeI=",
+  "paths": {
+    "daemon/share/plugins/agent-mesh-root/skills": ["delegate", "delegate-review", "find-peers", "harvest-peers"],
+    "daemon/share/plugins/make-concise/skills": ["make-concise"],
+    "daemon/share/skills": ["check-plan", "code-review-and-quality", "code-simplification", "codebase-design", "diagnosing-bugs", "frontend-ui-engineering", "interpret-recording", "self-review", "server-audit", "source-driven-development", "verification-before-completion"]
+  }
+}
