@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.4.2",
-  "version": "0.4.2",
-  "hash": "PXxvp49aRZtMe6AeH6NZ40R3a+emBITzQxZTUwQ4+zU=",
+  "rev": "refs/tags/v0.4.5",
+  "version": "0.4.5",
+  "hash": "+FArpIouKg5/SsyZZUS/uhptph0UoJGipTUQwqdBXnY=",
   "paths": {
     "apps": ["cli"],
     "plugins": ["malm"],
-    "tests/acceptance/canary/evals/claude-plugin-folder": ["plugin"]
+    "tests/black-box/evals/plugin": ["plugin"]
   }
 }
