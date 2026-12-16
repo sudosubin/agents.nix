@@ -1,7 +1,11 @@
 {
-  "rev": "f348cb4f858733f9ee2742ee8e19612eb4a4918d",
-  "version": "0-unstable-2026-05-11",
-  "hash": "b/seCyfgbMPKQQRNpaXriPNjIVsMABo/T+s1XqYIRX4=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/@nomadamas/k-skill@0.12.0",
+  "version": "0.12.0",
+  "hash": "a9Vjg9YwAGRrAe1Ea5KWwsbZfQGIPjq5ssXy6HS5VOQ=",
+  "paths": {
+    "": ["k-skill"]
+  },
+  "plugins": {
+    "k-skill": ["."]
+  }
 }
