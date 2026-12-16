@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.50.0",
-  "version": "0.50.0",
-  "hash": "OmWFT0zDc87QOire0hnGJl2sOxSN3wTfFgMEAyp1btE=",
+  "rev": "refs/tags/v0.51.0",
+  "version": "0.51.0",
+  "hash": "ieNR1GmPIPKrMBKGgjkJAFTyu9vhzH1hy+OVp4vlyfY=",
   "paths": {
     ".claude/skills": ["ship"],
-    "src-tauri/src/config/default_skills": ["self-handoff"],
+    "src-tauri/src/config/default_skills": ["question-board", "self-handoff"],
     "src-tauri/src/config/root_agent_defaults": ["agency-agents-roles", "role-skill-boundary-audit", "rtk-install-windows"]
   }
 }
