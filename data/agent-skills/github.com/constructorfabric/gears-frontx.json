@@ -1,11 +1,11 @@
 {
-  "rev": "c9de9207d937e1e6eb9465dba9b1dda2fd1f6c35",
+  "rev": "9578149f1b4f17ae39468a72105ecbc81499094e",
   "version": "0-unstable-2026-12-16",
-  "hash": "uL6EEBl0mhgPb9LJSQwwtte3KZnRNzxgRtbK+UkBK4w=",
+  "hash": "RVDUBT9Ui/5nrPz0VQ2NkDCyTIx0rHg8wYiTl5HGk9M=",
   "paths": {
     ".cf-studio": ["config"],
     ".claude/skills": ["cf-sdlc-change-impact-analysis", "cf-sdlc-decompose", "cf-sdlc-doc-adr", "cf-sdlc-doc-design", "cf-sdlc-doc-feature", "cf-sdlc-doc-prd", "cf-sdlc-implement", "cf-sdlc-reverse-engineer", "team-lead"],
-    "packages": ["cyber-pilot-kit-frontx"],
-    "packages/cyber-pilot-kit-frontx/skills": ["project-scaffolding"]
+    "packages": ["studio-kit-frontx"],
+    "packages/studio-kit-frontx/skills": ["project-scaffolding", "setup", "ui-verification"]
   }
 }
