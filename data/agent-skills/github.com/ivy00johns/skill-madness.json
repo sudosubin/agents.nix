@@ -1,7 +1,7 @@
 {
-  "rev": "aacf455c680fd92319092e5d8527b46e4ad48a0e",
-  "version": "0-unstable-2026-12-14",
-  "hash": "2rfAUtCNfBjIwANT9gJgv90QuaBQjUFLIntuMDhB2eI=",
+  "rev": "3c940b512b6610dd35a60a5d7c14afd4502d8c0d",
+  "version": "0-unstable-2026-12-15",
+  "hash": "7G7iSVZjfuH83gx1j8Kcq/HbYVd/WPD53yp8yBrYB7U=",
   "paths": {
     "skills": ["orchestrator"],
     "skills/archive": ["git-branch-cleanup", "git-clean-worktrees", "skill-audit", "skill-deep-review", "skill-improvement-plan", "skill-updater"],
@@ -10,7 +10,7 @@
     "skills/loops": ["babysit", "codebase-exploration-loop", "contract-conformance-loop", "coverage-loop", "dependency-health-loop", "fix-until-green", "loop-controller", "migration-loop", "nightly-docs-and-changelog", "orchestrator-task-loop", "perf-loop", "repo-cleanup-loop", "self-healing-loop"],
     "skills/meta": ["madness", "model-adaptation", "skill-catalog", "skill-eval", "skill-explorer", "skill-review", "skill-triage", "skill-update", "skill-writer"],
     "skills/roles": ["backend-agent", "code-review-agent", "db-migration-agent", "docs-agent", "frontend-agent", "infrastructure-agent", "observability-agent", "performance-agent", "qe-agent", "security-agent"],
-    "skills/workflows": ["accessibility-audit", "andon", "architecture-rescue", "artifact-publish", "caveman", "class-extraction-guard", "claude-design-brief", "cloudflare-pages-deploy", "context-manager", "dependency-coordinator", "deployment-checklist", "design-token-guard", "diagnose-loop", "find-unknowns", "grill-me", "interactive-doc", "lantern-design-profile", "living-plan", "llm-wiki", "madness-skill-creator", "maintain-context", "marketing-site-build", "mermaid-charts", "nano-banana", "payload-cms", "plan-builder", "plan-intake", "playwright", "project-profiler", "prose-slop-guard", "railway-deploy", "render-sanity", "repo-deep-dive", "settings-consolidator", "setup-project-skills", "site-character-art", "sync-skills", "ui-brief", "use-freellmapi", "use-pxpipe", "website-walkthrough-video", "wiki-research", "work-item-brief", "yagni-gate", "zoom-out"],
+    "skills/workflows": ["accessibility-audit", "andon", "architecture-rescue", "artifact-publish", "caveman", "class-extraction-guard", "claude-design-brief", "cloudflare-pages-deploy", "context-manager", "dependency-coordinator", "deployment-checklist", "design-studio", "design-token-guard", "diagnose-loop", "find-unknowns", "grill-me", "interactive-doc", "lantern-design-profile", "living-plan", "llm-wiki", "madness-skill-creator", "maintain-context", "marketing-site-build", "mermaid-charts", "nano-banana", "payload-cms", "plan-builder", "plan-intake", "playwright", "project-profiler", "prose-slop-guard", "railway-deploy", "render-sanity", "repo-deep-dive", "settings-consolidator", "setup-project-skills", "site-character-art", "sync-skills", "ui-brief", "use-freellmapi", "use-pxpipe", "website-walkthrough-video", "wiki-research", "work-item-brief", "yagni-gate", "zoom-out"],
     "tests/installer/golden/antigravity": ["duplicate-name-a", "duplicate-name-b", "full-agent", "long-desc", "minimal-agent", "no-headers", "with-references"],
     "tests/installer/golden/claude-code/meta": ["cc-only"]
   }
