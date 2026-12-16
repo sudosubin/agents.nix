@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v9.6.3",
-  "version": "9.6.3",
-  "hash": "0jB/gZpiAYSvt/SYJiGX3dzH7bKrt5NQzdZ7A1o2nBI=",
+  "rev": "refs/tags/v9.7.0",
+  "version": "9.7.0",
+  "hash": "Bi/Fu1p1wvRWIBZZv7gYOAFq0OkBI/kQfZYXiGWcx/U=",
   "paths": {
     ".agents/skills": ["release"],
+    "eval/forge-skill/samples/bundled-script-split/fixture/skills": ["triage-queue"],
     "eval/forge-skill/samples/minimal-diff-one-line": ["fixture"],
     "skills": ["chase-bug", "check-delivery", "forge-skill", "gatekeep-pr", "gauntlet", "gauntlet-handoff", "gauntlet-performance", "gauntlet-resume", "housekeeping", "linear", "shape-ticket"]
   }
