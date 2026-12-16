@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v2.0.0",
-  "version": "2.0.0",
-  "hash": "Ao+KlgBaArJj7Fqzi8s0L419SwcbexrGf3SRBh1+hjA=",
+  "rev": "refs/tags/v2.1.1",
+  "version": "2.1.1",
+  "hash": "f3e1qDq07UtprMEh8OYcZmbOb6BSg5NcKdU8GKrG3tk=",
   "paths": {
+    ".dsh/skills": ["agent-analyzer", "agent-collector", "agent-dev", "agent-doc-writer", "agent-explorer", "agent-harness-blog-writer", "agent-harness-enhancer", "agent-harness-researcher", "agent-organizer", "agent-test-runner", "sync-docs"],
     "skills": ["architecture-overview", "autodev", "commit", "cr", "debugging-guide", "go-coding-standards", "pr"]
   }
 }
