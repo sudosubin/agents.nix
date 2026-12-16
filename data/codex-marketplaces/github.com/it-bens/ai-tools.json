@@ -1,11 +1,11 @@
 {
-  "rev": "11ef984c176c80c10e8c94ba8144f594b6ad9f4c",
+  "rev": "549b0af1b3ba5a6d1c32dcc59d8d93d4110a80d1",
   "version": "0-unstable-2026-12-16",
-  "hash": "MfwoTt8t1NyY5h7Q55drboxp4IZ/hVrWAOkG4dUIypI=",
+  "hash": "7X1E+/wdzOFSvSjrv1XbLqRqMOJWL6Wzp/KEdb2VrH0=",
   "paths": {
     "": ["itb-ai-tools"]
   },
   "plugins": {
-    "itb-ai-tools": ["plugins/commit-message-writer", "plugins/commit-message-writer-extension-setup", "plugins/dependency-update-triage", "plugins/file-read", "plugins/llm-author", "plugins/software-writer", "plugins/software-writer-extension-setup"]
+    "itb-ai-tools": ["plugins/commit-message-writer", "plugins/commit-message-writer-extension-setup", "plugins/dependency-update-triage", "plugins/file-read", "plugins/llm-author", "plugins/memory-triage", "plugins/software-writer", "plugins/software-writer-extension-setup"]
   }
 }
