@@ -1,9 +1,11 @@
 {
-  "rev": "refs/tags/v1.67.2",
-  "version": "1.67.2",
-  "hash": "I+K9QgjOOB0NOOA6klqjtnxpnfrIOYZvPNmGg3CvqXA=",
+  "rev": "refs/tags/v1.68.0",
+  "version": "1.68.0",
+  "hash": "wuRlWqsqmPBaiXH6YNGnynVCHIwuldibwKpvTmnZT5A=",
   "paths": {
     ".hooman/skills": ["bump-and-release"],
-    "src/core/skills/built-in": ["hooman-channels", "hooman-coding", "hooman-computer-use", "hooman-config", "hooman-design", "hooman-mcp", "hooman-session-history", "hooman-skills"]
+    "src/core/skills/built-in": ["hooman-channels", "hooman-coding", "hooman-computer-use", "hooman-config", "hooman-credentials", "hooman-design", "hooman-mcp", "hooman-session-history", "hooman-skills"],
+    "src/core/skills/built-in/hooman-computer-use": ["agent-browser"],
+    "src/core/skills/built-in/hooman-computer-use/agent-desktop/skills": ["agent-desktop", "agent-desktop-ffi", "agent-desktop-linux", "agent-desktop-macos", "agent-desktop-windows"]
   }
 }
