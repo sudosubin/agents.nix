@@ -8,6 +8,7 @@ from .github import github_token_headers as github_token_headers
 from .github import graphql as graphql
 from .github import is_gone as is_gone
 from .github import is_not_found as is_not_found
+from .github import is_repository_gone as is_repository_gone
 from .github import is_too_many_gone as is_too_many_gone
 from .landing import NOTE as NOTE
 from .landing import api as api
