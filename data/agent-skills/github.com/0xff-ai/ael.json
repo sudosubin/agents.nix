@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.2.0",
-  "version": "0.2.0",
-  "hash": "sWM5HVp9iU2LoEFUcaTLOvTOWHl8wRG24utf+P7LspA=",
+  "rev": "refs/tags/v0.3.0",
+  "version": "0.3.0",
+  "hash": "0IR37Zt+51IN4rJK8VQtdYVilp21UiQvlxQtH3q+0x4=",
   "paths": {
-    "skills": ["ael"]
+    ".agents/skills": ["release"],
+    "skills": ["ael-code", "ael-edit", "ael-init", "ael-understand"]
   }
 }
