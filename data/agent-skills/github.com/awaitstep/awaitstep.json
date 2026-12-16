@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v1.4.14",
-  "version": "1.4.14",
-  "hash": "yRfo0wqJwEQeaDR5oAe0pCmHMoerkIlchtc5qv/46Ks=",
+  "rev": "refs/tags/v2.0.0",
+  "version": "2.0.0",
+  "hash": "HN0s7SPM+3wE8HF5rcfcfn0ik1gdL5XHsqlKeSb9mK0=",
   "paths": {
-    ".claude/skills": ["create-node", "version-node"]
+    ".claude/skills": ["create-node", "version-node"],
+    "skills": ["awaitstep", "awaitstep-bindings", "awaitstep-canvas", "awaitstep-custom-nodes", "awaitstep-functions", "awaitstep-ide", "awaitstep-modules", "awaitstep-n8n", "awaitstep-workflows"]
   }
 }
