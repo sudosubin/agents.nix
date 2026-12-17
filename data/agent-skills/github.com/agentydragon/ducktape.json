@@ -1,9 +1,10 @@
 {
-  "rev": "79a0d40696276556ad5959050c251dc1d2e66163",
+  "rev": "5d5073f7a279f7e0d1fdeaf99df034884dce24bd",
   "version": "0-unstable-2026-12-17",
-  "hash": "GYTaCZWV0rTafCj74iDqQTSDzrVG/SA4pCqSvItgd2Y=",
+  "hash": "GlPq8TJ152ilBcpfsOYXmiKZAlZdYdPurth+3zqd/LM=",
   "paths": {
     ".claude/skills": ["debug_agent_traces", "narrow_matchability", "props_evaluator", "test_props", "update_container_re"],
+    "agentplane/skills": ["approval_friction"],
     "cluster/skills": ["cdk8s_builders", "cluster_health", "cnpg_region_switch", "flux_reconcile_audit", "hetzner_vnc_screenshot", "proxmox_vm", "seaweed_operator"],
     "cpap": ["skill"],
     "devinfra": ["gc"],
