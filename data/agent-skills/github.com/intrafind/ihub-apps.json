@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v5.7.11",
+  "version": "5.7.11",
+  "hash": "Ogv4Xx5Qn12OFULtB76k7KyyaXeZ+JR9pyHHOCzWHzE=",
+  "paths": {
+    ".agents/skills": ["claude-automation-recommender"],
+    ".claude/skills": ["a11y-audit", "add-app", "api-design", "api-security", "caveman-learn", "create-migration", "document-feature", "jira-handling-guidelines", "observability-design", "pr-handling-guidelines", "review-pr"],
+    "server/defaults/skills": ["ifinder-search", "interview-to-blog", "skill-builder"],
+    "server/systemSkills": ["dashboard", "docx", "files", "pdf", "pptx", "web-artifacts", "xlsx"]
+  }
+}
