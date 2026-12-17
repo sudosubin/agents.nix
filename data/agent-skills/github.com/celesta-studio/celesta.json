@@ -1,9 +1,17 @@
 {
-  "rev": "refs/tags/v0.11.0",
-  "version": "0.11.0",
-  "hash": "BVH2FrpigSgd8vbl7chUd0TVFOmEUHKeZ60gAsprqYE=",
+  "rev": "refs/tags/v0.12.0",
+  "version": "0.12.0",
+  "hash": "Ob8/x/XmhfsErr2IFwKw/q/2Shc87SKva+m1kWR8HUw=",
   "paths": {
     ".agents/skills": ["gpui-kit", "gpui-kit-design-guides", "ponytail", "rust-best-practices", "rust-port", "rust-review"],
-    "skills": ["celesta"]
+    "externals/aivis-speech/skills": ["celesta-aivis-speech"],
+    "externals/coeiroink/skills": ["celesta-coeiroink"],
+    "externals/lottie/skills": ["celesta-lottie"],
+    "externals/sharevox/skills": ["celesta-sharevox"],
+    "externals/voicevox/skills": ["celesta-voicevox"],
+    "plugins/code/skills": ["celesta-code"],
+    "plugins/score/skills": ["celesta-score"],
+    "plugins/vrm/skills": ["celesta-vrm"],
+    "skills": ["celesta", "celesta-from-remotion"]
   }
 }
