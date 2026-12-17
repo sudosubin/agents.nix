@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v3.12.0",
+  "version": "3.12.0",
+  "hash": "2VsZP3HZQZ7RN2GGm54BRe8W+C41kuasSXt/DVFGgTk=",
+  "paths": {
+    ".tfw/adapters/codex/skills": ["tfw-config", "tfw-docs", "tfw-economics", "tfw-handoff", "tfw-init", "tfw-knowledge", "tfw-plan", "tfw-release", "tfw-research", "tfw-review", "tfw-update"],
+    ".tfw/extensions": ["daily-task", "economics", "feedback"],
+    ".tfw/extensions/daily-task/entries": ["claude-code", "codex"],
+    "editions/02-assisted/.agents/skills": ["tfw-identity"]
+  }
+}

@@ -1,13 +1,15 @@
 {
-  "rev": "refs/tags/v4.17.6",
-  "version": "4.17.6",
-  "hash": "T7QCutXFdBIPIQYKAveyJvCII2x3hx9sHG3h1qFlxZs=",
+  "rev": "refs/tags/v4.18.3",
+  "version": "4.18.3",
+  "hash": "RVP/axqJI5xLodS8upgAwzyrRBStFICMFA0oNgNZqIU=",
   "paths": {
     ".agents/skills/core/ai": ["prompt_optimize"],
     ".agents/skills/core/workflow": ["deprecate_workflow_node"],
-    ".agents/skills/doc": ["fastgpt-release-docs", "i18n"],
+    ".agents/skills/doc": ["doc-writing", "fastgpt-release-docs", "i18n"],
     ".agents/skills/support/permission": ["add-permission"],
-    ".agents/skills/system": ["api-development", "ci-workflow-sync", "i18n-translate", "pr-review", "system-migration-development", "test-case"],
-    "document/public": ["deploy"]
+    ".agents/skills/system": ["api-development", "ci-workflow-sync", "create-pr", "fastgpt-backport-pr", "fastgpt-integration-test-case", "fastgpt-integration-test-runner", "i18n-translate", "multi-db-repo-refactor", "pr-review", "release-deploy-test", "release-version", "system-migration-development", "test-case"],
+    "cli/skills": ["workflow-build"],
+    "document/public": ["deploy"],
+    "document/public/skills": ["coze-to-fastgpt"]
   }
 }

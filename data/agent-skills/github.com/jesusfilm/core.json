@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/v1.0.0",
+  "version": "1.0.0",
+  "hash": "jQYP6tTJSqFEes6h7TFp0KG78DVlwKcuBRt7Wn69jLk=",
+  "paths": {
+    ".agents/skills": ["ask-matt", "code-review", "codebase-design", "diagnosing-bugs", "domain-modeling", "grill-me", "grill-with-docs", "grilling", "handoff", "implement", "improve-codebase-architecture", "linear-to-github", "prototype", "research", "resolving-merge-conflicts", "setup-matt-pocock-skills", "tdd", "teach", "to-spec", "to-tickets", "triage", "wayfinder", "writing-great-skills"],
+    ".claude/skills": ["ce-agent-native-architecture", "ce-agent-native-audit", "ce-brainstorm", "ce-clean-gone-branches", "ce-code-review", "ce-commit", "ce-commit-push-pr", "ce-compound", "ce-compound-refresh", "ce-debug", "ce-demo-reel", "ce-dhh-rails-style", "ce-doc-review", "ce-frontend-design", "ce-gemini-imagegen", "ce-ideate", "ce-optimize", "ce-plan", "ce-polish-beta", "ce-product-pulse", "ce-proof", "ce-release-notes", "ce-report-bug", "ce-resolve-pr-feedback", "ce-riffrec-feedback-analysis", "ce-session-extract", "ce-session-inventory", "ce-sessions", "ce-setup", "ce-simplify-code", "ce-slack-research", "ce-strategy", "ce-test-browser", "ce-test-xcode", "ce-update", "ce-work", "ce-work-beta", "ce-worktree", "lfg", "sync-ce"],
+    ".cursor/skills": ["handle-pr-review", "reset-stage", "review-pr", "write-qa-requirements"]
+  }
+}

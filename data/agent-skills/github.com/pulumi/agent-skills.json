@@ -1,11 +1,12 @@
 {
-  "rev": "refs/tags/v2.0.9",
-  "version": "2.0.9",
-  "hash": "Mm/ESQ/Y2hKlR+kisd5FRRe4LTBC1Q2NgQ9TRXYozbg=",
+  "rev": "refs/tags/v2.0.15",
+  "version": "2.0.15",
+  "hash": "6Mh5vjbO1Ig5804lmDRx9Wb/8vYLxy5Vem/qJ1XN6Jo=",
   "paths": {
+    ".claude/skills": ["overview-review"],
     "delegation/skills": ["pulumi-neo-handoff"],
     "migration/skills": ["cloudformation-to-pulumi", "pulumi-arm-to-pulumi", "pulumi-cdk-to-pulumi", "pulumi-migrate-from-discovered-stack", "pulumi-terraform-to-pulumi"],
     "package-maintenance/skills": ["pulumi-upgrade-provider", "upstream-patches"],
-    "pulumi/skills": ["package-usage", "provider-upgrade", "pulumi-automation-api", "pulumi-best-practices", "pulumi-component", "pulumi-context-api", "pulumi-create-agent", "pulumi-debug-failed-operation", "pulumi-esc", "pulumi-overview", "pulumi-setup-agent-automation"]
+    "pulumi/skills": ["package-usage", "provider-upgrade", "pulumi-automation-api", "pulumi-best-practices", "pulumi-component", "pulumi-context-api", "pulumi-create-agent", "pulumi-debug-failed-operation", "pulumi-delivery", "pulumi-esc", "pulumi-overview", "pulumi-setup-agent-automation"]
   }
 }

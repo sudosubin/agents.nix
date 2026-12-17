@@ -1,0 +1,16 @@
+{
+  "rev": "88d2f8f38194b1352030432ab5f95140cd626460",
+  "version": "0-unstable-2026-12-08",
+  "hash": "6AmaFuz5xXD4TIp0DjBd0nsHjxGqdKBPUA69cWjBy3s=",
+  "paths": {
+    "": ["alapi", "android-app-publisher", "awesome-docs", "calib-pattern-generator", "deep-think", "learning-tutor", "patent-disclosure-writer", "proactive-agent", "research-paper-deep-dive", "send-email", "shell-shortcuts", "technical-explainer-video", "tutor-general", "tutor-math-geometry", "week-report-system"],
+    "pywayne": ["aliyun-oss", "cross-comm", "crypto", "data-structure", "dsp", "gui", "helper", "lark-bot", "lark-bot-listener", "lark-custom-bot", "maths", "plot", "statistics", "tools", "tts"],
+    "pywayne/adb": ["adb-logcat-reader"],
+    "pywayne/ahrs": ["ahrs-tools"],
+    "pywayne/calibration": ["magnetometer-calibration"],
+    "pywayne/cv": ["apriltag-detector", "camera-model", "geometric-hull-calculator", "stereo-tag-matcher"],
+    "pywayne/llm": ["chat-bot", "chat-ollama-gradio", "chat-window"],
+    "pywayne/vio": ["SO3", "se3"],
+    "pywayne/visualization": ["pangolin-utils", "rerun-utils"]
+  }
+}

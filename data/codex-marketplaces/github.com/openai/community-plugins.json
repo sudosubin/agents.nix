@@ -1,11 +1,11 @@
 {
-  "rev": "6ab9f2066b527e6bc295f638c5b74553a4bf5e05",
-  "version": "0-unstable-2026-11-10",
-  "hash": "mA1HsZAWqefb2yQHrbjsi/7zxcjs5Wjrq0zrj+KZtvk=",
+  "rev": "7df7a417be7200bd0e25f66e8d8860f020835c3b",
+  "version": "0-unstable-2026-12-15",
+  "hash": "uDTXNhmGY5SejgGcoqQv5nbtOJYeZdMC9mcy0g4fWXU=",
   "paths": {
     "": ["community-plugins"]
   },
   "plugins": {
-    "community-plugins": ["plugins/autodesk-fusion", "plugins/grafana-observability", "plugins/pcba-engineering", "plugins/physical-engineering", "plugins/react-native-to-swiftui", "plugins/reviewops-auditor-benchmark"]
+    "community-plugins": ["plugins/autodesk-fusion", "plugins/grafana-observability", "plugins/local-review-workbench", "plugins/pcba-engineering", "plugins/physical-engineering", "plugins/react-native-to-swiftui", "plugins/reviewops-auditor-benchmark", "plugins/siemens-nx"]
   }
 }

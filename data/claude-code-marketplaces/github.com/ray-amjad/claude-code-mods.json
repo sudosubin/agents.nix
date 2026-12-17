@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v0.1.0",
+  "version": "0.1.0",
+  "hash": "ALFsRp/XU3lFvWdilhhg7tjgLdAo4LBxuH/u8MpoybI=",
+  "paths": {
+    "": ["claude-code-mods"]
+  },
+  "plugins": {
+    "claude-code-mods": ["plugins/cache-clock", "plugins/decision-tree", "plugins/diagram-pane", "plugins/dream-pass", "plugins/jev-skill-suggestion", "plugins/memory-fork", "plugins/prompt-bouncer", "plugins/secret-box", "plugins/transcript-redactor", "plugins/vercel-deploy-status"]
+  }
+}

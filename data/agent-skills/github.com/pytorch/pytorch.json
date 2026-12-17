@@ -1,8 +1,9 @@
 {
-  "rev": "afdb7160cab425d422c78e1804d3d51a4a3d18f0",
-  "version": "0-unstable-2026-12-01",
-  "hash": "W0l3rRumbgROzeQqP1dH6z+2MqmNBsu59dSLGSaUULY=",
+  "rev": "e74e2a0255bdfcefa70acd5c5e00a46e5e94fb54",
+  "version": "0-unstable-2026-12-16",
+  "hash": "IcvYT+Ql0nHDMg+X8p8YVksB/unob+amIp/IkTLzOiM=",
   "paths": {
-    ".agents/skills": ["add-op-overload", "add-uint-support", "aoti-debug", "at-dispatch-v2", "ci-metrics", "cuda-index-width", "cuda-streams", "deprecate-feature", "docstring", "document-public-apis", "fix-issue", "ghstack-ci", "metal-kernel", "pr-review", "pt2-bug-basher", "pyrefly-type-coverage", "scrub-issue", "skill-writer", "triaging-issues"]
+    ".agents/skills": ["add-op-overload", "add-uint-support", "aoti-debug", "at-dispatch-v2", "ci-metrics", "cuda-index-width", "cuda-streams", "deprecate-feature", "docstring", "document-public-apis", "fix-issue", "ghstack-ci", "metal-kernel", "pr-review", "pt2-bug-basher", "pyrefly-type-coverage", "scrub-issue", "skill-writer", "triaging-issues"],
+    ".github": ["greenlight"]
   }
 }

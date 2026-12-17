@@ -1,0 +1,13 @@
+{
+  "rev": "refs/tags/v0.3.0",
+  "version": "0.3.0",
+  "hash": "/mPblnG3w1pFRLkroZR/gNpF6X812BFqzjPIbr1CDhQ=",
+  "paths": {
+    "": ["rhebok"],
+    "plugin": ["rhebok"]
+  },
+  "plugins": {
+    "plugin/rhebok": ["plugin"],
+    "rhebok": ["plugin"]
+  }
+}

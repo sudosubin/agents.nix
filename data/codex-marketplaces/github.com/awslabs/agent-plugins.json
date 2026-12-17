@@ -1,11 +1,11 @@
 {
-  "rev": "c93ce03b9c3e8f1f4c40e3503699ee5555f74827",
-  "version": "1.0.0-unstable-2026-11-30",
-  "hash": "RmF4JF0Ricee7jhGDrvOJovQJGTiKl84fkS+LE6BY0c=",
+  "rev": "166915af63c9d3eb7e966c810845cb14e599eb3b",
+  "version": "1.0.0-unstable-2026-12-12",
+  "hash": "m+tSOEhqQK+hqPCPVcjyO9rcqQ6Jo2KUGWTKLZR6a8w=",
   "paths": {
     "": ["agent-plugins-for-aws"]
   },
   "plugins": {
-    "agent-plugins-for-aws": ["plugins/amazon-location-service", "plugins/aws-amplify", "plugins/aws-serverless", "plugins/aws-transform", "plugins/codebase-documentor-for-aws", "plugins/databases-on-aws", "plugins/deploy-on-aws", "plugins/migration-to-aws", "plugins/sagemaker-ai"]
+    "agent-plugins-for-aws": ["plugins/amazon-location-service", "plugins/aws-amplify", "plugins/aws-serverless", "plugins/aws-transform", "plugins/codebase-documentor-for-aws", "plugins/databases-on-aws", "plugins/deploy-on-aws", "plugins/sagemaker-ai"]
   }
 }

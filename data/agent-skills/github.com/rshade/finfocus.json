@@ -1,0 +1,12 @@
+{
+  "rev": "refs/tags/v0.5.15",
+  "version": "0.5.15",
+  "hash": "L4JCIcAos0bHzfqXdebAYqQc4GxWcZLohsbDU/0kBB4=",
+  "paths": {
+    ".agents/skills": ["pick-issue", "promote-issue", "speckit-analyze", "speckit-checklist", "speckit-clarify", "speckit-constitution", "speckit-converge", "speckit-implement", "speckit-plan", "speckit-specify", "speckit-tasks", "speckit-taskstoissues"],
+    ".claude/skills/finfocus-cost": ["finfocus-cost"],
+    ".claude/skills/finfocus-dev": ["finfocus-dev"],
+    ".github/skills": ["agentic-workflow-designer", "agentic-workflows", "code-review", "jqschema"],
+    "agent-skills": ["cost-check", "cost-drift", "finfocus-analyzer-setup", "finfocus-budget", "finfocus-diagnose", "finfocus-install", "finfocus-plugin-dev", "finfocus-plugin-upgrade", "finfocus-routing", "plugin-manage"]
+  }
+}

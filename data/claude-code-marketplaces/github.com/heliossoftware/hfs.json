@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v0.2.13",
+  "version": "0.2.13",
+  "hash": "wbRzPPddbsgsdSZ/oIEhxQLHmsfe01RwlqtyICUG+QQ=",
+  "paths": {
+    ".github/claude-review-marketplace": ["hfs-ci"]
+  },
+  "plugins": {
+    ".github/claude-review-marketplace/hfs-ci": ["github:anthropics/claude-plugins-official"]
+  }
+}

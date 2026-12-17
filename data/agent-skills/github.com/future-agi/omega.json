@@ -1,0 +1,13 @@
+{
+  "rev": "refs/tags/v1.4.2",
+  "version": "1.4.2",
+  "hash": "/EOVZBR2T+bd83jyv5UNSLktyGNUsBA+LgwaH9xj410=",
+  "paths": {
+    "examples/docs/tutorials/agent-skills/challenges": ["paid-orders-only"],
+    "examples/docs/tutorials/agent-skills/skills": ["sales-analytics", "sql-style"],
+    "examples/docs/tutorials/share-your-agent/skills": ["placeholders"],
+    "hub/support-skill-pack/skills": ["close-ticket", "escalations", "refunds"],
+    "packages/hub/template/skill/skills": ["example-skill"],
+    "skills": ["omega-core", "omega-integration-author", "omega-migrate-from-genkit", "omega-migrate-from-langchain", "omega-migrate-from-langgraph", "omega-migrate-from-mastra", "omega-migrate-from-openai-agents", "omega-migrate-from-vercel-ai-sdk"]
+  }
+}

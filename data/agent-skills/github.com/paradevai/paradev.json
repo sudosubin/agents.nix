@@ -1,9 +1,9 @@
 {
-  "rev": "a3032f142ce4afe8f72ce8ee6c70ff2facfe4464",
-  "version": "0-unstable-2026-12-01",
-  "hash": "FeL31SJIWDQnm5xJP6YGjrNmCwDrD/QnCBsFpiFGQXU=",
+  "rev": "47ab701152dbf264d9c2fbd2f4c728284ab28cab",
+  "version": "0-unstable-2026-12-16",
+  "hash": "0ElzM9yNyC1IR26MRQEvHOnZD/WETwGcWBNfnWEaP4M=",
   "paths": {
-    ".agents/skills": ["autumn", "cdp-verification", "db-migrations", "decide", "dev-doctor", "incident-triage", "mobile-android-verification", "mobile-demo-film", "mobile-demo-record", "mobile-eas-dev", "mobile-sim-verification", "redesign", "superset-settings", "ticket-format", "trpc-compat", "verify-sandbox-asleep"],
+    ".agents/skills": ["autumn", "cdp-verification", "cloud-e2e-dev", "db-migrations", "decide", "dev-doctor", "incident-triage", "mobile-android-verification", "mobile-demo-film", "mobile-demo-record", "mobile-eas-dev", "mobile-sim-verification", "redesign", "superset-settings", "ticket-format", "trpc-compat", "verify-sandbox-asleep"],
     "plugins/circleback/skills": ["find-in-circleback", "prep-with-circleback", "work-circleback-action-items"],
     "plugins/github/skills": ["ci-triage", "issue-triage"],
     "plugins/granola/skills": ["find-in-granola", "follow-up-from-granola"],
@@ -16,6 +16,7 @@
     "plugins/sentry/skills": ["debug-with-sentry", "find-in-sentry"],
     "plugins/stripe/skills": ["build-a-stripe-integration", "refund-and-dispute", "trace-a-payment"],
     "plugins/superhuman/skills": ["find-in-superhuman", "reply-from-superhuman", "schedule-with-superhuman", "triage-superhuman-inbox"],
+    "plugins/traceroot/skills": ["debug-with-traceroot", "query-traceroot-metrics", "triage-traceroot-findings"],
     "scripts/skills-repo/skills": ["paradev-mcp"]
   }
 }

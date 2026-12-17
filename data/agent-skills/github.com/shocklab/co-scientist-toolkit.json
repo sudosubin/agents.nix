@@ -1,0 +1,12 @@
+{
+  "rev": "df6784a01e289b817ae69d1f9a94b1c6f4a2bda8",
+  "version": "0-unstable-2026-12-01",
+  "hash": "jNEKgs8stqrEvAuVusmpnOpO2ZedWW/GmexiQLO6dOs=",
+  "paths": {
+    "plugins/audio/skills": ["paper-to-audio", "text-to-audio"],
+    "plugins/documents/skills": ["course-to-pdf", "explainer-video", "polished-docs-and-decks", "single-html-document"],
+    "plugins/meetings/skills": ["record-meeting", "transcribe-audio"],
+    "plugins/papers/skills": ["academic-pdf-to-mkd", "arxiv-fetcher", "claim-fact-checker", "library-search", "paper-provenance", "paper-review", "reference-verifier", "zotero-import"],
+    "plugins/research/skills": ["convergence-check", "decision-page", "fable-mode", "mathematica", "pre-register"]
+  }
+}

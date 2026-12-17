@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v2.3.0",
-  "version": "2.3.0",
-  "hash": "zEGtgw1Di1uXRzxkCDX4HxEVD3z7SaKTkWXTOTvWlio=",
+  "rev": "refs/tags/v2.4.0",
+  "version": "2.4.0",
+  "hash": "ce8xlk2bwhQ19flR2zsmDQkXxEUDeDtLZvetGZGUp+I=",
   "paths": {
-    "adapters/hermes/skills": ["kit-board", "kit-precedent"],
-    "skills": ["backlog-reconcile", "ci-drift", "doc-drift", "gauntlet-proof-audit", "get-api-docs", "loop-engineering", "memory-tidy", "observe", "repo-hygiene", "skill-review", "stats", "topology-drift", "web-drift"]
+    ".agents/skills": ["backlog-reconcile", "ci-drift", "doc-drift", "gauntlet-proof-audit", "get-api-docs", "loop-engineering", "memory-tidy", "observe", "repo-hygiene", "skill-review", "stats", "system-design", "topology-drift", "web-drift"],
+    "integrations/agent-skills": ["kit-debug", "kit-design", "kit-docs", "kit-grill", "kit-retro", "kit-review", "kit-ship", "kit-think", "kit-verify", "kit-wrap"],
+    "integrations/hermes/skills": ["kit-board", "kit-precedent"]
   }
 }

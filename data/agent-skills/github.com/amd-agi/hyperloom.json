@@ -1,0 +1,17 @@
+{
+  "rev": "refs/tags/v1.2.1",
+  "version": "1.2.1",
+  "hash": "GAZAw/AflZimms7zlqAYHmA4GwZZu3LxkCy9AAFji2g=",
+  "paths": {
+    ".claude/skills": ["analyze-upstream-pr", "check-prior-art", "review-pr"],
+    "docs/how-to/multi-node": ["hyperloom-remote-mn-qwen3-30b"],
+    "examples": ["hyperloom-custom-advanced", "hyperloom-qwen3-14b-fp8-12h", "hyperloom-qwen3-14b-fp8-12h-forge", "hyperloom-qwen3-8b-3h"],
+    "examples/skills": ["hyperloom-workload-optimizer"],
+    "src/hyperloom": ["inference_optimizer"],
+    "src/hyperloom/agents": ["quantization"],
+    "src/hyperloom/inference_optimizer": ["breakdown", "multi_node"],
+    "src/hyperloom/skills": ["hyperloom-setup"],
+    "src/hyperloom_kb/skills": ["hyperloom-kb"],
+    "src/kernelforge/knowledge/local_wiki/resources/languages/flydsl/skills/profile": ["kernel-trace-analysis"]
+  }
+}

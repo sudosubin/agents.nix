@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v2.8.0",
+  "version": "2.8.0",
+  "hash": "0wkSYWCdtYJo7HWWNC6c22MyfKhrVEvaq32nKhMeaHY=",
+  "paths": {
+    ".claude/skills": ["build-native", "ci-status", "ddp-device-test", "release", "review-pr", "upgrade-genkit"],
+    "codelabs/on-device-agent-flutter-gemma/complete/assets/skills": ["packing-list", "tip-split"],
+    "packages/flutter_edge_ai/skills": ["flutter-edge-ai-builtin-ai", "flutter-edge-ai-decisions", "flutter-edge-ai-diagnostics", "flutter-edge-ai-function-calling", "flutter-edge-ai-inference", "flutter-edge-ai-mediapipe", "flutter-edge-ai-onnx", "flutter-edge-ai-rag", "flutter-edge-ai-speech"],
+    "packages/flutter_edge_ai_agent/assets/skills": ["calculate-hash", "create-calendar-event", "get-current-time", "interactive-map", "kitchen-adventure", "qr-code", "query-wikipedia", "send-email"]
+  }
+}

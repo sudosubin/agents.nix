@@ -1,10 +1,8 @@
 {
-  "rev": "refs/tags/v0.4.4",
-  "version": "0.4.4",
-  "hash": "vzwZnb/MGt2IEUaAuu5jiiWTuNPU3OK6dKFZQXNHe+U=",
+  "rev": "refs/tags/v0.6.0",
+  "version": "0.6.0",
+  "hash": "EsYhisatMw8/qwKDlKKlf0Ev9J+c8vW0s7wqF7GJsbA=",
   "paths": {
-    "plugins/multi-antigravity/skills": ["connect"],
-    "plugins/multi-core/skills": ["setup", "status", "uninstall"],
-    "plugins/multi-cursor/skills": ["login"]
+    "plugins/multi-core/skills": ["login", "setup", "uninstall"]
   }
 }

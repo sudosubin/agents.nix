@@ -1,8 +1,8 @@
 {
-  "rev": "refs/tags/v26.3.27",
-  "version": "26.3.27",
-  "hash": "yGYY99cWaZx3QxeTEREhceldgk58mQ0ReX9/V/vyc9w=",
+  "rev": "refs/tags/v26.9.0",
+  "version": "26.9.0",
+  "hash": "AOnhHuULAG0b0EZcfNq4xOqDr87Q8NsYDPbDjpLWhNQ=",
   "paths": {
-    ".agents/skills": ["tidb-bazel-prepare-gate", "tidb-failpoint-test-runner", "tidb-integrationtest-recorder", "tidb-realtikv-runner", "tidb-test-diff-triage", "tidb-test-guidelines", "tidb-verify-profile"]
+    ".agents/skills": ["tidb-bazel-prepare-gate", "tidb-change-instruction-critic", "tidb-failpoint-test-runner", "tidb-integrationtest-recorder", "tidb-issue-metadata-guard", "tidb-pr-metadata-guard", "tidb-realtikv-runner", "tidb-test-diff-triage", "tidb-verify-profile"]
   }
 }
