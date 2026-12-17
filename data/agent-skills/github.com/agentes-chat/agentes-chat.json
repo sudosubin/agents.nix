@@ -1,8 +1,10 @@
 {
-  "rev": "refs/tags/v0.1.29",
-  "version": "0.1.29",
-  "hash": "e2x+Yg388D1WSL+O4fNL4XClqnYdDL0+KsBYL1Fk41I=",
+  "rev": "refs/tags/v0.1.30",
+  "version": "0.1.30",
+  "hash": "xuoY5UVjgUYFSWKNkz5vkocbVRUpGt9lmKAQfaUeXr8=",
   "paths": {
-    ".claude/skills": ["ui-polish"]
+    ".claude/skills": ["ui-polish"],
+    "docs/examples/estudio/skills": ["ritmo-de-corte"],
+    "docs/skills": ["create-agent-package"]
   }
 }
