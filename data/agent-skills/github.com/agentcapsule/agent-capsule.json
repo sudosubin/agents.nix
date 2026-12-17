@@ -1,8 +1,10 @@
 {
-  "rev": "refs/tags/v1.2.1",
-  "version": "1.2.1",
-  "hash": "iHNE0aNLiFtriBUB0IR7+bgA1Kv/uOlLUFi9KR+H6aI=",
+  "rev": "refs/tags/v1.2.2",
+  "version": "1.2.2",
+  "hash": "GXrHvxw78sUyayIQTFypgW//oT+OzH4ToRorQjXbLxk=",
   "paths": {
+    "integrations/antigravity/skills": ["cap"],
+    "integrations/claude/skills": ["capsule"],
     "skills": ["antigravity", "claude", "codex"]
   }
 }
