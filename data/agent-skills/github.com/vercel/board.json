@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/@vercel/board@0.57.0",
-  "version": "0.57.0",
-  "hash": "LoypBK+TfBTWH0zKvmyDupqj/04il5hvvk3Rbutu1Vo=",
+  "rev": "refs/tags/@vercel/board@0.87.0",
+  "version": "0.87.0",
+  "hash": "iY0V9DRlgJz3gvWcRGC5AIBVyrw8RscH4P4y8gsjLxA=",
   "paths": {
-    ".claude/skills": ["pr-description", "verify-board"],
+    ".claude/skills": ["pr-description", "test-behavior", "verify-board"],
     "skills": ["board", "configure-factory-board"],
     "templates/factory/agent/skills": ["add-service", "check-ins", "feedback", "onboard-repo", "open-pr", "pr-lifecycle", "reproduce-bug", "review-pr", "try-it", "ui-demo"]
   }

@@ -1,0 +1,22 @@
+{
+  "rev": "e3071baf8306f4b4ce535f830331a148636ce810",
+  "version": "0-unstable-2026-05-24",
+  "hash": "v+1EJVZ7jamWN9Jj7GEOYYdnTOfjFKC4LnVGKdVeZzU=",
+  "paths": {
+    "skills/atomistic-md": ["coarse-grained-md", "enhanced-sampling", "free-energy-md", "gromacs-workflow", "lammps-workflow", "md-analysis", "md-equilibration", "md-force-fields", "reactive-md"],
+    "skills/cheminformatics": ["molecular-datasets", "molecular-featurization"],
+    "skills/computational-chemistry": ["computational-chemistry-workflow"],
+    "skills/continuum-modeling": ["fem-multiphysics"],
+    "skills/electrochemistry-corrosion": ["battery-materials-workflow", "corrosion-electrochemistry"],
+    "skills/electronic-structure": ["aiida-workflow", "cp2k-workflow", "dft-convergence", "dft-dataset-generation", "dft-defects", "dft-phonons", "dft-surfaces", "eos-fitting", "high-throughput-dft", "quantum-espresso", "vasp-workflow"],
+    "skills/generative-matter": ["crystal-diffusion"],
+    "skills/geometric-deep-learning": ["crystal-property-gnn", "matgl-framework", "molecular-property-gnn"],
+    "skills/ml-interatomic-potentials": ["active-learning-mlp", "fine-tuning-mlp", "mace-training", "mlp-to-lammps", "mlp-validation", "nequip-training", "uncertainty-mlp", "universal-potentials"],
+    "skills/phase-field-microstructure": ["phase-field-workflow"],
+    "skills/scientific-data": ["ase-framework", "materials-databases-access", "materials-featurization", "pymatgen-analysis", "reproducibility-workflow", "scientific-visualization"],
+    "skills/scientific-ml": ["pinns-scientific-ml", "small-data-ml"],
+    "skills/surrogate-active-learning": ["bayesian-optimization", "gaussian-process-materials", "surrogate-validation"],
+    "skills/sustainability-lca": ["materials-lca"],
+    "skills/thermodynamics-calphad": ["calphad-workflow"]
+  }
+}

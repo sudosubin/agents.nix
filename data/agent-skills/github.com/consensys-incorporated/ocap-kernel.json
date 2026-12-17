@@ -1,9 +1,11 @@
 {
-  "rev": "refs/tags/v7.0.0",
-  "version": "7.0.0",
-  "hash": "8iuUi3ZIIvc1UpUExX8F+HD0F0SHMlAAkDSwckZWwlk=",
+  "rev": "refs/tags/v8.0.0",
+  "version": "8.0.0",
+  "hash": "8piPNMrHzatLyPSilzEF56WMYLAnO6Rqxhe7TWC2EWY=",
   "paths": {
-    ".claude/skills": ["code-review", "commit", "create-package", "glossary", "lint-build-test", "pr", "push"],
+    ".claude/skills": ["code-review", "commit", "create-package", "evm-wallet-docker-e2e", "glossary", "issue", "lint-build-test", "pr", "prose-pass", "push", "update-changelogs"],
+    "packages/agentmask/openclaw-plugin-discovery/skills": ["discovery"],
+    "packages/agentmask/openclaw-plugin-metamask/skills": ["metamask"],
     "packages/evm-wallet-experiment/openclaw-plugin/skills": ["wallet"]
   }
 }

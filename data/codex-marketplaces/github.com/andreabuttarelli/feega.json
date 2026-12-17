@@ -1,7 +1,11 @@
 {
-  "rev": "64abd06e1eea9f2837df6d60c07b6d04a6814bda",
-  "version": "0-unstable-2026-12-02",
-  "hash": "X2cWIJaUYYbN4yWdT6X/5QsayPrKKowfQSRf+wG4+JU=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v1.0.2",
+  "version": "1.0.2",
+  "hash": "mq/fxWJRrlhDP8k5QnGGelgDY770hg1C0lsjF7p4SNA=",
+  "paths": {
+    "": ["feega"]
+  },
+  "plugins": {
+    "feega": ["plugins/feega"]
+  }
 }

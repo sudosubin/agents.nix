@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v2.4.0",
-  "version": "2.4.0",
-  "hash": "ewRmrkprITe+jjlHfWyDzheCtcbWNbWSClIbRsNAcmk=",
+  "rev": "refs/tags/v2.6.0",
+  "version": "2.6.0",
+  "hash": "lTPi9SeHKxcjdx3f3pMPvjKZ+spblcv+K/InutvkrVY=",
   "paths": {
+    ".agents/skills": ["qaren-device-run", "qaren-reliability"],
     ".claude/skills": ["kano-backlog"],
-    "packages/qaren-plugin/skills": ["feedback", "setup", "using-qaren"]
+    "packages/qaren-plugin/skills": ["discover", "feedback", "plan", "report", "scope", "setup", "triage", "using-qaren"]
   }
 }

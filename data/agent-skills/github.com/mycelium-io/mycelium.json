@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v3.0.83",
-  "version": "3.0.83",
-  "hash": "pAEX+g+CGU1oy+VnLZ6TyGUjjkTpC+cFElYxiXn3nCU=",
+  "rev": "refs/tags/v3.2.3",
+  "version": "3.2.3",
+  "hash": "MTrqJh15MFTLM1NX44pXjB7pLape8wfWBE/Niyjo0u4=",
   "paths": {
     ".claude/skills": ["generate-cli-docs", "modern-python", "mycelium-remote-agent", "precommit", "prose-edit", "release", "screenshot", "troubleshooting"],
-    "mycelium-cli/src/mycelium/skills": ["mycelium"]
+    "mycelium-cli/src/mycelium/skills": ["mycelium", "pages"]
   }
 }

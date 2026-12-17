@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v1.0.0",
+  "version": "1.0.0",
+  "hash": "Shgq8cTNAwqRYGweuWfhBk1oszen9/62UO6L4LsXIIM=",
+  "paths": {
+    "ch02/agent-skills": ["project-notetaker"],
+    "ch04/agent-skills": ["workspace-analyzer"],
+    "skills": ["eval-builder", "governance-check", "instruction-auditor", "memory-designer", "prompt-reviewer", "retrieval-advisor", "skill-reviewer", "token-budget-auditor", "tool-reviewer"],
+    "skills/skill-reviewer/examples": ["pdf_helper"]
+  }
+}

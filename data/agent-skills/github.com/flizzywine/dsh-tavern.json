@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v3.7",
+  "version": "3.7",
+  "hash": "hFQgq1GNaNYQrppDPCIi53cdlrX8e1iPbJ9k/O3IwPI=",
+  "paths": {
+    "plugins/dsh-tavern/skills": ["dsh-card-workbench-setup", "dsh-tavern-cli", "dsh-tavern-contribute", "dsh-tavern-mods", "dsh-tavern-playtest", "dsh-tavern-plugin"],
+    "presets/tavern/skills": ["card-to-mvu", "card-to-program-driven", "create-card", "create-dsh-card", "create-skill", "create-writing-skill", "debug-card", "edit-card", "polish-card", "script-play", "stage", "tavern-plugin"],
+    "tavern-plugin/packages/dsh-tavern-STcontext/lib/skills": ["stcontext-preset"],
+    "tavern-plugin/packages/dsh-tavern-image-bundled/skills": ["image-prompt"]
+  }
+}

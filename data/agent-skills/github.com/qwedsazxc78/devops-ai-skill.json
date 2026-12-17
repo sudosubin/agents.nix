@@ -1,0 +1,9 @@
+{
+  "rev": "refs/tags/v1.16.0",
+  "version": "1.16.0",
+  "hash": "noy8wko+NVwKM3dwPw8cNRHNu0k/PK5PNZSdx0jE0Hk=",
+  "paths": {
+    ".agents/skills": ["horus", "zeus"],
+    "skills": ["gateway-api-migration", "helm-version-upgrade", "ingress-controller-install", "ingress-migration-advisor", "kustomize-resource-validation", "nginx-to-gateway", "nginx-to-traefik", "painter", "release-validate", "traefik-controller-decommission", "yaml-fix-suggestions"]
+  }
+}

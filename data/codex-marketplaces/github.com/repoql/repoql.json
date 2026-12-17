@@ -1,11 +1,11 @@
 {
-  "rev": "d36e887d9d9095bedb6d6ef95e9f578e6ff459bd",
-  "version": "0-unstable-2026-11-11",
-  "hash": "WSJB5lMga7vVAQyAUNdWevMGp/zyTwvWF7/hs8YMd+Y=",
+  "rev": "refs/tags/v1",
+  "version": "1",
+  "hash": "h2jEVdRIkOIfjyPr0zNlIFsMxWFzpljbVLtmgMqJg3k=",
   "paths": {
     "": ["repoql"]
   },
   "plugins": {
-    "repoql": ["plugins/repoql-codex"]
+    "repoql": ["plugins/repoql-codex", "plugins/repoql-uplink"]
   }
 }

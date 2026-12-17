@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.5.1",
-  "version": "0.5.1",
-  "hash": "J+rbui/0w+Q3eOZZtnT06o3eoByDKIVvxIxpe3UlskA=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.5.2",
+  "version": "0.5.2",
+  "hash": "vdE+Nfadba2T1Ea2xXnD9a9VCze/lKTXnAI4gqxSOVw=",
+  "paths": {
+    "": ["bloom"]
+  },
+  "plugins": {
+    "bloom": ["plugins/bloom"]
+  }
 }

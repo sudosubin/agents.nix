@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v1.14.7",
-  "version": "1.14.7",
-  "hash": "aYNd2Pd01xTm2vtGD2HMe/E+bZlHZtXDX23QacwRHsQ=",
+  "rev": "refs/tags/v1.14.14",
+  "version": "1.14.14",
+  "hash": "dvriKS4lxNm0YcewruWsHWxzsYMMMYXmz4VK8ZIv7kA=",
   "paths": {
     "": ["open-code-review"]
   },
   "plugins": {
-    "open-code-review": ["plugins/open-code-review"]
+    "open-code-review": ["plugins/open-code-review/codex"]
   }
 }
