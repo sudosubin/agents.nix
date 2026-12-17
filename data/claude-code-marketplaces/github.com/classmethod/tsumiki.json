@@ -1,11 +1,11 @@
 {
-  "rev": "fa5aaff030fb10863c408095735c630f8c002860",
-  "version": "0-unstable-2026-08-07",
-  "hash": "sIABbw4sxewMpFTW+HQPXuUwuPJaWUF/9iviFDqzPI0=",
+  "rev": "cf446c1622aa44b2032f390d9f05226051350c71",
+  "version": "0-unstable-2026-12-17",
+  "hash": "iSvBO5dkC6Z6GyPZHH+QhBKfa/rSWOhoD0zXUwKYZqY=",
   "paths": {
     "": ["tsumiki"]
   },
   "plugins": {
-    "tsumiki": [".", "legacy"]
+    "tsumiki": [".", "legacy", "plugins/tsumiki2"]
   }
 }
