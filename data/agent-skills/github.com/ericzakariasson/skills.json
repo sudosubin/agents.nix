@@ -1,8 +1,11 @@
 {
-  "rev": "85b4993e313669049b6cd484cad5eeea8b2477e7",
+  "rev": "17de0c090c6b48827c555d186a504fafa695a015",
   "version": "0-unstable-2026-12-17",
-  "hash": "69ZHZ1ACK+Ccoh0unIRfdNQUrNa6mvjXnU2kwyi/sJo=",
+  "hash": "UW48gRgwfp/q0Lg3/5QVMT9nd849IwoPqdlIp9KSKzY=",
   "paths": {
-    "skills": ["declutter-ui", "game-builder", "game-builder-blender-assets", "grok-bot-story", "keyboard-first-ui", "polish-edge-states", "signature-ui-details", "tactile-ui-polish"]
+    "skills": ["grok-bot-story"],
+    "skills/codebase-eval": ["create-codebase-eval", "maintain-codebase-eval"],
+    "skills/delight-ui": ["declutter-ui", "keyboard-first-ui", "polish-edge-states", "signature-ui-details", "tactile-ui-polish"],
+    "skills/game-builder": ["game-builder", "game-builder-blender-assets"]
   }
 }
