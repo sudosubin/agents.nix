@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v0.5.0",
-  "version": "0.5.0",
-  "hash": "lhp7wotQ9iAF6E21JeDGPLGfW1R4a935UGL4KQq2i5A=",
+  "rev": "refs/tags/v0.6.0",
+  "version": "0.6.0",
+  "hash": "6IQrAgwVumZ/13tnnVBnnc3S8eMH0ZiK0DZf4w3BH8s=",
   "paths": {
     ".adal/skills": ["ecu-setup-adal"],
     ".agents/skills": ["ecu-checkout"],
@@ -21,6 +21,6 @@
     ".qwen/skills": ["ecu-setup-qwen"],
     ".trae/skills": ["ecu-setup-trae"],
     ".vibe/skills": ["ecu-setup-mistral-vibe"],
-    "skills": ["add-asset-type", "add-backend-service", "add-commandlet", "add-dedicated-server", "add-details-customization", "add-editor-tab", "add-mcp-toolset", "add-menu-button", "add-module", "add-online-service", "add-replicated-feature", "add-settings-page", "doctor", "editor-script", "fix-bug", "fix-crash", "install-rules", "new-editor-plugin", "package-game", "plan", "profile", "refactor", "refactor-clean", "review", "test", "unreal-mcp", "unreal-standards", "upgrade-engine", "validate-content"]
+    "skills": ["add-asset-type", "add-backend-service", "add-commandlet", "add-dedicated-server", "add-details-customization", "add-editor-tab", "add-mcp-toolset", "add-menu-button", "add-module", "add-online-service", "add-replicated-feature", "add-settings-page", "blueprint", "diagnose-missing-assets", "doctor", "editor-script", "fab", "fix-bug", "fix-crash", "inspect-material-shaders", "install-rules", "new-editor-plugin", "package-game", "plan", "profile", "refactor", "refactor-clean", "review", "review-level-switches", "test", "trace-ability", "trace-animation", "trace-gameplay-ui", "unreal-mcp", "unreal-standards", "upgrade-engine", "validate-content"]
   }
 }
