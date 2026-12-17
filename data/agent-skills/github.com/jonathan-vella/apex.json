@@ -1,9 +1,12 @@
 {
-  "rev": "refs/tags/v1.7.0",
-  "version": "1.7.0",
-  "hash": "JYhEQRGA/OYwHaeg3akm+LtO3AXZdpTc9pwCakRsqGU=",
+  "rev": "refs/tags/v1.8.0",
+  "version": "1.8.0",
+  "hash": "/ABn37dVfY8dE37Js8CVXdo6lzqm8P6+bEHqMM2lxAI=",
   "paths": {
     ".github/skills": ["apex-release", "apex-testing"],
-    "plugins/apex/skills": ["apex-adapt-archetype", "apex-airunway-aks-setup", "apex-azure-adr", "apex-azure-aigateway", "apex-azure-artifacts", "apex-azure-bicep-patterns", "apex-azure-cloud-migrate", "apex-azure-compliance", "apex-azure-compute", "apex-azure-cost-optimization", "apex-azure-defaults", "apex-azure-deploy", "apex-azure-diagnostics", "apex-azure-governance-discovery", "apex-azure-kubernetes", "apex-azure-kusto", "apex-azure-prepare", "apex-azure-quotas", "apex-azure-rbac", "apex-azure-reliability", "apex-azure-resources", "apex-azure-storage", "apex-azure-upgrade", "apex-azure-validate", "apex-discover-skills", "apex-entra-agent-id", "apex-entra-app-registration", "apex-github-operations", "apex-health", "apex-iac-common", "apex-mermaid", "apex-microsoft-docs", "apex-microsoft-foundry", "apex-onboard", "apex-python-diagrams", "apex-resume", "apex-rfi-rfp", "apex-start", "apex-terraform-patterns", "apex-waf-assess", "apex-workflow-engine"]
+    "plugins/apex-diagrams/skills": ["apex-python-diagrams"],
+    "plugins/apex-ops/skills": ["apex-adapt-archetype", "apex-github-operations"],
+    "plugins/apex-rfi-rfp/skills": ["apex-rfi-rfp"],
+    "plugins/apex/skills": ["apex-azure-adr", "apex-azure-artifacts", "apex-azure-bicep-patterns", "apex-azure-defaults", "apex-azure-governance-discovery", "apex-health", "apex-iac-common", "apex-mermaid", "apex-onboard", "apex-resume", "apex-start", "apex-terraform-patterns", "apex-waf-assess", "apex-workflow-engine"]
   }
 }
