@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v6.0.0",
-  "version": "6.0.0",
-  "hash": "eIRTWOLPlJJdClJT1iHrOIb3X0rFRnfw4eZzv82GdFg=",
+  "rev": "refs/tags/v7.0.0",
+  "version": "7.0.0",
+  "hash": "554fUqzpLD1fM1SrjT+AKZLV4GlCmnieuCH1abAW8uw=",
   "paths": {
-    "archive/skills": ["paperclip-api"],
-    "skills": ["art-director", "audit-agent-rules", "avatar", "benchmark", "cc-analytics", "ceo-council", "claude-md-writer", "claude-sessions-sync", "corp-doctor", "corp-new", "daily", "fable-ruki-agenty", "gh-issues", "grill-me", "harness", "html-draft", "idea", "make-3d", "make-landing", "manager", "meeting-copilot", "readme-generator", "retro", "safe-public-release", "tg-bot-ops", "to-issues", "to-prd", "weekly-planning", "weekly-retro"],
+    "experimental/skills": ["avatar", "daily-retro", "fable-ruki-agenty", "make-3d", "make-landing", "reverse-any-video", "sdlc-milestones", "seo-audit", "tg-bot-ops"],
+    "skills": ["audit-agent-rules", "benchmark", "ceo-council", "corp-doctor", "daily", "grill-me", "harness", "idea", "it-ram-doctor", "manager", "retro", "safe-public-release", "use-haiku", "weekly-planning", "weekly-retro"],
     "templates/department/skills": ["planning"]
   }
 }
