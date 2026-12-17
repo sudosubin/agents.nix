@@ -1,7 +1,7 @@
 {
-  "rev": "b71d20774bbc7b8fe6ba2ed732e080bf2e681bec",
+  "rev": "e992289b8b35184a3b07eebfa0934f9dd5824a6f",
   "version": "0-unstable-2026-12-17",
-  "hash": "0RKCynJirlinGIxmxj31ooHD2foOkj4b+DukloXxaGM=",
+  "hash": "bhIXRyA9meFPAOnG8BRQ2vIVIERG7vpAXZbGfmIyTJI=",
   "paths": {
     ".claude/skills": ["agent-ideas", "cli", "prose-lab", "steward"],
     "plugins/activitywatch/skills": ["activity"],
@@ -39,6 +39,7 @@
     "plugins/things/skills": ["triage", "url"],
     "plugins/type-ignore/skills": ["fix"],
     "plugins/ui-design/skills": ["wireframe"],
+    "plugins/views/skills": ["views"],
     "plugins/writing/skills": ["analyze", "no-diary", "writing"],
     "plugins/x-callback-url/skills": ["xcall"],
     "user/skills": ["afk", "agent-browser", "ask", "bruh", "diagnosing-bugs", "flights", "github-triage", "grill-docs", "grilling", "improve-claude-code", "improve-codebase-architecture", "job", "memory-review", "show-me", "tdd"]
