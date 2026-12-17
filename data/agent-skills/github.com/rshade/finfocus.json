@@ -1,12 +1,12 @@
 {
-  "rev": "refs/tags/v0.5.15",
-  "version": "0.5.15",
-  "hash": "L4JCIcAos0bHzfqXdebAYqQc4GxWcZLohsbDU/0kBB4=",
+  "rev": "refs/tags/v0.5.16",
+  "version": "0.5.16",
+  "hash": "bkTsggteaq2UtsRzZ/kuOOClP5Ugr+gBiG+L879NqgU=",
   "paths": {
     ".agents/skills": ["pick-issue", "promote-issue", "speckit-analyze", "speckit-checklist", "speckit-clarify", "speckit-constitution", "speckit-converge", "speckit-implement", "speckit-plan", "speckit-specify", "speckit-tasks", "speckit-taskstoissues"],
     ".claude/skills/finfocus-cost": ["finfocus-cost"],
     ".claude/skills/finfocus-dev": ["finfocus-dev"],
     ".github/skills": ["agentic-workflow-designer", "agentic-workflows", "code-review", "jqschema"],
-    "agent-skills": ["cost-check", "cost-drift", "finfocus-analyzer-setup", "finfocus-budget", "finfocus-diagnose", "finfocus-install", "finfocus-plugin-dev", "finfocus-plugin-upgrade", "finfocus-routing", "plugin-manage"]
+    "agent-skills": ["cost-check", "cost-drift", "finfocus-analyzer-setup", "finfocus-budget", "finfocus-diagnose", "finfocus-install", "finfocus-plugin-dev", "finfocus-plugin-upgrade", "finfocus-routing", "implement-recommendations", "plugin-manage"]
   }
 }
