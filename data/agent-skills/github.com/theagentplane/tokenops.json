@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v2.5.0",
-  "version": "2.5.0",
-  "hash": "12YuDZ5x8BxH5Za2GWiCyjkQ2r/Nmpbbpkl9JljD9eI=",
+  "rev": "refs/tags/v2.6.0",
+  "version": "2.6.0",
+  "hash": "BNSVJvpf5vSBV+3+DtvDa8LmrahBCyZ92KcFmRLGX2E=",
   "paths": {
-    ".claude/skills": ["adr", "integrate-tokenops", "raise-issue"]
+    ".claude/skills": ["adr", "integrate-tokenops", "raise-issue"],
+    "integrations/antigravity/skills": ["tokenops-doctor", "tokenops-prices", "tokenops-saver"]
   }
 }
