@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.37.3",
-  "version": "0.37.3",
-  "hash": "sX3c2R6oifJx2+Xqov80kO3wQwY4x7RxYH+6tHAK/6w=",
+  "rev": "refs/tags/v0.40.0",
+  "version": "0.40.0",
+  "hash": "NDZTxoxw9YWNoxEeKfZWMQMFp6M5b9Uq7EpaoFUhF3g=",
   "paths": {
     ".agents/skills": ["committing-conventions", "component-builder", "contributing"],
-    "claude-code-plugin/bytechef/skills": ["bytechef-mcp-setup", "bytechef-workflow-builder"]
+    "claude-code-plugin/bytechef/skills": ["bytechef-ai-agents", "bytechef-code-workflow-builder", "bytechef-embedded-automation-builder", "bytechef-embedded-integration-builder", "bytechef-mcp-setup", "bytechef-viewers", "bytechef-workflow-builder"]
   }
 }
