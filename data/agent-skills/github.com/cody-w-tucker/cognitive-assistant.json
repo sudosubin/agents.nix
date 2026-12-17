@@ -1,10 +1,9 @@
 {
-  "rev": "672ea98cebc4becb462a0f0938bc6b48e9c59381",
+  "rev": "3c7c3d0848061da7723d62f7c1e69b34de2bfe0a",
   "version": "0-unstable-2026-12-16",
-  "hash": "1Gdf63vDObFBgt5auqzb08tDaPpfI0VqgMJDrq8gB+Y=",
+  "hash": "yxblyW/EjqV11XYFvU2LQdE4ta7qBjWy/oU4a4JHsFY=",
   "paths": {
-    ".agents/skills": ["persona-interview"],
-    "harness/skills": ["experiment"],
+    ".agents/skills": ["experiment", "persona-interview", "research"],
     "langfuse/fixture/skills": ["trial-run"],
     "playbook/skills": ["playbook-coherence", "playbook-evaluate", "playbook-extract", "playbook-prune"]
   }
