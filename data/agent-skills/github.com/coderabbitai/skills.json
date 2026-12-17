@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v1.2.2",
-  "version": "1.2.2",
-  "hash": "1hV4AU6XvD3H68s5y3E8MJe1PaBs9gJiKl2RYdkD/b8=",
+  "rev": "refs/tags/v1.3.0",
+  "version": "1.3.0",
+  "hash": "oXF8W3tsir5n74jP37qGJ/Ki5FnF+9jlftGc2DJoS14=",
   "paths": {
-    "packaging/mcp/skills": ["setup"],
-    "skills": ["autofix", "code-review", "coderabbit-config"]
+    "packaging/mcp/skills": ["code-review", "setup"],
+    "skills": ["coderabbit-autofix", "coderabbit-config", "coderabbit-review", "coderabbit-secure"]
   }
 }
