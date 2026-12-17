@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.13.0",
-  "version": "0.13.0",
-  "hash": "aOql04n1MP2MZpesmwOGLdvu5hiQc+UGtKhHIpe+n+w=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.14.0",
+  "version": "0.14.0",
+  "hash": "jXDTjKjZWDVuBcSyAjHLu++N7kp9KvgO28HRoimwHWM=",
+  "paths": {
+    "": ["bitview"]
+  },
+  "plugins": {
+    "bitview": ["plugins/bitview"]
+  }
 }

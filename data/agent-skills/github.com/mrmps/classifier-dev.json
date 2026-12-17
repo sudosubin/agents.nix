@@ -1,0 +1,11 @@
+{
+  "rev": "a7a707d6890a32856ae5cc87c207023e0b484350",
+  "version": "0-unstable-2026-12-16",
+  "hash": "NoPfsboFwVEOhKoWVUoJLPHRAYdftKuuTecCQ5Zzu0Q=",
+  "paths": {
+    "": ["src"],
+    "plugins/classifier/skills": ["bulk-classify"],
+    "skills": ["computer-use-action-picker", "content-moderation-gate", "document-intake-routing", "downloads-and-inbox-sorter", "headline-filter-map-reduce", "knowledge-graph-relation-typing", "lead-qualification", "listing-hygiene-check", "log-and-error-bucketing", "model-and-skill-router", "prompt-injection-guard", "rag-reranker", "resume-to-job-screen", "semantic-ci-lint", "soc-alert-triage", "spec-conformance-check", "support-ticket-triage", "tool-call-permission-gate", "voice-command-or-chatter"],
+    "skills/_rejected": ["context-compaction-keep-or-drop"]
+  }
+}

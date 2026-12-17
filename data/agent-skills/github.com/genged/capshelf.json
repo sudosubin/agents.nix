@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.14.0",
-  "version": "0.14.0",
-  "hash": "htOCPFRz37hvBzMzmqi4km0BSp4Zb8SI0N/wtBXXZAM=",
+  "rev": "refs/tags/v0.16.0",
+  "version": "0.16.0",
+  "hash": "b8n7nds53sNwwnERZ16N1Dg1b64Fu/dNU3MI/D03E9c=",
   "paths": {
-    ".agents/skills": ["capshelf"]
+    ".agents/skills": ["capshelf"],
+    ".claude/skills": ["capshelf-perf-harness"]
   }
 }

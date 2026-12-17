@@ -1,0 +1,11 @@
+{
+  "rev": "4d2905e2391b4f23bc2c8596d596be6336ac01c2",
+  "version": "0-unstable-2026-12-14",
+  "hash": "zKmErsHsVLzXXH9Q3AFL5hSqZ142lJQOaoS5jZn279s=",
+  "paths": {
+    ".agents/skills": ["debug-mode", "typesafe-ai"],
+    "factory/skills": ["lion-context-and-verify", "lion-intent-alignment"],
+    "skills": ["adversarial-review", "lion-arch", "lion-reasoning", "lion-research", "lion-skills-root"],
+    "skills/lion-reasoning/evals/rechecks-what-changed/baselines": ["notes"]
+  }
+}

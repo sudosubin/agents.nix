@@ -1,11 +1,11 @@
 {
-  "rev": "c8aa84b864f7c3caf7a62c8282e7ba580479ab6b",
-  "version": "0-unstable-2026-12-03",
-  "hash": "IGLGb+RQjzetFZqDbVsOe64KVgVgmmAYiAqvBkcZ3N4=",
+  "rev": "87263ee67f5593b8eb3d710d49821ada6a438345",
+  "version": "0-unstable-2026-12-16",
+  "hash": "Yx/4sygbBPbTsmxxkp0XFYeT0Qva8xzBNbM8JLqApYo=",
   "paths": {
     "": ["borda-ai-rig"]
   },
   "plugins": {
-    "borda-ai-rig": ["plugins/bridge_cc-codex", "plugins/codemap-py", "plugins/codex-rig"]
+    "borda-ai-rig": ["plugins/bridge_cc-codex", "plugins/codemap-py", "plugins/codex-rig", "plugins/colab-session"]
   }
 }

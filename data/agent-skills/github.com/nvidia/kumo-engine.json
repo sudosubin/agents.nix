@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/kumo-engine-v1.2.0",
+  "version": "1.2.0",
+  "hash": "Z2I457JIM7ZGukYe45HwhMFmkmjBFVCw1dBI9nL66uM=",
+  "paths": {
+    ".agents/skills": ["build-ui", "check-logs", "code-ui", "debug-issue", "investigate-training-stage", "preflight", "review-ml", "review-ui"],
+    "packages/kumo-ui-catalog/.agents/skills": ["code-ui-catalog", "review-ui-catalog"],
+    "skills": ["kumo-custom-populations", "kumo-data-science", "kumo-graph-visualization", "kumo-model-explanations", "kumo-model-persistence", "kumo-model-tuning", "kumo-training-diagnostics", "kumoai-reference"]
+  }
+}

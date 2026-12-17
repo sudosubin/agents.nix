@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.5.1",
-  "version": "0.5.1",
-  "hash": "itaae1d4uK8BzxEH6QkoEIG4y5HRZR9J5ZmJIpk9Yds=",
+  "rev": "refs/tags/v0.6.1",
+  "version": "0.6.1",
+  "hash": "zMrwNc97ZaUJL3N+CFrCVig5H0NNMFOCjfExw6OuEgc=",
   "paths": {
+    "plugins/layerfs/skills": ["layerfs-js-sdk", "mainline-layerfs"],
     "skills": ["mainline"]
   }
 }

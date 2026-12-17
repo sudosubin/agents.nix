@@ -1,12 +1,13 @@
 {
-  "rev": "3d10cf7a4cacd945377adcec3a5e9caf58f500a8",
-  "version": "0-unstable-2026-12-02",
-  "hash": "LSr6cQuDN7qjygk+cqHEyyBzy+iibaS/7hYo1j0GbqU=",
+  "rev": "5ba1c8ec300a972a90f68ebb7de1d2a04e68477f",
+  "version": "0-unstable-2026-12-15",
+  "hash": "h9rDwu6Lf+O+hlpfvGiFGjvqKq8QXv6kGYaVb6XLooI=",
   "paths": {
     "core/src": ["computer_use", "gpu"],
     "core/src/mac": ["room-cli", "user-computer"],
     "core/src/preview": ["cloud-preview"],
     "core/src/secrets": ["cloud-secrets"],
+    "core/src/session": ["director-scan"],
     "gui/examples/plugins/agent-enrichment/skills": ["repo-conventions"],
     "gui/plugins/automations/skills": ["automations", "cyber-scan", "workflow-scan"],
     "gui/plugins/cloudroom-guide/skills": ["plugin-authoring", "skill-creator"],
@@ -23,6 +24,6 @@
     "gui/plugins/tasks/skills": ["tasks"],
     "gui/plugins/theme-preview/skills": ["theme-authoring"],
     "gui/plugins/workflows/skills": ["workflows"],
-    "skills": ["adr-verbatim", "browser-harness", "create-loop", "decisions", "deepapi", "file-tree", "malware-scan", "risky-changes", "self-archive", "setup-help"]
+    "skills": ["adr-verbatim", "browser-harness", "create-loop", "decisions", "deepapi", "file-tree", "hosting", "malware-scan", "risky-changes", "self-archive", "setup-help"]
   }
 }

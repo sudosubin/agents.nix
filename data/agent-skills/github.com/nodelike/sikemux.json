@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.6.4",
-  "version": "0.6.4",
-  "hash": "OMPQe2ZFusGrhBgdjmUV4DSo9yvbxC7Ls5LifFwyfVY=",
+  "rev": "refs/tags/v0.6.7",
+  "version": "0.6.7",
+  "hash": "lPQeCByvCCxLdnprs3Vp1156bur21zmNHoIG6VootvI=",
   "paths": {
-    "crates/sikemux-agents/skills": ["project-setup"],
+    "crates/sikemux-agents/skills": ["project-setup", "sikemux-chief", "sikemux-workflows"],
     "evals/tools/skill": ["sikemux"]
   }
 }

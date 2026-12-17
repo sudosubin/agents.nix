@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.44.0",
-  "version": "0.44.0",
-  "hash": "GfMcd6gRGqDDtyExzqJ91eLsO3bSB7hqC58UacU50BE=",
+  "rev": "refs/tags/v0.50.0",
+  "version": "0.50.0",
+  "hash": "GpQ1Y2FrQJetqi4qDdldzV+KcfU/vOO5p8sEuX+mkbw=",
   "paths": {
-    ".claude/skills": ["create-plugin", "create-runbook", "dataviz", "install-mcp", "install-panda", "investigate", "maintaining-lean-projects", "query", "self-play"]
+    ".claude/skills": ["create-plugin", "create-runbook", "dataviz", "install-mcp", "install-panda", "investigate", "maintaining-lean-projects", "query", "self-play"],
+    "pkg/server/skills": ["panda"]
   }
 }
