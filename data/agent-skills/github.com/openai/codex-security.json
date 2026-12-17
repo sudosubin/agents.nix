@@ -1,9 +1,9 @@
 {
-  "rev": "d1fcb8ab872ae76333e98f0d65dc49977e09d6eb",
+  "rev": "f8c68457affced3437df2388857c24cae2e63522",
   "version": "0-unstable-2026-12-17",
-  "hash": "feHrmgtM60J7BZEiS3X0/QB6aSqV7np1NBipcZwQsBk=",
+  "hash": "qeGdNScVgeDwOLqjx+ZlXEAqwruqgtU9DbBd5L/da7g=",
   "paths": {
     "plugins/codex-security/skills": ["assess-patch-risk", "attack-path-analysis", "chain-findings", "check-skills", "cloud-findings", "deep-security-scan", "define-security-policy", "encryption-pqc-audit", "finding-discovery", "fix-finding", "optimize-container", "propose-security-hardening", "publish-findings", "resolve-dependency-alert", "security-diff-scan", "security-references", "security-scan", "threat-model", "threat-model-visualize", "track-findings", "triage-finding", "validation", "verify-fix", "vulnerability-writeup"],
-    "sdk/typescript/docs": ["dependency-exploitability", "dependency-repository"]
+    "sdk/typescript/docs": ["dependency-repository", "validation-session"]
   }
 }
