@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v5.9.0",
-  "version": "5.9.0",
-  "hash": "m16jQKx7UWVjff+A8aqB/J5XeWd/yzP3gsKU/02/mgo=",
+  "rev": "refs/tags/v5.10.0",
+  "version": "5.10.0",
+  "hash": "V+sSpI/fWLm2XgegSo1ZK2K5/OcJ6vHVpwS7pzZqA6A=",
   "paths": {
-    ".claude/skills": ["analyze-issue", "auto-impl", "bench-maintain", "bench-rule-enable", "bench-setup", "bench-triage", "bench-virtual-rule", "bench-xref", "create-issue", "doc", "framework-parsers", "git", "grill-me", "impl", "issue", "list-rule-test", "major-rotation", "merged", "pr", "pr-review", "product-manager", "qa-engineer", "release", "sponsors", "verify-docs"],
+    ".claude/skills": ["analyze-issue", "auto-impl", "bench-maintain", "bench-rule-enable", "bench-setup", "bench-triage", "bench-virtual-rule", "bench-xref", "create-issue", "doc", "framework-parsers", "git", "grill-me", "impl", "issue", "list-rule-test", "major-rotation", "merged", "pr", "pr-review", "product-manager", "qa-engineer", "release", "spec-check", "sponsors", "verify-docs"],
     "skills": ["markuplint", "markuplint-configure", "markuplint-setup", "migrate4-5"],
     "skills/migrations": ["v4-v5"]
   }
