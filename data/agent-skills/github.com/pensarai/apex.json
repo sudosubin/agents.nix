@@ -1,8 +1,9 @@
 {
-  "rev": "bc4782b095078974830dac82472fa69d91e6c3ee",
-  "version": "0-unstable-2026-12-03",
-  "hash": "qI63Bc3K24KuVW9uP0qGQSFApLIRpgBH76r2NnqrKQ0=",
+  "rev": "cbf2ded8c8c9551cce7c0c379363087d1f104264",
+  "version": "0-unstable-2026-12-16",
+  "hash": "HHv8TlCrp1ywZZxldgWlxwjN8dKQ12yZFw6SLi2CKpU=",
   "paths": {
-    ".agents/skills": ["code-comments", "create-skill", "pr"]
+    ".agents/skills": ["code-comments", "create-skill", "harness-composability", "pr"],
+    "src/core/skills": ["pentest", "prompt-injection", "threat-model"]
   }
 }
