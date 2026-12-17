@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v3.2.1",
-  "version": "3.2.1",
-  "hash": "qFxeOJk1iflH5qWWMfnduELzzXRznK7NlY2S/2JHmS4=",
+  "rev": "refs/tags/v3.2.5",
+  "version": "3.2.5",
+  "hash": "CsaKd5bg6LVaBIt3X19N+cWEkpp5VF6UR5wyZx69EW0=",
   "paths": {
     ".claude/skills": ["db", "docs-release", "windmill"],
-    "apps/assistant/src/assistant/skills": ["build-a-workflow", "style-a-map"]
+    "apps/assistant/src/assistant/skills": ["build-a-workflow", "load-data", "style-a-map"]
   }
 }

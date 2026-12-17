@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v0.18.7",
-  "version": "0.18.7",
-  "hash": "zNEx0qwhVu11pWq4WDQxCWcO0dgoBDROKzJ4Q7nobRE=",
+  "rev": "refs/tags/v0.19.2",
+  "version": "0.19.2",
+  "hash": "TrJeD28MxvWmk0FFgts1RiHuANzD5t4MDQAnZtxle6c=",
   "paths": {
-    "": ["linkml-scala"]
+    "": ["ohi"]
   },
   "plugins": {
-    "linkml-scala": [".agents", ".agents/skills"]
+    "ohi": [".agents"]
   }
 }

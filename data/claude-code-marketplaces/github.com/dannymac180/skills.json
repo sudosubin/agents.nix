@@ -1,11 +1,11 @@
 {
-  "rev": "ab09f6af925c2105bfbe54fe652f61a933e316e8",
-  "version": "0-unstable-2026-11-29",
-  "hash": "W9Jf7TapX9wVqBghB8ujZI2ftwn+6hguZl5/yWhNIKs=",
+  "rev": "d31bdc9679ff2e51677981c2d6781cf53669a4f0",
+  "version": "0-unstable-2026-12-09",
+  "hash": "cCb4nZf9nI3tA2xjY6sYS7dcG6afCNrNxQy3OlGJfuM=",
   "paths": {
     "": ["modsmith"]
   },
   "plugins": {
-    "modsmith": ["modsmith", "modsmith/bundle", "modsmith/templates/artifact-dashboard", "modsmith/templates/assumption-ledger", "modsmith/templates/effort-modes", "modsmith/templates/mode-registry", "modsmith/templates/next-steps-supervisor", "modsmith/templates/quiz-after"]
+    "modsmith": ["modsmith", "modsmith/bundle", "modsmith/templates/artifact-dashboard", "modsmith/templates/assumption-ledger", "modsmith/templates/effort-modes", "modsmith/templates/mode-registry", "modsmith/templates/next-steps-supervisor", "modsmith/templates/quiz-after", "slop-editor"]
   }
 }

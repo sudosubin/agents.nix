@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.20.0",
-  "version": "0.20.0",
-  "hash": "P7LVDzuP4bkvVw+25WF3GSXz/lWJX1iusfZc8ya58zg=",
+  "rev": "refs/tags/fulldev-ui@0.29.1",
+  "version": "0.29.1",
+  "hash": "pXDyDES2KyFxnAX05d5nQ1/LPWYOzcz/tdDGj000UL0=",
   "paths": {
-    ".agents/skills": ["fulldev", "ui-upstream-sync"]
+    ".agents/skills": ["ui-upstream-sync"],
+    "skills": ["fulldev-ui"]
   }
 }

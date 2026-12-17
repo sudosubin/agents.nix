@@ -1,11 +1,11 @@
 {
-  "rev": "a1b574010841e9141dfeaa210d97c0f2cad5bf8d",
-  "version": "0-unstable-2026-11-18",
-  "hash": "Y6oPR+LM1De9rs5a2P/LAUqxIIHp+/mopWLbJ3f9UZE=",
+  "rev": "ee12fa7d60f6cfd4ec67dc60656a85bde451096a",
+  "version": "0-unstable-2026-12-10",
+  "hash": "ltjJElG/ZU4ERvCG2oBktFDIji/Ac+qCwxXF6yrezRA=",
   "paths": {
     "": ["oracle-skills"]
   },
   "plugins": {
-    "oracle-skills": ["apex", "db", "fusion", "graal", "oci"]
+    "oracle-skills": ["apex", "database-cloud-services", "db", "fusion", "graal", "oci"]
   }
 }

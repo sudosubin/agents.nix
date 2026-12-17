@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v0.15.0",
-  "version": "0.15.0",
-  "hash": "SfwMO6GQ3EY0LwtjDtopp0rxnq92CnUaB9LUipWrooE=",
+  "rev": "refs/tags/v0.17.0",
+  "version": "0.17.0",
+  "hash": "cpBMeWv7DfSUlHJbVXOSg47QyaW9Ppq9fnDhF7uJ8Ac=",
   "paths": {
     "": ["boxlite-agent-tooling"]
   },
   "plugins": {
-    "boxlite-agent-tooling": ["plugins/boxlite", "github:boxlite-ai/agent-tooling"]
+    "boxlite-agent-tooling": ["github:boxlite-ai/agent-tooling"]
   }
 }

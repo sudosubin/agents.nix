@@ -1,11 +1,11 @@
 {
-  "rev": "bbcdf565431a41a8b00d7b45e60ac7fe39c1c2d3",
-  "version": "0-unstable-2026-11-18",
-  "hash": "rkCanvmpunR7utMsrfByAF9XpVPbHxWFWUFmjfNNYZo=",
+  "rev": "dafec9ef38c39f1120b38dc40f5c26db37d5c2fd",
+  "version": "0-unstable-2026-12-02",
+  "hash": "IWi0RUMHVJROlT8GXH114QRLh4E/gMhBVckJZuoJVEY=",
   "paths": {
     "": ["digital-stoic-marketplace"]
   },
   "plugins": {
-    "digital-stoic-marketplace": ["dstoic", "gist", "toolsmith"]
+    "digital-stoic-marketplace": ["conductor-harness", "dstoic", "gist", "toolsmith"]
   }
 }

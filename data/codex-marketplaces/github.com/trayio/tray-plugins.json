@@ -1,11 +1,11 @@
 {
-  "rev": "1d01b0f5b391aa11bc2680c7f39809ba19d1aaea",
-  "version": "0-unstable-2026-08-19",
-  "hash": "sEI/3Rr0vpduFrgJvZ5H7G5tLnkexqLqfx+AGNpwZ8o=",
+  "rev": "b683d04402abf3edcb80cf12d7ce6726d3a13771",
+  "version": "0-unstable-2026-12-02",
+  "hash": "Y3r05BK14f8+e6BmWq2+WtEWXOmznX8IrV6XHvSjqdg=",
   "paths": {
     "": ["tray-plugins"]
   },
   "plugins": {
-    "tray-plugins": ["plugins/codex/tray-workflows"]
+    "tray-plugins": ["plugins/codex/tray-workflows", "plugins/codex/tray-workflows-ap1", "plugins/codex/tray-workflows-ap2", "plugins/codex/tray-workflows-eu"]
   }
 }

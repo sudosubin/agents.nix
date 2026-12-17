@@ -1,0 +1,26 @@
+{
+  "rev": "refs/tags/v3.4.2",
+  "version": "3.4.2",
+  "hash": "w8igZWWQVq2xIUJBw7rjefUTci32iskPxapk2Uu+9aM=",
+  "paths": {
+    "community/addyosmani-agent-skills/skills": ["frontend-ui-engineering", "test-driven-development"],
+    "community/wshobson-agents/skills": ["git-advanced-workflows"],
+    "plugins/ai-and-agent-systems/skills": ["104-free-model-workers", "40-agent-workflow-design", "42-prompt-systems-review", "43-rag-vector-search-review", "44-llm-evaluation-review"],
+    "plugins/backend-and-api/skills": ["100-transactional-email", "12-api-and-interface-design", "13-backend-implementation-review", "14-auth-session-review", "16-error-handling-observability", "94-python-project-review"],
+    "plugins/cloud-and-infrastructure/skills": ["334-cloud-service-architecture"],
+    "plugins/core-operations/skills": ["01-repo-diagnostics", "03-architecture-review", "04-implementation-plan", "05-refactor-safety", "06-release-readiness-check", "07-diff-review", "89-project-agent-bootstrap", "90-storage-artifact-lifecycle", "96-project-intake"],
+    "plugins/data-ml-ai-engineering/skills": ["311-data-pipeline-review"],
+    "plugins/database-and-data/skills": ["35-database-and-prisma-review", "36-postgres-supabase-review"],
+    "plugins/devops-and-release/skills": ["58-ci-cd-pipeline-review"],
+    "plugins/frontend-web-design/skills": ["18-web-design-review", "20-accessibility-audit", "22-landing-page-conversion-review", "91-i18n-locale-parity-review", "92-next-app-router-rsc-review", "99-design-capture"],
+    "plugins/gaming-interactive-media/skills": ["252-threejs-webgl-patterns", "29-game-architecture-review", "30-gameplay-systems-review"],
+    "plugins/mobile-desktop/skills": ["25-mobile-app-review"],
+    "plugins/optional-specialist/skills": ["77-ecommerce-integration-review", "78-nfc-linktree-menu-builder-review", "79-local-llm-runtime-review", "81-chrome-extension-review", "82-map-routing-geo-review", "84-analytics-tracking-review", "85-seo-content-ops-review", "86-cost-control-token-review", "88-monorepo-turborepo-review"],
+    "plugins/performance-and-cost/skills": ["321-frontend-performance-budget", "322-backend-latency-profiling"],
+    "plugins/product-docs-and-research/skills": ["101-research-ledger", "65-product-requirements-review", "66-market-research-synthesis", "67-business-model-review", "69-technical-writing-review", "95-strategy-office", "98-growth-and-acquisition"],
+    "plugins/runtime-and-local-app/skills": ["08-runtime-diagnostics", "10-local-launcher-shortcuts"],
+    "plugins/security/skills": ["47-security-and-secrets-review", "48-ai-security-review", "50-dependency-supply-chain-review"],
+    "plugins/skill-library-and-installation/skills": ["71-skill-librarian"],
+    "plugins/testing-and-qa/skills": ["102-real-user-release-gate", "103-customer-lens-testing", "52-smoke-test-and-repair", "53-playwright-e2e-audit", "57-uat-acceptance-review", "97-test-suite-planning"]
+  }
+}

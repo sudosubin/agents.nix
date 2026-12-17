@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v2.2.5",
-  "version": "2.2.5",
-  "hash": "4tF0qpov9iiM00IRa5BPIosww4e9kAo6JYtZgnUnl5M=",
+  "rev": "refs/tags/v2.2.6",
+  "version": "2.2.6",
+  "hash": "6XPyBtV3vAzk5vl07YWW1VRCUKCDKqaXn2/+nF8jELY=",
   "paths": {
     ".agents/skills": ["architect", "naming-expert", "release-beta", "release-stable"],
+    ".claude/skills": ["store-screenshots"],
     "skills": ["clisbot", "clisbot-advisor", "clisbot-committee", "clisbot-handoff", "clisbot-help", "clisbot-plugin"]
   }
 }

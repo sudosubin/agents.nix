@@ -1,0 +1,11 @@
+{
+  "rev": "dd711507690450e9c4c9b170829b01f1e7d7f1b6",
+  "version": "0-unstable-2026-08-20",
+  "hash": "4+4K21yYxpIzg5YqJFoqZINlj6WtRJ73SthdnmdZRKQ=",
+  "paths": {
+    "": ["openclaw"],
+    "src/agents": ["profile_agent"],
+    "src/agents/governance": ["policy_orchestrator", "portfolio_management", "risk_guard"],
+    "src/agents/operator": ["1.1_monetary_sentinel", "1.2_news_narrative_miner", "2.1_pattern_recognition_bot", "2.2_statistical_alpha_engine", "2.3_technical_ta_engine", "3.1_retail_hype_tracker", "3.2_pro_bias_analyst", "4.1_whale_behavior_analyst", "4.2_liquidity_order_flow"]
+  }
+}

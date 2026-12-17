@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.10.126",
-  "version": "0.10.126",
-  "hash": "fr1a4RDtZoXqrTzSAM5ZvSRX9zAmURUWtjbMkjl8/BQ=",
+  "rev": "refs/tags/v0.10.140",
+  "version": "0.10.140",
+  "hash": "3rRgQGuS2vAPX9OFze38rn5G5zeE13MXvv6UD3vgXOg=",
   "paths": {
-    "": ["nowledge-mem-claude-code-plugin", "nowledge-mem-codex-plugin", "nowledge-mem-copilot-cli-plugin", "nowledge-mem-dimagent-plugin", "nowledge-mem-openai-plugin", "nowledge-mem-proma-plugin"]
+    "": ["nowledge-mem-claude-code-plugin", "nowledge-mem-codex-plugin", "nowledge-mem-copilot-cli-plugin", "nowledge-mem-dimagent-plugin", "nowledge-mem-openai-plugin", "nowledge-mem-proma-plugin"],
+    "shared/hooks/adapters": ["minimax-code"]
   }
 }

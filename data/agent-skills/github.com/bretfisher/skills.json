@@ -1,9 +1,10 @@
 {
-  "rev": "4927eca01042f7ce3e74b81967d2a7274fcce790",
-  "version": "0-unstable-2026-11-23",
-  "hash": "zK6UFRvJDI0ulcUzva7Lgm+tZw4Qqd2TkWRKVL1xFqQ=",
+  "rev": "1b46e4af8cfa1ca595c0bcdfc1f0b9f5664e3bde",
+  "version": "0-unstable-2026-12-15",
+  "hash": "kOgwvl7o3JPhmWPI5xrFkhAOsPKcw4DJupnjB/TDflg=",
   "paths": {
     ".agents/skills": ["skill-creator"],
+    "plugins/agent-dev/skills": ["skill-tune-up"],
     "plugins/devops/skills": ["docker-pro", "gha-audit", "github-actions-workflow-pro", "k8s-catch-up", "k8s-podspec-pro", "super-linting"],
     "plugins/utils/skills": ["screencapture-mac"]
   }

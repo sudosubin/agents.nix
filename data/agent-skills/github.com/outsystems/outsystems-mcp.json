@@ -1,10 +1,11 @@
 {
-  "rev": "ddeed62c09f724aa998cca357afe7869f4eb1aff",
-  "version": "0-unstable-2026-11-27",
-  "hash": "/tsaJGTy/SLLhSisYd63DPOpYFEp+CyRJ5bpmX9gPLU=",
+  "rev": "6382d4586c284a53b52380e2fbb63221fc082c8d",
+  "version": "0-unstable-2026-12-15",
+  "hash": "N06SheyTkpEZvdFa0yevV4RmTT8A4DaelUa62Qg+/uI=",
   "paths": {
     "": ["."],
-    "claude/skills": ["outsystems", "outsystems-app-architecture", "outsystems-custom-code", "outsystems-dependency-impact", "outsystems-design-to-app", "outsystems-spec-driven-build", "outsystems-tenant-architecture"],
-    "legacy-modernization/skills": ["legacy-modernization-overview", "legacy-requirements-extraction", "outsystems-handover-docs", "outsystems-test-evidence-pack"]
+    "claude/skills": ["outsystems", "outsystems-app-architecture", "outsystems-custom-code", "outsystems-dependency-impact", "outsystems-spec-driven-build", "outsystems-tenant-architecture"],
+    "cursor/skills": ["outsystems-design-to-app"],
+    "legacy-modernization/skills": ["legacy-modernization-overview", "legacy-requirements-extraction", "outsystems-handover-docs", "outsystems-report-diagrams", "outsystems-test-evidence-pack"]
   }
 }

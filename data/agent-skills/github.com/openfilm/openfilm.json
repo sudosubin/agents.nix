@@ -1,9 +1,13 @@
 {
-  "rev": "refs/tags/v0.5.1",
-  "version": "0.5.1",
-  "hash": "UK14WdQtz3JBgbFj6uZZopgRj/fOH85d1qC6KH7s5bk=",
+  "rev": "refs/tags/v0.5.7",
+  "version": "0.5.7",
+  "hash": "qZPeEWnrsXBAG0iO6GYiPI/f2R0vfl7jGqybUyC/FGs=",
   "paths": {
+    "plugins/blender/skills": ["blender"],
+    "plugins/browser/skills": ["browser"],
     "plugins/canvas/skills": ["canvas"],
+    "plugins/cut/skills": ["cut"],
+    "plugins/davinci-resolve/skills": ["davinci-resolve"],
     "plugins/film/skills": ["film"],
     "plugins/media/skills": ["media"],
     "skills": ["openfilm"]

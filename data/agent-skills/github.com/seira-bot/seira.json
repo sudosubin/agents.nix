@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.1.196",
-  "version": "0.1.196",
-  "hash": "9i8+wLIzWSimNh75V86qv1h67lnF5E6LQRk7Ap+pAuY=",
+  "rev": "refs/tags/v0.1.216",
+  "version": "0.1.216",
+  "hash": "9kIA/OCSutm/syIqPDA8aB/ekjucfVuqEAe+aeX+Y54=",
   "paths": {
-    ".claude/skills": ["verify-seira", "windows-release"],
-    "skills": ["create-verification-skill", "data-dashboards", "phone-connection", "phone-harness", "publish-to-netlify", "seira-docs", "social-posts"]
+    ".claude/skills": ["seira-pick-issue", "seira-pr-checks", "verify-seira", "windows-release"],
+    "skills": ["app-mockups", "create-verification-skill", "data-dashboards", "motion-video", "phone-connection", "phone-harness", "presentations", "publish-to-netlify", "seira-docs", "social-posts", "whiteboard"]
   }
 }

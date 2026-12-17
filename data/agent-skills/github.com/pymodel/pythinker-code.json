@@ -1,0 +1,12 @@
+{
+  "rev": "refs/tags/@pymodel/pythinker-code@3.0.2",
+  "version": "3.0.2",
+  "hash": "nWJlBom8VFHJdKCUq49H/8dWA4ccYrpvaFVvYz43nuk=",
+  "paths": {
+    ".agents/skills": ["agent-browser", "agent-core-dev", "dogfood", "electron", "gen-changesets", "gen-docs", "gitnexus-cli", "gitnexus-debugging", "gitnexus-exploring", "gitnexus-guide", "gitnexus-impact-analysis", "gitnexus-refactoring", "opentui", "release", "review-pr", "stop-slop", "sync-changelog", "ts-performance-rules", "tui-design-system", "worktree-status", "write-pr", "write-tui"],
+    ".agents/skills/agent-core-review": ["slop"],
+    "packages/agent-core-v2/src/features/skill/catalog/builtin": ["sub-skill"],
+    "packages/agent-core-v2/src/features/skill/catalog/builtin/sub-skill": ["consolidate", "review"],
+    "plugins/official/pythinker-webbridge/skills": ["pythinker-webbridge"]
+  }
+}

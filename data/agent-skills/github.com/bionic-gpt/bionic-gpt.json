@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/v1.13.8",
+  "version": "1.13.8",
+  "hash": "0TJYh7wiWFMjMvrhFbKTKzVyUH7pg1U+TZIzS/Oa3OU=",
+  "paths": {
+    ".agents/skills": ["automationbench-eval", "conversation-dump", "k3d-environment", "local-deployment", "office-tools", "ron-auth", "ron-database", "ron-web-pages", "ron-web-server", "rust-on-nails", "stack", "static-sites", "website-screenshot"],
+    "crates/bionic-gpt/content/docs/integrations/evaluations/dashboard-builder": ["package"],
+    "crates/builtin-skills/skills": ["database", "dataset-analysis", "document-coauthoring", "document-comparison", "document-generation", "image-analysis", "presentation-builder", "shell-data-workbench", "structured-extraction"]
+  }
+}

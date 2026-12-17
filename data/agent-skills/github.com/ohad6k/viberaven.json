@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v1.10.0",
-  "version": "1.10.0",
-  "hash": "qTcjMGgBJ/SNUPb7EeJEvWwh6C+P82zjAWULfS1x40Y=",
+  "rev": "refs/tags/v1.22.0",
+  "version": "1.22.0",
+  "hash": "iZoheKqjaMrt9TJSTUX2MIyQbCvK/LmGrH4eHU7M92U=",
   "paths": {
     "plugins/viberaven/skills": ["prelaunch-check"],
-    "skills": ["architecture-context", "architecture-plan", "go-live", "production-context", "supabase-rls-check", "vercel-supabase-launch-check", "viberaven", "what-broke"]
+    "skills": ["architecture-context", "architecture-plan", "go-live", "production-context", "prove-fix", "real-postgres", "supabase-migration-safety", "supabase-rls-check", "vercel-supabase-launch-check", "viberaven", "viberaven-after-change", "what-broke"]
   }
 }

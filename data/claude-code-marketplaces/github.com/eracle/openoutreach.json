@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.1.0",
-  "version": "0.1.0",
-  "hash": "MOlgV5usJyZQaz1tPfPOUglD+2+zMbhfj2UKdUYNEgc=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v1.0.0",
+  "version": "1.0.0",
+  "hash": "0zcdcnhOF079kgpsJVTPqaVteBb1UMGmvKDfZmrYpLE=",
+  "paths": {
+    "": ["openoutreach"]
+  },
+  "plugins": {
+    "openoutreach": ["."]
+  }
 }

@@ -1,6 +1,12 @@
 {
-  "rev": "refs/tags/v1",
-  "version": "1",
-  "hash": "a/YOOkpeyFIkgBIRmo8R/fK1CdUNVgZBC3jwUTBcE1Q=",
-  "paths": {}
+  "rev": "refs/tags/v2",
+  "version": "2",
+  "hash": "o83TLlkb+GBKGJAi8/NdvgCIiMyZErcZS7u+P4GJHWM=",
+  "paths": {
+    ".agents/skills": ["agent-design-language", "backend-docs-refresh", "community-pr-readiness-check", "content-design", "conventions", "create-agent-builder-eval", "create-community-node-lint-rule", "create-instance-ai-eval", "create-issue", "create-pr", "create-skill", "db-migrations", "env-var-docs", "experiments", "gh-stack", "human-like-code-review", "linear-issue", "loom-transcript", "migrate-module", "nathan", "node-add-oauth", "protect-endpoints", "prototype-design", "public-api", "reproduce-bug", "spec-driven-development", "telemetry", "testmax-assistant-ui", "testmax-n8n-ai", "ui-design"],
+    ".opencode/skills": ["setup-mcps"],
+    "packages/@n8n/cli/skills": ["n8n-cli"],
+    "packages/@n8n/instance-ai/skills": ["agent-builder", "app-builder", "data-table-manager", "debugging-executions", "instance-awareness", "intent-recognition", "n8n-docs-assistant", "suggest-automations", "v3-migration", "workflow-builder"],
+    "packages/frontend/editor-ui/src/experiments/recommendedSkills/content": ["cold-email", "humanizer", "research"]
+  }
 }

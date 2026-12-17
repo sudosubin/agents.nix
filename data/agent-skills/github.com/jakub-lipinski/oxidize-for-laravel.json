@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/v0.6.0",
+  "version": "0.6.0",
+  "hash": "b9uASXkuT7xkcGH7hwrEPMOH4wVnwuP2ThDTM7GHq9w=",
+  "paths": {
+    ".agents/skills": ["auth-and-authorization", "database-and-models", "inertia-frontend", "queues-and-workflows", "testing-laravel-rust-apps", "upgrading-laravel-rust", "validation-and-input", "writing-laravel-rust-apps"],
+    "examples/shop-php/.agents/skills": ["deploying-to-cloud", "infer-conventions", "laravel-best-practices", "tailwindcss-development", "testing-best-practices"],
+    "resources/boost/skills": ["oxidize-cache-and-rate-limits", "oxidize-dev-and-deploy", "oxidize-moving-routes-to-rust", "oxidize-php-auth-and-csrf", "oxidize-php-sessions", "oxidize-queue-bridge", "oxidize-shared-database", "oxidize-troubleshooting"]
+  }
+}

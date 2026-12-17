@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v0.1.16",
-  "version": "0.1.16",
-  "hash": "FErrGW6XzrB1H+tHhmNzOZjQ0TgMVSd1QIqFiT7qdgY=",
+  "rev": "refs/tags/v0.1.19",
+  "version": "0.1.19",
+  "hash": "sjTTsepv3atn60RSt0Jeztcf2YhnEtDNjQo2Ao9ymjI=",
   "paths": {
     "": ["trustabl"]
   },
   "plugins": {
-    "trustabl": ["github:trustabl/agent-reliability-analyzer"]
+    "trustabl": ["."]
   }
 }

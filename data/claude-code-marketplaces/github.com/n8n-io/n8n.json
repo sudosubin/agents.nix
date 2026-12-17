@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v1",
-  "version": "1",
-  "hash": "omTocKAC8fni2GYaH/ZpugGmIFJ1Wbcl2xlRjH3xs/8=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v2",
+  "version": "2",
+  "hash": "o83TLlkb+GBKGJAi8/NdvgCIiMyZErcZS7u+P4GJHWM=",
+  "paths": {
+    "": ["n8n"]
+  },
+  "plugins": {
+    "n8n": [".claude/plugins/n8n"]
+  }
 }

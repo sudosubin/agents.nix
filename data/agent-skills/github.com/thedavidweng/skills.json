@@ -1,0 +1,15 @@
+{
+  "rev": "29e604da14604156c3ed6576167acdfa48ff0219",
+  "version": "0-unstable-2026-12-15",
+  "hash": "Sq0z6bMy1bccqU81r6R7BjDBygyVe1kIya/UYaZCOwQ=",
+  "paths": {
+    "code-review": ["go-production-review"],
+    "content-ops": ["youtube-content-ops"],
+    "document-generation": ["cli-invoice", "cover-letter"],
+    "homebrew": ["homebrew-cask-submit"],
+    "maintenance": ["ci-slim", "migrate-to-bun", "roast-my-computer", "skill-repo-maintenance", "stale-docs-cleanup"],
+    "web-dev": ["aeo-audit"],
+    "wiki": ["wiki-core", "wiki-linking", "wiki-quartz-publish", "wiki-slug-rename", "wiki-sources", "wiki-vcf-import"],
+    "writing": ["david-weng-writing-style"]
+  }
+}

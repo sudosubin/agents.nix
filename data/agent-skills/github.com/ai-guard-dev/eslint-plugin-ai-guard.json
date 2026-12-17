@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v1.4.7",
-  "version": "1.4.7",
-  "hash": "YGAXxq74cT3zu3ptpqwg7Pf9oYZVqZZWfn2HGgEVZG0=",
+  "rev": "refs/tags/v1.4.10",
+  "version": "1.4.10",
+  "hash": "w1YH31yjDeN9qE2+zW3p5c0Sqql9HsnRVaVglG85izs=",
   "paths": {
+    "plugins/ai-guard-directory/skills": ["check-packages", "setup"],
     "plugins/ai-guard/skills": ["verify-changes"]
   }
 }

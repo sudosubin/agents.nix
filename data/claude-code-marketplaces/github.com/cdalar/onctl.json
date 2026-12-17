@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.1.38",
-  "version": "0.1.38",
-  "hash": "0iR8VjaUDUDJDk+5nbHG92Pp6cX2mD+axnWYrIWEh4c=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.1.42",
+  "version": "0.1.42",
+  "hash": "J0RHwfEiq07gIcoOvOg+boxeJk+bZIi1ok5GvOJn+pY=",
+  "paths": {
+    "": ["onctl"]
+  },
+  "plugins": {
+    "onctl": ["claude-plugin"]
+  }
 }

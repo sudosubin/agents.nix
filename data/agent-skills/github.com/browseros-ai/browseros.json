@@ -1,12 +1,12 @@
 {
-  "rev": "65e0d06bd8f430cf8349d33bf27880e793397c60",
-  "version": "0-unstable-2026-11-30",
-  "hash": "ezVEpI31YbgsMIW88zvUD7Ks+NP8tCjndDjXbabnDQY=",
+  "rev": "47adaca7c4c71426f4a44b7d11a284029aaffb62",
+  "version": "0-unstable-2026-12-16",
+  "hash": "0lnaNl6g9X0Kr48t9g2v2ZtctBY+xGzlARFbermj780=",
   "paths": {
-    ".claude/skills": ["ask-internal", "write-docs", "write-internal-docs", "writing-plans"],
-    "packages/browseros-agent/.agents/skills": ["ai-sdk"],
-    "packages/browseros-agent/.claude/skills": ["test-ui"],
-    "packages/browseros-agent/resources/skills": ["browserclaw"],
+    ".claude/skills": ["write-docs", "writing-plans"],
+    "agent/.agents/skills": ["ai-sdk"],
+    "agent/.claude/skills": ["test-ui"],
+    "agent/resources/skills": ["browserclaw"],
     "skills": ["browseros-neo"]
   }
 }

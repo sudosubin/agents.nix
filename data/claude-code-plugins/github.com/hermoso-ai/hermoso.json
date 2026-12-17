@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v0.1.697",
-  "version": "0.1.697",
-  "hash": "8jI92agEleVlPJWeh2HF4NhGl5PRqa9YQ3DgdDVaihQ=",
+  "rev": "refs/tags/v0.1.735",
+  "version": "0.1.735",
+  "hash": "ukLHORCzQS+/EMfuVvEeRzHo5A0lR43x5b4P2D/dM/0=",
   "paths": {
     "": [".", "directory-plugin"],
-    "directory-plugins": ["ad-research", "ads-reporting", "creator-campaigns", "social-scheduler"]
+    "directory-plugins": ["ad-research", "ads-manager", "ads-reporting", "creator-campaigns", "launch-your-business", "seo-ai-search", "social-scheduler"],
+    "packages": ["cli"]
   }
 }

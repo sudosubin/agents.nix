@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.3.1",
-  "version": "0.3.1",
-  "hash": "9SfrNDDEL2lN3o3u7vA5ZWhOiAhwZJYPZVjqQIVPo2o=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.4.1",
+  "version": "0.4.1",
+  "hash": "Ste/0WFA+i9EsL7qwmKBec28L/xSxONvmQzaYTWhvA8=",
+  "paths": {
+    "": ["polars"]
+  },
+  "plugins": {
+    "polars": ["."]
+  }
 }

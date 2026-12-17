@@ -1,11 +1,12 @@
 {
-  "rev": "refs/tags/reviewflow-v3.60.0",
-  "version": "3.60.0",
-  "hash": "oslKqvvvNOIfX8Vfkijs0yKIhsO6rOleuPX92aKdDO0=",
+  "rev": "refs/tags/reviewflow-v4.2.0",
+  "version": "4.2.0",
+  "hash": "QMBRJaCtoKzRXTHm2rjHyYzx22uoZFEf2kOAeudXi54=",
   "paths": {
-    ".claude/skills": ["agent-creator", "anti-overengineering", "audit-docs", "auto-review", "clean-architecture", "clean-code", "commit", "create-doc", "ddd", "discovery", "docs-index", "e2e", "event-storming", "implement-feature", "product-manager", "refactor-feature", "refactoring", "review-back", "review-doc", "review-followup", "review-front", "review-fullstack", "security", "ship", "skill-creator", "solid", "tailwind", "tdd", "update-docs", "worktree"],
+    ".agents/skills": ["status", "test"],
+    ".claude/skills": ["agent-creator", "anti-overengineering", "audit-docs", "auto-review", "clean-architecture", "clean-code", "commit", "create-doc", "ddd", "discovery", "docs-index", "e2e", "event-storming", "frontend-architecture", "implement-feature", "mutation-testing", "naming-audit", "product-manager", "refactor-feature", "refactoring", "refactoring-campaign", "review-back", "review-doc", "review-followup", "review-front", "review-fullstack", "robert", "security", "ship", "skill-creator", "solid", "tailwind", "tdd", "typescript", "update-docs", "worktree"],
     "examples/skills": ["review-example", "review-followup-example"],
-    "templates/en": ["followup-advanced", "followup-basic", "review-advanced", "review-basic", "review-with-agents"],
+    "templates/en": ["followup-advanced", "followup-basic", "review-advanced", "review-basic", "review-orchestrated", "review-with-agents"],
     "templates/skills": ["review-bootstrap"]
   }
 }

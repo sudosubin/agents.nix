@@ -1,0 +1,17 @@
+{
+  "rev": "refs/tags/v5.15.0",
+  "version": "5.15.0",
+  "hash": "ezMddTArPrl6ECkcPLREtxOfl2z2zU3S3kwqrQODKCA=",
+  "paths": {
+    ".claude/skills": ["release-video", "working-on-cli"],
+    "plugins/aidd-context/skills": ["00-onboard", "01-bootstrap", "02-project-memory", "03-context-generate", "04-skill-generate", "05-rule-generate", "06-agent-generate", "07-command-generate", "08-hook-generate", "09-mermaid", "10-learn", "11-explore", "12-cook", "13-access-check"],
+    "plugins/aidd-dev/skills": ["01-plan", "02-implement", "03-assert", "04-audit", "05-review", "06-test", "07-refactor", "08-debug", "09-for-sure", "10-batch"],
+    "plugins/aidd-orchestrator/skills": ["00-async-dev", "01-sdlc", "02-backlog"],
+    "plugins/aidd-pm/skills": ["01-ticket-info", "02-user-stories", "03-prd", "04-spec", "05-spike", "06-product-brief", "07-epic", "08-three-amigos", "09-defect", "10-task"],
+    "plugins/aidd-qa/skills": ["01-acceptance-qa"],
+    "plugins/aidd-refine/skills": ["01-brainstorm", "02-challenge", "03-shadow-areas", "04-fact-check", "05-review-conversation"],
+    "plugins/aidd-telemetry/skills": ["00-init", "01-usage"],
+    "plugins/aidd-ui/skills": ["01-journeys", "02-brand", "03-foundations", "04-components", "05-screens", "06-review"],
+    "plugins/aidd-vcs/skills": ["00-repo-init", "01-commit", "02-pull-request", "03-release-tag", "04-issue-create", "05-resolve-conflict", "06-answer-comments"]
+  }
+}

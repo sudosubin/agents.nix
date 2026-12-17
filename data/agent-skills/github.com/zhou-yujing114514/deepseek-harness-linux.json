@@ -1,0 +1,12 @@
+{
+  "rev": "91c8296515cc2dc311656aad36830cebaffd419d",
+  "version": "0-unstable-2026-11-24",
+  "hash": "gH4yZmIKj4Mwjar/qGkIzIR2oMOJu5IOOo9E1PkUFd4=",
+  "paths": {
+    ".agents/skills": ["agent-experience", "cordis-styling-nitpicking", "dsh-archive-agent-notes", "dsh-ci-test-reliability", "dsh-client-ui-ux", "dsh-code-review", "dsh-create-upgrade-guide", "dsh-doc", "dsh-error-handling", "dsh-find-simplifications", "dsh-merging-stacked-prs", "dsh-official-plugin-artwork", "dsh-pre-push-checks", "dsh-prose-standard", "dsh-responsive-ui", "dsh-speed-up-perf", "dsh-translate-docs", "dsh-trim-cot-leakage", "record-browser-gif"],
+    "packages/preset/agent-preset/skills": ["cordis-composition-reference", "cordis-plugin-development", "editing-cordis-compositions"],
+    "packages/sandbox/sandbox-windows-acl/assets": ["diagnose-windows-sandbox-acl"],
+    "packages/skill/skill-office/assets": ["office", "office-docx", "office-export-pdf", "office-pptx", "office-recalculate", "office-render", "office-xlsx"],
+    "snapshots/session/skill-load/workspace/.dsh/skills": ["model-only-skill", "snapshot-skill", "user-only-skill"]
+  }
+}
