@@ -1,0 +1,13 @@
+{
+  "rev": "c43213c02146a72381bda704bef7ac9a366259be",
+  "version": "0-unstable-2026-12-10",
+  "hash": "0n6sF3TflEw2Ss4ERt1S25p5HbxswX3nybsEV/+ggLw=",
+  "paths": {
+    "plugins/docx-preflight/skills": ["docx-preflight"],
+    "plugins/github-workflow/skills": ["issue", "pr-feedback", "pull-request"],
+    "plugins/readonly-guard/skills": ["readonly-guard"],
+    "plugins/rust-desktop-windows/skills": ["rust-desktop-windows"],
+    "plugins/token-efficiency/skills": ["stats", "token-efficiency"],
+    "plugins/triage-report/skills": ["fix-report", "merge-batch", "triage-report"]
+  }
+}

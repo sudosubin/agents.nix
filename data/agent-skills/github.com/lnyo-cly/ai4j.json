@@ -1,12 +1,14 @@
 {
-  "rev": "refs/tags/v2.8.1",
-  "version": "2.8.1",
-  "hash": "Evzukgdp0wjqB93coskAANju/HYzXoOcRaG5mZAGE6E=",
+  "rev": "refs/tags/v2.13.58",
+  "version": "2.13.58",
+  "hash": "1OAb4Eo09Hfh5ku6bz58RyCZIuqiMhpOn0lk+WoC/v8=",
   "paths": {
+    "ai4j-ambient/src/main/resources/skills": ["ambient"],
     "ai4j-cli/src/test/resources/skills": ["cli"],
     "ai4j-coding/src/test/resources/skills": ["coding-extension"],
     "ai4j-extension-api/src/test/resources/skills": ["validator"],
     "ai4j-plugin-ask-user/src/main/resources/skills": ["ask-user"],
+    "ai4j-plugin-colab/src/main/resources/skills": ["colab"],
     "skills": ["ai4j-app-builder"]
   }
 }

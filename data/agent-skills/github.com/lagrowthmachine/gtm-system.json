@@ -1,11 +1,8 @@
 {
-  "rev": "9cd878bad352445e7f0684f7638d41f677cbd53d",
-  "version": "0-unstable-2026-11-30",
-  "hash": "RsWteeSAm0LCvlWfRPC3m6ryGhVe0Lkkmzl8BiBM62g=",
+  "rev": "cc3eea2cd1780d884d12f4e90a3edbaab1b6ef33",
+  "version": "0-unstable-2026-12-15",
+  "hash": "zHtLPqObm79ZgYT+mKmtqY4aPwSVhEfXi7+QID2tKmA=",
   "paths": {
-    "agents": ["analysis-agent", "hiring-signal-agent", "landing-page-builder", "outreach-agent", "performance-agent", "sourcing-agent"],
-    "skills/catch-opportunities": ["outbound-nurture-engine"],
-    "skills/fuel-my-pipeline": ["outreach-icp-finder", "won-deal-icp-finder"],
-    "skills/get-qualified-meetings": ["campaign-impact-analyzer", "team-performance-dashboard"]
+    "skills": ["analysis-skill", "campaign-challenger", "hiring-signal-skill", "multichannel-campaign-builder", "nurture-skill", "objection-analyzer", "outreach-icp-finder", "outreach-skill", "performance-skill", "post-to-campaign", "reply-draft-assistant", "sales-nav-search-builder", "sourcing-skill", "won-deal-icp-finder"]
   }
 }

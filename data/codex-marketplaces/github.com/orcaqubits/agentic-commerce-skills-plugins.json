@@ -1,11 +1,11 @@
 {
-  "rev": "e7a890ae7b8eb87e6dab972a46ff85752ed077ff",
-  "version": "1.1.1-unstable-2026-11-13",
-  "hash": "w59QphIa9OJyoIdYQMXgBzTYzTnvomWBepEMA6uUKb8=",
+  "rev": "f257557e6fb5b17748ab4d843cc10cc5d6b01457",
+  "version": "1.2.0-unstable-2026-12-10",
+  "hash": "kjP9ijpi2FSf/k1WIfiK7TSoD6tVQYDXNKM2Km3S948=",
   "paths": {
     "": ["agentic-commerce"]
   },
   "plugins": {
-    "agentic-commerce": ["dist/codex/a2a-multi-agent", "dist/codex/acp-agentic-commerce", "dist/codex/ap2-agentic-payments", "dist/codex/bigcommerce-commerce", "dist/codex/commerce-readiness", "dist/codex/magento2-commerce", "dist/codex/medusa-commerce", "dist/codex/nlweb-protocol", "dist/codex/saleor-commerce", "dist/codex/salesforce-commerce", "dist/codex/shopify-commerce", "dist/codex/spree-commerce", "dist/codex/stripe-mpp", "dist/codex/trusted-agent-protocol", "dist/codex/ucp-agentic-commerce", "dist/codex/webmcp-browser-agents", "dist/codex/woocommerce-commerce", "dist/codex/x402-agentic-payments"]
+    "agentic-commerce": ["dist/codex/a2a-multi-agent", "dist/codex/acp-agentic-commerce", "dist/codex/ap2-agentic-payments", "dist/codex/bigcommerce-commerce", "dist/codex/commerce-agent-workflows", "dist/codex/commerce-readiness", "dist/codex/magento2-commerce", "dist/codex/medusa-commerce", "dist/codex/nlweb-protocol", "dist/codex/saleor-commerce", "dist/codex/salesforce-commerce", "dist/codex/shopify-commerce", "dist/codex/spree-commerce", "dist/codex/stripe-mpp", "dist/codex/trusted-agent-protocol", "dist/codex/ucp-agentic-commerce", "dist/codex/webmcp-browser-agents", "dist/codex/woocommerce-commerce", "dist/codex/x402-agentic-payments"]
   }
 }

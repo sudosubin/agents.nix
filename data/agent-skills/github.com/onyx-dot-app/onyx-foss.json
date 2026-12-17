@@ -1,12 +1,13 @@
 {
-  "rev": "9982ad362d9a1f2149d6aa2bcfb1fe28e0935b15",
-  "version": "0-unstable-2026-12-02",
-  "hash": "VwTjpOndCsf7UTUQSTFGFcP/PMjl2NRRVFa86HsYQJY=",
+  "rev": "2a46b0893bc46d81db40d03fd9128214b4128254",
+  "version": "0-unstable-2026-12-16",
+  "hash": "dc+HqM5t2g4xDPevqhdK7d6+H1JKLwE0hZGn67QpQjE=",
   "paths": {
     ".agents/skills": ["docs-writing", "feature-map", "merge-dependabot-prs", "onyx-cli", "onyx-craft-dev", "onyx-dev-stack", "playwright"],
     ".agents/skills/greptile/plugins/greptile/skills": ["login", "review"],
     ".agents/skills/greptile/skills": ["check-pr", "cli-review", "greploop"],
-    "backend/onyx/skills/builtin": ["browser", "craft-documentation", "image-generation", "pptx"],
+    "backend/onyx/skills/builtin": ["pptx"],
+    "backend/onyx/skills/builtin/deep-research/skills": ["run"],
     "cli/internal": ["embedded"],
     "extensions/agent-plugin/skills": ["onyx"]
   }

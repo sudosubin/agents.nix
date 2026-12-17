@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v2.29.0",
-  "version": "2.29.0",
-  "hash": "iBO2crlFswlDM7ccDLJYn4SB0M1cBZswkFclfjXtJm0=",
-  "paths": {},
-  "plugins": {}
+  "rev": "e4dd24a89f122230893c25c8466b51eb2aef7c49",
+  "version": "0563-impl2-unstable-2026-12-16",
+  "hash": "XadepiuXRbzPrKEUVdgXLyzF30MU8oVS+HIg7ioi+T4=",
+  "paths": {
+    "": ["autopilot"]
+  },
+  "plugins": {
+    "autopilot": ["platforms/codex/plugin"]
+  }
 }

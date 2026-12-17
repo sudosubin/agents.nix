@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v1.180.1",
+  "version": "1.180.1",
+  "hash": "bxpmpB1gw5ktQxPyBZQ+B+86Jx2xho49LQULyGjJ5RQ=",
+  "paths": {
+    ".codex/skills": ["lime-design-language", "lime-governance", "lime-playwright-e2e", "lime-product-e2e-loop", "lime-quality-workflow", "lime-release-workflow", "lime-replication", "lime-windows-cloud-test"],
+    "assets/plugins/openai-bundled/plugins/browser/skills": ["control-browser"],
+    "lime-rs/crates/skills-upstream/src/assets/samples": ["imagegen", "openai-docs", "review-agent", "skill-creator", "skill-installer"],
+    "lime-rs/resources/default-skills": ["analysis", "article-writer", "broadcast_generate", "content-reviewer", "content_post_with_cover", "cover_generate", "form_generate", "image_generate", "knowledge-builder", "library", "modal_resource_search", "pdf_read", "personal-ip-knowledge-builder", "presentation_generate", "report_generate", "research", "summary", "transcription_generate", "translation", "typesetting", "url_parse", "video_generate", "webpage_generate"]
+  }
+}

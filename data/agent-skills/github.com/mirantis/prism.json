@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v2026.11.30144348",
-  "version": "2026.11.30144348",
-  "hash": "erPRCiBxDNqO2W3Iobl0bgizxdVYWoRmh6BiI3jaCVc=",
+  "rev": "refs/tags/v2026.12.16144208",
+  "version": "2026.12.16144208",
+  "hash": "NFoWlgNbjC5t03LYEZ3uxHsyOAnKvzCRtG+6R+R3zVM=",
   "paths": {
-    ".claude/skills": ["code-review"]
+    ".claude/skills": ["code-review"],
+    "skills": ["hermes-migration", "openclaw-migration"]
   }
 }

@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v1.1.0",
-  "version": "1.1.0",
-  "hash": "iW6sbgVFir5mEtbR7jZT/QZ0mB/fNeEtpLYx8g0raXc=",
+  "rev": "refs/tags/v1.3.0",
+  "version": "1.3.0",
+  "hash": "tTybkq6EJZU3EcWu4BSCuXmVwL1lW+IzQfW/wrHIFbY=",
   "paths": {
-    "skills": ["compare-crypto-payments", "headless-payram-payments-installation", "payram-bitcoin-payments", "payram-checkout-integration", "payram-crypto-payments", "payram-no-kyc-crypto-payments", "payram-payment-integration", "payram-payouts", "payram-self-hosted-payment-gateway", "payram-setup", "payram-stablecoin-payments", "payram-webhook-integration"]
+    "": ["public"],
+    "skills": ["compare-crypto-payments", "payram-agent-journey", "payram-agent-onboarding", "payram-analytics", "payram-auth", "payram-bitcoin-payments", "payram-checkout-integration", "payram-crypto-payments", "payram-no-kyc-crypto-payments", "payram-openclaw-integration", "payram-payment-integration", "payram-payouts", "payram-self-hosted-payment-gateway", "payram-setup", "payram-stablecoin-payments", "payram-testnet-testing", "payram-topup-wallet-integration", "payram-webhook-integration", "payram-widget-integration"]
   }
 }

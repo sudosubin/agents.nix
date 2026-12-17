@@ -1,10 +1,12 @@
 {
-  "rev": "refs/tags/v1.0.0",
-  "version": "1.0.0",
-  "hash": "4pEmITPaJGdgEpS5kS6S4jMLHVJcD9wsrO/u+ltbxeI=",
+  "rev": "refs/tags/v1.1.0",
+  "version": "1.1.0",
+  "hash": "BuNzuCIXTIhMsoRlOyvbYUxn8mVRS/cPN6yDTHu3+r0=",
   "paths": {
     ".claude/skills": ["milestone"],
+    "adapters/gemini-cli/investigate/sre-plugin/skills": ["cloud-logging", "investigation-entrypoint"],
     "plugins/lights-out-codex/skills": ["hook"],
-    "plugins/lights-out/skills": ["gates", "spec"]
+    "plugins/lights-out/skills": ["gates", "spec"],
+    "third_party/mattpocock-skills/skills/engineering": ["tdd"]
   }
 }

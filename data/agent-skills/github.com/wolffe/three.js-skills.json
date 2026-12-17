@@ -1,0 +1,16 @@
+{
+  "rev": "b4ad4ad9a7e2f7958f3ef9ba8b3f39ebf0939ff6",
+  "version": "0-unstable-2026-12-15",
+  "hash": "enqDhMH0+Df6vsGzW9Q0aqUpb+7sHMml2wtiLDTDpxc=",
+  "paths": {
+    "skills/character": ["character-camera", "character-input", "character-kit", "character-model", "character-walking"],
+    "skills/engine": ["ngin"],
+    "skills/environments": ["engineered-environments", "megacity", "station-maglev"],
+    "skills/geometry": ["greenhouse", "pipes", "procedural-geometry", "signage"],
+    "skills/lighting": ["indirect-lighting", "lighting"],
+    "skills/materials": ["glass", "interior-mapping", "material-composition", "metal", "paint", "rust", "tsl-materials", "water"],
+    "skills/orchestration": ["threejs-director"],
+    "skills/outdoor": ["card-grass", "far-shade", "ocean-water", "photo-sky", "snow-weather"],
+    "skills/physics": ["jolt-driving"]
+  }
+}

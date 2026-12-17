@@ -1,6 +1,12 @@
 {
-  "rev": "refs/tags/v0.10.4",
-  "version": "0.10.4",
-  "hash": "FsN60M/1yIL7kGqlKmq7l3ypmh3/YYDQ95+b5bPKyuk=",
-  "paths": {}
+  "rev": "refs/tags/v0.10.5",
+  "version": "0.10.5",
+  "hash": "mTG73cGNoMeu+eTxDodqzo/ykFYk3RICPLMresAyrsU=",
+  "paths": {
+    "crates/skills/assets/dsh-creator/skills": ["agent-experience", "cordis-composition-reference", "cordis-plugin-development", "editing-cordis-compositions"],
+    "crates/skills/assets/skills": ["forget", "help", "plugin-creator", "review", "skill-creator", "skill-installer"],
+    "crates/tui/assets/plugins/rust-toolkit/skills": ["rust-check"],
+    "docs/examples/plugins/hello-codewhale/skills": ["hello"],
+    "docs/skills": ["contributor-onboarding", "feedback"]
+  }
 }

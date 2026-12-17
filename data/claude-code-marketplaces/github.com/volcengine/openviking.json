@@ -1,13 +1,13 @@
 {
-  "rev": "refs/tags/v0.5.7",
-  "version": "0.5.7",
-  "hash": "Wft82RGhgTLQ8UWd+3USgG9pML11cJucLsyWPkf250o=",
+  "rev": "refs/tags/v0.5.9",
+  "version": "0.5.9",
+  "hash": "JamZDmOCB+lOy7H6LJxXhDY25UB1yMm/L9tZ8hNKFlo=",
   "paths": {
     "": ["openviking"],
     "examples": ["openviking"]
   },
   "plugins": {
-    "examples/openviking": ["examples/claude-code-memory-plugin"],
+    "examples/openviking": ["examples/agent-hook-plugin"],
     "openviking": ["github:volcengine/openviking"]
   }
 }
