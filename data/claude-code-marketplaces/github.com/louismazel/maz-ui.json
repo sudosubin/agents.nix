@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v5.8.1",
-  "version": "5.8.1",
-  "hash": "6Hx6YHtF25GuxvWZizrAHDyfuv6HGVzTg2fqZs+8Wsw=",
+  "rev": "61cbb0c56930f30a69994c6d06d7411b8da8a3b8",
+  "version": "0-unstable-2026-12-16",
+  "hash": "nbRc7SpNA4Iy7hV+5BidtYAx/ftC4kUreoP2KTC8zeQ=",
   "paths": {
     "": ["maz-ui"]
   },
   "plugins": {
-    "maz-ui": ["plugins/claude-code"]
+    "maz-ui": ["plugins/maz-ui"]
   }
 }
