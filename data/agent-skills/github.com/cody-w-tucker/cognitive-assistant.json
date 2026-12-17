@@ -1,12 +1,10 @@
 {
-  "rev": "099e143b569c6499ebb3c4f314fc113e814e8637",
+  "rev": "3c7c3d0848061da7723d62f7c1e69b34de2bfe0a",
   "version": "0-unstable-2026-12-16",
-  "hash": "5ZOFDrkO6ug8XQ9wADL8a2afJR0IbC37paocCZmKO68=",
+  "hash": "yxblyW/EjqV11XYFvU2LQdE4ta7qBjWy/oU4a4JHsFY=",
   "paths": {
-    ".agents/skills": ["persona-interview"],
-    "harness/skills": ["experiment", "inbox"],
+    ".agents/skills": ["experiment", "persona-interview", "research"],
     "langfuse/fixture/skills": ["trial-run"],
-    "playbook/skills": ["playbook-bootstrap", "playbook-coherence", "playbook-evaluate", "playbook-extract", "playbook-prune", "playbook-report-issue", "playbook-request-feature", "playbook-update", "playbook-verify", "playbook-workarounds"],
-    "playbook/src/astro/.agents/skills": ["publishing-astro-websites"]
+    "playbook/skills": ["playbook-coherence", "playbook-evaluate", "playbook-extract", "playbook-prune"]
   }
 }
