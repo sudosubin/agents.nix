@@ -1,0 +1,11 @@
+{
+  "rev": "df834161b73fe93822d5c12c7f883c8aaf085139",
+  "version": "0-unstable-2026-12-15",
+  "hash": "81/t4Zmt+emI/IHsZi73Dr9Ht0SpLsOZjeFyuUanbqw=",
+  "paths": {
+    "skills": ["audit-hosting", "audit-vps", "connect-domain", "deploy-to-hosting", "deploy-to-vps", "edit-website-files", "hostinger-connect", "hostinger-headless", "maintain-wordpress", "make-website-agent-ready", "migrate-to-hosting", "provision-vps", "secure-vps", "troubleshoot-vps", "troubleshoot-website"],
+    "skills/hostinger-headless": ["connect"],
+    "skills/hostinger-headless/steps": ["01-check-state", "02-refine", "03-provision", "04-content-model", "05-design", "06-frontend", "07-validate", "08-deploy", "09-done"],
+    "skills/hostinger-headless/steps/03-provision": ["ecommerce", "pocketbase", "wordpress"]
+  }
+}
