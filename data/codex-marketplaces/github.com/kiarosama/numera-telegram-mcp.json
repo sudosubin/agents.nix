@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v3.7.1",
-  "version": "3.7.1",
-  "hash": "LH1k5FLBbHDYnlFAXJlMD6CyK+iTY9PQ5Q5bXQy87ec=",
+  "rev": "refs/tags/v3.8.0",
+  "version": "3.8.0",
+  "hash": "9Xrxa6MenxdaOpgbrOExIpD1sgbOt/tpgos404noWpk=",
   "paths": {
-    "": ["telegram-operator"]
+    "": ["numera-telegram-operator"]
   },
   "plugins": {
-    "telegram-operator": ["github:kiarosama/telegram-mcp"]
+    "numera-telegram-operator": ["github:kiarosama/numera-telegram-mcp"]
   }
 }
