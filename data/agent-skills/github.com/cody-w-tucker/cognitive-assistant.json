@@ -1,9 +1,10 @@
 {
-  "rev": "3c7c3d0848061da7723d62f7c1e69b34de2bfe0a",
-  "version": "0-unstable-2026-12-16",
-  "hash": "yxblyW/EjqV11XYFvU2LQdE4ta7qBjWy/oU4a4JHsFY=",
+  "rev": "833278c521cea2d976f771e1485b8524ec65d764",
+  "version": "0-unstable-2026-12-17",
+  "hash": "pqhfeIotrQGzhRPv5UQM1andvg/p7FaFWVVzd/Zaqm8=",
   "paths": {
     ".agents/skills": ["experiment", "persona-interview", "research"],
+    "langfuse/fixture/bots/scout/skills": ["trial-lookup"],
     "langfuse/fixture/skills": ["trial-run"],
     "playbook/skills": ["playbook-coherence", "playbook-evaluate", "playbook-extract", "playbook-prune"]
   }
