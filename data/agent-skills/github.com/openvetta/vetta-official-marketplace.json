@@ -1,7 +1,7 @@
 {
-  "rev": "460372227faa36e69eb16ba9c6bc05066a99e04c",
-  "version": "0-unstable-2026-12-09",
-  "hash": "xFXRR8W4yXtDqr5Imua6o0ge1jTfErZfffx87IhtBuQ=",
+  "rev": "dbbb18007fc96cbe1d5495ed290e384d0e1290aa",
+  "version": "0-unstable-2026-12-16",
+  "hash": "FROQCcxKfpd7aFCNPMt19jY9d8c6ZOt6w/ANDrftsjw=",
   "paths": {
     "abilities/plugins/build-apple-apps/agent/skills": ["vetta-apple-app-dev-guide"],
     "abilities/plugins/chart-renderer/agent/skills": ["chart-renderer"],
@@ -9,6 +9,6 @@
     "abilities/plugins/feishu/agent/skills": ["feishu"],
     "abilities/plugins/rea/agent/skills": ["rea-investigation"],
     "abilities/plugins/shimo/agent/skills": ["shimo-poetry-analysis", "shimo-reading-coach", "shimo-reading-records"],
-    "abilities/skills": ["cloudflare", "docx", "pdf", "remotion-best-practices", "workers-best-practices", "wrangler", "xlsx", "zhihu-search"]
+    "abilities/skills": ["bug-report", "cloudflare", "docx", "pdf", "remotion-best-practices", "workers-best-practices", "wrangler", "xlsx", "zhihu-search"]
   }
 }

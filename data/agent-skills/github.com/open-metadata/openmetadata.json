@@ -1,10 +1,8 @@
 {
-  "rev": "refs/tags/2.0.11-release",
-  "version": "2.0.11-release",
-  "hash": "RPzS9AA/qk0F2DyqdAOLa3jJWqBxa4cW1qRs5FcJ+0I=",
+  "rev": "refs/tags/2.1.2-release",
+  "version": "2.1.2-release",
+  "hash": "QXF0OPumqRw3ouG1y1syengWHefdLFviQL0H2ebUrNY=",
   "paths": {
-    ".agents/skills": ["java-checkstyle", "ui-checkstyle"],
-    ".claude/skills": ["playwright", "playwright-validation", "ui-core-components", "writing-playwright-tests"],
-    "skills": ["code-review", "connector-audit", "connector-building", "connector-review", "connector-standards", "openmetadata-pr-review", "openmetadata-workflow", "planning", "pr-checklist", "systematic-debugging", "tdd", "test-enforcement", "test-locally", "verification"]
+    "skills": ["code-review", "connector-audit", "connector-building", "connector-review", "connector-standards", "dev-setup", "java-affected-tests", "java-checkstyle", "openmetadata-pr-review", "openmetadata-workflow", "planning", "playwright", "playwright-validation", "pr-checklist", "systematic-debugging", "tdd", "test-enforcement", "test-locally", "ui-checkstyle", "ui-core-components", "ui-pr-recording", "verification", "writing-playwright-tests"]
   }
 }

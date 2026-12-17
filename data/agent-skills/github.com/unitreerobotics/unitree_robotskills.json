@@ -1,8 +1,9 @@
 {
-  "rev": "792580f049a14448b479454ad314b259b59c9167",
-  "version": "0-unstable-2026-12-12",
-  "hash": "1XR2QmgSTOMaucok4JJDFq/PVap3pI/AqHIhuUW9l6o=",
+  "rev": "f0f3f2eaa9eca4c6fd1eb5389512f521babda6fe",
+  "version": "0-unstable-2026-12-15",
+  "hash": "eLHWjA4IF+ZrTz1NrItmXVYu/aCsxcbNPJqi5bGpgEU=",
   "paths": {
-    "skills": ["g1d-chess", "g1d-draw", "g1d-fold-cloth", "g1d-gomoku", "r17a-bathroom-tidy", "r17a-marker-sort", "r1d-chess", "r1d-draw", "r1d-microwave-bread", "r1d-open-curtain", "r1d-put-empty-bottle-in-bin", "r1d-put-laundry-in-hamper", "r1d-put-shoes-on-rack", "r1d-sandwich", "r1d-straighten-pillow", "r1d-tidy-quilt"]
+    "skills": ["g1d-chess", "g1d-draw", "g1d-fold-cloth", "g1d-gomoku", "g1d-r1d-navigation", "r17a-bathroom-tidy", "r17a-marker-sort", "r1d-chess", "r1d-draw", "r1d-fold-clothes", "r1d-microwave-bread", "r1d-sandwich", "r1d-tidy-bedroom"],
+    "skills/r1d-tidy-bedroom/subskills": ["r1d-open-curtain", "r1d-put-empty-bottle-in-bin", "r1d-put-laundry-in-hamper", "r1d-put-shoes-on-rack", "r1d-straighten-pillow", "r1d-tidy-quilt"]
   }
 }

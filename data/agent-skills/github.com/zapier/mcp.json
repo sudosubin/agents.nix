@@ -1,9 +1,13 @@
 {
-  "rev": "a0f4939fbd601f69995e4cd1ce9c53b87185d129",
-  "version": "0-unstable-2026-11-18",
-  "hash": "AQYYqbKNdVk21qPQAMWvx+MlS4OwbXGXXZbWWxBPV14=",
+  "rev": "d42ab6bdab59320619ca3c830a74365c35017f28",
+  "version": "0-unstable-2026-12-15",
+  "hash": "D7k/vFpXx/3KgZXgSLoSQ7sFGrdf/wopswiBfvTDAXY=",
   "paths": {
     ".claude/skills": ["sync-plugin-description"],
+    "plugins/zapier-customer-support/skills": ["customer-context", "daily-ticket-digest", "escalate-to-engineering", "support-setup", "ticket-lookup-reply", "urgent-ticket-alerts"],
+    "plugins/zapier-home-services/skills": ["appointment-reminders", "estimate-follow-up", "google-reviews", "home-services-setup", "job-lookup", "new-lead-intake"],
+    "plugins/zapier-real-estate/skills": ["lead-lookup", "listing-promo", "new-lead-roundup", "real-estate-setup", "speed-to-lead", "under-contract"],
+    "plugins/zapier-sales/skills": ["call-logging", "meeting-booked", "new-lead-follow-up", "proposal-tracking", "sales-setup"],
     "plugins/zapier/skills": ["zapier-connect", "zapier-detect-workflows", "zapier-quickstart", "zapier-status"]
   }
 }

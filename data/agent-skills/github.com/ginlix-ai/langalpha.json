@@ -1,13 +1,13 @@
 {
-  "rev": "5c0856110991f6c615335700a4c735648c915809",
-  "version": "0-unstable-2026-12-12",
-  "hash": "Gfo4wh/h9f2V0BS3x6bta2tDRc9lskThOWxJm+sxK/E=",
+  "rev": "e926ef5841d41284139ceb0d23a06a86a86ad46e",
+  "version": "0-unstable-2026-12-16",
+  "hash": "HMPUxBaJN6ekX8lPyym9jpZMTim4VHPZV4eVD+vWpus=",
   "paths": {
     "examples/packs/example/plugins/example_reading/skills": ["reading-list"],
     "plugins/alternative_data/skills": ["browser", "web-scraping", "x-api"],
     "plugins/firecrawl/skills": ["data-catalog"],
-    "plugins/langalpha_deliverables/skills": ["chart-annotation", "dashboard-page", "docx", "html-report", "inline-widget", "interactive-dashboard", "pdf", "pptx", "ui-design", "xlsx"],
+    "plugins/langalpha_deliverables/skills": ["chart-annotation", "chart-layout", "dashboard-page", "docx", "html-report", "inline-widget", "interactive-dashboard", "pdf", "pptx", "ui-design", "xlsx"],
     "plugins/langalpha_research/skills": ["3-statements", "catalyst-calendar", "check-deck", "check-model", "company-profile", "competitive-analysis", "comps-analysis", "dcf-model", "earnings-analysis", "earnings-preview", "idea-generation", "impact-analysis", "initiating-coverage", "market-watch", "model-update", "morning-note", "portfolio-diagnosis", "research-conventions", "sector-overview", "thesis-tracker", "trade-pitch"],
-    "plugins/langalpha_service/skills": ["langalpha-doc", "onboarding", "order-execution", "run-workflow"]
+    "plugins/langalpha_service/skills": ["knowledge-base", "langalpha-doc", "onboarding", "order-execution", "org-catalog", "run-workflow"]
   }
 }

@@ -1,14 +1,14 @@
 {
-  "rev": "63b84b1ca62ce1ab88c9ca2088cfda0d79d1d07c",
-  "version": "0-unstable-2026-12-12",
-  "hash": "gY4Vq7FtlnJUSOSHA2lkwYLlar8Co+26NMB3vT2iMhA=",
+  "rev": "7af94f209eebf5a5c54cb037b6dfe1eaa183ba4b",
+  "version": "0-unstable-2026-12-16",
+  "hash": "5N7wCfyUGJj/q3SiJvW5gNDUph1EfUD3R0bC26UGlas=",
   "paths": {
-    "skills/analysis": ["ideate", "interview", "playwright-trace-analyzer", "profile-optimizer", "rum-tracking", "screencast", "video-analyser", "youtube-transcript"],
-    "skills/authoring": ["create-skill", "docs", "handoff", "optimize-claude-md", "persistent-memory"],
+    "skills/analysis": ["ideate", "interview", "rum-tracking", "screencast", "youtube-transcript"],
+    "skills/authoring": ["create-skill", "docs", "handoff"],
     "skills/delivery": ["attach-media", "ci-auto-fix", "create-pr", "github-actions-author", "prepare", "resolve-conflicts", "ticket"],
-    "skills/design": ["animations", "animations-native", "behavioral-design", "charting", "storybook", "ux", "visual-design"],
-    "skills/quality": ["ai-engineering", "confidence", "critical", "fit", "impact-map", "measurable", "polish", "pr-review", "review-loop", "tdd", "verify-behavior"],
-    "skills/testing": ["aw-verify", "deployment-verify", "e2e-testing", "e2e-testing-mobile", "telemetry-verify", "ui-verify"],
+    "skills/design": ["animations", "animations-native", "behavioral-design", "storybook", "ux"],
+    "skills/quality": ["ai-engineering", "confidence", "critical", "fit", "impact-map", "measurable", "polish", "pr-review", "review-loop", "verify-behavior"],
+    "skills/testing": ["aw-verify", "deployment-verify", "telemetry-verify", "ui-verify"],
     "skills/workflow": ["atelier", "aw", "implement-suggestion", "improve", "intent"]
   }
 }

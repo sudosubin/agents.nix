@@ -1,11 +1,11 @@
 {
-  "rev": "f5852c2cf6b8345bb9bab49f81a1b9620a26fe7d",
-  "version": "0-unstable-2026-12-11",
-  "hash": "Dcdyt4Qnd73r6wg+85ade9TykOl8zWviChtQsZchTk0=",
+  "rev": "bd3da73420f8a12de586c2af2f0070c7cfcc8989",
+  "version": "0-unstable-2026-12-16",
+  "hash": "SYLyquaL9HGnJjf+jFEsvofliij2kBE8JdJoMtDo56Q=",
   "paths": {
     "": ["slopware-skills"]
   },
   "plugins": {
-    "slopware-skills": ["plugins/coder-loop", "plugins/codex-voice-optimizer", "plugins/msl", "plugins/msw", "plugins/msw-hook", "plugins/t3-app-link", "plugins/timebox"]
+    "slopware-skills": ["plugins/codex-voice-optimizer", "plugins/hillclimb", "plugins/msl", "plugins/mss", "plugins/msw", "plugins/msw-hook", "plugins/t3-app-link", "plugins/timebox", "plugins/triad"]
   }
 }

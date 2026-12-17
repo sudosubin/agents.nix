@@ -1,12 +1,12 @@
 {
-  "rev": "1f404ae542ac5034ec4bdc857bd0eb3114605a4e",
-  "version": "0-unstable-2026-12-07",
-  "hash": "jPIxYDTpceM/9q1yVxleYiJVibdD3G/NpYojPVLnHrM=",
+  "rev": "02c93d5c4d6417342fe2d138795dafa4e11c45dc",
+  "version": "0-unstable-2026-12-14",
+  "hash": "9bM18ly5WQWYRFcdjTkFCJlewbO/txqEwqmsCHdC7as=",
   "paths": {
     ".agents/skills": ["skill-doctor"],
     "evals/adam-mode": ["prechange"],
     "src/app/skills": ["app-intent-driven-development", "app-intents-whats-new-27", "app-resizability", "app-store-keyword-ops", "app-store-scraper", "asc-screenshots", "audit-xcode-security-settings", "building-document-based-swiftui-applications", "debug", "ios-localize-copy", "local-ai-models", "siri-app-integration", "siri-evaluations", "swift-testing", "swiftui-architecture", "swiftui-whats-new-27", "xcode-dev-loop", "xctrace", "xcuitest"],
-    "src/core/skills": ["acceptance-review", "adam-mode", "architect", "arena", "babysit", "benchmark-checklist", "blast-radius", "commit-messages", "correct", "create-formal-verification-skill", "create-verification-skill", "creative-seed", "double-check", "gauntlet-loop", "github-monitor", "graph-engineering", "how", "in-your-own-words", "lens-review", "maintain-formal-verification-skill", "maintain-verification-skill", "pr", "principles", "pseudocode", "recall", "record-lesson", "reducer", "refactoring", "reframe", "sharpen", "tdd", "teach", "test-seams", "visual-feedback", "why", "writing-for-agents", "writing-for-humans", "wtf", "yagni"],
+    "src/core/skills": ["acceptance-review", "adam-mode", "architect", "arena", "babysit", "benchmark-checklist", "blast-radius", "commit-messages", "correct", "create-formal-verification-skill", "create-verification-skill", "creative-seed", "double-check", "gauntlet-loop", "github-monitor", "graph-engineering", "host-lock", "how", "in-your-own-words", "lens-review", "maintain-formal-verification-skill", "maintain-verification-skill", "pr", "principles", "pseudocode", "recall", "record-lesson", "reducer", "refactoring", "reframe", "sharpen", "tdd", "teach", "test-seams", "visual-feedback", "why", "writing-for-agents", "writing-for-humans", "wtf", "yagni"],
     "src/life/skills": ["gps-method"],
     "src/product-management/skills": ["decision-trace", "design-handover", "meeting-to-action-brief", "status-updates", "story-pr-orchestrator"],
     "src/system-design/skills": ["architecture-audit", "codebase-layout", "hexagonal-architecture", "mermaid-generator", "twelve-factor"],

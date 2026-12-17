@@ -1,11 +1,11 @@
 {
-  "rev": "2aad56e60522cb99c5684cedd2c6e338a9c0f4e6",
-  "version": "0-unstable-2026-12-12",
-  "hash": "rlqN1nTdEln9s5Ccc3FRT/4wbg+SMEr+iHwLKqnvaHY=",
+  "rev": "c66f4249bf962774fcd88c51107dd9ebad05da6e",
+  "version": "0-unstable-2026-12-15",
+  "hash": "Y9m3MxLLgywF9s2C7JCHEB+7wrAYx+ThISmksm6NfVM=",
   "paths": {
     "": ["erikdarling"]
   },
   "plugins": {
-    "erikdarling": ["plugins/agent-evals", "plugins/dispatch-lines", "plugins/model-allowlist", "plugins/open-asks", "plugins/perfmon-oncall", "plugins/review-agents", "plugins/seat-resume", "plugins/sqlserver-before-you-ship", "plugins/sqlserver-docs-first", "plugins/sqlserver-query-plans", "plugins/sqlserver-tune-a-query", "plugins/sqlserver-write-guard", "plugins/subagent-band", "plugins/subagent-fence", "plugins/subagent-lane", "plugins/subagent-wall", "plugins/tab-unread", "plugins/usage-budget"]
+    "erikdarling": ["plugins/agent-evals", "plugins/dispatch-lines", "plugins/model-allowlist", "plugins/open-asks", "plugins/perfmon-oncall", "plugins/postgres-before-you-ship", "plugins/postgres-query-plans", "plugins/postgres-tune-a-query", "plugins/review-agents", "plugins/seat-resume", "plugins/sqlserver-before-you-ship", "plugins/sqlserver-docs-first", "plugins/sqlserver-query-plans", "plugins/sqlserver-tune-a-query", "plugins/sqlserver-write-guard", "plugins/subagent-band", "plugins/subagent-fence", "plugins/subagent-lane", "plugins/subagent-wall", "plugins/tab-unread", "plugins/usage-budget"]
   }
 }

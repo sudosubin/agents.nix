@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.31.5",
-  "version": "0.31.5",
-  "hash": "Z/dfjuZQrz1MVZBMFQh48ArWkxyjG2n5gFW0QKT86fE=",
+  "rev": "refs/tags/v0.32.1",
+  "version": "0.32.1",
+  "hash": "cw/D+j+f5T+dJheSH0CLAtckZMvjph6fMUVH5FkNnKw=",
   "paths": {
-    ".agents/skills": ["land-pr", "review-pr", "triage-backlog"],
+    ".agents/skills": ["land-pr", "release-closeout", "review-pr", "triage-backlog"],
     "skills": ["hermes-lcm"]
   }
 }

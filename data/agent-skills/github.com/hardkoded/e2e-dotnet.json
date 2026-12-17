@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.12.0",
-  "version": "0.12.0",
-  "hash": "MuAj0mGMM39xC4VnIys2eFPd1fMCDP6hpHKA6Jlbi9c=",
+  "rev": "refs/tags/v0.13.0",
+  "version": "0.13.0",
+  "hash": "uMwRxjzpYz90cH7/Nw2UpqFz6h/PaOg0KvNmCTaJu5o=",
   "paths": {
     ".claude/skills": ["upstream-parity-check"],
-    "skills": ["create-verification-skill", "e2e-dotnet", "migrate-to-e2e"],
+    "skills": ["create-verification-skill", "desktop-computer-use", "e2e-dotnet", "migrate-to-e2e"],
     "skills/create-verification-skill/references/example": ["verify-todomvc"]
   }
 }

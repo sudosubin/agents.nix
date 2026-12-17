@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v1.0.3048",
-  "version": "1.0.3048",
-  "hash": "Ga96ZcX5f0uqMN9he9d1bqcd9fslF6Wlq4uG7koaBXU=",
+  "rev": "refs/tags/v1.0.3062",
+  "version": "1.0.3062",
+  "hash": "1HX8kwfu2hpA+XkV7dw3qbSgQn7TP1Px7avSCcAo2yI=",
   "paths": {
-    ".agents/skills": ["publish-release"],
+    ".agents/skills": ["awaui-debug", "csharp-15", "publish-release"],
     "src/Octopus.App/BuiltinSkills": ["octopus-plugin"]
   }
 }

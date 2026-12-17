@@ -1,12 +1,12 @@
 {
-  "rev": "refs/tags/v4.0.7",
-  "version": "4.0.7",
-  "hash": "B8Rwhk8mejB1mHNSWn9GXqlOxY1Dr7rtfQIE75bKwY8=",
+  "rev": "refs/tags/v4.0.8",
+  "version": "4.0.8",
+  "hash": "sM6dHuoSk3nyx5qUzYhqFpB+R3wImMfzPWudkXhlgTU=",
   "paths": {
     "src-tauri/resources/plugins": ["feishu-cli", "feishu-cli-setup", "wecom-cli", "wecom-cli-setup"],
     "src-tauri/resources/plugins/bundled/airtable/skills": ["setup"],
     "src-tauri/resources/plugins/bundled/aliyun/skills": ["inventory", "resource-changes"],
-    "src-tauri/resources/plugins/bundled/amap/.upstream": ["amap-cli-skill"],
+    "src-tauri/resources/plugins/bundled/amap/skills": ["amap-cli-skill"],
     "src-tauri/resources/plugins/bundled/aws/skills": ["logs-operations", "resource-inventory"],
     "src-tauri/resources/plugins/bundled/azure/skills": ["deployments", "resource-query"],
     "src-tauri/resources/plugins/bundled/digitalocean/skills": ["apps-kubernetes", "droplets"],
