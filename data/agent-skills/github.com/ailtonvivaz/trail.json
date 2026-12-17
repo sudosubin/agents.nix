@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.2.0",
-  "version": "0.2.0",
-  "hash": "iP6KRbmLY1Vr55gUMl4/2zDseSq60e21VGiVvmFnyyQ=",
+  "rev": "refs/tags/v0.3.1",
+  "version": "0.3.1",
+  "hash": "uj8sZJ6kLTxmT+1zwcOAaYu9sx56TDpsasqT4mypWak=",
   "paths": {
-    ".claude/skills": ["add-feature", "fix-bug", "localize-ui-text", "verify-on-device", "write-tests"]
+    ".claude/skills": ["add-feature", "fix-bug", "localize-ui-text", "verify-on-device", "write-tests"],
+    "skills": ["trail", "trail-accessibility", "trail-debugging", "trail-evidence", "trail-scenarios", "trail-simulation", "trail-testing"]
   }
 }
