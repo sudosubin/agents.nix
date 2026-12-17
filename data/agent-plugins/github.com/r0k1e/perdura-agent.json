@@ -1,0 +1,9 @@
+{
+  "rev": "refs/tags/v0.1.3",
+  "version": "0.1.3",
+  "hash": "1+Xvb/y6sMN9ij+GBO5MmgK+kH+8wliu4yNW/wExYWM=",
+  "paths": {
+    "examples/plugins": ["example_api", "example_config", "example_filesystem_plane", "example_gateway", "example_hook", "example_memory", "example_provider", "example_skill", "example_tool", "example_ui"],
+    "packages/perdura/src/perdura/plugins/builtin": ["browser", "claude_code_provider", "context", "email", "events", "feishu", "file", "im", "litellm", "llm_wiki", "mcp", "openai_codex_provider", "plugin", "primitives", "shell", "skill", "telegram", "web", "weixin", "work"]
+  }
+}
