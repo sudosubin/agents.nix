@@ -1,9 +1,10 @@
 {
-  "rev": "c3f72a8d51627fa3af2bb446a7eb28572fbff60d",
-  "version": "0-unstable-2026-10-14",
-  "hash": "neLwdCRIQVgiagEqSjJ3q2+FlkH7yWmPIbsiLIpwX68=",
+  "rev": "9c7de70a8f3e7fe9d8acc2f7cb0efe39f76f4143",
+  "version": "0-unstable-2026-12-17",
+  "hash": "2UPETSaeiRGEpl/sU0UUbbDLzCqghKHwjkh6RFvBGZI=",
   "paths": {
     "plugins/alibabacloud-core/skills": ["alibabacloud-cli-cost-estimation", "alibabacloud-cli-guidance", "alibabacloud-find-skills", "alibabacloud-mcp-core-script-generate", "alibabacloud-sdk-usage", "alibabacloud-suggest-cli", "alibabacloud-terraform-code-generation", "alibabacloud-terraform-import", "mcp-core-best-practices", "multi-account-query"],
+    "plugins/alibabacloud-device-mate/skills": ["device-mate-anomaly-detection", "device-mate-core", "device-mate-elec-trading-assistant", "device-mate-fault-diagnosis", "device-mate-iot-assistant", "device-mate-timeseries-forecast"],
     "plugins/alibabacloud-domain/skills": ["alibabacloud-domain-commerce", "alibabacloud-domain-control", "alibabacloud-domain-discovery", "alibabacloud-domain-icp", "alibabacloud-domain-website"],
     "plugins/alibabacloud-ecs-ops/skills": ["alibabacloud-ecs-diagnose", "alibabacloud-ecs-disk-ops", "alibabacloud-ecs-instance-ops", "alibabacloud-ecs-scenario-ops", "alibabacloud-ecs-security-group"],
     "plugins/alibabacloud-opc/skills": ["alibabacloud-opc-advisor", "alibabacloud-opc-deploy"],
