@@ -1,6 +1,9 @@
 {
-  "rev": "refs/tags/v1.1.1",
-  "version": "1.1.1",
-  "hash": "suPNn6fOgOT/dDPr1O+Um8QkRTtdZt0PnoQqr0VIp+k=",
-  "paths": {}
+  "rev": "42b237739c542dd4d2892b8b540cb3f0c155e8df",
+  "version": "1.1.1-unstable-2026-12-16",
+  "hash": "mp+/HOmFoOUNz1BMLcttk8LMluws0JD+BosjxvA3u1E=",
+  "paths": {
+    ".agents/skills": ["article-i18n-translator", "blog-hero-images", "dan-blog-post-writing", "i18n-eval-loop", "mastra", "quiz-writing", "remotion-skill"],
+    "experiments/council-eval/skills": ["council-of-dans-v2"]
+  }
 }
