@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v0.3.2",
-  "version": "0.3.2",
-  "hash": "QUFrt8oDua4BRuz6Zez8R2dzAlJtdnd+ca7mgKbaixI=",
+  "rev": "refs/tags/v0.3.3",
+  "version": "0.3.3",
+  "hash": "YDEBcsnDPuqFj/EdFa91UYY3vYqKjtRlng+70a39/6w=",
   "paths": {
     "integrations/agent-plugin/skills": ["protocol-chaos"],
-    "integrations/hermes/protocol-chaos/skills": ["organizer"]
+    "integrations/hermes/protocol-chaos/skills": ["organizer"],
+    "integrations/skills": ["openworld"]
   }
 }
