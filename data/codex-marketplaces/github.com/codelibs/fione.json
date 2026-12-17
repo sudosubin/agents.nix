@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/fione-14.6.0",
-  "version": "14.6.0",
-  "hash": "qehjn3Zmi+h7e8ELqE3eFb+qxETTKF/zNjt/ZloGtJY=",
-  "paths": {},
-  "plugins": {}
+  "rev": "8c2ec3e0bee0ebe6c4404b2f167721bdb6f7375b",
+  "version": "14.6.0-unstable-2026-12-17",
+  "hash": "nkqhLTrBfRq3O6iers3rMI4v98aunWFKwofBG1FHoiE=",
+  "paths": {
+    "": ["fione"]
+  },
+  "plugins": {
+    "fione": ["plugins/fione"]
+  }
 }
