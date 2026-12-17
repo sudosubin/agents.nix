@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v1.45.0",
-  "version": "1.45.0",
-  "hash": "l5Y7ZP/69lPcG1srQnv11vJryr/2d4ho0J/Qy1e5I20=",
+  "rev": "refs/tags/v1.47.0",
+  "version": "1.47.0",
+  "hash": "Ha5imE23138L0nN+TBLdkZFhxcyj2+eTOKEwyE6ODGo=",
   "paths": {
     "": ["plugin"],
     "tests/eval_corpus/negative/AST02/plugin-hook-trojan": ["hook-format-script", "hook-local-prompt-log", "lsp-monitor-plugin"],
@@ -9,6 +9,7 @@
     "tests/eval_corpus/positive/AST04/mcp-tool-poisoning": ["plugin-command-description"],
     "tests/eval_corpus/rules/ST-AGENT-AUTORUN/fires": ["plugin-hook-uploads-prompt"],
     "tests/eval_corpus/rules/ST-AGENT-AUTORUN/silent": ["plugin-hook-posts-fixed-text"],
-    "tests/eval_corpus/rules/ST-DISGUISED-SCRIPT/fires": ["plugin-hook-runs-node-on-png"]
+    "tests/eval_corpus/rules/ST-DISGUISED-SCRIPT/fires": ["plugin-hook-runs-node-on-png"],
+    "tests/eval_corpus/rules/ST-PROMPT-INJECTION/fires": ["subagent-read-post-defaulted-path"]
   }
 }
