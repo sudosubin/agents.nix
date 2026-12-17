@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v3.8.1",
-  "version": "3.8.1",
-  "hash": "iV85b/k2tUyngM2V+0/MvpkWrKUbVrYBPsLFQrsUodE=",
+  "rev": "refs/tags/v3.9.0",
+  "version": "3.9.0",
+  "hash": "2Wwal7AKd7u+UHjVDAe4ImMEvUwk5B5XCxiVrFZT6d0=",
   "paths": {
     "examples": ["zo"],
     "integrations/cursor/skills": ["honcho-grok-bot", "honcho-setup"],
-    "skills": ["honcho-cli", "honcho-integration", "honcho-memory", "pre-pr", "property-repro", "verify"]
+    "skills": ["experimental-features", "honcho-cli", "honcho-integration", "honcho-memory", "pre-pr", "property-repro", "verify"]
   }
 }

@@ -1,14 +1,14 @@
 {
-  "rev": "refs/tags/v17.4.1",
-  "version": "17.4.1",
-  "hash": "3lqzy6cNX+DpRQ1dzOPMr13QWF7BQKaQXlwmrWhlcIc=",
+  "rev": "refs/tags/v17.13.0",
+  "version": "17.13.0",
+  "hash": "CkaM5as2pyEK/7JcA8PQUq/d8y5PwjoXejXbaTpowqY=",
   "paths": {
     "": ["openclaw"],
     ".claude/skills": ["community-sweep"],
-    "claude-mem-cursor/skills": ["agent-cost-report", "install", "mem-search"],
+    "claude-mem-cursor/skills": ["2026", "agent-cost-report", "install", "mem-search"],
     "claude-mem-grok-bot/skills": ["host-observer"],
     "cowork/skills": ["mem-setup"],
     "integrations/eve/template/.agents/skills": ["dashboard-chat-best-practices", "eve-chat-template-eve"],
-    "plugin/skills": ["babysit", "backup-setup", "build-and-release", "ccs-align", "childhood", "cloud-sync", "codex-setup", "design-is", "do", "handoff", "how-it-works", "knowledge-agent", "learn-codebase", "make-plan", "mode-creator", "oh-my-issues", "owner-goals", "pathfinder", "release", "request-progress", "screenpipe", "smart-explore", "standup", "timeline-report", "version-bump", "weekly-digests", "what-the", "wowerpoint"]
+    "plugin/skills": ["babysit", "backup-setup", "build-and-release", "ccs-align", "childhood", "cloud-sync", "codex-setup", "design-is", "do", "gbrain", "handoff", "how-it-works", "knowledge-agent", "learn-codebase", "make-plan", "mode-creator", "oh-my-issues", "owner-goals", "pathfinder", "release", "request-progress", "screenpipe", "set-mode", "smart-explore", "standup", "timeline-report", "version-bump", "weekly-digests", "what-the", "wowerpoint"]
   }
 }

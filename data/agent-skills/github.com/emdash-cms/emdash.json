@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/emdash@1.7.1",
-  "version": "1.7.1",
-  "hash": "Eo9h1N3/1df89Hur9Ssf8YYqLWPrW2mrWpiU5rDUtqk=",
+  "rev": "refs/tags/emdash@1.8.0",
+  "version": "1.8.0",
+  "hash": "OtvcGGRYjr7m/nxRKiqbEQc5IFLLL75WBQjPn0ByAi0=",
   "paths": {
     "acceptance": ["tester"],
-    "infra/flue-review/.flue/skills": ["review"],
+    "infra/flue-review/.flue/skills": ["review", "security-review"],
     "skills": ["adversarial-reviewer", "agent-browser", "building-emdash-site", "creating-plugins", "emdash-cli", "upgrading-emdash", "ux-acceptance-coordinator", "wordpress-plugin-to-emdash", "wordpress-theme-to-emdash", "writing-emdash-docs"]
   }
 }

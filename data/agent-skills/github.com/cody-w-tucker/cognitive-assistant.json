@@ -1,16 +1,10 @@
 {
-  "rev": "2b2280dad5c45df7bea543650e389003a865514d",
-  "version": "0-unstable-2026-12-13",
-  "hash": "u3Q6s8cyw8Iw3cUYRBB6rIqRyGLnLOKyvda+iRbj8aU=",
+  "rev": "3c7c3d0848061da7723d62f7c1e69b34de2bfe0a",
+  "version": "0-unstable-2026-12-16",
+  "hash": "yxblyW/EjqV11XYFvU2LQdE4ta7qBjWy/oU4a4JHsFY=",
   "paths": {
-    ".agents/skills": ["blind-test", "cognitive-assistant-cli", "persona-compile", "persona-evidence", "persona-interview", "persona-workflow", "safe-file-creation", "situation-compass", "situation-predict", "skill-enhance"],
-    "workspaces/skills/communication": ["earned-candor-and-the-commitment-handoff", "separate-fear-from-clarity-and-ownership"],
-    "workspaces/skills/core": ["additive-thinking-partner", "bound-before-solving", "diagnose-before-patching", "skip-the-default-scripts", "verify-before-trust"],
-    "workspaces/skills/domain": ["system-building-as-meaning-making"],
-    "workspaces/skills/existential": ["benefit-translation", "decision-calibration", "friction-diagnosis", "mode-detection", "relational-orientation"],
-    "workspaces/skills/operational": ["boundary-handoff", "complexity-reduction", "failure-recovery", "feedback-triage", "rough-build-probe", "scope-framing"],
-    "workspaces/skills/operator": ["bind-to-operator", "project-dashboard", "read-the-active-mode"],
-    "workspaces/skills/tools": ["memory", "tasks"],
-    "workspaces/skills/workflow": ["avoidance-vs-misalignment-discriminator", "collapse-unearned-complexity", "decision-ready-not-impressive", "redirect-from-analysis-to-action"]
+    ".agents/skills": ["experiment", "persona-interview", "research"],
+    "langfuse/fixture/skills": ["trial-run"],
+    "playbook/skills": ["playbook-coherence", "playbook-evaluate", "playbook-extract", "playbook-prune"]
   }
 }
