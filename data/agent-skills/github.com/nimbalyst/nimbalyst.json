@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v0.86.4",
-  "version": "0.86.4",
-  "hash": "3+B8iAOOmRIZB5e/6n1C/tgmFoQf7u8ZChHNx+BF/M8=",
+  "rev": "refs/tags/v0.87.0",
+  "version": "0.87.0",
+  "hash": "on5SaNfwGnw7bt1Cx+/43dAmNVrsoo0CMVagW5jIH78=",
   "paths": {
     "packages/extensions/animation/claude-plugin/skills": ["animation"],
     "packages/extensions/canvas/claude-plugin/skills": ["canvas"],
@@ -12,7 +12,7 @@
     "packages/extensions/feedback/claude-plugin/skills": ["feedback-intake"],
     "packages/extensions/knowledge/claude-plugin/skills": ["setup", "update"],
     "packages/extensions/mockuplm/claude-plugin/skills": ["mockuplm"],
-    "packages/extensions/planning/claude-plugin/skills": ["planning"],
+    "packages/extensions/planning/claude-plugin/skills": ["orchestrate", "planning"],
     "plugins/nimbalyst-wiki/skills": ["capture", "connect", "recall", "start", "team"]
   }
 }
