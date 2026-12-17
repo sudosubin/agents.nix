@@ -1,9 +1,11 @@
 {
-  "rev": "refs/tags/v0.4.1",
-  "version": "0.4.1",
-  "hash": "LscUTHxzLhmuucuaTsOtJMLy6SQcTIjytWDDSfnHne8=",
+  "rev": "refs/tags/v0.5.0",
+  "version": "0.5.0",
+  "hash": "5ElW4xvaVpx498H5zeqmC+AC+kv7PgpK4wWafjkSzbE=",
   "paths": {
     "benchmarks/androidworld/skills": ["broccoli", "camera", "markor", "osmand", "simple-calendar", "tasks"],
-    "skills": ["amazon-shopping", "google-account", "instagram", "web-browser"]
+    "integrations/rex/skills": ["rexphone"],
+    "packages/pi/skills": ["lusor-phone"],
+    "skills": ["airbnb", "amazon-shopping", "best-buy", "booking-com", "discord", "doordash", "ebay", "etsy", "expedia", "gmail", "google-account", "google-maps", "instacart", "instagram", "linkedin", "lyft", "reddit", "settings", "slack", "spotify", "threads", "tiktok", "uber", "uber-eats", "walmart", "web-browser", "whatsapp", "x", "youtube"]
   }
 }
