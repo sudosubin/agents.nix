@@ -1,11 +1,11 @@
 {
-  "rev": "9c6c930507a0c089d9af69105e56b8002bcfd840",
-  "version": "1.4.2-unstable-2026-12-10",
-  "hash": "k4dGCbCwcajbWI6B6Byqp9IaX4hjNXv8y3boVt4vi20=",
+  "rev": "0b2ec740a3874f1a670019d1fce19e8bab42a25d",
+  "version": "1.4.2-unstable-2026-12-16",
+  "hash": "8n2AoO8LbUTCQni85ytQpEHde1g23EKTLOnFV+N2JjA=",
   "paths": {
     "": ["vapi-skills"]
   },
   "plugins": {
-    "vapi-skills": ["plugins/vapi-voice-ai"]
+    "vapi-skills": ["plugins/vapi-voice-ai-connected"]
   }
 }

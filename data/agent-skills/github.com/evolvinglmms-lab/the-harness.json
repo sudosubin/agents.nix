@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.90.0",
-  "version": "0.90.0",
-  "hash": "EK+fWI+m1NW0BqRZ6l9KzAyKHOXF9gFQcHQs1ACEmcs=",
+  "rev": "refs/tags/v0.92.0",
+  "version": "0.92.0",
+  "hash": "6bX7UBURrNhh2s1wy4vKsq3dlDUBf2/0ykCYagtVIaE=",
   "paths": {
+    "examples": ["affinity-reservoir", "digest-skill", "folder-triage-skill"],
     "plugins/the-harness/skills": ["act-with-the-harness", "follow-harness-sessions"]
   }
 }

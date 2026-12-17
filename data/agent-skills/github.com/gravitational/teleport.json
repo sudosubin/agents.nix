@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v18.11.10",
-  "version": "18.11.10",
-  "hash": "FNRICnGsmNrDoVUnRlpF+ccm81v/gYzpPaOGP2WnPDM=",
+  "rev": "refs/tags/v19.0.2",
+  "version": "19.0.2",
+  "hash": "McygBXI/HeCRoEy8dIGiJz5yYCbdYIsioQu28q6ztsM=",
   "paths": {
-    "skills": ["teleport-access-review", "teleport-acl-lifecycle", "teleport-investigate"]
+    ".claude/skills": ["flaky-test", "terraform-casd-validation"],
+    "skills": ["teleport-access-review", "teleport-acl-lifecycle", "teleport-acl-review", "teleport-discovery", "teleport-investigate", "teleport-session-review"]
   }
 }

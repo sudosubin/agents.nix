@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.10.0",
-  "version": "0.10.0",
-  "hash": "Mgx55mPnsOu4bsaKh+ocD9QJRxwRkIL1YwkYXo6FvCk=",
+  "rev": "refs/tags/v0.11.0",
+  "version": "0.11.0",
+  "hash": "4io5OPnSTFtCLidtEkgUCBCkIcLxMRtChH5O+ARuhPc=",
   "paths": {
+    "apps/api/internal/mcp/skills": ["zitadel-project"],
     "apps/cli/skills": ["zitadel-cli"],
     "apps/website/skills": ["zitadel-changelog-entries"],
     "packages/sdk-angular/skills": ["zitadel-sdk-angular"],

@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.4.17",
-  "version": "0.4.17",
-  "hash": "SAw1A4QloGKPiBcJ6+4bLcagzfhJtjjRRitV2KqpYeM=",
+  "rev": "refs/tags/v0.4.21",
+  "version": "0.4.21",
+  "hash": "T5ek1dnVZRii+KUBmMnWVD2u2jV5fU9buGwqQjTWlro=",
   "paths": {
-    "skills": ["oil-ui"]
+    "skills": ["oil-ui"],
+    "skills/oil-ui/skills": ["oil-motion-effect", "oil-ux"]
   }
 }

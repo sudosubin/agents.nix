@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.379.3",
-  "version": "0.379.3",
-  "hash": "766pVPjirsK6xfod8oK/esIbnCfX/oojejuRnMmfWdg=",
+  "rev": "refs/tags/v0.384.0",
+  "version": "0.384.0",
+  "hash": "wTVdDA3x0IWFXzwZM2ojKT4CF+fq7n+1LcwvW+s2+nw=",
   "paths": {
-    ".claude/skills": ["check", "check-docs", "cleanup", "create-pr", "hunt-bugs", "new-integ", "new-provider", "pick-integ", "review-pr", "run-integ", "tla-sync", "use-cdkd", "verify-pr", "work-issues"],
+    ".agents/skills": ["check", "check-docs", "cleanup", "create-pr", "hunt-bugs", "new-integ", "new-provider", "pick-integ", "review-pr", "run-integ", "tla-sync", "use-cdkd", "verify-pr", "work-issues"],
     "plugins/cdkd-skills/skills": ["cdkd"]
   }
 }

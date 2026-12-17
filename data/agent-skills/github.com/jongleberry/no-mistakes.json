@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v0.109.135",
-  "version": "0.109.135",
-  "hash": "ABJ4kh9LWBnytSLREwiTp4sPLIqWgKaw6oCu1yXgDHA=",
+  "rev": "refs/tags/v0.110.0",
+  "version": "0.110.0",
+  "hash": "N3ELpSS+fUHIehLYz4B2336UbcNOPkmawv/MHLj7eas=",
   "paths": {
     "plugins/no-mistakes-rules/skills": ["dependency-rules", "github-actions-rules", "infra-rules", "integrations-rules", "native-app-rules", "observability-rules", "playwright-rules", "postgresql-rules", "queue-rules", "react-rules", "rollout-rules", "rust-rules", "security-rules", "testing-rules", "typescript-rules"],
     "plugins/no-mistakes/skills": ["no-mistakes"],
-    "test-cases/changes-diff/symlinks/base/shared": ["x"]
+    "test-cases/changes-diff/symlinks/base/shared": ["x"],
+    "test-cases/ci/skills-index-stale/skills": ["example"]
   }
 }

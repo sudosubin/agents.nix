@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.3.6",
-  "version": "0.3.6",
-  "hash": "llbV8mbJgMc3F00sL9LukMGRgryNKgujC9pSt+B6JeI=",
+  "rev": "refs/tags/v0.3.7",
+  "version": "0.3.7",
+  "hash": "b+AI/hoFakEksEHFKLSUWw2xrEBNjij0Xg+I5SJx4RI=",
   "paths": {
-    ".agents/skills": ["rust-coder", "rust-debugging", "rust-dependencies", "rust-errors", "rust-idiomatic", "rust-performance", "rust-security", "rust-structural-quality", "rust-testing", "rust-verification", "thermo-nuclear-code-quality-review"],
+    ".agents/skills": ["code-falsification-review", "engineering-craft", "rust-coder", "rust-debugging", "rust-dependencies", "rust-performance", "rust-security", "rust-testing", "thermo-nuclear-code-quality-review"],
     "skills": ["rust-modern-guidelines"]
   }
 }

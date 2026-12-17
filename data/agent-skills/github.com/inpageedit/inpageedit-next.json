@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/core/0.19.2",
-  "version": "0.19.2",
-  "hash": "ct+Gl2NYRSGOBEqw3VXXEu4vFjsxgC7OgDuNUzsePNY=",
+  "rev": "d854c920a40ed74e11c18756e94cf23792cf2b78",
+  "version": "0-unstable-2026-12-14",
+  "hash": "K8GXTuCEBBXs2okptZHcxN5nT6rKw8bJSoWsD6JVqIQ=",
   "paths": {
     "packages/cli": ["skill"],
-    "skills": ["releasing-core"]
+    "packages/core/skills": ["inpageedit", "inpageedit-cheatsheet"],
+    "skills": ["releasing-core", "reviewing-prs", "writing-changelog"]
   }
 }

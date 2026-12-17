@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.55.2",
-  "version": "0.55.2",
-  "hash": "C6Q2G/AhJGDo1Va5rENxEndENkebZj/WBdM3X98jfsc=",
+  "rev": "refs/tags/v2.2.0",
+  "version": "2.2.0",
+  "hash": "kOti3klCU+wP1jtsEbpqQIVGxGvWJL972vdeXyJvOVA=",
   "paths": {
-    "packs/style-film-forge/skills": ["film-assemble-qc", "film-brief", "film-consistency", "film-generate"],
-    "packs/wechat-mp-article/skills": ["wechat-mp-draft", "wechat-mp-format", "wechat-mp-writer"],
-    "skills": ["approval-flow", "dispatch-gates", "grill-me", "karpathy-guidelines", "orch-parallel", "orch-task-chain", "orch-worktree", "plan-protocol", "refactor"]
+    "skills/coordinator": ["grill-me", "orch-execute", "orch-memory", "orch-plan", "orch-verify"],
+    "skills/planner": ["plan-protocol"],
+    "skills/worker": ["executor-protocol", "karpathy-guidelines", "refactor"]
   }
 }

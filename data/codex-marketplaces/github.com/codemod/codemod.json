@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/codemod@0.18.14",
-  "version": "0.18.14",
-  "hash": "hII+LGKiHRD+Ov0zSpUn9dk/mfhBVh+3ewaM6znvvMo=",
-  "paths": {},
-  "plugins": {}
+  "rev": "ae5f2a011b7939753d38f7d9a01370093124429d",
+  "version": "0-unstable-2026-12-15",
+  "hash": "p/33tqInx20Klw2gczYy4paOI5XfsHdk4beMBsU1fvU=",
+  "paths": {
+    "": ["codemod"]
+  },
+  "plugins": {
+    "codemod": ["plugins/cgcode"]
+  }
 }

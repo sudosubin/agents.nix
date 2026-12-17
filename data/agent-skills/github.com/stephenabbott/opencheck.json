@@ -1,9 +1,9 @@
 {
-  "rev": "868cbf5ff47890bf0cbacd9344a2c77fe7abf4d1",
-  "version": "0-unstable-2026-12-03",
-  "hash": "txXkOvNJBhT2aI3KIPKIdDqaxPMREDo6hX7s7B7srL4=",
+  "rev": "refs/tags/v2026.12.1",
+  "version": "2026.12.1",
+  "hash": "LnC3Z2ZRrcI9EMUxk7zulDJpdsileQE1dL9UhQJl6oA=",
   "paths": {
-    "backend/opencheck/mcp/skills": ["opencheck-ownership-questions", "reading-opencheck-results"],
+    "plugins/opencheck/skills": ["opencheck-ownership-questions", "reading-opencheck-results"],
     "skills": ["opencheck-due-diligence"]
   }
 }

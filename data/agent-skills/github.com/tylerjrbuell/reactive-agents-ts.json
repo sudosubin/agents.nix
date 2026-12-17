@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.20.1",
-  "version": "0.20.1",
-  "hash": "pKVOfxjchofR+ZmEZgPsDYzVT4fINZSGsvQ3YB8EOUM=",
+  "rev": "refs/tags/v0.21.0",
+  "version": "0.21.0",
+  "hash": "frijacfDiMiQQzyvGcQjK+LcjlXO+fVW9xiac5rMb9U=",
   "paths": {
-    ".agents/skills": ["agent-tdd", "architecture-audit", "architecture-reference", "build-package", "codebase-health-sweep", "effect-abstraction-audit", "effect-ts-patterns", "execute-backlog", "harness-improvement-loop", "implement-service", "implement-test", "kernel-debug", "kernel-extension", "llm-api-contract", "mcp-integration", "memory-patterns", "mission-brief", "prepare-release", "provider-streaming", "prune-memory", "reactive-feature-dev", "repo-tool", "review-patterns", "update-docs", "upward-report", "validate-build"],
+    ".agents/skills": ["agent-tdd", "architecture-audit", "architecture-reference", "build-package", "codebase-health-sweep", "delete-comments", "effect-abstraction-audit", "effect-ts-patterns", "execute-backlog", "harness-improvement-loop", "implement-service", "implement-test", "kernel-debug", "kernel-extension", "llm-api-contract", "mcp-integration", "memory-patterns", "mission-brief", "prepare-release", "provider-streaming", "prune-memory", "reactive-feature-dev", "repo-tool", "review-patterns", "update-docs", "upward-report", "validate-build"],
     ".claude/skills": ["surface-high-leverage-work"],
     "apps/docs/skills": ["a2a-agent-networking", "builder-api-reference", "context-and-continuity", "cortex-studio", "cost-budget-enforcement", "gateway-persistent-agents", "identity-and-guardrails", "interaction-autonomy", "mcp-tool-integration", "multi-agent-orchestration", "observability-instrumentation", "provider-patterns", "quality-assurance", "reactive-agents", "reasoning-strategy-selection", "recipe-code-assistant", "recipe-embedded-app-agent", "recipe-orchestrated-workflow", "recipe-persistent-monitor", "recipe-research-agent", "recipe-saas-agent", "shell-execution-sandbox", "tool-creation", "ui-integration"]
   }

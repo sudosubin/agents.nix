@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.5.2",
-  "version": "0.5.2",
-  "hash": "aKONshc5YIFw7DCuLU/L1c+xiSRW5X8hp9ibpGIAz4c=",
+  "rev": "refs/tags/v0.6.2",
+  "version": "0.6.2",
+  "hash": "Iu+kkCajDtMRv65sFJsWKwzZgog85iuYjGS2NN9s09s=",
   "paths": {
-    ".agents/skills": ["bern-regression-guard"]
+    ".agents/skills": ["bern-keep-native", "bern-regression-guard"],
+    "examples/agent/skills": ["scan"]
   }
 }

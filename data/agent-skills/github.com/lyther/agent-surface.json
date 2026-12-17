@@ -1,9 +1,10 @@
 {
-  "rev": "543d0e2562fced686e1cc0bead7a0e53ad6fab22",
-  "version": "0-unstable-2026-12-08",
-  "hash": "xV9bU34oGaHHuS9JreCxkYKsvOKCHDJ7DAef5E0ja+I=",
+  "rev": "4ceab005d05beefb6a30576af93a07c4d93a7c46",
+  "version": "0-unstable-2026-12-11",
+  "hash": "ciWOURlMtVD6TAxqPoQb4g6RU1anjT2Do3SGaHrRLJ4=",
   "paths": {
-    "packs/agent-surface/skills": ["arch-contract", "arch-diagram", "arch-roadmap", "boot-concept", "boot-new", "dev-core", "lint-go", "lint-python", "lint-rust", "lint-shell", "lint-typescript", "ops-deps", "ops-migrate", "ops-pentest-report", "ops-report", "qa-audit", "ship-artifact", "ship-cicd", "verify-edge", "verify-performance", "verify-prove", "workflow-boss", "workflow-close", "workflow-doctor", "workflow-judger", "workflow-rescue", "workflow-reviewer", "workflow-runtime", "workflow-worker"],
-    "skills": ["dev-feature", "dev-fix", "dev-pr-iterate", "lint-kernel", "ops-docs", "ops-swarm", "qa-review", "qa-trace", "verify-test"]
+    "commands": ["arch-diagram", "boot-new", "ops-docs", "ops-pentest-report"],
+    "mcps/grimoire/skills": ["dev-chore", "dev-core", "dev-pr-iterate", "lint-go", "lint-python", "lint-rust", "lint-shell", "lint-typescript", "ops-db-migrate", "qa-audit", "verify-edge", "verify-performance", "workflow-boss", "workflow-close", "workflow-doctor", "workflow-judger", "workflow-rescue", "workflow-reviewer", "workflow-runtime", "workflow-worker"],
+    "skills": ["dev-feature", "dev-fix", "dev-plan", "dev-refactor", "dev-spec", "lint-kernel", "qa-review", "qa-trace", "verify-test"]
   }
 }

@@ -1,8 +1,8 @@
 {
-  "rev": "c316b8a15df6ee0c795d4f43065319e479cd44ba",
-  "version": "0-unstable-2026-12-09",
-  "hash": "i3R7v6DpEfcS473FwfCy0iA+zFWOnEWT1zTsaF2sljM=",
+  "rev": "306f321c253c02b72fd49cb203562eddcae63d12",
+  "version": "0-unstable-2026-12-16",
+  "hash": "wwjPPSF6515IcJqTOiOQ9sE3cryeIM9C+9rISExaDP4=",
   "paths": {
-    ".agents/skills": ["create-verification-skill", "maintain-verification-skill", "report-failure-impact", "verify-cloudfield"]
+    ".agents/skills": ["create-formal-verification-skill", "create-verification-skill", "maintain-formal-verification-skill", "maintain-verification-skill", "report-failure-impact", "statechart", "verify-cloudfield", "verify-mail-wake"]
   }
 }

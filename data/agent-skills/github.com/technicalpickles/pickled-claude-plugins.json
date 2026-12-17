@@ -1,8 +1,9 @@
 {
-  "rev": "e85a6ced7a0ac86afbbcf5f6373c88ac8df1dc8f",
-  "version": "0-unstable-2026-12-10",
-  "hash": "x5AfAWA2C2sHYCh8GNiMbpUXv4stLverCXnVTwiUFoo=",
+  "rev": "4be1f73bcf4e981e7b533eb90993dff5e7360397",
+  "version": "0-unstable-2026-12-16",
+  "hash": "UskFVBOtFcGXuYa6wdW3pgNzavb5Mncy0ru4X2mdE9w=",
   "paths": {
+    ".claude/skills": ["verify"],
     "plugins/actually-lsp/skills": ["actually-lsp-doctor", "actually-lsp-ignore"],
     "plugins/agent-meta/skills": ["harness-binary-spelunking", "park", "snapshot", "unpark"],
     "plugins/automic-vault/skills": ["automic-vault-credentials", "automic-vault-upstream"],
@@ -10,6 +11,7 @@
     "plugins/ci-cd-tools/skills": ["fixing-ci"],
     "plugins/come-on/skills": ["come-on"],
     "plugins/dev-tools/skills": ["adopting-renovate", "colima", "designing-clis", "finding-api-docs", "hk", "working-in-scratch-areas", "working-with-mise", "working-with-scope"],
+    "plugins/discord/skills": ["discord-read-and-draft", "discord-setup"],
     "plugins/git/skills": ["checkout", "commit", "git-worktrees", "inbox", "pull-feedback", "pull-request", "push", "triage", "update"],
     "plugins/github-actions/skills": ["investigating-runs"],
     "plugins/hk/skills": ["hk-creating-checks"],
