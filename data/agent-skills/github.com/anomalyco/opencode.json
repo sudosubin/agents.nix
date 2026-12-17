@@ -1,11 +1,12 @@
 {
-  "rev": "refs/tags/v2.5.1",
-  "version": "2.5.1",
-  "hash": "X+eH+8sXI22E69d5zDWLtISmPag/T/32Q8qt7euEM2c=",
+  "rev": "refs/tags/v2.6.1",
+  "version": "2.6.1",
+  "hash": "paMHmQ/zeCP10imQ++C+DOddtt86l6p7wesi5qZbRwA=",
   "paths": {
-    ".opencode/skills": ["app-e2e-tests", "component-tests", "effect", "focus-states", "opencode-dev", "pull-request", "rtl-aware-development", "sample-skill", "tui-tests", "unit-tests"],
+    ".opencode/skills": ["effect", "focus-states", "opencode-dev", "pull-request", "rtl-aware-development", "sample-skill", "tui-tests", "unit-tests"],
     "packages/core/test/config/fixture/skills/first-source": ["first"],
     "packages/core/test/config/fixture/skills/second-source": ["second"],
+    "packages/desktop/skills": ["rune-ui"],
     "packages/plugins/figma/skills": ["figma-code-connect", "figma-create-new-file", "figma-design-to-code", "figma-generate-design", "figma-generate-diagram", "figma-generate-library", "figma-generative-plugins", "figma-implement-motion", "figma-shaders", "figma-swiftui", "figma-use", "figma-use-figjam", "figma-use-motion", "figma-use-slides"]
   }
 }
