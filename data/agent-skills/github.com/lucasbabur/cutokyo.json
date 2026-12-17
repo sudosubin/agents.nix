@@ -1,9 +1,11 @@
 {
-  "rev": "refs/tags/v0.1.1",
-  "version": "0.1.1",
-  "hash": "cVMllGnJsmJmx+B94KeDRtqS/Ozajxku7QPKjVkDxHQ=",
+  "rev": "refs/tags/v0.2.1",
+  "version": "0.2.1",
+  "hash": "X9/KzzrC1jHhL2Ii/VCw2HrO2PzAkPwF/PqhO5fPmr4=",
   "paths": {
     ".agents/skills": ["refero-design"],
-    ".claude/skills": ["cutokyo-contract", "cutokyo-runtime-qa"]
+    ".claude/skills": ["cutokyo-contract", "cutokyo-runtime-qa"],
+    "skills": ["cutokyo"],
+    "third_party/vyre/vyre-libs/src": ["math", "nn", "scan"]
   }
 }
