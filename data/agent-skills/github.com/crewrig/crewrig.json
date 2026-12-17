@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/hello-world-v2.1.1",
+  "version": "2.1.1",
+  "hash": "a7cpjUT8FT1C6IgoLKombiwoqKOj74VV7/16We1NVvU=",
+  "paths": {
+    ".agents/skills": ["architect", "astro", "copywriting", "developer", "doc-writer", "frontend", "github-actions", "gitlab-ci", "idea", "init-expertise", "init-personal-profile", "init-soul", "init-team", "pr-logbook", "pr-reviewer", "security", "spec-author", "tester", "web-tester"],
+    "artifacts/library/skills": ["harness-curator", "harness-report", "user-validate"],
+    "extension-skeleton/skill/skills": ["sample-skill"],
+    "extensions/core/hello-world/skills": ["greeter"]
+  }
+}

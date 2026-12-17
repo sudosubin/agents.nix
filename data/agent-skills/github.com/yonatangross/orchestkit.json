@@ -1,6 +1,9 @@
 {
-  "rev": "refs/tags/v10.21.1",
-  "version": "10.21.1",
-  "hash": "PxvDRAm85VKIxh/MgkNl0v63SCAsLy2Nl07DZFa1rOs=",
-  "paths": {}
+  "rev": "refs/tags/v12.0.0",
+  "version": "12.0.0",
+  "hash": "lVz67FlMjtlvFuEkKjYCKkl9kDJHhDUaOOJ6PaAvIAE=",
+  "paths": {
+    "plugins/ork-codex/skills": ["ork-assess", "ork-brainstorm", "ork-commit", "ork-create-pr", "ork-explore", "ork-glyph", "ork-implement", "ork-review-pr", "ork-verify"],
+    "plugins/ork/skills": ["analytics", "api-design", "assess", "auto", "brainstorm", "browser-tools", "business-case", "chain-patterns", "ci-debug", "commit", "component-search", "conduct", "cover", "create-pr", "design-to-code", "dev", "devops-deployment", "disk-cleanup", "doctor", "expect", "fix-issue", "glyph", "help", "implement", "memory", "page-serve", "paired-probe", "python-backend", "review-pr", "security-patterns", "setup", "testing-unit", "verify", "visualize-plan", "write-prd"]
+  }
 }

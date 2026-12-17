@@ -1,10 +1,9 @@
 {
-  "rev": "refs/tags/v0.1.756-insider",
-  "version": "0.1.756-insider",
-  "hash": "GGOAyaZ/df5zvujw0UMwg9P5SpBZNcH5ury4iFUT944=",
+  "rev": "3277cf8ea67241b9dd9650683ac2a5d3db8bd11c",
+  "version": "0-unstable-2026-12-16",
+  "hash": "QRN5n6oFl7fkBM5G5cX2EhXzmp9NXx1PeyoZBRU9OVo=",
   "paths": {
-    ".agents/skills": ["agent-phone", "browser-and-passwords", "desktop-builds", "iphone-screen", "mac-gui", "mobile", "run-agent-evals", "setup", "testing", "upgrade-engines"],
-    "apps/runner/agent-skills/skills": ["automations", "browser", "computer-use", "computers", "devices", "memory", "plugins", "skills", "tasks"],
+    "apps/runner/agent-skills/skills": ["automations", "browser", "computer-use", "computers", "devices", "home-setup", "interface", "memory", "plugins", "skills", "tasks"],
     "packages/plugin-engine/app-templates/pluginEngine/skills": ["app-authoring", "code-mode", "pluginEngine"],
     "packages/plugin-engine/apps/reference-example/skills": ["inbox"]
   }

@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v0.22.10",
-  "version": "0.22.10",
-  "hash": "8FWXTPRVwwAGa5SWB1guVAPNz2SDbks6gLYmTZYXbcY=",
+  "rev": "refs/tags/v0.23.5",
+  "version": "0.23.5",
+  "hash": "yCTJgGq5rgbAuh1O6fUFQa5j4KNw4yovYkiemvJT+xs=",
   "paths": {
     ".claude/skills": ["prove", "run-wenlan", "run-wenlan-app", "verify"],
+    "crates/wenlan-mcp/skills": ["wenlan-sync"],
     "plugin-agents/skills": ["wenlan-brief", "wenlan-capture", "wenlan-handoff", "wenlan-how-i-work", "wenlan-recall"],
     "plugin/skills": ["brief", "capture", "curate", "forget", "handoff", "how-i-work", "lint", "pages", "recall", "setup", "steep", "theme", "wenlan", "wiki"]
   }

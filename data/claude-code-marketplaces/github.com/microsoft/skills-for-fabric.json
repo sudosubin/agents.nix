@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v0.3.23",
-  "version": "0.3.23",
-  "hash": "aasVUGKDOImhMPq+pUZtyDt4AAqCDQc4EK0dyH75zfw=",
+  "rev": "refs/tags/v0.3.25",
+  "version": "0.3.25",
+  "hash": "80jp0MFtCVi4YnLMyk+s+tyb3/KSkZvZRwvkZsaxmK4=",
   "paths": {
     "": ["fabric-collection"]
   },
   "plugins": {
-    "fabric-collection": ["plugins/fabric-skills", "plugins/powerbi-authoring"]
+    "fabric-collection": ["plugins/fabric-iq", "plugins/fabric-skills", "plugins/powerbi-authoring"]
   }
 }

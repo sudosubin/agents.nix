@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v0.15.0",
+  "version": "0.15.0",
+  "hash": "E3K77BUChIJ9IlApJjsxbSowcRsy/RFrp63q+xRqcy8=",
+  "paths": {
+    "backend/.agents/skills": ["library-skills"],
+    "backend/eval_datasets/skill_candidates/office": ["docx", "pptx"],
+    "backend/eval_datasets/skill_candidates/split": ["spreadsheet-audit"],
+    "backend/skills": ["chart-visualization", "data-analysis", "document-extraction", "pdf", "recursive-synthesis", "report-writing", "scientific-computing", "skill-creator", "web-research", "xlsx"]
+  }
+}

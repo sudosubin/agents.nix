@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v0.10.10",
-  "version": "0.10.10",
-  "hash": "KrnEm9NnYAdUW32idrxaQuzUi/Dx4Sz6pOxN8HzhCmE=",
+  "rev": "refs/tags/v0.10.46",
+  "version": "0.10.46",
+  "hash": "XtDnLH0fn/BDhdDSgHiTCJghdTMF+uorK/9iePYJE7Y=",
   "paths": {
     ".agents/skills": ["captions-overlay", "changelog-video", "cut-the-curve", "motion-doctrine", "oversized-cursor", "seam-craft"],
     "registry/blocks": ["canopy-part-title", "code-slice-hero", "cuboid-carousel", "frost-sequence-camera-orbit", "glass-shard-title", "orbit-card", "wireframe-portal-title"],
-    "skills": ["figma", "hyperframes", "hyperframes-cli", "hyperframes-registry", "media-use", "remotion-to-hyperframes", "reverse-any-video", "slideshow", "style-sampling"]
+    "skills": ["figma", "hyperframes", "hyperframes-cli", "hyperframes-registry", "media-use", "remotion-to-hyperframes", "reverse-any-video", "slideshow", "style-sampling"],
+    "skills/community": ["agent-wrapped"]
   }
 }

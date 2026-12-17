@@ -1,8 +1,9 @@
 {
-  "rev": "63b25eeac2f3f52c7596f214ae7e78d2b1eb9b9c",
-  "version": "0-unstable-2026-12-02",
-  "hash": "s85zTPFeL45HEuD8bfiRapHDjpl1iHvbA3DfxLdaGsc=",
+  "rev": "refs/tags/v0.3.0",
+  "version": "0.3.0",
+  "hash": "I1nTHCO2jfvzHD9lntDfDFgcHYa38Qqmh/Be2sjo/Ro=",
   "paths": {
+    ".claude/skills": ["release-prep"],
     "plugins/claude/skills": ["install"],
     "skills": ["rerail-bug-report", "rerail-create"]
   }

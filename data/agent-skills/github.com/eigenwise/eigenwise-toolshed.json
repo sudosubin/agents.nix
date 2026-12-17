@@ -1,12 +1,11 @@
 {
-  "rev": "9e0e30164d2f51db8e9f138a9eb98184e7a905ba",
-  "version": "0-unstable-2026-12-03",
-  "hash": "4tn2U/zH/KO5FNoO4zceehv6Fv3YH/6h9qp+JCg2SIc=",
+  "rev": "bef891b4431224697596a7f4508e0d2013577ed9",
+  "version": "0-unstable-2026-12-16",
+  "hash": "1ndkRYBq7FHjfKSmpazkCAjSetmEu0vSl5yil73gRN4=",
   "paths": {
-    "plugins/codebase-mapper/skills": ["map", "refresh"],
     "plugins/live-rules/skills": ["add-rule", "audit-rules"],
     "plugins/observability/skills": ["usage-report"],
-    "plugins/quartermaster/skills": ["apply", "insights", "inspect", "outfit", "report", "resupply", "review", "setup", "upgrade"],
+    "plugins/quartermaster/skills": ["apply", "insights", "inspect", "outfit", "report", "resupply", "review", "setup"],
     "plugins/sidequest/skills": ["land", "plan", "run", "sidequest", "tidy"]
   }
 }

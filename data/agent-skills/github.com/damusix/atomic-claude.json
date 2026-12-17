@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v7.0.0",
-  "version": "7.0.0",
-  "hash": "wahZvoaDzYRBK05bOkvdH/K2Bvbl5wLnToOaRYiCJz0=",
+  "rev": "refs/tags/v8.1.1",
+  "version": "8.1.1",
+  "hash": "BY0/KsHbjPTiJ8kFnkhVBD0oqY4i8RVz35nw93amh40=",
   "paths": {
     ".claude/skills": ["atomic-cli-contrib", "atomic-release-ci"],
-    "context/skills": ["atomic-bus", "atomic-debug", "atomic-documentation", "atomic-git-discipline", "atomic-review", "atomic-tdd", "atomic-verify", "atomic-visual-options", "atomic-wiki", "atomic-writing"]
+    "context/skills": ["atomic-bus", "atomic-debug", "atomic-documentation", "atomic-git-discipline", "atomic-planning", "atomic-retro", "atomic-review", "atomic-tdd", "atomic-verify", "atomic-wiki", "atomic-writing"],
+    "examples/acme/realm/.claude/skills": ["images-management", "research-management"]
   }
 }

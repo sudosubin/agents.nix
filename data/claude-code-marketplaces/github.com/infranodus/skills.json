@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v1.8.9",
+  "version": "1.8.9",
+  "hash": "7MO77Oenoif8NLJRitSh5csVe0sDdXe0UYftCzTyU4s=",
+  "paths": {
+    "": ["infranodus-skills"]
+  },
+  "plugins": {
+    "infranodus-skills": [".", "infranodus", "skill-cognitive-variability", "skill-llm-wiki", "skill-ontology-creator", "skill-project-learnings", "skill-seo-analysis", "skill-shifting-perspective", "skill-writing-assistant"]
+  }
+}

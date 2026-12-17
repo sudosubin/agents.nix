@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.1.8",
-  "version": "0.1.8",
-  "hash": "s43pPIVIdbwSmDLRU+G/30BjsYUVr6pdDl6sGuaim0Y=",
+  "rev": "refs/tags/v0.1.10",
+  "version": "0.1.10",
+  "hash": "LbzLtfPGqnNuoS/Z3t675kycnIyLhfNr9NcJq6V2L9w=",
   "paths": {
-    "skills": ["clarify-concepts", "create-review-comment", "data-platform", "dev-platform-workflow", "diagramming", "dotfiles", "external-references", "logbook", "plan-design", "programming", "stay-lazy", "subagent-review", "technical-research", "technical-writing"]
+    ".agents/skills": ["dotfiles"],
+    "skills": ["external-references", "technical-writing"]
   }
 }

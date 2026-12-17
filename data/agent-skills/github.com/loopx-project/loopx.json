@@ -1,9 +1,9 @@
 {
-  "rev": "fd228cbf15e39fa21971efe39152c6b87a0d4f4c",
-  "version": "0-unstable-2026-12-03",
-  "hash": "R/qolkYdszomLn+g2DfUFbvK8poJsvRtyBejo86QfRY=",
+  "rev": "refs/tags/v2.4.3",
+  "version": "2.4.3",
+  "hash": "b1X0Ie67w6hcCeX7Ni34nCH+Fx0QUIcgAFmbQC/gvy8=",
   "paths": {
-    "apps/workbench/skills": ["loochat-ask", "loochat-tools"],
+    "apps/workbench/skills": ["loopx-context-ask", "loopx-context-tools"],
     "benchmark/swe-marathon/skills": ["swe-marathon-five-arm", "tb4-five-arm"],
     "loopx/capabilities/manager_context/skills": ["loopx-manager"],
     "skills": ["loopx-benchmark", "loopx-change-quality", "loopx-doc-registry", "loopx-material", "loopx-performance-diagnosis", "loopx-pr-merge", "loopx-pr-program", "loopx-pr-review", "loopx-project", "loopx-self-repair"]

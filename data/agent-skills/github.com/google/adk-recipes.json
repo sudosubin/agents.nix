@@ -1,0 +1,14 @@
+{
+  "rev": "refs/tags/ambient-quality-agent/v0.5.0",
+  "version": "0.5.0",
+  "hash": "wvB3NMjwHURl9W9dK9WR2TSpom9SyoMh43lRZ68mago=",
+  "paths": {
+    ".agents/skills": ["align-recipe-pyproject", "extract-python-environment-variables", "generate-manifest", "generate-python-runnability-test", "github-pr-review", "make-python-recipe-deployable", "prepare-python-recipe", "repo-oracle", "scaffold-python-recipe", "triage-recipe-proposal"],
+    "contrib/python/agent-skills-tutorial/app/skills": ["blog-writer", "content-research-writer"],
+    "core/python/adk-voice-agent/sandbox/skills": ["approvals", "coding-workflow", "connected-apps-mcp", "deliverables", "filesystem", "recommendations"],
+    "core/python/ambient-quality-agent/skills": ["agents-cli-aqua"],
+    "core/python/ambient-quality-agent/src/ambient_quality_agent/skills": ["custom-investigation", "rca"],
+    "core/python/long-horizon-harness/horizon/builtin_skills": ["bootstrap-google-tools", "find-skills", "google-workspace", "policy", "routines"],
+    "plugins/retail/skills": ["product-search", "virtual-tryon"]
+  }
+}

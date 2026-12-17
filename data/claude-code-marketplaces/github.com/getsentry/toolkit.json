@@ -1,11 +1,13 @@
 {
-  "rev": "refs/tags/0.42.0",
-  "version": "0.42.0",
-  "hash": "2n84DFYLf/UVZs9RF0pxwG6G+RJ/RYgoPrWVS0qLgvw=",
+  "rev": "813d718ed9340a15c20a401b2854f9dd1883c9aa",
+  "version": "0-unstable-2026-12-16",
+  "hash": "tJfkRPN+64QuCE9ebriOD3CpblbQBX1PcZ0b35fmIFE=",
   "paths": {
-    "": ["sentry-mcp"]
+    "": ["sentry-mcp"],
+    "packages/cli": ["sentry-cli"]
   },
   "plugins": {
+    "packages/cli/sentry-cli": ["packages/cli/plugins/sentry-cli"],
     "sentry-mcp": ["plugins/sentry-mcp", "plugins/sentry-mcp-experimental"]
   }
 }

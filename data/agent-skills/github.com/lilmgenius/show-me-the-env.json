@@ -1,9 +1,8 @@
 {
-  "rev": "refs/tags/v0.91.1",
-  "version": "0.91.1",
-  "hash": "HI5x2rPoloSV5tSew7SkdZxDOd5cNmmHyf5D4sOBj8M=",
+  "rev": "refs/tags/v0.128.10",
+  "version": "0.128.10",
+  "hash": "Wfnif4jykD6wJwMYxmHrfe7wz2jmcR9o9hI/Og+8NiY=",
   "paths": {
-    "plugins/win-hooks/skills": ["patch"],
-    "skills": ["attach", "contribute", "init", "load", "save"]
+    "skills": ["agenv", "attach", "contribute", "init", "load", "patch", "save"]
   }
 }

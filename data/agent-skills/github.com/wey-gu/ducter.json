@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v0.1.158",
-  "version": "0.1.158",
-  "hash": "3h64ca5qvr7otv/uMzz/lpGjXtwk2s5shOf1uNVP4ck=",
+  "rev": "refs/tags/v0.1.234",
+  "version": "0.1.234",
+  "hash": "lKda6aFcaVqL3NtJP/4KZglj92BeFKnAK7t8yjgldSg=",
   "paths": {
     ".claude/skills": ["ducter-ui"],
+    "examples/autos": ["access-requests", "expense-check", "mem-pr-review", "mem-release", "pr-babysitter"],
     "skills": ["ducter-deploy", "ducter-operate", "ducter-troubleshoot"]
   }
 }

@@ -1,17 +1,17 @@
 {
-  "rev": "refs/tags/v0.9.19",
-  "version": "0.9.19",
-  "hash": "WC2kSUjbiwHyd03o4O2pfiQy/Z72AS32sYl8eRLogWs=",
+  "rev": "refs/tags/v0.9.25",
+  "version": "0.9.25",
+  "hash": "fWM2413w0hv+6cFqA9Gr+Tmo1DFR5bHXeELlYEkIL40=",
   "paths": {
-    ".claude/skills": ["meerkat-architecture", "meerkat-cli-reference", "meerkat-dogma-inquisition", "meerkat-platform", "meerkat-support", "meerkat-wasm", "rct-methodology", "rust-cicd-pipeline", "skill-creator"],
-    "crates/meerkat-comms/skills": ["mob-communication", "multi-agent-comms"],
+    ".claude/skills": ["meerkat-architecture", "meerkat-cli-reference", "meerkat-dogma-inquisition", "meerkat-platform", "meerkat-support", "meerkat-team-provisioning", "meerkat-wasm", "rct-methodology", "rust-cicd-pipeline", "skill-creator"],
+    "crates/meerkat-comms/skills": ["mob-communication", "mob-communication-core", "multi-agent-comms"],
     "crates/meerkat-hooks/skills": ["hook-authoring"],
     "crates/meerkat-mcp/skills": ["mcp-server-setup"],
     "crates/meerkat-memory/skills": ["memory-retrieval"],
     "crates/meerkat-schedule/skills": ["schedule-workflow"],
     "crates/meerkat-session/skills": ["session-management"],
     "crates/meerkat-tools/skills": ["builtin-utilities-workflow", "shell-patterns", "skill-discovery-workflow", "task-workflow"],
-    "crates/meerkat-workgraph/skills": ["workgraph-workflow"],
+    "crates/meerkat-workgraph/skills": ["work-orders", "workgraph-workflow"],
     "meta/.claude/skills": ["meerkat-meta"]
   }
 }

@@ -1,0 +1,12 @@
+{
+  "rev": "refs/tags/v6.32.0",
+  "version": "6.32.0",
+  "hash": "31uJOUC4gRmlOgBToOI5RaRhybKuho0/4Lq2MKIwxHk=",
+  "paths": {
+    ".cursor/skills/community": ["clickup", "cursor-skills-node", "json-data-config", "mission-kit-comms", "n8n-workflows", "prompts-markdown", "sql-postgres", "ux-message-flows"],
+    ".cursor/skills/domain": ["llm-security-ops"],
+    "registry/skills/community": ["cursor-skills-api", "cursor-skills-integrations", "cursor-skills-mobile", "cursor-skills-php", "cursor-skills-python", "cursor-skills-webdesign", "jira"],
+    "registry/skills/core": ["git-workflow", "ide-guide", "security-review"],
+    "skills": ["agent-kit-onboard", "backlog-add", "clean-code", "dashboard-broadcast", "docs-repo", "field-report-resolve", "hitl-gates", "plan-external-review", "plan-review-triage", "qa"]
+  }
+}

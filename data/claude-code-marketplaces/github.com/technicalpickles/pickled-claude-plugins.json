@@ -1,11 +1,11 @@
 {
-  "rev": "f375b73cc11ba246b514c00d40094b8a656ecb74",
-  "version": "0-unstable-2026-11-22",
-  "hash": "nJ5CvRDK0MVTZSIh0sfxcyNCbQVczB9fK0Q9GPV4rW8=",
+  "rev": "4be1f73bcf4e981e7b533eb90993dff5e7360397",
+  "version": "0-unstable-2026-12-16",
+  "hash": "UskFVBOtFcGXuYa6wdW3pgNzavb5Mncy0ru4X2mdE9w=",
   "paths": {
     "": ["pickled-claude-plugins"]
   },
   "plugins": {
-    "pickled-claude-plugins": ["plugins/actually-lsp", "plugins/agent-meta", "plugins/automic-vault", "plugins/buildkite", "plugins/ci-cd-tools", "plugins/come-on", "plugins/dev-tools", "plugins/git", "plugins/github-actions", "plugins/hk", "plugins/inflight-artifact", "plugins/mcpproxy", "plugins/pickle-mode", "plugins/sandbox-advisor", "plugins/second-brain", "plugins/stay-principled", "plugins/tailscale", "plugins/taskwarrior", "plugins/tool-routing", "plugins/wait-for-it", "plugins/woodpecker", "plugins/working-in-monorepos", "plugins/writing-tools", "github:technicalpickles/cq", "github:technicalpickles/petri-dish"]
+    "pickled-claude-plugins": ["plugins/actually-lsp", "plugins/agent-meta", "plugins/automic-vault", "plugins/buildkite", "plugins/ci-cd-tools", "plugins/come-on", "plugins/dev-tools", "plugins/discord", "plugins/git", "plugins/github-actions", "plugins/hk", "plugins/inflight-artifact", "plugins/mcpproxy", "plugins/pickle-mode", "plugins/sandbox-advisor", "plugins/second-brain", "plugins/stay-principled", "plugins/tailscale", "plugins/taskwarrior", "plugins/tool-routing", "plugins/wait-for-it", "plugins/woodpecker", "plugins/working-in-monorepos", "plugins/writing-tools", "github:technicalpickles/cq", "github:technicalpickles/petri-dish"]
   }
 }

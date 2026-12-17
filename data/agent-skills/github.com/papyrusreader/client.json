@@ -1,6 +1,8 @@
 {
-  "rev": "refs/tags/v0.6.1+11",
-  "version": "0.6.1",
-  "hash": "/ovLoa1YAAzxRYTgp0AuB07dTLH/++MFPhbsDeuRvzQ=",
-  "paths": {}
+  "rev": "refs/tags/v0.6.2+12",
+  "version": "0.6.2",
+  "hash": "42qqgR9KbfYBeIlYEq/PM54HqbiNzcbGhkHahld42PY=",
+  "paths": {
+    ".agents/skills": ["papyrus-client", "papyrus-server", "papyrus-sync-contract"]
+  }
 }

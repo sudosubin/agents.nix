@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v1.45.10",
-  "version": "1.45.10",
-  "hash": "mVf2vLlE1F4hOuAS7tPCnIb0X2sS5l0M9LaiehA25Fw=",
+  "rev": "refs/tags/v2.0.3",
+  "version": "2.0.3",
+  "hash": "RFe9S8JN9wadIF5kmqTz7WuCA5HVbgI7J1ASCbx7bAg=",
   "paths": {
     "": ["."],
-    "plugins": ["platform-guardrails"]
+    "plugins": ["platform-guardrails"],
+    "plugins/directory": ["platform-cicd", "platform-cloud-ops", "platform-devex", "platform-gitops", "platform-kubernetes", "platform-security"]
   }
 }

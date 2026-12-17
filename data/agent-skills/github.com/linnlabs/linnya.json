@@ -1,0 +1,13 @@
+{
+  "rev": "2c6d81dfda85b7b60ad2a3c842e899d59ad6697b",
+  "version": "0-unstable-2026-12-16",
+  "hash": "52qRXj5k6IDiNgpFv6O1STsgoTmvxLuCK037JIzVkD8=",
+  "paths": {
+    "packages/plugins/base/resources/skills": ["base-tables", "base-tasks"],
+    "packages/plugins/canvas/resources/skills": ["canvas"],
+    "packages/plugins/decision/resources/skills": ["decision-exploration"],
+    "packages/plugins/knowledge/resources/skills": ["knowledge-management"],
+    "packages/plugins/slides/resources/skills": ["slides-design"],
+    "src/features/skills/builtin/skills": ["deep-research", "linnya-markdown", "linnya-tags", "skill-creator"]
+  }
+}
