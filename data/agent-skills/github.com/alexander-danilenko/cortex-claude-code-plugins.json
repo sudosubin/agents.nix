@@ -1,9 +1,10 @@
 {
-  "rev": "8e809de409ce0c6539f0e31e821196efc4d7c7c9",
-  "version": "0-unstable-2026-10-23",
-  "hash": "9uU/wcF44ih7tYHHuVsGlnJF3A0gwlp+aWenI1Y/SJA=",
+  "rev": "5eeddba3e4d2ff1feec4cc8c64f532214285cbe2",
+  "version": "0-unstable-2026-12-09",
+  "hash": "0uGr5bYaCUwucTz2JeW+DJ8F2L6tvMoXKAT3snE5aSw=",
   "paths": {
     "plugins/common/cortex-communication/skills": ["answer-buzzkill", "humanize-text", "simple-english"],
+    "plugins/engineering/cortex-ce/skills": ["factory-local"],
     "plugins/engineering/cortex-coderabbit/skills": ["resolve-feedback"],
     "plugins/engineering/cortex-dotnet/skills": ["clean-architecture", "csharp"],
     "plugins/engineering/cortex-jira/skills": ["qa-scope", "report-comment"],

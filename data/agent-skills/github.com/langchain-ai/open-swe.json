@@ -1,10 +1,11 @@
 {
-  "rev": "fe2a104f4382f6887fcc9787177c3b3cba0d8cd0",
-  "version": "0-unstable-2026-12-07",
-  "hash": "Vgj5GL6RwCpDfh8aDmnj2gIRSQSVaskYTS7SB4esdE8=",
+  "rev": "c8b10fed23166d59ad37e8c9e41d515df9b6cb60",
+  "version": "0-unstable-2026-12-16",
+  "hash": "PuvVZwqtOTgaMCnxSzsutI8mOWK6rw68FfRnG5Iesc8=",
   "paths": {
     ".agents/skills": ["desktop-screenshots", "writing-pr-body-title-description"],
     ".claude/skills": ["dashboard-preview", "local-gh-dev"],
-    "mda/skills": ["baby-sit", "html-artifacts", "linear-tickets", "merge-queue-recovery", "migrate", "sandbox-images", "web-apps"]
+    "mda/skills": ["baby-sit", "dashboard-ui-map", "github-bulk-reads", "html-artifacts", "linear-tickets", "merge-queue-advisory", "merge-queue-recovery", "migrate", "pr-screenshots", "sandbox-images", "slide-decks", "web-apps"],
+    "templates/robin-slack/skills": ["share-a-patch"]
   }
 }

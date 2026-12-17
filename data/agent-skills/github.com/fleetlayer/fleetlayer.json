@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v0.4.29",
-  "version": "0.4.29",
-  "hash": "c/pE2r7Zcypxy0co60ykqwxuQtJIKrXYtK0+wPVW+4w=",
+  "rev": "refs/tags/v0.4.33",
+  "version": "0.4.33",
+  "hash": "bzuI4kbz5hTuR0XYytvPWrVZxgjhlwFWuicrzv0Nfbc=",
   "paths": {
     "plugins/1password": ["skill"],
+    "plugins/claude-code": ["terminal-skill"],
     "plugins/pages": ["apps-skill"],
-    "skills": ["fleetlayer", "fleetlayer-browser"]
+    "skills": ["fleetlayer", "fleetlayer-browser", "fleetlayer-events", "fleetlayer-practices"]
   }
 }

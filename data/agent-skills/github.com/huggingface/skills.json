@@ -1,8 +1,10 @@
 {
-  "rev": "8ab9f63527603e0422cbc81aa275a1c11dcffa64",
-  "version": "0-unstable-2026-12-07",
-  "hash": "OuqtjRb/xauqiouM0smjX/NaCP2B760jDtbw6S99VEA=",
+  "rev": "b6c2970abe68217cdca8236c92c1cb82cbb1b0c7",
+  "version": "0-unstable-2026-12-11",
+  "hash": "vcy9Od4G3jk9LXYxnbfpfFnx1wwVfeCzeqrPyJw7qxI=",
   "paths": {
+    "mcp-skills/legacy": ["hf-share-trace", "hf-space-static"],
+    "mcp-skills/review/legacy": ["hf-jobs", "hf-sandbox", "hf-space-artifact"],
     "skills": ["hf-cli", "hf-cloud-aws-context-discovery", "hf-cloud-python-env-setup", "hf-cloud-sagemaker-deployment-planner", "hf-cloud-sagemaker-iam-preflight", "hf-cloud-sagemaker-production-defaults", "hf-cloud-serving-image-selection", "hf-mem", "huggingface-datasets", "huggingface-gradio", "huggingface-papers", "huggingface-spaces", "huggingface-trackio", "huggingface-vision-trainer", "huggingface-zerogpu", "train-sentence-transformers", "transformers-js", "trl-training"]
   }
 }

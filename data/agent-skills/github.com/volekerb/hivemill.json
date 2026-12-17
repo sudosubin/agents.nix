@@ -1,17 +1,19 @@
 {
-  "rev": "refs/tags/v0.5.0",
-  "version": "0.5.0",
-  "hash": "kDHjJjpN09dvaDbYQAnDfjokQgSD/abamxrRtRU+hNs=",
+  "rev": "refs/tags/v0.6.0",
+  "version": "0.6.0",
+  "hash": "LPbkslXvyYH0fW5bdVlaYh6Tv/7LwKCnxbiqIH/au/k=",
   "paths": {
-    "plugins/hivemill/skills": ["ios-testflight-release", "setup"],
-    "roles/plugins/coder/coder-skills/skills": ["ci-wait", "go-change", "guard-change", "pr-description", "pre-pr-check", "self-review", "stuck-and-finish"],
+    "kit/template/skills": ["NAME"],
+    "plugins/hivemill/skills": ["ios-testflight-release", "setup", "web"],
+    "plugins/kit-spend/skills": ["agent-context-limits", "token-spend-audit"],
+    "roles/hivemill/skills": ["waste-triage"],
+    "roles/plugins/coder/coder-skills/skills": ["ci-wait", "diff-checklist", "go-change", "guard-change", "pr-description", "pre-pr-check", "self-review", "stuck-and-finish"],
     "roles/plugins/director/factory-director/skills": ["close-goal", "cycle-procedures", "delivery", "lanes-and-holds", "owner-decisions", "restriction-check", "utilization"],
     "roles/plugins/goals/G-008/ui-ux-pro-max/skills": ["ui-ux-pro-max"],
     "roles/plugins/lead/factory-lead/skills": ["audit-round", "blocked-worker", "fix-loop", "park", "pr-triage", "research-flow", "spec-change", "worker-brief"],
     "roles/plugins/pm/pm-skills/skills": ["acceptance-template", "audit-checklist", "audit-scope", "language-choice", "plan-quality", "research-plan"],
     "roles/plugins/researcher/research-skills/skills": ["benchmark-protocol", "evidence-review", "plugin-evaluation", "report-writing", "research-brief", "source-evaluation", "tool-comparison"],
     "roles/plugins/reviewer/reviewer-skills/skills": ["go-review", "multi-angle-review"],
-    "roles/plugins/staff-engineer/staff-engineer-skills/skills": ["codebase-design", "differential-review", "domain-modeling", "improve-codebase-architecture", "systematic-debugging"],
-    "skilleval/controls/marker/skills": ["eval-marker"]
+    "roles/plugins/staff-engineer/staff-engineer-skills/skills": ["codebase-design", "differential-review", "domain-modeling", "improve-codebase-architecture", "systematic-debugging"]
   }
 }

@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v1.13.1",
-  "version": "1.13.1",
-  "hash": "m5pN1RaL77d6Ol3bwbQEXal5beaxULarI8mcFTtHgjU=",
+  "rev": "refs/tags/v1.17.0",
+  "version": "1.17.0",
+  "hash": "CCiaSKNebG7+bcweU1YYYSrjc3WpEAWGnE0jN1R7qvA=",
   "paths": {
-    "extensions": ["cli"]
+    "extensions": ["cli"],
+    "extensions/antigravity/skills": ["agy-gemini-app"]
   }
 }

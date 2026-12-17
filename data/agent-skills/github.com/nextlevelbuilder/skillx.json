@@ -1,9 +1,10 @@
 {
-  "rev": "3968b91c4ca3d8d9de5626fc1fff7dc15bd296d1",
-  "version": "0.1.1-unstable-2026-10-28",
-  "hash": "UEgG4uWTfzBW3VGMb1mAZC+UYBbKg/QcZT4jbYjNd8c=",
+  "rev": "b48fde6894a1eb722857b3c0a46527a0059c83be",
+  "version": "0.1.1-unstable-2026-12-16",
+  "hash": "Vy6RCEjM5Pw1qt9d6oK39HBpYpVyI3GCISY1D9lnvGw=",
   "paths": {
     ".claude/skills": ["hol-guard", "marketing-mindset", "skill-creator"],
+    "plugins/skillx-chatgpt/skills": ["discover-skills", "get-started"],
     "plugins/skillx/skills": ["skillx"]
   }
 }

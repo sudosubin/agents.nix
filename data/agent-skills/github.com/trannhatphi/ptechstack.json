@@ -1,0 +1,13 @@
+{
+  "rev": "refs/tags/v1.6.0",
+  "version": "1.6.0",
+  "hash": "zz2nZEImS7zuLAZVwgf7152IokHv/PJ+nW/NbptFr48=",
+  "paths": {
+    "examples/community-pack-template/skills": ["pr-summary"],
+    "examples/ptechstack-claude-pack/skills": ["claude-subagent-review", "security-audit"],
+    "examples/ptechstack-nextjs-pack/skills": ["frontend-perf-a11y-review", "nextjs-app-router"],
+    "examples/ptechstack-python-ai-pack/skills": ["ai-eval-and-cost-review", "python-llm-pipeline"],
+    "examples/ptechstack-rust-pack/skills": ["rust-idiomatic-impl", "rust-safety-and-perf-review"],
+    "registry/skills": ["architect", "code-review", "codebase-investigation", "tdd", "verification"]
+  }
+}

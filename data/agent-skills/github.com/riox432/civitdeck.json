@@ -1,0 +1,9 @@
+{
+  "rev": "refs/tags/v2.5.0",
+  "version": "2.5.0",
+  "hash": "Bza6NaTVB2zLrC3UNFRQZxlTXWvNQdpYKWakVxO1wkM=",
+  "paths": {
+    ".agents/skills": ["audit", "clean-slop", "competitive-audit", "decompose", "dev", "dev-all", "dev-investigate", "dig", "implement-guidance", "investigate", "issue", "monitor", "orchestrate", "pr", "review", "think", "update-docs", "ux-audit"],
+    ".claude/skills": ["fix-detekt", "release", "review-pr"]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "rev": "refs/tags/Main-V3",
+  "version": "3",
+  "hash": "KnmqGvEWJAmN10sfdU2JuQmllhv5GEKr4kJpufaSQHc=",
+  "paths": {
+    "demos/reference_scripts": ["writing"],
+    "skills/atomistic": ["atomic-structure-validation-and-recovery", "constraint-guided-atomic-assembly", "literature-figure-guided-structure-reconstruction"],
+    "skills/dynamics_worker": ["cp2k-aimd-preparation", "cp2k-aimd-restart", "cp2k-run-analysis", "lammps-md-execution", "lammps-minimization", "lammps-preparation", "lammps-restart", "mlff-md-sampling", "trajectory-analysis"],
+    "skills/execution": ["dpdispatcher-remote-receipts", "general-remote-scripts", "remote-stage-layouts"],
+    "skills/litreview_agent": ["literature-evidence-use"],
+    "skills/materials_worker": ["adsorbate-and-intermediate-generation", "adsorption-screening", "adsorption-site-screening", "band-and-dos-analysis", "bulk-relax-and-reference", "cp2k-dft-preparation", "cp2k-electronic-properties", "cp2k-pathway-calculations", "cp2k-vibrational-analysis", "defect-and-dopant-screening", "elastic-property-workup", "literature-grounding", "materials-discovery-and-bulk-selection", "md-diffusion-analysis", "mlff-path-optimization", "mlff-screening-and-relaxation", "mlff-transition-state-refinement", "mlff-vibrational-analysis", "neb-analysis", "neb-calculation", "neb-prepare", "phonon-displacement-workflow", "slab-construction-and-surface-modeling", "structure-visual-inspection", "surface-and-termination-screening", "thermo-free-energy-and-reporting", "vasp-batch-execution", "vasp-implicit-solvation", "vasp-input-preparation"],
+    "skills/ml_worker": ["active-learning-relabel-loop", "mace-dataset-curation", "mace-finetuning-and-benchmark"],
+    "skills/orca_xtb_worker": ["conformer-search-and-preopt", "mlff-molecular-screening", "nebts-and-irc", "nmr-ensemble-workup", "orca-optfreq-thermochemistry", "scan-to-ts", "xtb-screen-and-prune"],
+    "skills/plot_worker": ["publication-data-plotting"],
+    "skills/presentation_worker": ["easyslides"],
+    "skills/research_execution": ["research-graph-writeback"],
+    "skills/research_reasoning": ["research-direction-recovery", "research-evidence-reconciliation", "research-graph-query"],
+    "skills/research_specialist": ["research-graph-control"],
+    "skills/writing_quality": ["scientific-communication"],
+    "skills/writing_specialist": ["achemso-latex-manuscript", "citation-management", "markdown-pdf-export", "publication-launch-writing", "scientific-visualization", "venue-templates"]
+  }
+}

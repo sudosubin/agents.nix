@@ -1,0 +1,20 @@
+{
+  "rev": "a1561684dafad3caf761dcd3ea7288ab39290873",
+  "version": "0-unstable-2026-12-16",
+  "hash": "BLe8V38jXnYoMwQFD23j+gixTfKgo3O1yWXFrKuD/LI=",
+  "paths": {
+    "": ["docs"],
+    ".agents/skills": ["code-review-knowledge", "gh-stack", "ship", "ship-pr"],
+    "packages/agentrun/skills": ["agentrun-cli"],
+    "packages/dsl/skills": ["author"],
+    "packages/serve/skills": ["agentrun-create", "agentrun-serve"],
+    "packages/serve/skills/agentrun-create/use-cases": ["agentrun-create-coding", "agentrun-create-gtm", "agentrun-create-media", "agentrun-create-more", "agentrun-create-productivity"],
+    "packages/serve/src/workspace/kind-skills": ["browser", "desktop", "phone"],
+    "packages/serve/templates/agent-scout/skills": ["scout"],
+    "packages/serve/templates/code-review-composio/skills": ["review"],
+    "packages/serve/templates/inbound-lead/skills": ["lead"],
+    "packages/serve/templates/kyb/skills": ["kyb"],
+    "packages/serve/templates/market-monitor/skills": ["monitor"],
+    "packages/serve/templates/release-notes/skills": ["release-notes"]
+  }
+}

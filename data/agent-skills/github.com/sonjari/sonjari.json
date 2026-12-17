@@ -1,9 +1,11 @@
 {
-  "rev": "refs/tags/v0.4.40.0",
-  "version": "0.4.40.0",
-  "hash": "ACfK5RffnP/u52fXS+TjOQReHapaqKikYAAu1iWWes8=",
+  "rev": "refs/tags/v0.4.76-mac",
+  "version": "0.4.76-mac",
+  "hash": "F6UlfBRHhMH8nwMuLxsj1YtbMv9EPlzpPvAp/eV4OKU=",
   "paths": {
+    "antigravity/skills": ["sonjari-guide"],
     "docs/skillpacks/price-watch-demo/skills": ["price-watch"],
-    "packs/game": ["guide"]
+    "examples/extensions/node-text-count": ["1.0.0"],
+    "packs/animator": ["guide"]
   }
 }

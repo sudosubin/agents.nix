@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v3.19.0",
-  "version": "3.19.0",
-  "hash": "k0UZ40UMF8lV9fPH/rQNYaef3EVh32ghH1MQ5oP/PDI=",
+  "rev": "refs/tags/v3.25.0",
+  "version": "3.25.0",
+  "hash": "ZQiTkAuDookoIGZp2gRICty2NzZpae/eIAfnUps5t4o=",
   "paths": {
     "": ["ai-agent-plugins"]
   },
   "plugins": {
-    "ai-agent-plugins": ["plugins/ai-accessibility", "plugins/ai-compliance", "plugins/ai-design", "plugins/ai-git", "plugins/ai-improve", "plugins/ai-modernize", "plugins/ai-performance", "plugins/ai-seo", "plugins/ai-slop", "plugins/ai-swift"]
+    "ai-agent-plugins": ["plugins/ai-accessibility", "plugins/ai-compliance", "plugins/ai-design", "plugins/ai-git", "plugins/ai-improve", "plugins/ai-modernize", "plugins/ai-performance", "plugins/ai-prompt", "plugins/ai-seo", "plugins/ai-slop", "plugins/ai-swift"]
   }
 }

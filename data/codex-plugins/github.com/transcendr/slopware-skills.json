@@ -1,8 +1,9 @@
 {
-  "rev": "e66fa335f3b436589689ecc57a7eb62764cfa90b",
-  "version": "0-unstable-2026-11-17",
-  "hash": "rHnSfvP322FCp1MBmkXY+ZVgfBnL5g1+UFIwxumHRe0=",
+  "rev": "bd3da73420f8a12de586c2af2f0070c7cfcc8989",
+  "version": "0-unstable-2026-12-16",
+  "hash": "SYLyquaL9HGnJjf+jFEsvofliij2kBE8JdJoMtDo56Q=",
   "paths": {
-    "plugins": ["coder-loop", "codex-app-link", "codex-voice-optimizer", "explicit-language", "msl", "msw", "msw-hook", "t3-app-link", "timebox"]
+    "archive": ["coder-loop"],
+    "plugins": ["codex-app-link", "codex-voice-optimizer", "explicit-language", "hillclimb", "msl", "mss", "msw", "msw-hook", "t3-app-link", "timebox", "triad"]
   }
 }
