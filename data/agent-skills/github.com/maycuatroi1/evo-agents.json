@@ -1,12 +1,12 @@
 {
-  "rev": "refs/tags/v0.86.0",
-  "version": "0.86.0",
-  "hash": "SpOpbLyCpLKnalT1YnwiIfvpjrnv08fiEowLHE1YSo8=",
+  "rev": "refs/tags/v0.86.1",
+  "version": "0.86.1",
+  "hash": "5jMdlUBUZxXDjMQIUtb+lgfIDblp8vGfmse+HcquWV4=",
   "paths": {
     "evo_agents/core_plugins/builder/packs/builder/skills": ["hub-settings", "plugin-authoring"],
     "evo_agents/hub/server/canvas/packs/strategist/skills": ["canvas-editing", "evidence-judging", "lean-canvas"],
     "evo_agents/hub/server/srs/packs/ba/skills": ["srs-review", "srs-settle", "srs-tasks", "srs-writing"],
-    "plugins/evo-hub/skills": ["answering-curator-proposals", "interactive-answers", "triaging-failed-runs", "using-agent-hub"],
+    "plugins/evo-hub/skills": ["answering-curator-proposals", "checking-worker-health", "interactive-answers", "triaging-failed-runs", "using-agent-hub"],
     "plugins/evo-kg/skills": ["using-project-graph"]
   }
 }
