@@ -1,16 +1,16 @@
 {
-  "rev": "5eeddba3e4d2ff1feec4cc8c64f532214285cbe2",
-  "version": "0-unstable-2026-12-09",
-  "hash": "0uGr5bYaCUwucTz2JeW+DJ8F2L6tvMoXKAT3snE5aSw=",
+  "rev": "4a4e55148d139f0fd0b8bc2af9b9e79981528088",
+  "version": "0-unstable-2026-12-18",
+  "hash": "Rh5Ac2g01h9LIvpTY+xLGcztt+xjg8YhJr/8/HyKx3g=",
   "paths": {
     "plugins/common/cortex-communication/skills": ["answer-buzzkill", "humanize-text", "simple-english"],
     "plugins/engineering/cortex-ce/skills": ["factory-local"],
     "plugins/engineering/cortex-coderabbit/skills": ["resolve-feedback"],
     "plugins/engineering/cortex-dotnet/skills": ["clean-architecture", "csharp"],
+    "plugins/engineering/cortex-go/skills": ["conventions"],
     "plugins/engineering/cortex-jira/skills": ["qa-scope", "report-comment"],
     "plugins/engineering/cortex-knowledge/skills": ["documentation", "learn-with-docs", "learn-with-docs-refresh"],
     "plugins/engineering/cortex-modernization/skills": ["legacy", "spec-mining"],
-    "plugins/engineering/cortex-python/skills": ["conventions"],
     "plugins/engineering/cortex-web/skills": ["javascript", "nestjs", "nextjs", "react", "typescript"]
   }
 }
