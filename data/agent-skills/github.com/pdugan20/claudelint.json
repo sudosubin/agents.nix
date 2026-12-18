@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.15.0",
-  "version": "0.15.0",
-  "hash": "gkr2Oyrpa7tTh+X+i/JvUJsWvU+M7iqmR31OuoM3cRk=",
+  "rev": "refs/tags/v0.17.0",
+  "version": "0.17.0",
+  "hash": "1pCqv30jTh52xMnlCj0l9y2mWwETtikC5QLrkBoUjQs=",
   "paths": {
     ".agents/skills": ["check-upstream"],
-    "skills": ["format-cc", "optimize-cc-md", "validate-all", "validate-cc-md", "validate-hooks", "validate-mcp", "validate-plugin", "validate-settings", "validate-skills"]
+    "skills": ["format-agent-files", "format-cc", "optimize-cc-md", "optimize-instructions", "validate-all", "validate-cc-md", "validate-hooks", "validate-instructions", "validate-mcp", "validate-plugin", "validate-settings", "validate-skills"]
   }
 }
