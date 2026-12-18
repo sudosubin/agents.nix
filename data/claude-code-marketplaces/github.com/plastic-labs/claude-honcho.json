@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/honcho-v0.4.1",
-  "version": "0.4.1",
-  "hash": "uzd/wBgXstF7iTZxHUGJk3mdnnvLc/tByDRI4ReET6k=",
+  "rev": "refs/tags/honcho-v0.4.2",
+  "version": "0.4.2",
+  "hash": "4nCCKQ+mackhBCt77M5bMqUJuMwgBgUW3EFseY/qE54=",
   "paths": {
     "": ["honcho"]
   },
   "plugins": {
-    "honcho": ["plugins/honcho-dev"]
+    "honcho": ["plugins/honcho-dev", "github:plastic-labs/claude-honcho"]
   }
 }
