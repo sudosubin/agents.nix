@@ -1,11 +1,10 @@
 {
-  "rev": "refs/tags/v0.1.98",
-  "version": "0.1.98",
-  "hash": "jmD9dJc5rnTGQZEE//66VpePf43Qvu9B0wyqQSR11u4=",
+  "rev": "refs/tags/v0.1.99",
+  "version": "0.1.99",
+  "hash": "5qsrCc95bMTZhFERMqHD5TUbF4t1GA9ut6l6yQncmSA=",
   "paths": {
     ".agents/skills": ["animate", "animation-vocabulary", "apple-design", "find-animation-opportunities", "improve-animations", "prototype", "redesign-screen", "search"],
-    ".claude/skills": ["cook", "feature-video", "release", "ship", "verify-zoes"],
-    "packages/pocketd/internal": ["cliskill"],
-    "packages/pocketd/internal/bots/plugin/skills": ["agency-process", "deploy", "mockups", "qa-report", "spec"]
+    ".claude/skills": ["cook", "feature-video", "release", "ship", "verify-draft-acceptance", "verify-zoes"],
+    "packages/pocketd/internal": ["cliskill"]
   }
 }
