@@ -1,11 +1,12 @@
 {
-  "rev": "refs/tags/v3.31.0",
-  "version": "3.31.0",
-  "hash": "XPQ6NE5PHZb+7/FgW/GiKB1BJhG4+EqmpGslKYoti50=",
+  "rev": "refs/tags/v3.32.0",
+  "version": "3.32.0",
+  "hash": "x6X8eNwVSUzJI8N79y0XO3of0ORLQi+RgSKjp4JKUjc=",
   "paths": {
-    ".agents/skills": ["add-surface", "engineering-writing", "error-message-review", "fix-ci", "frontend-design", "investigate-production", "run-inspector", "server-change", "ui-change", "ui-copy", "verify-before-pr", "visual-explainer"],
+    ".agents/skills": ["add-surface", "engineering-writing", "error-message-review", "find-surface", "fix-ci", "frontend-design", "investigate-production", "run-inspector", "server-change", "ui-change", "ui-copy", "verify-before-pr", "visual-explainer"],
     "mcp/reports-plugin/skills": ["evaluate-server", "report-setup"],
+    "mcp/skills": ["resume-benchmark-review", "run-a-benchmark", "run-a-versioned-experiment"],
     "sdk/skills": ["create-mcp-eval", "explore-to-sdk-evals"],
-    "skills": ["climb-an-mcp-server", "drive-mcpjam-playground", "mcp-inspector", "mcpjam-eval-import", "review-an-mcp-run", "run-mcpjam-evals", "user-value-chain-glossary"]
+    "skills": ["climb-an-mcp-server", "drive-mcpjam-playground", "mcp-inspector", "mcpjam-cloud", "mcpjam-eval-import", "review-an-mcp-run", "run-mcpjam-evals", "user-value-chain-glossary"]
   }
 }
