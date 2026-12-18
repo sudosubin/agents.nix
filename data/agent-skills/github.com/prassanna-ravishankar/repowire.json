@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v0.24.2",
-  "version": "0.24.2",
-  "hash": "vhBgoYi1/EQviBYp3F6HlbzW6IgTw/AUa3NETX4mNKM=",
+  "rev": "refs/tags/v0.24.4",
+  "version": "0.24.4",
+  "hash": "WeJuKxF9gbMli0ULAuLfLvyd7nELL0GVeatRDN7E4dA=",
   "paths": {
     ".claude/skills": ["integration-test"],
     "daemon-go/cli/assets/orchestrator/.agents/skills": ["adhd", "cleanup", "coordination", "create-agent", "create-skill", "delegation", "durable-jobs", "handover", "memory", "review-cycle", "worktree-isolation"],
-    "plugins/repowire-remote/skills": ["talk-to-agents"],
-    "skills": ["cross-agent-plan", "cross-agent-review", "delegate", "repowire-install", "repowire-patterns"]
+    "daemon-go/skills": ["cross-agent-plan", "cross-agent-review", "delegate", "repowire-patterns"],
+    "relay-native/src/mcp/skills": ["talk-to-agents"]
   }
 }
