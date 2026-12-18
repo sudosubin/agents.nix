@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/4.0.0-pre24",
-  "version": "4.0.0-pre24",
-  "hash": "6sI/CgjtDACtKRzWU4z39PcTnGbSiT74cmlHxmX5jqg=",
+  "rev": "refs/tags/4.0.0-pre25",
+  "version": "4.0.0-pre25",
+  "hash": "Pd1f2FZUshIZW8AorjfXNieFRzMhjQpqdiVF4kaL9TI=",
   "paths": {
     "": ["postgresai"]
   },
   "plugins": {
-    "postgresai": ["."]
+    "postgresai": ["plugins/dblab", "plugins/pgai", "plugins/postgres-skills"]
   }
 }
