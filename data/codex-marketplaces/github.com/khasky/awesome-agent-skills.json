@@ -1,11 +1,11 @@
 {
-  "rev": "b731bd3ef9680c71af5824a2fc0c83201f63ab32",
-  "version": "0-unstable-2026-12-07",
-  "hash": "a9Qf/RTtgRX8YmpuIe0Nnc7s1CFUAEAfd9CrGrhEULk=",
+  "rev": "f9017069c71faf8eff1b78a71a541becbe854166",
+  "version": "0-unstable-2026-12-18",
+  "hash": "bMHX3caJ3O602OZTU+MPZCpH6VTLX7NkjWbRwJLcznc=",
   "paths": {
     "": ["awesome-agent-skills"]
   },
   "plugins": {
-    "awesome-agent-skills": ["."]
+    "awesome-agent-skills": ["github:khasky/agent-skills"]
   }
 }
