@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v2.5.1",
-  "version": "2.5.1",
-  "hash": "7w2pcrS5g3ACXiAoJL3oe+hiVy+aDmUnx3PxeRZ9rVg=",
+  "rev": "refs/tags/v2.6.0",
+  "version": "2.6.0",
+  "hash": "n0xFxBLZkwRd5hCZel2gd4DHzhiUtCOwYLrC+s3eJks=",
   "paths": {
-    "skills": ["taste-skill"]
+    "skills": ["taste-copywriting", "taste-skill"],
+    "skills/taste-skill/subskills": ["brand-mark", "character", "data-picture", "illustrate", "image-direction", "index", "mascot", "objects", "operations", "photographic", "print", "signal", "space", "type", "workspace"]
   }
 }
