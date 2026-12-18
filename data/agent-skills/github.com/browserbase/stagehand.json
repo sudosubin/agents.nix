@@ -1,6 +1,9 @@
 {
-  "rev": "refs/tags/@browserbasehq/stagehand@3.7.5",
-  "version": "3.7.5",
-  "hash": "4eGiQbI9QJgn3bsNgLKW4tVfrC/idchY2Q1uyy9EJVg=",
-  "paths": {}
+  "rev": "a6a6e6b1dc08d8905f674df212b25a7308c91bac",
+  "version": "0-unstable-2026-12-18",
+  "hash": "aMckgiASpDOWMFF2JiTg0iFN5RE/0FkFR+5te8vMrdM=",
+  "paths": {
+    "packages/cli/skills": ["browse"],
+    "packages/integrations/fx/skills": ["stagehand-facade"]
+  }
 }
