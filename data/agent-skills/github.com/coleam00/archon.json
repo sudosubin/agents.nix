@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.19.0",
-  "version": "0.19.0",
-  "hash": "T8SNDfPE6O3fl5iGNbDvMgM5Go4Lj3yWBCm0+MyZav4=",
+  "rev": "refs/tags/v0.20.1",
+  "version": "0.20.1",
+  "hash": "v67mLo/NmJrrccC6NyIYaFag9ApB+cIMWlpq9WP2ZWY=",
   "paths": {
-    ".claude/skills": ["archon-cli", "docker-extend", "playwright-cli", "release", "rulecheck", "test-release", "triage"]
+    ".claude/skills": ["archon-cli", "docker-extend", "playwright-cli", "release", "rulecheck", "test-release", "triage"],
+    "packages/core/src/operations": ["attention-skill"]
   }
 }
