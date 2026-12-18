@@ -1,11 +1,11 @@
 {
-  "rev": "0194fd94b45f1c42b4d0645d5c6a625baabcda13",
+  "rev": "83ef5a460cb2b518f8cfdddba42be3b2ed1d1314",
   "version": "0-unstable-2026-12-17",
-  "hash": "T3cKQsL0JdG8yh4z2klK6yT8JSBAJ3NgS2yKdIsLH4c=",
+  "hash": "mSV63ksAAQqv9w47ZZNMdKvp5aZLcwXlk6qrG/UNai8=",
   "paths": {
     "": ["kepler-gl"]
   },
   "plugins": {
-    "kepler-gl": ["plugins/kepler.gl"]
+    "kepler-gl": ["plugins/kepler-gl-live", "plugins/kepler.gl"]
   }
 }
