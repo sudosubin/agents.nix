@@ -1,9 +1,9 @@
 {
-  "rev": "f8c68457affced3437df2388857c24cae2e63522",
+  "rev": "e3e0249021cd20f260e3ddb3a11f10e59c83cab2",
   "version": "0-unstable-2026-12-17",
-  "hash": "qeGdNScVgeDwOLqjx+ZlXEAqwruqgtU9DbBd5L/da7g=",
+  "hash": "AUW2QtPZYXoU2q9bBeDP64MhMJsbCq60cep9K+EpUew=",
   "paths": {
-    "plugins/codex-security/skills": ["assess-patch-risk", "attack-path-analysis", "chain-findings", "check-skills", "cloud-findings", "deep-security-scan", "define-security-policy", "encryption-pqc-audit", "finding-discovery", "fix-finding", "optimize-container", "propose-security-hardening", "publish-findings", "resolve-dependency-alert", "security-diff-scan", "security-references", "security-scan", "threat-model", "threat-model-visualize", "track-findings", "triage-finding", "validation", "verify-fix", "vulnerability-writeup"],
-    "sdk/typescript/docs": ["dependency-repository", "validation-session"]
+    "plugins/codex-security/skills": ["assess-patch-risk", "attack-path-analysis", "chain-findings", "check-skills", "cloud-findings", "deep-security-scan", "define-security-policy", "encryption-pqc-audit", "finding-discovery", "fix-finding", "optimize-container", "patch-multipass", "propose-security-hardening", "publish-findings", "resolve-dependency-alert", "security-diff-scan", "security-references", "security-scan", "threat-model", "threat-model-visualize", "track-findings", "triage-finding", "validation", "verify-fix", "vulnerability-writeup"],
+    "sdk/typescript/docs": ["dependency-repository", "hosted-multi-pass-patch", "validation-session"]
   }
 }
