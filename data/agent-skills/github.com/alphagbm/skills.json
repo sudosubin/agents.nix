@@ -1,8 +1,10 @@
 {
-  "rev": "a46e467fd56f3a6374278f412fc9acb2af40e2c4",
+  "rev": "c70e55b7008545c1db7d3225d4eea710b692853f",
   "version": "0-unstable-2026-12-18",
-  "hash": "JMT+/Fl2UKLMhNyMIQDeYSureMWw8fN8gAVZ/HXNj0s=",
+  "hash": "UwpWIetXLSjFTYT+aroabzuqKxAsXAvuVAYQvAyZUKU=",
   "paths": {
+    "plugins/alphagbm-investing-methods/skills": ["investment-masters"],
+    "plugins/alphagbm-research-review/skills": ["gbm-event-attribution", "gbm-trade"],
     "skills": ["alphagbm-data-ashare-filings", "alphagbm-data-commodities", "alphagbm-data-compute", "alphagbm-data-earnings-calendar", "alphagbm-data-hk-filings", "alphagbm-data-hynix", "alphagbm-data-macro", "alphagbm-data-ndx-history", "alphagbm-data-news", "alphagbm-data-options-activity", "alphagbm-data-options-chain", "alphagbm-data-predictions", "alphagbm-data-reports", "alphagbm-data-sentiment", "alphagbm-data-social", "alphagbm-data-stocks", "alphagbm-data-supply-chain", "alphagbm-guide", "alphagbm-opportunities", "alphagbm-option-analysis", "alphagbm-option-strategies", "alphagbm-options-course", "alphagbm-prediction-research", "alphagbm-stock-research", "alphagbm-stocks-course"]
   }
 }
