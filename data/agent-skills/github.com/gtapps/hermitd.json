@@ -1,7 +1,7 @@
 {
-  "rev": "158514025f7630ac9e8a8b9e28900a78271f4c1a",
-  "version": "0-unstable-2026-12-17",
-  "hash": "ljF/Rm0HNWJvlQ0fn1DV2C6sucIHMj93Qg0Vztpe3io=",
+  "rev": "5ec2fa9dcd4868b7d9337adab83ed8d4fa84bacd",
+  "version": "0-unstable-2026-12-18",
+  "hash": "5UbDe3q6vOgQiLiUHFRK/A4OgKdIqU0JJwOl8QI1/z4=",
   "paths": {
     ".agents/skills": ["bump-core-req", "claude-harness-canary", "commit", "docs-drift", "downstream-impact", "fleet-release", "pipeline-digest", "pre-release-review", "pricing-refresh", "release", "release-status", "routine-test-ping", "stale-proposals", "test-run"],
     "plugins/hermitd-dev/skills": ["diagnosing-bugs", "domain-brainstorm", "resolving-merge-conflicts"],
@@ -10,6 +10,6 @@
     "plugins/hermitd-homeassistant/skills": ["ha-analyze-patterns", "ha-apply-change", "ha-apply-update", "ha-automation-diff", "ha-automation-explorer", "ha-build-automation", "ha-delete-config", "ha-evening-brief", "ha-house-status", "ha-integration-health", "ha-morning-brief", "ha-presence-report", "ha-refresh-context", "ha-safety-audit", "ha-setup-house", "ha-snapshot-restore", "ha-update-check"],
     "plugins/hermitd-laravel-forge/skills": ["forge-deploy", "forge-failed-deploys", "forge-logs", "forge-servers", "forge-sites"],
     "plugins/hermitd-scribe/skills": ["hermit-scribe"],
-    "plugins/hermitd/skills": ["about-hermitd", "brief", "browser", "capability-brainstorm", "channel-access", "channel-responder", "channel-setup", "cost-reflect", "docker-customize", "docker-security", "docker-setup", "dream", "hatch", "heartbeat", "hermit-audit", "hermit-dashboard-design", "hermit-doctor", "hermit-evolve", "hermit-restart", "hermit-routines", "hermit-settings", "hermit-update", "import-agent", "later", "make-me-proactive", "monitor-activate", "proposal-create", "rc-gate", "recall", "reflect", "relogin", "resident-start", "role-review", "spawn-session", "task", "task-decide", "voice-notes", "watch", "watch-activate", "weekly-review", "when-done-switch-to"]
+    "plugins/hermitd/skills": ["about-hermitd", "brief", "browser", "capability-brainstorm", "channel-access", "channel-responder", "channel-setup", "chat-commands", "cost-reflect", "docker-customize", "docker-security", "docker-setup", "dream", "hatch", "heartbeat", "hermit-audit", "hermit-dashboard-design", "hermit-doctor", "hermit-evolve", "hermit-restart", "hermit-routines", "hermit-settings", "hermit-update", "import-agent", "later", "make-me-proactive", "monitor-activate", "proposal-create", "rc-gate", "recall", "reflect", "relogin", "resident-start", "role-review", "spawn-session", "task", "task-decide", "voice-notes", "watch", "watch-activate", "weekly-review", "when-done-switch-to"]
   }
 }
