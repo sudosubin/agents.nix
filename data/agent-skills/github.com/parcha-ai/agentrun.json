@@ -1,7 +1,7 @@
 {
-  "rev": "ab0dc4c8f16fbb4c1cb83d358230833a758f30f8",
+  "rev": "6208b4e9a74c6fb5ab7f1541e517bda80d87cc3e",
   "version": "0-unstable-2026-12-18",
-  "hash": "hVRd4w2NxxkCEyPNIzIBuwmEnYaEFz+yJlAu4pvo6fA=",
+  "hash": "DVr+ACxCa3eZnO5B6lkd1tIOQGXizC4zsTmcAlncc7A=",
   "paths": {
     "": ["docs"],
     ".agents/skills": ["code-review-knowledge", "gh-stack", "ship", "ship-pr"],
@@ -9,7 +9,7 @@
     "packages/dsl/skills": ["author"],
     "packages/serve/skills": ["agentrun-create", "agentrun-serve"],
     "packages/serve/skills/agentrun-create/use-cases": ["agentrun-create-coding", "agentrun-create-gtm", "agentrun-create-media", "agentrun-create-more", "agentrun-create-productivity"],
-    "packages/serve/src/workspace/kind-skills": ["browser", "desktop", "phone"],
+    "packages/serve/src/workspace/kind-skills": ["board", "browser", "desktop", "phone"],
     "packages/serve/templates/agent-scout/skills": ["scout"],
     "packages/serve/templates/code-review-composio/skills": ["review"],
     "packages/serve/templates/inbound-lead/skills": ["lead"],
