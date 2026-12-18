@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/1.8.0",
-  "version": "1.8.0",
-  "hash": "kezYI4yDN2vwErqsRGLSM+GP2PUsGEBgbmv3H6KtMPU=",
+  "rev": "refs/tags/2.1.0",
+  "version": "2.1.0",
+  "hash": "h0aOEIYpQ2HESR1X5b2czzp+ly0j1qsJVaZOGQ3XbVs=",
   "paths": {
     "": ["DevExpress-agent-skills"]
   },
   "plugins": {
-    "DevExpress-agent-skills": ["plugins/dx-blazor", "plugins/dx-dashboard", "plugins/dx-devextreme", "plugins/dx-office-file-api", "plugins/dx-reporting", "plugins/dx-vcl", "plugins/dx-winforms", "plugins/dx-wpf", "plugins/dx-xaf"]
+    "DevExpress-agent-skills": ["plugins/dx-blazor", "plugins/dx-dashboard", "plugins/dx-devextreme", "plugins/dx-mcp-server", "plugins/dx-office-file-api", "plugins/dx-office-file-api-java", "plugins/dx-reporting", "plugins/dx-vcl", "plugins/dx-winforms", "plugins/dx-wpf", "plugins/dx-xaf"]
   }
 }
