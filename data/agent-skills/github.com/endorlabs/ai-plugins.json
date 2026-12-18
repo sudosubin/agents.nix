@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/2.2.4",
-  "version": "2.2.4",
-  "hash": "pzgLBEjCEb0yq9z6ruBLTlpK+tOD0SCdIVgCvCb9Q60=",
+  "rev": "refs/tags/2.4.0",
+  "version": "2.4.0",
+  "hash": "jrU0uMEIBjFuKpQFoOnXFEeaf7f4Qcxv0YMuCo1oJcs=",
   "paths": {
-    "plugins/antigravity/endor-labs-agent-kit/skills": ["ai-sast-remediation", "cicd-posture", "configuration-automation", "dependency-reviewer", "findings-browser", "malware-responder", "oss-upgrade-investigator", "remediation-planning", "sca-remediation", "troubleshooting", "vulnerability-explainer"],
+    "plugins/antigravity/endor-labs-agent-kit/skills": ["ai-sast-remediation", "cicd-posture", "configuration-automation", "continuous-pentesting", "dependency-reviewer", "findings-browser", "malware-responder", "oss-upgrade-investigator", "remediation-planning", "sca-remediation", "troubleshooting", "vulnerability-explainer"],
+    "plugins/devin/endor-labs/skills": ["endor-sast", "endor-sca", "endor-secrets"],
     "skills": ["endor-agent-kit-setup"]
   }
 }
