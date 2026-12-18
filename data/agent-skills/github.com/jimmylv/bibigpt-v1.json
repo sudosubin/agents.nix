@@ -1,6 +1,8 @@
 {
-  "rev": "refs/tags/v2.38.0",
-  "version": "2.38.0",
-  "hash": "UcRGTX0JJ6HXeu//gdMAZcMCZ9R+uSj9xzRTquw4UKw=",
-  "paths": {}
+  "rev": "b879a5057cea6ac26d0c88af19c1c0ed07de9078",
+  "version": "2.38.0-unstable-2026-12-17",
+  "hash": "XXNQCtyYWGGa7Hjaeq7kfFVhNsO1gbR7Fc7UZ46E39c=",
+  "paths": {
+    ".agents/skills": ["agent-browser", "ai-sdk", "bibi", "find-skills", "next-best-practices", "vercel-react-best-practices", "web-design-guidelines"]
+  }
 }
