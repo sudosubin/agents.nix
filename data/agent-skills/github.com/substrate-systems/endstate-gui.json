@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/gui-v3.13.1",
-  "version": "3.13.1",
-  "hash": "t13oFHKWv9o0NOCT0gfNwYOYdLPlvR8DtCD5nQTHuc4=",
+  "rev": "refs/tags/gui-v3.14.3",
+  "version": "3.14.3",
+  "hash": "VMHJWZE8RsSX6b0nvbZ5kEwQf5Sfsv8Qmf7qgEG/Ods=",
   "paths": {
-    ".claude/skills": ["e2e-test", "gen-test", "livewire", "new-component", "openspec-apply-change", "openspec-archive-change", "openspec-bulk-archive-change", "openspec-continue-change", "openspec-explore", "openspec-ff-change", "openspec-new-change", "openspec-onboard", "openspec-propose", "openspec-sync-specs", "openspec-update-change", "openspec-verify-change", "tauri-command"]
+    ".agents/skills": ["openspec-apply-change", "openspec-archive-change", "openspec-bulk-archive-change", "openspec-continue-change", "openspec-explore", "openspec-ff-change", "openspec-new-change", "openspec-onboard", "openspec-propose", "openspec-sync-specs", "openspec-update-change", "openspec-verify-change"],
+    ".claude/skills": ["e2e-test", "gen-test", "livewire", "new-component", "tauri-command"]
   }
 }
