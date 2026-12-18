@@ -1,9 +1,10 @@
 {
-  "rev": "f66671b464f57f86dfb16e94c8063585541b5322",
-  "version": "0-unstable-2026-12-16",
-  "hash": "c6iB32p0VIFIpslP/1CXePp0ew0QXNuPJchxrA3lsTg=",
+  "rev": "refs/tags/sdks/go/v0.1.0",
+  "version": "0.1.0",
+  "hash": "AuFRi/CaSpEkB8wOf8vSsai5jxklPZdMAFT2ZI76K/M=",
   "paths": {
     ".agents/skills": ["open-guardrail-demo"],
-    "scenarios/file-cleanup/skills": ["guardrail-cleanup"]
+    "scenarios/file-cleanup/skills": ["guardrail-cleanup"],
+    "skills": ["open-guardrail"]
   }
 }
