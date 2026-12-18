@@ -1,8 +1,8 @@
 {
-  "rev": "refs/tags/v0.1.0",
-  "version": "0.1.0",
-  "hash": "mWaBPEB78wa3cLch/S/vSSj9KFjIj3TU6ViU+YCYviQ=",
+  "rev": "refs/tags/v0.2.0",
+  "version": "0.2.0",
+  "hash": "AgGOoSTqzFhbdStbSJ5RTco9Au5ZGAP6tOPAYY0sXKY=",
   "paths": {
-    ".agents/skills": ["ai-text-to-speech", "audio-denoise", "audio-fade", "audio-loudness-normalization", "audio-sample-rate-standardize", "audio-split", "audio-to-ogg", "audio-to-text", "audio-to-wav", "audio-trim", "audio-volume-adjust", "file-naming-normalization", "git-commit-message", "html-animation-to-video", "html-text-to-animation", "image-inpaint-region", "image-region-remove-key-color-app", "image-remove-background", "image-remove-white-background", "image-resize", "image-sprite-sheet-split", "image-to-png", "image-to-text", "image-trim", "storyboard", "storyboard-av-mix", "storyboard-tts", "video-4k-normalization", "video-bgm", "video-compress-to-size", "video-cut", "video-merge", "video-merge-gpu", "video-publish", "video-remove-audio", "video-to-4k", "video-to-60fps", "video-to-mp4", "video-to-ogv", "video-to-wav"]
+    ".agents/skills": ["ai-music-to-srt", "ai-text-to-music", "ai-text-to-speech", "audio-denoise", "audio-fade", "audio-loudness-normalization", "audio-pad", "audio-sample-rate-standardize", "audio-split", "audio-to-ogg", "audio-to-text", "audio-to-wav", "audio-trim", "audio-volume-adjust", "file-naming-normalization", "git-commit-message", "github-commit-push", "github-release-notes", "godot-warning-fix", "html-animation-to-video", "html-text-to-animation", "image-inpaint-region", "image-region-remove-key-color-app", "image-remove-background", "image-remove-white-background", "image-resize", "image-sprite-sheet-split", "image-to-png", "image-to-text", "image-trim", "storyboard-lines", "storyboard-to-video", "video-4k-normalization", "video-bgm", "video-compress-to-size", "video-cut", "video-merge", "video-merge-gpu", "video-publish", "video-remove-audio", "video-to-4k", "video-to-60fps", "video-to-mp4", "video-to-ogv", "video-to-wav"]
   }
 }
