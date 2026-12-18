@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v1.2.152",
-  "version": "1.2.152",
-  "hash": "z+LO2pWXFV7ym6Y2f4/14J4l00C6fMLoaLsxs+EkpgI=",
+  "rev": "refs/tags/v1.2.154",
+  "version": "1.2.154",
+  "hash": "VmgbhvUBJj0rKj9vsaMj3C+p4IHyL2m7GIC6dng638E=",
   "paths": {
     "": ["azure-skills"]
   },
   "plugins": {
-    "azure-skills": [".github/plugins/aks-skills", ".github/plugins/azure-advisor", ".github/plugins/azure-cost", ".github/plugins/azure-kusto-graph-skills", ".github/plugins/azure-local-skills", ".github/plugins/azure-observability", ".github/plugins/azure-skills", ".github/plugins/azure-support", ".github/plugins/foundry-iq-skills"]
+    "azure-skills": [".github/plugins/aks-skills", ".github/plugins/azure-advisor", ".github/plugins/azure-cost", ".github/plugins/azure-device-provisioning", ".github/plugins/azure-kusto-graph-skills", ".github/plugins/azure-local-skills", ".github/plugins/azure-observability", ".github/plugins/azure-skills", ".github/plugins/azure-support", ".github/plugins/foundry-iq-skills"]
   }
 }
