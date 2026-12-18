@@ -1,8 +1,8 @@
 {
-  "rev": "refs/tags/v3.0.0",
-  "version": "3.0.0",
-  "hash": "TeQY8cqaRom1+aZITo+eAvVg4OPue+FMFXFyPNewq18=",
+  "rev": "refs/tags/v3.1.0",
+  "version": "3.1.0",
+  "hash": "N/x99y8o5pvnnNsiY37SFE6X/Pn6WQhKyVttbz7tU8g=",
   "paths": {
-    ".claude/skills": ["babysit-pr", "debug-training-logs", "fix-issue", "nemo-speech-asr-finetune", "verify"]
+    ".claude/skills": ["debug-training-logs", "finetune-speech-llm", "fix-issue", "migrate-to-resumable-dataloader", "nemo-speech-asr-finetune", "nemo-speech-pr-review", "quantize-speech-llm", "rl-finetune-speech-llm", "train-dflash", "train-speech-llm", "verify"]
   }
 }
