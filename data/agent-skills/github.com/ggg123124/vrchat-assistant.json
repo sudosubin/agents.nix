@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/v3.4.0",
+  "version": "3.4.0",
+  "hash": "15Bfvg+yF/JIEkZNnQwnFIU9frecC1HkP1M9IjcaU/8=",
+  "paths": {
+    "docs": ["plugin-template"],
+    "plugins/official": ["auth-guard", "emoji-notes", "events", "friend-removals", "presence-status", "redeem"],
+    "skills": ["acceptance-orchestrator", "address-github-comments", "booth-purchase-automation", "booth-query-display", "closed-loop-delivery", "code-review", "create-issue-gate", "effort-estimate", "github-code-review", "github-issue-to-pr", "github-pr-workflow", "plugin-first-web-dashboard", "requesting-code-review", "review-workflow", "sdlc-review", "session-review", "vrc-monitor-agent", "vrchat-assistant-development", "vrchat-group-queries", "vrchat-social-queries", "vrchat-world-queries"]
+  }
+}
