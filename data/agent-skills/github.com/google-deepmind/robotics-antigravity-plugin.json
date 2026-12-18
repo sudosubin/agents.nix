@@ -1,8 +1,12 @@
 {
-  "rev": "345c29bd3630e31c8af62128745f6a3789bed638",
-  "version": "0-unstable-2026-12-15",
-  "hash": "ZhICQPMhDkn8lUFKYQ0w4IIc9UFO4xzEeOhcm57NDpU=",
+  "rev": "343ee080c49ca1a2cc08459e9c7cf52aebe5b8f6",
+  "version": "0-unstable-2026-12-18",
+  "hash": "u0r3UTzeiaFmfxKrntRRLD/5H64ggBEWfKKx7YX52Uo=",
   "paths": {
-    "plugins/robotics/skills": ["blender-creation", "fr3-duo-control", "i2rt-yam-bringup", "i2rt-yam-ik", "iteration", "motion-planning", "mujoco-audit", "mujoco-playground", "mujoco-playground-rl", "mujoco-showcase-shot", "mujoco-studio-sidecar", "pick-and-place", "rgb-object-localization", "share-example", "sim2real-gauntlet", "sim2real-iteration", "so101-bringup", "visual-servoing", "workspace-calibration"]
+    "plugins/human_robot_interaction/skills": ["gesture-refinement"],
+    "plugins/robotics_hardware_design/skills": ["hardware-skill-codesign", "printable-cad-to-mujoco"],
+    "plugins/robotics_overview/skills": ["robotics-overview", "share-example"],
+    "plugins/robotics_planning_and_control/skills": ["charuco-calibration", "fr3-duo-control", "i2rt-yam-bringup", "i2rt-yam-ik", "iteration", "motion-planning", "pick-and-place", "rgb-object-localization", "robot-repl", "so101-bringup", "visual-servoing", "workspace-calibration", "xlerobot-bringup"],
+    "plugins/robotics_simulation/skills": ["blender-creation", "mujoco-audit", "mujoco-playground", "mujoco-playground-rl", "mujoco-showcase-shot", "mujoco-studio-sidecar", "sim2real-gauntlet", "sim2real-iteration", "sysid-excitation", "task-studio"]
   }
 }
