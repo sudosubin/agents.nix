@@ -1,11 +1,10 @@
 {
-  "rev": "833278c521cea2d976f771e1485b8524ec65d764",
+  "rev": "dcd7620eb50f8e2ffa8135e1105c094469ebe036",
   "version": "0-unstable-2026-12-17",
-  "hash": "pqhfeIotrQGzhRPv5UQM1andvg/p7FaFWVVzd/Zaqm8=",
+  "hash": "FARV278yMqwoRri1lNMxv4dlE4pYPD1QiGEVTuoG36M=",
   "paths": {
-    ".agents/skills": ["experiment", "persona-interview", "research"],
+    ".agents/skills": ["experiment", "persona-interview", "playbook-coherence", "playbook-evaluate", "playbook-extract", "playbook-prune", "research"],
     "langfuse/fixture/bots/scout/skills": ["trial-lookup"],
-    "langfuse/fixture/skills": ["trial-run"],
-    "playbook/skills": ["playbook-coherence", "playbook-evaluate", "playbook-extract", "playbook-prune"]
+    "langfuse/fixture/skills": ["trial-run"]
   }
 }
