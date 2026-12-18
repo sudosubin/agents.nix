@@ -1,10 +1,11 @@
 {
-  "rev": "52abb30f9212fe50a85333d72d247633bdbb7db4",
-  "version": "2.0.0-unstable-2026-12-08",
-  "hash": "tLRSYbQ+ht2ZKiz8K4vaMo3NM8gpz8m20+htazjtAKM=",
+  "rev": "c71e46868a3a5cac0f309a2eb316868fd1be0b77",
+  "version": "2.0.0-unstable-2026-12-18",
+  "hash": "IToUqtLa6eSJ6Yc8fL1grghSICoE2kX+8GeKwkX/6Gw=",
   "paths": {
     ".agents/skills": ["dotfiles", "dotfiles-tasks", "nvim", "openspec", "openspec-apply-change", "openspec-archive-change", "openspec-explore", "openspec-propose", "openspec-sync-specs"],
-    "packages/agents/skills": ["agent-browser", "agents-sdk", "cloudflare", "cloudflare-email-service", "commit-message", "commit-shape", "copy-for-slack", "durable-objects", "fastmail-email", "ham2k-issue", "jj", "jj-commit", "jj-pr", "leaf", "leaf-config", "leaf-plan", "leaf-review", "leaf-sim", "pr-description", "pr-land", "pr-review", "pr-stack-maintain", "repo-setup", "rex", "rtk-evaluate", "rwjblue-mode", "sandbox-sdk", "severity-scale", "task", "turnstile-spin", "web-perf", "workers-best-practices", "wrangler"],
+    "packages/agents/skills": ["agent-browser", "agents-sdk", "autoland", "cloudflare", "cloudflare-email-service", "commit-message", "commit-shape", "copy-for-slack", "durable-objects", "fastmail-email", "ham2k-issue", "jj", "jj-commit", "jj-pr", "leaf", "leaf-config", "leaf-plan", "leaf-review", "leaf-sim", "pr-description", "pr-land", "pr-review", "pr-stack-maintain", "repo-setup", "rex", "rtk-evaluate", "rwjblue-mode", "sandbox-sdk", "severity-scale", "task", "turnstile-spin", "web-perf", "workers-best-practices", "wrangler"],
+    "packages/antigravity-cli/skills": ["retitle"],
     "packages/codex/skills": ["release-jj-workflows"]
   }
 }
