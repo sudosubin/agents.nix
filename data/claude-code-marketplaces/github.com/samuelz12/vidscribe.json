@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v1",
-  "version": "1",
-  "hash": "JMvlQLXb0jCKDl8Emk7r4BpiAvOSa1WysJPjnDo/rZw=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v2.0.0",
+  "version": "2.0.0",
+  "hash": "y0VedBsdE0o4uDrIGo3xonbRV/001w3rbrLrh52NvdA=",
+  "paths": {
+    "": ["vidscribe"]
+  },
+  "plugins": {
+    "vidscribe": ["."]
+  }
 }
