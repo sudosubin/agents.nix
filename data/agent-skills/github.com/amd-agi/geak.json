@@ -1,13 +1,6 @@
 {
-  "rev": "refs/tags/v4.3.0",
-  "version": "4.3.0",
-  "hash": "N5WDzBBdHXLUnqb7gqgKSknAzXD6RMUPn5BeKVeXAVA=",
-  "paths": {
-    "e2e_workflow": ["routing"],
-    "e2e_workflow/knowledge/analysis_skills": ["roofline", "run-report"],
-    "e2e_workflow/knowledge/kernel_extraction_skills": ["kernel-extract"],
-    "perf_knowledge/expert_skills": ["_contribute"],
-    "perf_knowledge/expert_skills/expert_workflows/mega_fusion/knowledge/analysis_skills": ["moe_bottleneck"],
-    "perf_knowledge/expert_skills/tuning": ["env-setup", "tuning-aiter", "tuning-ck", "tuning-core", "tuning-flydsl", "tuning-hip", "tuning-hipblaslt", "tuning-in-sglang", "tuning-in-vllm", "tuning-triton"]
-  }
+  "rev": "refs/tags/v4.3.1",
+  "version": "4.3.1",
+  "hash": "2Qmre1oYmdlL4yqMxD4/bI+8A8Y0dDlK7ELI8VDmAVA=",
+  "paths": {}
 }
