@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v1.9.0",
-  "version": "1.9.0",
-  "hash": "Ca9zd9sPw+r2Dd++QLeXkHVphx/9tj5XfnWfbV8zFwE=",
+  "rev": "refs/tags/v1.10.0",
+  "version": "1.10.0",
+  "hash": "jDZp2v5bykVqTFaCScP6J+m4DWX6RLGblfRwl5nWOBo=",
   "paths": {
-    ".agents/skills": ["vis-docs", "vis-release"]
+    ".agents/skills": ["vis-docs", "vis-release"],
+    "crates/gateway/vis-python-runtime/sdk/examples/greeter/skills": ["greeting"]
   }
 }
