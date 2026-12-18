@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v2.7.0",
-  "version": "2.7.0",
-  "hash": "CL6/IP4MAhiSrf9RSSAPtLbeNI4PrSpPkX0aSVDIi8M=",
+  "rev": "refs/tags/v2.10.0",
+  "version": "2.10.0",
+  "hash": "E2ayqaaY0xjQbMq3mH1EAj1CMkfR2TMcSij0yxGZKMI=",
   "paths": {
     ".claude/skills": ["adr", "integrate-tokenops", "raise-issue"],
-    "integrations/antigravity/skills": ["doctor", "prices", "saver"],
-    "integrations/copilot-cli/skills": ["tokenops-doctor", "tokenops-prices", "tokenops-saver"]
+    "integrations/antigravity/skills": ["doctor", "prices", "saver", "saver-eval", "send-diagnostics"],
+    "integrations/copilot-cli/skills": ["tokenops-doctor", "tokenops-prices", "tokenops-saver", "tokenops-saver-eval", "tokenops-send-diagnostics"]
   }
 }
