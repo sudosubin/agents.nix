@@ -1,7 +1,7 @@
 {
-  "rev": "66e7a948a8934fd5cefe12b2c0a3d84fef4fd818",
+  "rev": "ce0bf7be2a6e9a324e6c61fe5b5dd59ed074b31a",
   "version": "0-unstable-2026-12-17",
-  "hash": "kybRZJDNhr7KUDgdCTHlf/d2PO+LbrZ5pZxlhLeEZrA=",
+  "hash": "TFnSIbl2AYilskSv/ICM3Vq9lRlWPTYewEn6OeVj9+w=",
   "paths": {
     "plugins/bitwarden-abacus-tools/skills": ["commit-message", "composing-abacus-pull-requests", "standard-review"],
     "plugins/bitwarden-adr-tools/skills": ["consulting-adrs"],
@@ -16,12 +16,13 @@
     "plugins/bitwarden-mailcatcher-tools/skills": ["reading-mailcatcher-api"],
     "plugins/bitwarden-product-analyst/skills": ["requirements-elicitation", "work-breakdown", "writing-release-notes"],
     "plugins/bitwarden-retrospective-tools/skills": ["daily-recap", "weekly-recap"],
-    "plugins/bitwarden-security-engineer/skills": ["analyzing-code-security", "auditing-external-claude-plugins", "auditing-hackerone-vulns", "bitwarden-security-context", "detecting-secrets", "perform-security-review", "reviewing-dependencies", "reviewing-security-architecture", "threat-modeling", "triaging-security-findings"],
+    "plugins/bitwarden-security-engineer/skills": ["analyzing-code-security", "assessing-design-security", "auditing-external-claude-plugins", "auditing-hackerone-vulns", "bitwarden-security-context", "detecting-secrets", "perform-security-review", "reviewing-dependencies", "reviewing-security-architecture", "threat-modeling", "triaging-security-findings"],
     "plugins/bitwarden-shepherd/skills": ["championing-a-strategy-idea", "coordinating-implementation-across-teams", "curating-the-strategy-ideas-backlog", "running-a-proof-of-concept", "running-an-architectural-assessment", "scoping-and-handing-off-to-teams", "shepherding-an-initiative"],
     "plugins/bitwarden-stripe-tools/skills": ["using-stripe-cli"],
     "plugins/bitwarden-tech-lead/skills": ["contributing-to-technical-strategy"],
     "plugins/bitwarden-testing-tools/skills": ["assessing-requirement-readiness", "assessing-test-coverage", "designing-test-plans", "recommending-test-layers", "setting-up-regression-runs", "writing-manual-test-cases"],
     "plugins/bitwarden-testmo-tools/skills": ["creating-test-runs"],
+    "plugins/bitwarden-writing-tools/skills": ["linting-ai-prose"],
     "plugins/claude-config-validator/skills": ["reviewing-agent-definitions", "reviewing-claude-config", "reviewing-command-definitions", "reviewing-project-guidance", "reviewing-runtime-configuration", "validate-ai", "validate-ai-local"],
     "plugins/claude-retrospective/skills": ["analyzing-git-sessions", "extracting-session-data", "retrospecting"]
   }
