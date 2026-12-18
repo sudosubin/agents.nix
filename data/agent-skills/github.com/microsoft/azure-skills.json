@@ -1,11 +1,12 @@
 {
-  "rev": "refs/tags/v1.2.152",
-  "version": "1.2.152",
-  "hash": "z+LO2pWXFV7ym6Y2f4/14J4l00C6fMLoaLsxs+EkpgI=",
+  "rev": "refs/tags/v1.2.154",
+  "version": "1.2.154",
+  "hash": "VmgbhvUBJj0rKj9vsaMj3C+p4IHyL2m7GIC6dng638E=",
   "paths": {
     ".github/plugins/aks-skills/skills": ["aks-cost-optimization", "aks-gpu-inference", "aks-known-issues", "aks-network-capture", "aks-troubleshooting", "azure-search-nav"],
     ".github/plugins/azure-advisor/skills": ["azure-advisor", "azure-advisor-actionability", "azure-advisor-cost-optimization"],
     ".github/plugins/azure-cost/skills": ["cost-analysis", "cost-estimation", "cost-governance", "cost-optimization"],
+    ".github/plugins/azure-device-provisioning/skills": ["azure-device-provisioning-onboarding"],
     ".github/plugins/azure-kusto-graph-skills/skills": ["azure-kusto-graph", "azure-kusto-irql", "azure-kusto-irql-graph"],
     ".github/plugins/azure-local-skills/skills": ["azure-local", "azure-local-multi-rack"],
     ".github/plugins/azure-observability/skills": ["assess-observability-health", "connect-observability", "troubleshoot-observability", "verify-observability-fix"],
