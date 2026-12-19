@@ -1,8 +1,10 @@
 {
-  "rev": "refs/tags/3.0.0",
-  "version": "3.0.0",
-  "hash": "e7zi0pKDQoIJLMGFC+1LGpGf1q2n8grbU8CGJd0uojo=",
+  "rev": "refs/tags/2.0.0",
+  "version": "2.0.0",
+  "hash": "OFQv6lZCLQI/8l0VyTpqZgqX9nmjP0x5J0TBAxADKgg=",
   "paths": {
-    ".agents/skills": ["adaptive", "agp-9-upgrade", "android-cli", "android-for-cars-parked-apps", "android-intent-security", "android-jni-security", "android-permissions-security", "android-profiler", "anr-audit-and-fix", "appfunctions", "camerax", "credential-holder", "credential-issuer", "credential-verifier", "display-glasses-with-jetpack-compose-glimmer", "edge-to-edge", "engage-sdk-integration", "glance-appwidget-updates-and-memory", "glance-canonical-layouts", "ink-app-builder", "ink-custom-brush-builder", "ios-to-android", "jetpack-compose-performance", "leanback-to-compose-tv-migration", "litert-lm", "litert-runtime", "media3-cast-integration", "migrate-xml-views-to-jetpack-compose", "ml-kit-genai-prompt-api", "mlkit-agent-api", "navigation-3", "navigation-event", "phone-number-verification", "play-billing-library-version-upgrade", "play-policy-insights", "projected-hardware", "r8-analyzer", "restore-credentials", "testing-setup", "verified-email", "wear-compose-m3", "wear-widgets"]
+    ".skills/navigation": ["navigation-3"],
+    ".skills/performance": ["r8-analyzer"],
+    ".skills/system": ["edge-to-edge"]
   }
 }
