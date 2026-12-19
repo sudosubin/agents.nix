@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v1.0.0",
-  "version": "1.0.0",
-  "hash": "ezH0Xk4rVm2qv3k33OzUCaPeiAg//01zZWa+zbSs3zI=",
+  "rev": "refs/tags/v1.0.1",
+  "version": "1.0.1",
+  "hash": "/Skj0e30XnWmhUwi7jJ5C7/hfABU7YJK1QjB5ACzXVI=",
   "paths": {
     ".agents/skills": ["add-jit-kernel", "add-sgl-kernel", "babysit-pr-to-pass-ci", "ci-test-audit", "ci-workflow-guide", "clean-startup-log", "code-cleanup", "compute-mamba-ratio", "cookbook-add-model", "cookbook-migrate-model", "cookbook-review-pr", "debug-cuda-crash", "debug-distributed-hang", "env-var-conventions", "generate-profile", "hybrid-cache-checkpoints", "kernel-organization", "kl-consistency-test", "large-class-style", "llm-torch-profiler-analysis", "mechanical-refactor-verify", "processor-mm-parity", "processor-model-parity", "rerun-test", "scripted-runtime-notes", "sglang-bisect-ci-regression", "sglang-cherrypick", "sglang-multi-graph-check", "sglang-prod-incident-triage", "sglang-runtime-context", "speculative-naming", "write-sglang-test"],
-    "python/sglang/multimodal_gen/.agents/skills": ["sglang-diffusion-add-model", "sglang-diffusion-benchmark-profile", "sglang-diffusion-cache-dit", "sglang-diffusion-modelopt-quant", "sglang-diffusion-performance"]
+    "python/sglang/multimodal_gen/.agents/skills": ["add-diffusion-model", "sglang-diffusion-benchmark-profile", "sglang-diffusion-cache-dit", "sglang-diffusion-modelopt-quant", "sglang-diffusion-performance"]
   }
 }
