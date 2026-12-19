@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.21.3",
-  "version": "0.21.3",
-  "hash": "J6018Vq7z55BcNfd7Q1lu9BRgFnws06/Z/cPJXGJwJ0=",
+  "rev": "refs/tags/v0.22.0",
+  "version": "0.22.0",
+  "hash": "rxDPcKRqe2V4x6vGrDg48OzFOJILDODG1/CqVZnyWBU=",
   "paths": {
-    "packages/core/skills": ["agents-python-tools", "ast-grep", "deep-research", "doctor", "github-triage", "hyperplan", "init-deep", "lsp-guide", "markitdown-converter", "officecli", "parallel-execution", "playwright-web-scraping", "pre-publish-review", "privilege-escalation", "refactor", "remove-ai-slops", "remove-deadcode", "tech-debt-audit", "work-with-pr"]
+    "packages/core/skill-overrides": ["using-superpowers"],
+    "packages/core/skills": ["agents-python-tools", "ast-grep", "deep-research", "github-triage", "hyperplan", "init-deep", "markitdown-converter", "officecli", "playwright-web-scraping", "pre-publish-review", "privilege-escalation", "refactor", "remove-ai-slops", "remove-deadcode", "tech-debt-audit", "work-with-pr"]
   }
 }
