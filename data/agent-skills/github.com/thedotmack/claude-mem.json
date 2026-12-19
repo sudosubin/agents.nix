@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v17.14.1",
-  "version": "17.14.1",
-  "hash": "mDl78DaCwrS+WDSc2I+I2LRaLtU5V0Y4PTCajR0PdUk=",
+  "rev": "refs/tags/v17.15.0",
+  "version": "17.15.0",
+  "hash": "nem3S/wtd9anXpZ/3DF12oA4XnDjAS9Aux4ku8tCops=",
   "paths": {
     "": ["openclaw"],
     ".claude/skills": ["community-sweep"],
@@ -9,6 +9,7 @@
     "claude-mem-grok-bot/skills": ["host-observer"],
     "cowork/skills": ["mem-setup"],
     "integrations/eve/template/.agents/skills": ["dashboard-chat-best-practices", "eve-chat-template-eve"],
+    "integrations/goose-plugin/skills": ["memory"],
     "plugin/skills": ["babysit", "backup-setup", "build-and-release", "ccs-align", "childhood", "cloud-sync", "codex-setup", "design-is", "do", "gbrain", "handoff", "how-it-works", "knowledge-agent", "learn-codebase", "make-plan", "mode-creator", "oh-my-issues", "owner-goals", "pathfinder", "release", "request-progress", "screenpipe", "set-mode", "smart-explore", "standup", "timeline-report", "version-bump", "weekly-digests", "what-the", "wowerpoint"]
   }
 }
