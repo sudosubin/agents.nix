@@ -1,0 +1,13 @@
+{
+  "rev": "1c6acb530398aa4bef2345db95871633d59a1716",
+  "version": "0-unstable-2026-12-19",
+  "hash": "662knTJLYeR5md3M3fY1AC+PoNJwjKJEzpVdw1llf80=",
+  "paths": {
+    ".agents/archive": ["merge-pr-v1", "prepare-pr-v1", "review-pr-v1"],
+    ".agents/skills": ["merge-pr", "mintlify", "prepare-pr", "review-pr"],
+    "extensions": ["lobster"],
+    "extensions/feishu/skills": ["feishu-doc", "feishu-drive", "feishu-perm", "feishu-wiki"],
+    "extensions/open-prose/skills": ["prose"],
+    "skills": ["1password", "apple-notes", "apple-reminders", "bear-notes", "blogwatcher", "blucli", "bluebubbles", "camsnap", "canvas", "clawhub", "coding-agent", "discord", "eightctl", "food-order", "gemini", "gifgrep", "github", "gog", "goplaces", "healthcheck", "himalaya", "imsg", "mcporter", "model-usage", "nano-banana-pro", "nano-pdf", "notion", "obsidian", "openai-image-gen", "openai-whisper", "openai-whisper-api", "openhue", "oracle", "ordercli", "peekaboo", "sag", "session-logs", "sherpa-onnx-tts", "skill-creator", "slack", "songsee", "sonoscli", "spotify-player", "summarize", "things-mac", "tmux", "trello", "video-frames", "voice-call", "wacli", "weather"]
+  }
+}
