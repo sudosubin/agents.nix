@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.2.396",
-  "version": "0.2.396",
-  "hash": "WOzFyXzTbj6amtB6pQACzYPQzaLmXPPlXDlNR0x8TfY=",
+  "rev": "refs/tags/v0.2.403",
+  "version": "0.2.403",
+  "hash": "H2UjrqDR4H7/BKqD07BtEK8J8Q/63fA9V2ZVTZPT5bs=",
   "paths": {
-    ".agents/skills": ["feature-qc", "kernel-lens"],
+    ".agents/skills": ["design-contributor", "feature-qc", "kernel-lens"],
     "packages/bim-plugin/skills": ["mutinybim", "mutinybim-calcs", "mutinybim-coordination", "mutinybim-drafting", "mutinybim-ducts-pipes", "mutinybim-electrical", "mutinybim-groups-phases", "mutinybim-model", "mutinybim-parts", "mutinybim-plumbing", "mutinybim-schedules", "mutinybim-views-sheets"],
-    "plugins/mutinybim-review/skills": ["mutinybim-feature-qc", "mutinybim-kernel-lens"]
+    "plugins/mutinybim-review/skills": ["mutinybim-design-contributor", "mutinybim-feature-qc", "mutinybim-kernel-lens"]
   }
 }
