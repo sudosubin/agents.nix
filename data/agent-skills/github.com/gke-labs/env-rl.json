@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v0.3.0",
+  "version": "0.3.0",
+  "hash": "mOnu+k7v3OZ5uSOhpyzQqZ4d6UpGyoYSSZtnbrG+88s=",
+  "paths": {
+    "": ["benchmarking"],
+    ".agents/skills": ["create-release", "extend-env-surface", "maintain-docs"],
+    "benchmarking": ["swebench"],
+    "benchmarking/swebench": ["r2e-swebench"]
+  }
+}
