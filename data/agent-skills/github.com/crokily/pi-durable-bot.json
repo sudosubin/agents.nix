@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.9.8",
-  "version": "0.9.8",
-  "hash": "GxZYKiq8EBAcb3fxwHB0o1PxOYo3CEFFjQ/fj3IemEQ=",
+  "rev": "refs/tags/v0.9.9",
+  "version": "0.9.9",
+  "hash": "zCTR7P9bTnVrKq96CWdVEW0R0hRnzRjHMp+ps636MLQ=",
   "paths": {
+    ".agents/skills": ["verify-pots"],
     "pi-package/skills": ["pots-setup"],
     "skills": ["desktop-page", "discord-channel", "email-channel", "feishu-channel", "pages", "slack-channel", "teams-channel", "telegram-channel", "wechat-channel", "whatsapp-channel"]
   }
