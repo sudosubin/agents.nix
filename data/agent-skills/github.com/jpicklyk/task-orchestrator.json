@@ -1,9 +1,11 @@
 {
-  "rev": "refs/tags/v4.0.2",
-  "version": "4.0.2",
-  "hash": "SGGee4vKKjKOgtTuv/8SPlruCjrIt6GdM9o10EqBvgM=",
+  "rev": "refs/tags/v5.0.0",
+  "version": "5.0.0",
+  "hash": "zbNGWt1Pa+X+ItCXmWtDgyjoQCozSkqTLOaoYdeAO14=",
   "paths": {
-    ".claude/skills": ["add-component", "api-compat-review", "feature-implementation", "implement", "migration-review", "perf-review", "plugin-impact-review", "prepare-release", "review-quality", "spec-quality", "test-author"],
-    "claude-plugins/task-orchestrator/skills": ["adopt-project-scope", "batch-complete", "configure-server", "create-item", "dependency-manager", "director", "init", "manage-schemas", "model-effort", "orchestrate", "post-plan-workflow", "pre-plan-workflow", "quick-start", "ralph", "review-proposals", "run-wave", "schema-workflow", "session-retrospective", "status-progression", "work-summary"]
+    ".claude/skills": ["add-component", "api-compat-review", "contract-change-sweep", "implement", "migration-review", "perf-review", "plugin-impact-review", "prepare-release", "repo-architecture", "review-quality", "spec-quality", "test-author"],
+    "claude-plugins/stage-kernel/skills": ["stage-kernel"],
+    "claude-plugins/task-orchestrator-engineering/skills": ["decomposing-work", "defining-project-terms", "designing-modules", "feature-review", "implementation-standards", "planning-standards", "review-method", "self-review", "test-authoring", "writing-documentation", "writing-pull-requests"],
+    "claude-plugins/task-orchestrator/skills": ["accept", "adopt-project-scope", "audit", "auditing-codebase", "auditing-documentation", "batch-complete", "breakdown", "configure-server", "create-item", "dependency-manager", "director", "init", "learn", "manage-schemas", "model-effort", "orchestrate", "post-merge-cleanup", "post-plan-workflow", "pre-plan-workflow", "ralph", "review-proposals", "review-retrospectives", "run-audit", "run-wave", "schema-workflow", "session-retrospective", "shape", "start", "status-progression", "tune", "work-summary"]
   }
 }
