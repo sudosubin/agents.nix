@@ -1,13 +1,11 @@
 {
-  "rev": "07e7dbcbdc9e84ba8412eb0bc851dc19580e4a88",
+  "rev": "2d7b29c3bc5d2d08782faa599e94a395069b5d4b",
   "version": "0-unstable-2026-12-19",
-  "hash": "K3CeB/oLLunTw6rm0Or6IQ1jG23kL//u+/hVJGqQUSU=",
+  "hash": "wYwqWCIS6u3Mgw9oTnOdESzoIuvBnZfqzVcS6bLo8EY=",
   "paths": {
     ".agents/skills": ["bump-core-req", "claude-harness-canary", "commit", "docs-drift", "downstream-impact", "fleet-release", "pipeline-digest", "pre-release-review", "pricing-refresh", "release", "release-status", "routine-test-ping", "stale-proposals", "test-run"],
     "plugins/hermitd-dev/skills": ["diagnosing-bugs", "domain-brainstorm", "resolving-merge-conflicts"],
     "plugins/hermitd-feed/skills": ["add-source", "deep-dive", "feed-brief", "source-health", "source-scout", "story-arcs", "weekly-digest"],
-    "plugins/hermitd-fitness/skills": ["activity-deep-dive", "capture-activity-rpe", "fitness-brief", "monday-planning", "set-rpe", "weekly-coaching-patterns", "weekly-load-review"],
-    "plugins/hermitd-homeassistant/skills": ["ha-analyze-patterns", "ha-apply-change", "ha-apply-update", "ha-automation-diff", "ha-automation-explorer", "ha-build-automation", "ha-delete-config", "ha-evening-brief", "ha-house-status", "ha-integration-health", "ha-morning-brief", "ha-presence-report", "ha-refresh-context", "ha-safety-audit", "ha-setup-house", "ha-snapshot-restore", "ha-update-check"],
     "plugins/hermitd-laravel-forge/skills": ["forge-deploy", "forge-failed-deploys", "forge-logs", "forge-servers", "forge-sites"],
     "plugins/hermitd-scribe/skills": ["hermit-scribe"],
     "plugins/hermitd/skills": ["about-hermitd", "brief", "browser", "capability-brainstorm", "channel-access", "channel-responder", "channel-setup", "chat-commands", "cost-reflect", "docker-customize", "docker-security", "docker-setup", "dream", "hatch", "heartbeat", "hermit-audit", "hermit-dashboard-design", "hermit-doctor", "hermit-evolve", "hermit-restart", "hermit-routines", "hermit-settings", "hermit-update", "import-agent", "later", "make-me-proactive", "monitor-activate", "proposal-create", "rc-gate", "recall", "reflect", "relogin", "resident-start", "role-review", "spawn-session", "task", "task-decide", "voice-notes", "watch", "watch-activate", "weekly-review", "when-done-switch-to"]
