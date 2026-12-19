@@ -1,8 +1,9 @@
 {
-  "rev": "8b5160ee61300f57b6c1483ef6538da97b736f68",
-  "version": "0-unstable-2026-12-17",
-  "hash": "7qwdvqYnvM6XDSAbY0YSUn9/uUYAlNPbV7UgNjtB4Hk=",
+  "rev": "888e2e409cbdf2047f6cb2e8a72f7d3f1d3d2c30",
+  "version": "0-unstable-2026-12-19",
+  "hash": "bSF05UoT2LaIEBdzgKvnsY1VwNRabbjpSiq3dAbXWOU=",
   "paths": {
+    "plugins/companion/skills": ["companion"],
     "plugins/live-rules/skills": ["add-rule", "audit-rules"],
     "plugins/observability/skills": ["usage-report"],
     "plugins/quartermaster/skills": ["apply", "insights", "inspect", "outfit", "report", "resupply", "review", "setup"],
