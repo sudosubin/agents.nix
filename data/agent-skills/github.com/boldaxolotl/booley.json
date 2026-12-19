@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.5.1",
-  "version": "0.5.1",
-  "hash": "YKcaw4gcMPt68FwelqfrQEMG5v+ijPXhX7JpLMSxj1Q=",
+  "rev": "refs/tags/v0.6.0",
+  "version": "0.6.0",
+  "hash": "VvDDPcR8J0lYDh0fq4U0QYLVAY8WD8xlX/eqbFmuVMI=",
   "paths": {
     "qa": ["booley-add-to-qa", "booley-gui-check", "booley-qa-run", "booley-qa-triage"],
-    "src/booley/data/skills": ["booley-feedback", "booley-heal", "booley-setup"]
+    "src/booley/data/skills": ["booley-feedback", "booley-heal", "booley-reviewed-commit", "booley-setup"]
   }
 }
