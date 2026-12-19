@@ -3732,7 +3732,7 @@
   "github:olgasafonova/mediawiki-mcp-server": {"via": ["marketplace-crawl"]},
   "github:oliver-kriska/claude-elixir-phoenix": {"via": ["github-topics", "marketplace-crawl"]},
   "github:oliver-zehentleitner/keep-the-why": {"via": ["marketplace-crawl"]},
-  "github:ollama/ollama-claude-mod": {"via": ["marketplace-crawl"]},
+  "github:ollama/ollama-claude-code": {"via": ["marketplace-crawl"], "was": ["github:ollama/ollama-claude-mod"]},
   "github:ollygarden/opentelemetry-agent-skills": {"via": ["marketplace-crawl"]},
   "github:olsenbrands/fable-foreman": {"via": ["marketplace-crawl"]},
   "github:olucasaguilar/pii-tokens": {"via": ["github-topics"]},
