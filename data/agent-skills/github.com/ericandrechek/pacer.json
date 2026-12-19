@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.9.22",
-  "version": "0.9.22",
-  "hash": "beXHjS5rmBvYbqLg+cK3Hc9mMR/Nn+15rxD2KYOUKTQ=",
+  "rev": "refs/tags/v0.9.23",
+  "version": "0.9.23",
+  "hash": "+w1uUiFZ3Vw3Zqv3O3fo6XN+vOeEDiBjF6VjthxzxaU=",
   "paths": {
     ".claude/skills": ["account-rotation", "pacer-owner", "ship"],
-    "Skills": ["pacer"]
+    "core/plugins/claude-agents/skills": ["pacer"]
   }
 }
