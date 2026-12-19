@@ -1,11 +1,9 @@
 {
-  "rev": "refs/tags/v0.15.0",
-  "version": "0.15.0",
-  "hash": "96YLZbwbNVR/82XOCfciYyxDjudX2eB/H+Jo+07Zwyg=",
+  "rev": "refs/tags/v0.16.0",
+  "version": "0.16.0",
+  "hash": "+f2RgkEMch1GPvzNaCDCU6212McLPOknaRP5FMLqwlE=",
   "paths": {
-    "plugin": [
-      "la",
-      "trmv"
-    ]
+    "conformance/la/cases/doctor-plugin-invalid-utf8/repo": ["plugin"],
+    "plugin": ["la", "trmv"]
   }
 }
