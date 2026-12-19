@@ -1,13 +1,14 @@
 {
-  "rev": "41f081176c6d5c500b8c09583aad8ee65e268b6d",
-  "version": "0-unstable-2026-12-15",
-  "hash": "mmKrDniRo0GYNKu92hiLYveIJGJBVMgv0KEzGtonYYQ=",
+  "rev": "81ad008cd39a5a28affdbec8fb6512b05d7f729a",
+  "version": "0-unstable-2026-12-19",
+  "hash": "HyNNaroooY7OEsQN3RsLHn9btoxWFwBWFFd0hUc+fGA=",
   "paths": {
     ".agents/skills": ["scaffold-plugin"],
     "plugins/trogonstack-ask/skills": ["ask-question", "socratic-tutor"],
     "plugins/trogonstack-concurrency/skills": ["concurrency-find-toctou"],
     "plugins/trogonstack-datadog/skills": ["datadog-check-metric-cost", "datadog-design-dashboard"],
     "plugins/trogonstack-diataxis/skills": ["diataxis-gen-readme", "diataxis-organize-docs", "diataxis-write-docs"],
+    "plugins/trogonstack-discovery/skills": ["discover-business-problem", "discover-business-rules", "discover-constraints", "discover-current-state", "discover-stakeholders", "discover-success-metrics"],
     "plugins/trogonstack-eda/skills": ["eda-bound-process-lifetime", "event-definition"],
     "plugins/trogonstack-elixir/skills": ["elixir-design-genserver"],
     "plugins/trogonstack-engineering/skills": ["design-value-objects", "engineering-place-guardrails", "make-impossible-states-unrepresentable", "parse-dont-validate", "run-controlled-experiments"],
