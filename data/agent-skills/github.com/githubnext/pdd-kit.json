@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/0.0.12",
-  "version": "0.0.12",
-  "hash": "N0i6ev9xdA+maZlmvvDBjI6dT7qE0QK6h+3UsBqCEz4=",
+  "rev": "refs/tags/0.0.13",
+  "version": "0.0.13",
+  "hash": "AykIKNlw4FBOTzam8QcoNN+511cxFJOWC6aUkZyYZ1Y=",
   "paths": {
     "apps/claude-code-plugin/.plugin-root/skills": ["create-plan-artifact", "fstar-coder", "fstarverifier", "krmlextraction", "lean-mwe", "lean-proof", "lean4", "lemmascript-typescript", "pal-proving", "pdd-kit-manual", "pdd-plan", "pdd-prove", "pdd-setup", "pdd-ship", "pdd-voice", "pl-research", "proofdebugging", "pulse-c", "pulse-csharp", "smtprofiling", "specreview", "tla", "verus"],
-    "apps/codex/.plugin-root/skills": ["pdd-status"]
+    "apps/codex/.plugin-root/skills": ["pdd-graph", "pdd-status"]
   }
 }
