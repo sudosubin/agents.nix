@@ -1,0 +1,15 @@
+{
+  "rev": "refs/tags/v2.5.0",
+  "version": "2.5.0",
+  "hash": "+1xk7FPYye0FudyxFz3XXgOvV2Zt9IejfAPWs2EPKIU=",
+  "paths": {
+    "plugins/researchzy-clinical/skills": ["researchzy-case-report", "researchzy-diagnostic-accuracy", "researchzy-protocol", "researchzy-registry-check", "researchzy-reporting-checklist", "researchzy-survival"],
+    "plugins/researchzy-evidence/skills": ["researchzy-meta-analysis", "researchzy-risk-of-bias", "researchzy-systematic-review"],
+    "plugins/researchzy-language/skills": ["researchzy-polish", "researchzy-translate"],
+    "plugins/researchzy-manuscript/skills": ["researchzy-causal-inference", "researchzy-data-availability", "researchzy-figures", "researchzy-grants", "researchzy-latex", "researchzy-paper-review", "researchzy-rebuttal", "researchzy-reference-check", "researchzy-slides", "researchzy-statistics", "researchzy-stats-review", "researchzy-submission", "researchzy-writing"],
+    "plugins/researchzy-reading/skills": ["researchzy-deep-read", "researchzy-download", "researchzy-paper-card"],
+    "plugins/researchzy-social/skills": ["researchzy-path-models", "researchzy-psychometrics", "researchzy-qualitative", "researchzy-survey", "researchzy-text-as-data"],
+    "plugins/researchzy-thesis/skills": ["researchzy-defense", "researchzy-thesis-audit", "researchzy-thesis-build", "researchzy-thesis-proposal"],
+    "plugins/researchzy/skills": ["researchzy", "researchzy-citation-finder", "researchzy-find-journal", "researchzy-ideas", "researchzy-literature-review"]
+  }
+}
