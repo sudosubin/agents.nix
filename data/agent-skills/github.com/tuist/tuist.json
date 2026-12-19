@@ -1,11 +1,12 @@
 {
-  "rev": "refs/tags/4.220.1",
-  "version": "4.220.1",
-  "hash": "DB+dOjWou1FXO/cxpKBgjWtCHQayFFm4eM77NY/lKU4=",
+  "rev": "3f09402c75fb6a8cb75aa47c69d93da757eb1048",
+  "version": "0-unstable-2026-12-19",
+  "hash": "0EhiR+GI6IrTNiAKlY53kq/NFtb4Y3btsL2F8Op7Wmo=",
   "paths": {
     ".blick/skills": ["tuist-elixir-review", "tuist-swift-review"],
     "infra/sandbox-image/agent-home/skills": ["verifying-work-with-tuist"],
-    "luft/.agents/skills": ["breaking-gpui-layouts", "designing-gpui-interfaces", "polishing-gpui-interactions", "reviewing-gpui-motion", "stabilizing-gpui-layout"],
+    "luft/.agents/skills": ["breaking-gpui-layouts", "designing-apple-interfaces", "designing-gpui-interfaces", "polishing-gpui-interactions", "reviewing-gpui-motion", "stabilizing-gpui-layout", "writing-swiftui-code"],
+    "rex/skills": ["tuist-rex"],
     "skills/skills": ["analyze-selective-testing", "compare-builds", "compare-bundles", "compare-cache-runs", "compare-generations", "compare-gradle-builds", "compare-test-case", "compare-test-runs", "debug-generated-project", "fix-flaky-tests", "generated-projects", "migrate"]
   }
 }
