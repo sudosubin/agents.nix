@@ -1,8 +1,9 @@
 {
-  "rev": "bc32a1d33445cc30911a70b52d131ac4f0935743",
-  "version": "0-unstable-2026-12-18",
-  "hash": "R77tnQFHkcoZj23o/LRisxikt3AuCLkUzvqXaHEOSdQ=",
+  "rev": "3f3e69c3c2161badfbf755f562f11fbbf1cdb006",
+  "version": "0-unstable-2026-12-19",
+  "hash": "AkOJAdnvYNKdfUw2ezfFyl8zsjrwIPMbIRiV7md+s2Y=",
   "paths": {
-    ".agents/skills": ["arxiv", "coax-pitfalls", "desktop-ship-verify", "effect", "psionic-code-tbench-hillclimb", "session-handoff", "tear", "transcript-hillclimb", "ui-sdk"]
+    ".agents/skills": ["arxiv", "coax-pitfalls", "desktop-ship-verify", "effect", "psionic-code-tbench-hillclimb", "psionic-inference-hillclimb", "session-handoff", "tear", "transcript-hillclimb", "ui-sdk"],
+    "packages/trace-seller/skills": ["sell-traces"]
   }
 }
