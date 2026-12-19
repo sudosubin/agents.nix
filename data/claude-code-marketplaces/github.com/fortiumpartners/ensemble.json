@@ -1,11 +1,11 @@
 {
-  "rev": "3fe9e0151d07a20b2788fbe3ebdc1b8edbe4a2be",
-  "version": "6.9.2-unstable-2026-09-13",
-  "hash": "BcX+30OJn4oJI+zZaN5SK3EEWsyWzjJEKAdv6RkubIw=",
+  "rev": "4437bc599c90e238dccc9291cd7820b9930b407c",
+  "version": "6.9.2-unstable-2026-12-19",
+  "hash": "/7vZkFuupe44yACnK06llrPd7I+cjGUFaQqyLuI1Gqo=",
   "paths": {
     "": ["ensemble"]
   },
   "plugins": {
-    "ensemble": ["packages/blazor", "packages/core", "packages/development", "packages/e2e-testing", "packages/exunit", "packages/full", "packages/git", "packages/infrastructure", "packages/jest", "packages/metrics", "packages/nestjs", "packages/pane-viewer", "packages/phoenix", "packages/product", "packages/pytest", "packages/quality", "packages/rails", "packages/react", "packages/rspec", "packages/task-progress-pane", "packages/xunit"]
+    "ensemble": ["packages/ai", "packages/assessment", "packages/blazor", "packages/codex", "packages/core", "packages/development", "packages/dotnet", "packages/e2e-testing", "packages/exunit", "packages/full", "packages/git", "packages/guards", "packages/infrastructure", "packages/jest", "packages/lifecycle-claude", "packages/nestjs", "packages/opencode", "packages/permitter", "packages/phoenix", "packages/pi", "packages/product", "packages/pytest", "packages/quality", "packages/rails", "packages/react", "packages/reqnroll", "packages/rspec", "packages/telemetry", "packages/xunit"]
   }
 }
