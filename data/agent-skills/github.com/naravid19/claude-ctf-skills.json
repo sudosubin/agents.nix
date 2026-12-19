@@ -1,0 +1,9 @@
+{
+  "rev": "refs/tags/v1.4.0",
+  "version": "1.4.0",
+  "hash": "4TEU0GvBYyBHv40FwoMoQl2lmV6wXVq7vkDuuK+e6p4=",
+  "paths": {
+    ".agents/skills": ["sync-upstream", "verify-ctf-skills"],
+    "skills": ["ctf-ai-ml", "ctf-crypto", "ctf-forensics", "ctf-malware", "ctf-misc", "ctf-osint", "ctf-pwn", "ctf-reverse", "ctf-similar-search", "ctf-web", "ctf-writeup", "solve-challenge"]
+  }
+}
