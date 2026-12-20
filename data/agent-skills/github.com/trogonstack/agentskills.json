@@ -1,7 +1,7 @@
 {
-  "rev": "81ad008cd39a5a28affdbec8fb6512b05d7f729a",
-  "version": "0-unstable-2026-12-19",
-  "hash": "HyNNaroooY7OEsQN3RsLHn9btoxWFwBWFFd0hUc+fGA=",
+  "rev": "094074dce6264a1a3a5c3179b58440169052fb57",
+  "version": "0-unstable-2026-12-20",
+  "hash": "RzzH3tK8eTW/zXXLMKTDMaPRrtaDle3bwEDGt72nEGQ=",
   "paths": {
     ".agents/skills": ["scaffold-plugin"],
     "plugins/trogonstack-ask/skills": ["ask-question", "socratic-tutor"],
@@ -11,7 +11,7 @@
     "plugins/trogonstack-discovery/skills": ["discover-business-problem", "discover-business-rules", "discover-constraints", "discover-current-state", "discover-stakeholders", "discover-success-metrics"],
     "plugins/trogonstack-eda/skills": ["eda-bound-process-lifetime", "event-definition"],
     "plugins/trogonstack-elixir/skills": ["elixir-design-genserver"],
-    "plugins/trogonstack-engineering/skills": ["design-value-objects", "engineering-place-guardrails", "make-impossible-states-unrepresentable", "parse-dont-validate", "run-controlled-experiments"],
+    "plugins/trogonstack-engineering/skills": ["assess-change-impact", "design-value-objects", "engineering-place-guardrails", "make-impossible-states-unrepresentable", "parse-dont-validate", "run-controlled-experiments", "test-observable-behavior"],
     "plugins/trogonstack-eventmodeling/skills": ["eventmodeling-applying-conways-law", "eventmodeling-brainstorming-events", "eventmodeling-checking-completeness", "eventmodeling-designing-event-models", "eventmodeling-elaborating-scenarios", "eventmodeling-identifying-inputs", "eventmodeling-identifying-outputs", "eventmodeling-integrating-legacy-systems", "eventmodeling-optimizing-stream-design", "eventmodeling-orchestrating-event-modeling", "eventmodeling-plotting-events", "eventmodeling-slicing-event-models", "eventmodeling-storyboarding-events", "eventmodeling-translating-external-events", "eventmodeling-validating-event-models", "eventmodeling-validating-event-models-checklist"],
     "plugins/trogonstack-gh/skills": ["gh-enrich-pr-description"],
     "plugins/trogonstack-nats/skills": ["nats-design-subject"],
