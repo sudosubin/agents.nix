@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v0.19.1",
-  "version": "0.19.1",
-  "hash": "ACE0URPhBsd3JDKUKoX2hrkCNyUjYFyuG+QjDIwRJUI=",
+  "rev": "refs/tags/v0.20.0",
+  "version": "0.20.0",
+  "hash": "OlDziOs1QXeExfwbMTibTsje10E/MS2Yv1rNW+X4mIc=",
   "paths": {
     "docs/canary-package/skills": ["acr-canary"],
     "examples/complete/skills": ["review-change"],
+    "internal": ["cli"],
     "skills": ["change-manifest-format", "draft-project-issue", "run-contribution-gates", "write-project-docs"]
   }
 }
