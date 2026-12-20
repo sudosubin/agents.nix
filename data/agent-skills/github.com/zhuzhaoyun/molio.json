@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.4.11",
-  "version": "0.4.11",
-  "hash": "zp+Z3FunkT5wId/45OXqEaSh+h26ZohK9rRIZ0WeLlE=",
+  "rev": "refs/tags/v0.4.12",
+  "version": "0.4.12",
+  "hash": "sNHBiNrX2/3UFhi66TAZfg3KTrc4xOv5vV+wRQQUAXc=",
   "paths": {
     "apps/cli/codex/skills": ["molio-kb"],
-    "apps/daemon/src/tools/skills": ["docling", "molio-doctor", "quiz-generate", "quiz-repractice", "remotion", "rule-sandbox", "tutor", "wechat-article-extractor", "wiki-build", "wiki-ingest", "wiki-lint", "wiki-query", "wiki-save"]
+    "apps/daemon/src/tools/skills": ["docling", "molio-doc", "molio-doctor", "quiz-generate", "quiz-repractice", "remotion", "rule-sandbox", "tutor", "wechat-article-extractor", "wiki-build", "wiki-ingest", "wiki-lint", "wiki-query", "wiki-save"]
   }
 }
