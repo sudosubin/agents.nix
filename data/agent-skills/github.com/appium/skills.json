@@ -1,8 +1,13 @@
 {
-  "rev": "0d71d52d6032b5753436a1a4b9280d8529279a11",
-  "version": "0-unstable-2026-12-19",
-  "hash": "84PJsvq6VkHiQo5kMFcR4NVwGwA59KFsN4VaDIuLh+0=",
+  "rev": "54a7170aa27a104f23fa4e364b8093fa607bbb39",
+  "version": "0-unstable-2026-12-20",
+  "hash": "V+56CbQl0nYFHm4+9hbdhF48nMyoXio75jZTrcRLB5Y=",
   "paths": {
-    "skills": ["android-cli", "appium-troubleshooting", "prepare-development-environment", "setup", "setup-chromium", "setup-espresso", "setup-gecko", "setup-mac2", "setup-safari", "setup-uiautomator2", "setup-wincore", "setup-xcuitest", "xcuitest-real-device-config"]
+    "skills": ["setup"],
+    "skills/configuration": ["xcuitest-real-device-config"],
+    "skills/development": ["prepare-development-environment"],
+    "skills/setup/drivers": ["setup-chromium", "setup-espresso", "setup-flutter", "setup-gecko", "setup-mac2", "setup-safari", "setup-uiautomator2", "setup-wincore", "setup-xcuitest"],
+    "skills/troubleshooting": ["appium-troubleshooting"],
+    "skills/utilities": ["android-cli"]
   }
 }
