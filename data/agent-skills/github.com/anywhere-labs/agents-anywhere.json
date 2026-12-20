@@ -1,9 +1,12 @@
 {
-  "rev": "refs/tags/v2.2.0",
-  "version": "2.2.0",
-  "hash": "yZ+/3FpR3d6sFvnQCwCr/AhNh6nuP7oe6l2v06qgBFA=",
+  "rev": "refs/tags/v3.0.0",
+  "version": "3.0.0",
+  "hash": "YS+VrR83eo5Ekh8YIZ50ubwHnsQm6Wmz4IkZiej3b6s=",
   "paths": {
     "": ["python-engineering-guidelines"],
-    ".agents/skills": ["migrate-radix-to-base", "shadcn"]
+    ".agents/skills": ["apple-ux-writing", "meshcall", "migrate-radix-to-base", "shadcn"],
+    "orches-cli/internal/skill": ["assets"],
+    "skills": ["agents-anywhere"],
+    "web-v3/.agents/skills": ["anywhere-ui"]
   }
 }
