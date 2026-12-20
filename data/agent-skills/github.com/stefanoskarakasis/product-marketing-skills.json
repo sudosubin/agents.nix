@@ -1,13 +1,17 @@
 {
-  "rev": "refs/tags/v2.5.0",
-  "version": "2.5.0",
-  "hash": "mjtSz80hy40yYN9kwb9zqa80/vgTc7NEpLiUpeuOt5k=",
+  "rev": "refs/tags/v1.24.0",
+  "version": "1.24.0",
+  "hash": "Kv4Lmv4ErqQxvjxQTqXKFOnJN1ewJPoNf2M5wHuJlqI=",
   "paths": {
     "": ["product-marketing-context"],
+    "pmm-competitive-intelligence/skills": ["comparison-page-brief", "competitive-battlecard", "competitive-briefing", "competitive-profile", "competitor-deep-dive", "industry-newsletter", "market-command-matrix", "media-monitoring", "weekly-competitive-updates"],
     "pmm-execution/skills": ["experiment-doc", "interview-summary", "pmm-okrs", "prd", "pre-mortem", "prioritization-frameworks", "retro", "stakeholder-maps"],
-    "pmm-go-to-market/skills": ["beachhead-segment", "go-to-market-strategy", "workflow-orchestrator"],
-    "pmm-meta": ["meta-learn", "meta-review", "meta-verify"],
-    "pmm-positioning/skills": ["positioning-messaging"],
+    "pmm-go-to-market/skills": ["beachhead-segment", "go-to-market-strategy", "gtm-motions", "workflow-orchestrator"],
+    "pmm-growth/skills": ["customer-stories", "experiment-ideas", "pmm-metrics", "positioning-ideas", "value-prop-statements"],
+    "pmm-intelligence/skills": ["signal-monitor"],
+    "pmm-meta/skills": ["meta-learn", "meta-review", "meta-synthesis", "meta-verify"],
+    "pmm-positioning/skills": ["alternatives-map", "brand-voice", "buyer-personas", "ideal-customer-profile", "market-context", "message-house", "positioning-messaging", "product-messaging-playbook", "proof-points"],
+    "pmm-sales/skills": ["customer-context", "deal-review", "discovery-call-prep", "discovery-call-scoring", "objection-handling", "pipeline-digest", "prospect-research", "sales-collateral", "sales-research-digest"],
     "pmm-toolkit/skills": ["gaccs-brief", "pmm-resume", "privacy-policy", "writing-assistant"]
   }
 }
