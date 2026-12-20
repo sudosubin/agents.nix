@@ -1,13 +1,15 @@
 {
-  "rev": "54a7170aa27a104f23fa4e364b8093fa607bbb39",
+  "rev": "8e5b3ffbc026b9965d5a10182b13b32429114330",
   "version": "0-unstable-2026-12-20",
-  "hash": "V+56CbQl0nYFHm4+9hbdhF48nMyoXio75jZTrcRLB5Y=",
+  "hash": "ORS44ROqcSPjW+UliXjDZ95+ZUBK5LGtoeQ0+C8LMT4=",
   "paths": {
     "skills": ["setup"],
+    "skills/automation": ["appium-automation", "appium-inspect", "appium-session-validation"],
     "skills/configuration": ["xcuitest-real-device-config"],
     "skills/development": ["prepare-development-environment"],
     "skills/setup/drivers": ["setup-chromium", "setup-espresso", "setup-flutter", "setup-gecko", "setup-mac2", "setup-safari", "setup-uiautomator2", "setup-wincore", "setup-xcuitest"],
-    "skills/troubleshooting": ["appium-troubleshooting"],
-    "skills/utilities": ["android-cli"]
+    "skills/setup/integrations": ["setup-appium-mcp"],
+    "skills/troubleshooting": ["appium-flaky-test-analysis", "appium-log-analysis", "appium-troubleshooting"],
+    "skills/utilities": ["android-cli", "appium-app-inspection"]
   }
 }
