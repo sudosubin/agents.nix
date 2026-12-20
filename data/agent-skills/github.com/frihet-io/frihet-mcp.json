@@ -1,9 +1,11 @@
 {
-  "rev": "refs/tags/v1.17.0",
-  "version": "1.17.0",
-  "hash": "62UKr6y2oRDGqNJZKgx7c9RQ6i0NH1oUvRTsInt0qBg=",
+  "rev": "refs/tags/v3.1.1",
+  "version": "3.1.1",
+  "hash": "FZ5gb6dRyzIVHJOL39c5vrzWVLtZME0TkeZodsS21Fc=",
   "paths": {
     "": ["skill"],
-    "skills": ["frihet-mcp"]
+    "marketplace/openai-1.0.5/skills": ["monthly-billing-and-codex", "receivables-and-collections"],
+    "marketplace/openai/skills": ["clients-crm", "expenses-and-vendors", "frihet-workspace", "invoices-and-quotes"],
+    "skills": ["clientes", "cobros", "documentos", "frihet-mcp", "gastos", "operaciones", "revision-mensual", "tesoreria"]
   }
 }
