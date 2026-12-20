@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.7.3",
-  "version": "0.7.3",
-  "hash": "fmIc48S+k6hYpyMCv92xEuenJ+6rb8yt82b0PO/dYUs=",
+  "rev": "refs/tags/v0.8.0",
+  "version": "0.8.0",
+  "hash": "8pPBPPWrQa4uod0v/DF86yNwplYAxpqlquTZR2HEZ+g=",
   "paths": {
-    ".opencode/skills": ["verify-exit-precedence", "verify-orca-paper", "verify-raydium-live", "verify-raydium-paper", "verify-settlement-composition", "verify-stale-read-guard"],
+    ".opencode/skills": ["verify-cooldown-breaker", "verify-exit-precedence", "verify-orca-paper", "verify-positions-risk", "verify-proposals", "verify-raydium-live", "verify-raydium-paper", "verify-settlement-composition", "verify-stale-read-guard"],
     "skills": ["prism", "prism-maintain"]
   }
 }
