@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v0.13.0",
-  "version": "0.13.0",
-  "hash": "TZIjPWHhmVUX9tlTzgefcKDcCPJwicMt2xVmFmapS3w=",
+  "rev": "refs/tags/v0.14.0",
+  "version": "0.14.0",
+  "hash": "87kVDjMI9ZOoDub1qZyYU1GdQkCZuGY2LULgfKmwgrg=",
   "paths": {
     ".claude/skills": ["release"],
-    "skills": ["catchlight-model-from-illustration", "edit-catchlight-model", "film-with-catchlight-model"]
+    "crates/catchlight-editor-cli": ["skill"],
+    "skills": ["author-catchlight-character", "film-with-catchlight-model"]
   }
 }
