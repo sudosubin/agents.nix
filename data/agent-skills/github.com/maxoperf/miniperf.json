@@ -1,8 +1,9 @@
 {
-  "rev": "9c0d6058e3f828787023e2500acb9043781faad4",
-  "version": "0-unstable-2026-12-16",
-  "hash": "29EBf1UyTIB8eYa8LzrV8SF9lLZqTn3BXRoApcIqIck=",
+  "rev": "refs/tags/v0.1.4",
+  "version": "0.1.4",
+  "hash": "XJUeGcvnuMxrJdJ4491nlIEwIQHEMcORBwa/wk8zDso=",
   "paths": {
-    "": ["agent-skill"]
+    "": ["agent-skill"],
+    ".cursor/skills": ["miniperf-docs"]
   }
 }
