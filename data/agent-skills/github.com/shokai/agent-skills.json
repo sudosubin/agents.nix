@@ -1,7 +1,7 @@
 {
-  "rev": "f2a52cceab06099f2306ebde9e3c9ca573636684",
-  "version": "0-unstable-2026-12-11",
-  "hash": "NDDQ8z4rm0NxVJukCJ9qu68bOYrVDdRpTJFlQTLGakQ=",
+  "rev": "51e65b99bf4bdd13956862021cf7050943dfbaca",
+  "version": "0-unstable-2026-12-20",
+  "hash": "3vKrq4paoAJ36DgdYTPjsMPbFr/Tc+qob2P5Qwaqzd4=",
   "paths": {
     "plugins/codepatrol/skills": ["codepatrol", "codepatrol-autofix", "codepatrol-autofix-deploynote", "codepatrol-report", "codepatrol-setup", "codepatrol-sync-state", "codepatrol-triage"],
     "plugins/codex-consultation/skills": ["codex-consultation"],
@@ -11,6 +11,7 @@
     "plugins/library-update-review/skills": ["library-update-review"],
     "plugins/remote-claude-session/skills": ["remote-claude-session"],
     "plugins/sanity-review/skills": ["sanity-review"],
+    "plugins/security-news/skills": ["security-news", "security-news-report", "security-news-setup-routine"],
     "plugins/skill-usability-test/skills": ["skill-usability-test"],
     "plugins/software-factory-mode/skills": ["software-factory-mode-2026aki", "software-factory-mode-2026hashi"],
     "plugins/subagent-consultation/skills": ["subagent-consultation"],
