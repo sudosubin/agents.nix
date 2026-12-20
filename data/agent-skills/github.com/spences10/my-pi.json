@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/my-pi@0.10.2",
+  "version": "0.10.2",
+  "hash": "bH5WYkMxDSfeaYgCSW9N43MDgvxc7Nf/WxfmNqNSGas=",
+  "paths": {
+    ".agents/skills": ["pi-extension-development", "pi-observability-local-dev", "pi-package-sandbox-test", "pi-primitive-check", "pi-release-workflow", "pi-review-gated-delivery", "pi-validation-flow", "wiki0"],
+    "packages/pi-harness/skills": ["create-harness", "create-repeatable-task", "execute-harness", "review-harness", "review-session-trace"],
+    "packages/pi-tool-guidance/skills": ["my-pi-nopeek", "my-pi-omnisearch", "my-pi-sqlite"]
+  }
+}
