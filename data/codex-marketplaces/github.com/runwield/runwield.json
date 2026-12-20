@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v0.15.0",
-  "version": "0.15.0",
-  "hash": "ZgiV7bV/ZFmOnLxtSo2L/NMBoAGqMa91Ol0HqnTb7Bw=",
+  "rev": "refs/tags/v0.16.0",
+  "version": "0.16.0",
+  "hash": "vhGSYQi8WsRzVXssbnk/2j2L9tGDtZr7aNgJpQizO+A=",
   "paths": {
     "": ["runwield"]
   },
   "plugins": {
-    "runwield": ["src/attached/codex/plugin"]
+    "runwield": ["plugins/codex"]
   }
 }
