@@ -1,8 +1,10 @@
 {
-  "rev": "ed344329a6c5d70133cfa1e258517942ae377da7",
-  "version": "0-unstable-2026-12-18",
-  "hash": "VA0WkZyZrObcsgu02bVJ5xTZE9z6nIBVWd3Bo8TgSv4=",
+  "rev": "b94c900424d274e541a0dc06e91abdd2fbc8e9ab",
+  "version": "0-unstable-2026-12-20",
+  "hash": "NsCmjkm3WSwEDaM4NI5L+LXTJUxaTmUZYPOAbFNES5Q=",
   "paths": {
+    ".claude/skills": ["kaizen-update"],
+    "stow/host/renoir/.claude/skills": ["gemini"],
     "stow/shared/.claude/skills": ["aip", "codebase-audit", "dependabot-review", "gh-cli", "gh-pr", "git-commit", "github-repos", "golang-style", "neovim", "nvim-config", "nvim-plugin", "plan-loop", "pr-style", "proof", "self-review"]
   }
 }
