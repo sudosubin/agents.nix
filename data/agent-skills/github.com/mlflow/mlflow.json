@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v3.18.2",
-  "version": "3.18.2",
-  "hash": "C/k13QC1oioh5uP55bw7ZLkEicBGj/YPRrKtJA9mvKQ=",
+  "rev": "refs/tags/v3.19.0",
+  "version": "3.19.0",
+  "hash": "3umCoBm5fkcC//YfmqlFNdrNWlBqbEMEQ504r7KY3NY=",
   "paths": {
-    ".claude/skills": ["analyze-ci", "github-actions-style", "nightly", "python-style", "triage", "upload-media"],
+    ".claude/skills": ["analyze-ci", "create-verification", "feature-verify", "github-actions-style", "maintain-verification", "merge-check", "merge-risk", "nightly", "python-style", "repair", "resolve", "review", "triage", "upload-media"],
     "libs/typescript/integrations/claude-code/skills": ["setup", "status"]
   }
 }
