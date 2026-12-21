@@ -1,7 +1,7 @@
 {
-  "rev": "cb8b9088803d230ae173f9b1983881b8da0f292b",
+  "rev": "ba65075b6897a4552e5e48df4b160b136ee511c1",
   "version": "0-unstable-2026-12-21",
-  "hash": "QkQjUada/yOhq9MbHaxFFTgoeStQDl4abW2rOs15tAQ=",
+  "hash": "iFTsZJIz+uf0GAdhba/grll1AJNYcJf8JFPn2reSFz8=",
   "paths": {
     ".agents/skills": ["arxiv", "coax-pitfalls", "desktop-ship-verify", "effect", "psionic-code-tbench-hillclimb", "psionic-inference-hillclimb", "session-handoff", "tear", "transcript-hillclimb", "ui-sdk"],
     "apps/psionic-code/plugins/first-party/oa-containers/skills": ["container-ops"],
@@ -9,6 +9,13 @@
     "apps/psionic-code/plugins/first-party/oa-notebooks/skills": ["notebooks"],
     "apps/psionic-code/plugins/first-party/oa-pdf/skills": ["pdf-reader"],
     "apps/psionic-code/plugins/first-party/oa-scheduler/skills": ["scheduler"],
+    "apps/psionic-code/plugins/first-party/oa-sovereign/skills": ["sovereign-agents"],
+    "apps/psionic-code/plugins/reference/browser-cdp/skills": ["headless-cdp"],
+    "apps/psionic-code/plugins/reference/citation-graph-index/skills": ["citation-verification"],
+    "apps/psionic-code/plugins/reference/deep-research-x402/skills": ["deep-research-x402"],
+    "apps/psionic-code/plugins/reference/linear-github-ops/skills": ["eng-ops-triage"],
+    "apps/psionic-code/plugins/reference/omni-channel-bridge/skills": ["omni-channel-gateway"],
+    "apps/psionic-code/plugins/reference/postgres-k8s-ops/skills": ["postgres-k8s-sre"],
     "packages/trace-seller/skills": ["sell-traces"]
   }
 }
