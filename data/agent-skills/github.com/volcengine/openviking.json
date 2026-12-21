@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v0.5.9",
-  "version": "0.5.9",
-  "hash": "JamZDmOCB+lOy7H6LJxXhDY25UB1yMm/L9tZ8hNKFlo=",
+  "rev": "refs/tags/v0.5.10",
+  "version": "0.5.10",
+  "hash": "xAblmIr81K2uAU5HQ6khVNmZ2qHmrjC0ruJ67wFcp84=",
   "paths": {
     "agent-plugins/skills": ["openviking-memory", "openviking-rule-search", "openviking-skills", "ov-experience-memory", "ov-kanban", "ov-live-context-arranger", "ov-memory-troubleshoot", "ov-resources"],
     "benchmark/tau2/train": ["experience_loader_template"],
@@ -9,7 +9,7 @@
     "examples/agent-hook-plugin/skills": ["ov-memory-doctor"],
     "examples/compile/ov-compile-skills": ["knowledge-graph"],
     "examples/openclaw-plugin/skills": ["install-openviking-memory", "openviking-context-database"],
-    "examples/skills": ["add-rules", "ov-add-paper", "ov-server-operate", "ov-skills", "ov_dream"],
+    "examples/skills": ["add-rules", "ov-add-paper", "ov-cli", "ov-server-operate", "ov-skills"],
     "openviking/system_assets/compile/example-skills": ["daily-report", "knowledge-distillation", "llm-wiki", "ov-session-report"]
   }
 }
