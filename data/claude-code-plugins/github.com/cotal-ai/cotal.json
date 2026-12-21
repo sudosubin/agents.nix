@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v0.216.0",
-  "version": "0.216.0",
-  "hash": "oRK9UgchHGNHv0PQw8jiTzDN8MnqnUvvW3XM6zdwvlo=",
+  "rev": "refs/tags/v0.218.0",
+  "version": "0.218.0",
+  "hash": "rhDqz3Lsi8FjVMG3kaYcg6fwQBE1CySvxuJf7yhorQY=",
   "paths": {
     "claude-plugin": ["cotal", "cotal-skills"],
     "extensions": ["connector-claude-code"],
-    "extensions/connector-claude-code": ["skills-plugin"]
+    "extensions/connector-claude-code": ["skills-plugin"],
+    "packages/workspace/stacks": ["coding"]
   }
 }
