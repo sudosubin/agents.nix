@@ -1,9 +1,14 @@
 {
-  "rev": "3f3e69c3c2161badfbf755f562f11fbbf1cdb006",
-  "version": "0-unstable-2026-12-19",
-  "hash": "AkOJAdnvYNKdfUw2ezfFyl8zsjrwIPMbIRiV7md+s2Y=",
+  "rev": "cb8b9088803d230ae173f9b1983881b8da0f292b",
+  "version": "0-unstable-2026-12-21",
+  "hash": "QkQjUada/yOhq9MbHaxFFTgoeStQDl4abW2rOs15tAQ=",
   "paths": {
     ".agents/skills": ["arxiv", "coax-pitfalls", "desktop-ship-verify", "effect", "psionic-code-tbench-hillclimb", "psionic-inference-hillclimb", "session-handoff", "tear", "transcript-hillclimb", "ui-sdk"],
+    "apps/psionic-code/plugins/first-party/oa-containers/skills": ["container-ops"],
+    "apps/psionic-code/plugins/first-party/oa-image-gen/skills": ["image-gen"],
+    "apps/psionic-code/plugins/first-party/oa-notebooks/skills": ["notebooks"],
+    "apps/psionic-code/plugins/first-party/oa-pdf/skills": ["pdf-reader"],
+    "apps/psionic-code/plugins/first-party/oa-scheduler/skills": ["scheduler"],
     "packages/trace-seller/skills": ["sell-traces"]
   }
 }
