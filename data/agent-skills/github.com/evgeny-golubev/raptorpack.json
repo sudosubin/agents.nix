@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v1.10.0",
-  "version": "1.10.0",
-  "hash": "IJZdZdUJvDW9dGpcw+++L4BKrte8yIP/RXOlNQXu5jM=",
+  "rev": "refs/tags/v2.0.0",
+  "version": "2.0.0",
+  "hash": "Qk9FgmMDe+eG2nzbSSTinl+oQEkFwFj1QS8wm7LOej4=",
   "paths": {
-    "plugins/rex-flow/skills": ["brainstorm", "council", "exec", "plan", "release", "review-pr", "rex-chat", "rex-hub"],
-    "plugins/rex-sidecar-task-list/skills": ["rex-sidecar-task-list", "rex-sidecar-tasks-setup"]
+    "plugins/raptorpack-task-list/skills": ["raptorpack-task-list", "raptorpack-tasks-setup"],
+    "plugins/raptorpack/skills": ["brainstorm", "council", "exec", "plan", "raptorpack-chat", "raptorpack-hub", "release", "review-pr"]
   }
 }
