@@ -1,6 +1,9 @@
 {
-  "rev": "refs/tags/v0.8.54",
-  "version": "0.8.54",
-  "hash": "WBh5kI7drUM7aeLiiXzinI1RRX9PPO4y6r5ndlVN0Tk=",
-  "paths": {}
+  "rev": "refs/tags/v0.8.55",
+  "version": "0.8.55",
+  "hash": "7rAsNGpzAl/3pXb3mBywn/psrTwBetPkqC6zn8TzZPw=",
+  "paths": {
+    ".agents/skills": ["ponytail", "swiftui-expert-skill"],
+    "Vendor/SuperAgent/skills": ["dsh-superagent-feishu", "dsh-superagent-github", "dsh-superagent-momo-creator"]
+  }
 }
