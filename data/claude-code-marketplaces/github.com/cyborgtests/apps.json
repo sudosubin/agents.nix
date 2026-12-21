@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v6.3.0",
+  "version": "6.3.0",
+  "hash": "8kiPppcXDO1D4ukU4XWq61Bt93QaXNj8LjPJs+55IMM=",
+  "paths": {
+    "": ["playwright-reports-server"]
+  },
+  "plugins": {
+    "playwright-reports-server": ["packages/skill"]
+  }
+}
