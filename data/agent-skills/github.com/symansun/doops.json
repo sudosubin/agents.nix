@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.3.237",
-  "version": "0.3.237",
-  "hash": "4f4mZLXliFHDzU75F68CdC+hIwKT+PS10ZZA+9wFrW8=",
+  "rev": "refs/tags/v0.3.254",
+  "version": "0.3.254",
+  "hash": "Xd0Y6Q/I0u2fbfyLBOH+BH/qEy4GNH0fsqZ3PX9PiA0=",
   "paths": {
-    "backend/agent/internal/server/skills_builtin": ["host-security", "inspect-app-web", "inspect-host", "inspect-k8s-cluster", "machine-workload-discovery"],
+    "backend/agent/internal/server/skills_builtin": ["dosecurity-surface", "host-security", "inspect-app-web", "inspect-host", "inspect-k8s-cluster", "machine-workload-discovery"],
     "plugins": ["cnb", "docodesec", "dodns", "doemail", "harbor"],
     "skills": ["doops"],
     "skills/agent": ["agent-onboard", "crowdsec-admin", "distill", "docker-runtime", "dosecurity", "dosql", "image-build", "java-ops", "k8s", "middleware-ops", "nginx-ops", "security-baseline", "shell", "vm-deploy"],
