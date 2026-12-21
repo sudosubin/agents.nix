@@ -1,8 +1,9 @@
 {
-  "rev": "211ded26ee53ae05f7a724672cfefcbef3145e3f",
-  "version": "0-unstable-2026-12-20",
-  "hash": "csPx8oySN7PonGP2bR4n60xKot20d7Zqh65SL+Hyh2U=",
+  "rev": "a3b163d1520c158793e97255d145ae66395e8b83",
+  "version": "0-unstable-2026-12-21",
+  "hash": "L+tP++6ZvCdbml5APvJBGNCyhAHmB+8kr80s7V1vMP4=",
   "paths": {
-    ".agents/skills": ["eta-commit", "eta-fast-ship", "eta-ios-simulator", "eta-plan", "eta-pr", "eta-prototype", "eta-screenshot", "eta-test-prune", "eta-verify", "eta-web-preview", "reframe", "sharpen"]
+    ".agents/skills": ["eta-commit", "eta-fast-ship", "eta-ios-simulator", "eta-plan", "eta-pr", "eta-prototype", "eta-screenshot", "eta-test-prune", "eta-verify", "eta-web-preview", "reframe", "sharpen"],
+    "apps/eta/builtin-skills": ["artifact-report"]
   }
 }
