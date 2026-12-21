@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v2.1.50",
-  "version": "2.1.50",
-  "hash": "e1DNggK9YDONumECkrBIgQpdufHNmz+Ygt6ZKr3IxcY=",
+  "rev": "refs/tags/v2.1.51",
+  "version": "2.1.51",
+  "hash": "j3VPeiD1avzxodlNRCGdwaXs9WZ4M4wG7oM6vdaaBjA=",
   "paths": {
+    "plugins": ["soft-skills"],
     "plugins/soft-skills/skills": ["ai-to-delegated", "ai-to-leader", "handoff", "peer-review", "theory-of-mind"]
   }
 }
