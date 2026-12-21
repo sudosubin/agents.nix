@@ -1,0 +1,12 @@
+{
+  "rev": "refs/tags/v1.2.2",
+  "version": "1.2.2",
+  "hash": "eDnb2PtWadM2UaWmHDQ+nuOf/mnUuzN5+Vk2fw+PwjQ=",
+  "paths": {
+    "docker/knowledge-parser/skills": ["writing-plans"],
+    "skills": ["autorebuttal", "document-knowledge-organizer", "llm4ad-cloud-package", "llm4ad-evaluator-gateway", "llm4ad-task-builder", "openair-proposal", "research-stage-publication", "research-web-search", "research-workflow-coordinator", "typst-author"],
+    "skills/algo-design": ["diverse-island-ga", "dyca", "eoh", "funsearch", "island-ga", "mcts-ahd", "meoh", "moead", "nsga2", "reevo"],
+    "skills/autodesign": ["autodesign", "run-analysis", "task-memory"],
+    "skills/autodiscovery": ["algorithm-discovery", "discovery-baseline", "discovery-candidates", "discovery-evaluation"]
+  }
+}
