@@ -1,10 +1,8 @@
 {
-  "rev": "refs/tags/v9.0.0",
-  "version": "9.0.0",
-  "hash": "HbBxPkk9Dp/+FYtl5vdo4FVUJqoJ3UPfK9rVu2dU0Kg=",
+  "rev": "refs/tags/v13.0.0",
+  "version": "13.0.0",
+  "hash": "ChAqnop40W2ZdT5IT+X5cMjNlpXBcpTq1DIJkdJ1QzE=",
   "paths": {
-    "plugins/sc-docs/skills": ["cold-reader", "human-writing", "sc-mermaid"],
-    "plugins/sc-extras/skills": ["sc-clean-room", "sc-dirty-room", "sc-review-and-refactor"],
-    "plugins/sc-skills/skills": ["external-agents", "hud-first", "query-files", "sc-claude-md-improver", "sc-gemini-imagegen", "sc-hypothesize", "sc-socratic", "sc-think-functional"]
+    "plugins/sc-core/skills": ["cold-reader", "human-writing", "sc-claude-md-improver", "sc-clean-room", "sc-dirty-room", "sc-hypothesize", "sc-socratic", "sc-think-functional"]
   }
 }
