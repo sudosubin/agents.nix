@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v1.13.0",
-  "version": "1.13.0",
-  "hash": "EtG8OsDs5bAQwwo5HUMsbGos7B29jg8V42zG6C19Lgg=",
+  "rev": "refs/tags/v1.14.0",
+  "version": "1.14.0",
+  "hash": "NJo2CiysqWsnAzmPLE5JqbuLpXPbtoVvdiRR5ZvB+B0=",
   "paths": {
     "plugins/volcengine-opc/skills": ["volcengine-app-deploy", "volcengine-app-ops", "volcengine-app-prepare", "volcengine-app-verify", "volcengine-calculator-cost", "volcengine-cp-api", "volcengine-infra-deploy", "volcengine-infra-prepare", "volcengine-infra-validate"],
     "plugins/volcengine-opc/skills/volcengine-app-prepare": ["volcengine-cloud-security-detection"],
@@ -14,8 +14,9 @@
     "skills/specialized/ecs-compute": ["volcengine-ecs-consultation", "volcengine-ecs-diagnosis", "volcengine-ecs-instance-selection", "volcengine-task-orchestration"],
     "skills/specialized/identity-access-control": ["volcengine-landing-zone"],
     "skills/specialized/network": ["volcengine-na-diagnose", "volcengine-nat-gateway", "volcengine-nlb-operations", "volcengine-vpc-network-path", "volcengine-vpc-quota-capacity"],
-    "skills/specialized/security": ["volcengine-cloud-trail", "volcengine-compliance"],
+    "skills/specialized/security": ["volcengine-cloud-trail", "volcengine-compliance", "volcengine-security"],
     "skills/specialized/service-support": ["volcengine-api", "volcengine-deploy", "volcengine-force-conference", "volcengine-iac", "volcengine-prepare", "volcengine-sale", "volcengine-sdk-generator"],
+    "skills/specialized/sms": ["volcengine-sms"],
     "skills/specialized/storage": ["volcengine-tls", "volcengine-tls-logcollector", "volcengine-tosutil"],
     "skills/specialized/video": ["volcengine-vod"]
   }
