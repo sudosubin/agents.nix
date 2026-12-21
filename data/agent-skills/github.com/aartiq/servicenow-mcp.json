@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v5.2.0",
-  "version": "5.2.0",
-  "hash": "u3lQMPHqXHnKDm7GHSaNSu7cf3A6W7jCDtji7Csifbc=",
+  "rev": "refs/tags/v5.3.0",
+  "version": "5.3.0",
+  "hash": "2TfjB+dcdYVr0oSIYmaz5r8OUJYQJnAK/3utE3f8Rlo=",
   "paths": {
-    "skills": ["servicenow-acl-auditor", "servicenow-ai-governance", "servicenow-atf-coverage", "servicenow-change-risk-review", "servicenow-cmdb-health-audit", "servicenow-flow-debugger", "servicenow-incident-triage", "servicenow-safe-deployment", "servicenow-update-set-review", "servicenow-upgrade-readiness", "servicenow-what-runs-when"]
+    "clients/antigravity/nowaikit/skills": ["servicenow-workspace"],
+    "skills": ["servicenow-acl-auditor", "servicenow-ai-governance", "servicenow-atf-coverage", "servicenow-change-risk-review", "servicenow-cmdb-health-audit", "servicenow-field-service", "servicenow-flow-debugger", "servicenow-incident-triage", "servicenow-price-book-change", "servicenow-safe-deployment", "servicenow-update-set-review", "servicenow-upgrade-readiness", "servicenow-what-runs-when"]
   }
 }
