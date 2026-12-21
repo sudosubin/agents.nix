@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v0.7.3",
-  "version": "0.7.3",
-  "hash": "2YR8nelrCVwl+jBce//bwQEhVsYMBWJptadDKHLsXGU=",
+  "rev": "refs/tags/v0.7.4",
+  "version": "0.7.4",
+  "hash": "l7Q07uFols8oUcIW1oMomRKs0TZirhWetPSQ7ycm9+E=",
   "paths": {
     "benchmarks/androidworld/skills": ["broccoli", "camera", "markor", "osmand", "simple-calendar", "tasks"],
     "integrations/rex/skills": ["rexphone"],
@@ -9,6 +9,6 @@
     "packages/pi/skills": ["lusor-phone"],
     "plugins/lusor/skills": ["lusor", "phone-app-data", "phone-setup", "phone-tasks"],
     "skills": ["airbnb", "amazon-shopping", "best-buy", "booking-com", "discord", "doordash", "ebay", "etsy", "expedia", "gmail", "google-account", "google-maps", "instacart", "instagram", "linkedin", "lyft", "reddit", "settings", "slack", "spotify", "threads", "tiktok", "uber", "uber-eats", "walmart", "web-browser", "whatsapp", "x", "youtube"],
-    "skills-unverified": ["wechat"]
+    "skills-unverified": ["google-calendar", "shopee", "telegram", "wechat"]
   }
 }
