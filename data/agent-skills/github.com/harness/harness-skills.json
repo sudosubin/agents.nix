@@ -1,11 +1,12 @@
 {
-  "rev": "f773fb0a5ae6189ace95669bbba80bd6b68b0280",
-  "version": "0-unstable-2026-12-17",
-  "hash": "g8Vjh6sx63bk5HeOC/jripoqcQ3ycx+Ce/sTczoNEbM=",
+  "rev": "2b558668e3b1f8724e7aa10e05dfb11139de8979",
+  "version": "0-unstable-2026-12-21",
+  "hash": "NjL7DT3IGGF225YyYvuvPVjWOa3/7B/oeoSxtaSDz1Q=",
   "paths": {
     "skills/access-control": ["manage-roles", "manage-users"],
     "skills/agents": ["create-agent", "create-agent-template"],
     "skills/database": ["dbops-changeset"],
+    "skills/finops": ["ccm-anomaly-investigation", "ccm-business-value-review", "ccm-cost-categories", "ccm-recommendations", "ccm-views"],
     "skills/fme": ["choose-metric", "cleanup-feature-flags", "create-experiment", "create-feature-flag", "create-metric", "discover-feature-flags", "explain-flag", "feature-flag-onboarding", "fme-pipeline", "instrument-feature-flag", "instrument-metric", "manage-experiments", "manage-flag-lifecycle", "manage-segments", "review-experiment-results", "update-flag-targeting"],
     "skills/infrastructure": ["create-connector", "create-environment", "create-infrastructure", "create-secret", "create-service"],
     "skills/observability-governance": ["ai-operations", "analyze-costs", "audit-report", "chaos-code-risk-scan", "chaos-dr-test", "chaos-experiment", "create-policy", "deployment-readiness", "dora-metrics", "gitops-status", "incident-response", "manage-idp", "manage-slos", "migrate-policy-rego-v1", "optimize-pipeline", "pr-analysis", "scorecard-review", "security-report", "sei-analytics", "template-usage"],
