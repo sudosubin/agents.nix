@@ -1,0 +1,11 @@
+{
+  "rev": "799dfb2a47bc362933347ae78de24b5737929d4b",
+  "version": "0-unstable-2026-12-18",
+  "hash": "oG9WYiy0SXpbfx4xefhOERlrJ/a3anESoczKk75mAlg=",
+  "paths": {
+    "": ["redpanda-skills"]
+  },
+  "plugins": {
+    "redpanda-skills": [".", "github:redpanda-data/connect"]
+  }
+}
