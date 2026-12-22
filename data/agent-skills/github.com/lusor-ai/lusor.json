@@ -1,14 +1,17 @@
 {
-  "rev": "refs/tags/v0.7.4",
-  "version": "0.7.4",
-  "hash": "l7Q07uFols8oUcIW1oMomRKs0TZirhWetPSQ7ycm9+E=",
+  "rev": "refs/tags/v0.7.5",
+  "version": "0.7.5",
+  "hash": "bKwSwfgQCYhLp1EaWsWLVVoo+bEmJhfcSACWIzcA5W4=",
   "paths": {
     "benchmarks/androidworld/skills": ["broccoli", "camera", "markor", "osmand", "simple-calendar", "tasks"],
+    "challenges/submissions/GtaV121VatG/app-skill": ["notion"],
+    "challenges/submissions/bnjmnprto/app-skill": ["github-mobile"],
+    "challenges/submissions/choonhows/app-skill": ["google-clock"],
     "integrations/rex/skills": ["rexphone"],
     "kits": ["airbnb-stay-finder", "amazon-price-compare", "authenticated-purchase", "mobile-qa-checkout", "tiktok-video-research"],
     "packages/pi/skills": ["lusor-phone"],
     "plugins/lusor/skills": ["lusor", "phone-app-data", "phone-setup", "phone-tasks"],
     "skills": ["airbnb", "amazon-shopping", "best-buy", "booking-com", "discord", "doordash", "ebay", "etsy", "expedia", "gmail", "google-account", "google-maps", "instacart", "instagram", "linkedin", "lyft", "reddit", "settings", "slack", "spotify", "threads", "tiktok", "uber", "uber-eats", "walmart", "web-browser", "whatsapp", "x", "youtube"],
-    "skills-unverified": ["google-calendar", "shopee", "telegram", "wechat"]
+    "skills-unverified": ["apple-clock", "apple-reminders", "google-calendar", "shopee", "telegram", "wechat"]
   }
 }
