@@ -1,13 +1,17 @@
 {
-  "rev": "refs/tags/v1.5.0",
-  "version": "1.5.0",
-  "hash": "hqe0XfjqoMpQt+4oN/B0GlaMleDLpSgZC054LaDf+Bg=",
+  "rev": "refs/tags/v2.0.0",
+  "version": "2.0.0",
+  "hash": "4OdfSdAEHnulMZzkw2Q643Y7PJbyfw69kApIYz9BKB0=",
   "paths": {
-    ".claude/skills": ["lint-docs"],
-    "examples/skills": ["changelog", "pr-describe", "test-triage"],
+    ".claude/skills": ["changelog", "lint-docs", "pr-describe", "test-triage"],
     "plugins/commit-helper/skills": ["conventional-commit"],
+    "starters/django/.claude/skills": ["add-view"],
     "starters/go/.claude/skills": ["add-handler"],
+    "starters/laravel/.claude/skills": ["add-resource"],
+    "starters/nextjs/.claude/skills": ["add-route"],
     "starters/python/.claude/skills": ["api-endpoint"],
-    "starters/react/.claude/skills": ["component-new", "test-component"]
+    "starters/react/.claude/skills": ["component-new", "test-component"],
+    "starters/rust/.claude/skills": ["add-endpoint"],
+    "starters/spring-boot/.claude/skills": ["add-controller"]
   }
 }
