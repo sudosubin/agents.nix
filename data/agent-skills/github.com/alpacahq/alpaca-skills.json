@@ -1,10 +1,10 @@
 {
-  "rev": "89d0943084f311db5199e63ebd77b29c6819d317",
-  "version": "0-unstable-2026-10-20",
-  "hash": "GcjAV1GZcv79HO4jYTGvlqew3AFdNC6Ro3jvuRYTQmo=",
+  "rev": "e57c51f8702d419016214c790f16979cf62a7d72",
+  "version": "0-unstable-2026-11-11",
+  "hash": "3JTV/gXp/Ri1b0c2raYfeujW84S53LJ4C0D70FKr/AI=",
   "paths": {
     "skills/broker-api": ["account-onboarding", "funding-transfers", "integration", "journals", "market-data", "money-precision", "rate-limits-resilience", "reconciliation-idempotency", "sse-events", "trading-orders"],
-    "skills/trading-api": ["backtest", "paper-trading", "paper-trading-cli", "paper-trading-mcp"],
+    "skills/trading-api": ["backtest", "options-trading-cli", "options-trading-mcp", "paper-trading", "paper-trading-cli", "paper-trading-mcp"],
     "templates": ["skill"]
   }
 }
