@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v1.27.3",
-  "version": "1.27.3",
-  "hash": "RHK1lJqBaaOzd8SqJiR/1uwV1a8XlEHslX/4ontWC10=",
+  "rev": "refs/tags/v1.28.0",
+  "version": "1.28.0",
+  "hash": "S8fUAqSZ2yyJ/zNYADhjfUIVl/Ys2b8BDqbnunB/hxI=",
   "paths": {
     "": ["aldine"]
   },
   "plugins": {
-    "aldine": ["claude-plugin/aldine"]
+    "aldine": [".claude-plugin/aldine"]
   }
 }
