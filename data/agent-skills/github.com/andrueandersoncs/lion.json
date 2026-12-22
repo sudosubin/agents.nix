@@ -1,11 +1,11 @@
 {
-  "rev": "b709381d469943e15857fe7981d8e507edc9ed9b",
-  "version": "0-unstable-2026-12-18",
-  "hash": "RIVLW3zSNRjTNPDaia7CHTIMvhlVd+QIk45cXf0/EJY=",
+  "rev": "548dd9de44673468b69cc3a0ec330a323dc43e16",
+  "version": "0-unstable-2026-12-22",
+  "hash": "EAUMfMF4Wh8vWcCU8QAK0bzT72HYvedWLjjmF49rAx8=",
   "paths": {
     ".agents/skills": ["debug-mode", "typesafe-ai"],
     "factory/skills": ["lion-context-and-verify", "lion-intent-alignment"],
-    "skills": ["adversarial-review", "lion-arch", "lion-reasoning", "lion-research", "lion-skills-root"],
+    "skills": ["adversarial-review", "lion-arch", "lion-reasoning", "lion-research", "lion-skills-root", "process-review"],
     "skills/lion-reasoning/evals/rechecks-what-changed/baselines": ["notes"]
   }
 }
