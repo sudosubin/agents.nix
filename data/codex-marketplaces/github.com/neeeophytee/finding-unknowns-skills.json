@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v1.5.0",
-  "version": "1.5.0",
-  "hash": "aRqfapK1T6QC217Az3qYErbl2XqIQFU1oCYI3RRci4o=",
+  "rev": "refs/tags/v1.5.1",
+  "version": "1.5.1",
+  "hash": "JCk1FNuC5UMVWcWtduuPWXqXnHYwZ8MxXTWCiOb+ST4=",
   "paths": {
     "": ["finding-unknowns"]
   },
   "plugins": {
-    "finding-unknowns": []
+    "finding-unknowns": ["."]
   }
 }
