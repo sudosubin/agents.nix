@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/2.4.0",
-  "version": "2.4.0",
-  "hash": "lGZh0X3mKQ+KrPa+ykQBsuc49SUWt+xLj2IDpXatkBA=",
+  "rev": "refs/tags/2.4.2",
+  "version": "2.4.2",
+  "hash": "6X/KhsklYp6duDyG8rO7L87pUuYLRklPUhBqjbOu4wo=",
   "paths": {
-    ".agents/skills": ["concord-fix", "concord-implement", "concord-review", "concord-spec"],
+    ".agents/skills": ["concord-fix", "concord-implement", "concord-review", "concord-spec", "niceeval"],
+    ".claude/skills": ["kill-ai-slop"],
     "skills": ["obsidian-task-center"]
   }
 }
