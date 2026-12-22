@@ -1,0 +1,13 @@
+{
+  "rev": "refs/tags/v1.54.1",
+  "version": "1.54.1",
+  "hash": "sAsjzYKHoFocF8bMGfen6kmHirqRnePYVJ8QDPdjnxY=",
+  "paths": {
+    ".claude-plugin/.benchmarks/plugin-context-routing/2026-10-30/plugin-snapshot/skills": ["analytics-rerank", "architecture-diagnostics", "bug-hunt", "data-driven-generation", "explore", "extract-project-patterns", "filter-building", "force-reindex", "index", "mr-review", "pattern-search", "refactoring-planning", "refactoring-scan", "report-issue", "risk-assessment", "tea-rags-core", "test-first", "tests-as-context"],
+    ".claude-plugin/dinopowers/skills": ["brainstorming", "executing-plans", "finishing-a-development-branch", "receiving-code-review", "requesting-code-review", "systematic-debugging", "test-driven-development", "verification-before-completion", "writing-plans", "writing-skills"],
+    ".claude-plugin/tea-rags-setup/skills": ["install", "tune"],
+    ".claude-plugin/tea-rags/skills": ["collections", "doc-audit"],
+    ".claude/skills": ["add-derived-signal", "add-dto", "add-language-hook", "add-mcp-endpoint", "add-migration", "add-rerank-preset", "debug-pipeline-log", "expand-coverage", "mcp-schema-authoring", "optimize-skill", "test-self-reindex"],
+    "harness/codex/dinopowers/skills": ["dino-brainstorming", "dino-executing-plans", "dino-finishing-a-development-branch", "dino-receiving-code-review", "dino-requesting-code-review", "dino-systematic-debugging", "dino-test-driven-development", "dino-verification-before-completion", "dino-writing-plans", "dino-writing-skills"]
+  }
+}
