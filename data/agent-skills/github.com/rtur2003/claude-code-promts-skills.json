@@ -1,8 +1,9 @@
 {
-  "rev": "40e758f88e7c53814e76289aeabecab8cfb94764",
-  "version": "0-unstable-2026-11-21",
-  "hash": "3+GueXrJzfgHqC2pNaMsnmbvL5nlr6ejclWRjNrGFc8=",
+  "rev": "refs/tags/v3.0.0",
+  "version": "3.0.0",
+  "hash": "AQYeuiQ30/IIbzWaHEHTs4d9X8msQ+NHd0oYYeiTb+I=",
   "paths": {
-    ".agents/skills": ["capability-audit", "changelog-from-commits", "deterministic-checks", "doc-link-audit", "find-prompt", "prompt-audit", "skill-audit"]
+    ".agents/skills": ["capability-audit", "changelog-from-commits", "dependency-check", "deterministic-checks", "diff-integrity", "doc-link-audit", "find-prompt", "handoff", "plan-work", "prompt-audit", "prove-done", "root-cause", "skill-audit", "test-first"],
+    ".claude/skills": ["setup-audit"]
   }
 }
