@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/5.4.1",
+  "version": "5.4.1",
+  "hash": "bE0jnd3h8q7adzT7zdadE/Q11eUEVha1x/2FyQXrsKM=",
+  "paths": {
+    ".alta/skills": ["codealta-release", "codealta-update-deps"],
+    "src/CodeAlta.Catalog/BuiltinSkills": ["artifact-design-system", "artifact-page", "artifact-slides", "codealta-fleet", "codealta-model-servers", "codealta-monorepo", "codealta-plugin-runtime", "document-conversion", "improve-codebase-health", "ultra-profiler"],
+    "src/CodeAlta.Catalog/BuiltinSkills/codealta-plugin-runtime/samples/skill-root/skills": ["sample-plugin-skill"],
+    "src/CodeAlta/BuiltinSkills": ["codealta-scenes"]
+  }
+}
