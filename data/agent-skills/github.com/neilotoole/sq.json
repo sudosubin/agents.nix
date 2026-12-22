@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.57.0",
-  "version": "0.57.0",
-  "hash": "TOcOe0zPf13wYEAQfj9yekjW2OUgdB9ai9p95TfHBnY=",
+  "rev": "refs/tags/v0.58.1",
+  "version": "0.58.1",
+  "hash": "AnxqHEJ7kBhuCwUnAbRJ5brvJCDbrx7drC4aJp9YcD0=",
   "paths": {
-    ".agents/skills": ["code-review", "sq-actions-dependabot", "sq-ci-triage", "sq-gomod-dependabot", "sq-site-dependabot"],
-    "skills": ["sq"]
+    ".agents/skills": ["sq-ci-triage", "sq-code-review", "sq-dependabot"],
+    "plugins/sq/skills": ["sq"]
   }
 }
