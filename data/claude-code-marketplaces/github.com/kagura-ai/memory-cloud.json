@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v0.214.0",
-  "version": "0.214.0",
-  "hash": "3ZwrLLn10UIVHfYmNlZ/aHKMm8idXj09O4k7103pHXc=",
+  "rev": "refs/tags/v0.215.0",
+  "version": "0.215.0",
+  "hash": "fwd0LEcs4pJ12aZVzi90PwxCzMhjN5eDtzxBfIFgOgc=",
   "paths": {
     "": ["kagura-memory-cloud"]
   },
   "plugins": {
-    "kagura-memory-cloud": ["."]
+    "kagura-memory-cloud": ["plugins/kagura-memory-claude"]
   }
 }
