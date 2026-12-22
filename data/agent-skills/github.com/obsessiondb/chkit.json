@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/chkit-py-v0.3.0",
-  "version": "0.3.0",
-  "hash": "HliG8Q7fLxS4rMkVxffbFWc/Kh8YwYkigNgHnR0CfXI=",
+  "rev": "refs/tags/chkit-py-v0.4.0",
+  "version": "0.4.0",
+  "hash": "/0t/dT5gM1Q34s0xzaziume770tpsU4ExgnsiFSUoVA=",
   "paths": {
-    ".claude/skills": ["code-architecture", "documentation-authoring", "environment-variables", "library-docs", "pr-creation", "testing-bun", "typescript-standards"],
-    "skills": ["chkit", "chkit-ingestion"]
+    ".agent-skills": ["code-architecture", "design-principles", "documentation-authoring", "environment-variables", "library-docs", "pr-creation", "review", "testing-bun", "typescript-standards"],
+    "skills": ["chkit", "chkit-ingestion", "chkit-tinybird"]
   }
 }
