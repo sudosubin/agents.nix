@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v1.34.3",
-  "version": "1.34.3",
-  "hash": "69Nu/7IgHIMxqaBaOuJ6yntl3yBmtRYDa11ziFo7EkM=",
+  "rev": "refs/tags/v1.35.0",
+  "version": "1.35.0",
+  "hash": "m+YqTkShqvZL4wTCHFWcb89KFf5HZe/OUhVedEvvBYA=",
   "paths": {
     "cli-tool/components/mods/enterprise": ["admin-capability-lockdown", "policy-ceiling"],
     "cli-tool/components/mods/games": ["2048", "cc-arcade", "chess", "diff-invaders", "doom", "flappy", "invaders", "minesweeper", "pacman", "pet", "pong", "snake", "tetris", "tool-defense", "typing-test"],
@@ -9,6 +9,6 @@
     "cli-tool/components/mods/observability": ["prompt-cache-control", "universal-audit-log"],
     "cli-tool/components/mods/productivity": ["aitmpl", "jev-model-router", "jev-skill-suggestion", "jev-skill-typeahead", "npm-to-pnpm-rewriter", "session-chats", "session-time-machine", "subagent-tuner", "ultra-config", "webfetch-cache"],
     "cli-tool/components/mods/security": ["block-destructive-commands", "human-gate", "jev-auto-mode", "jev-guardrails", "jev-vercel-sandbox", "large-edit-confirmation", "protected-paths-guard", "secret-redactor"],
-    "cli-tool/components/mods/ui": ["agent-flow", "gallery", "git-sidebar", "live-preview", "spooky-season", "stack-viewer", "tool-timing-badge", "turn-inspector", "wrapped"]
+    "cli-tool/components/mods/ui": ["agent-flow", "console-viewer", "gallery", "git-sidebar", "live-preview", "spooky-season", "stack-viewer", "tool-timing-badge", "turn-inspector", "wrapped"]
   }
 }
