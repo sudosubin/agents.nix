@@ -1,7 +1,7 @@
 {
-  "rev": "dfa6a0874d97d296389bf73140886250578746a1",
-  "version": "0-unstable-2026-12-22",
-  "hash": "dmCnpc+TtesakZI4OO1z+wXZbzFkMHncXzYBAkuBo6g=",
+  "rev": "99e19800797b52e5c5adef5f4fc804666a9bd7fb",
+  "version": "0-unstable-2026-12-23",
+  "hash": "mbjvSckgFSRsmqSnB9/1A/IiepLDLpFN68nIzwTSbMg=",
   "paths": {
     ".claude/skills": ["verify"],
     "plugins/actually-lsp/skills": ["actually-lsp-doctor", "actually-lsp-ignore"],
@@ -14,6 +14,7 @@
     "plugins/discord/skills": ["discord-read-and-draft", "discord-setup"],
     "plugins/git/skills": ["checkout", "commit", "git-worktrees", "inbox", "pull-feedback", "pull-request", "push", "triage", "update"],
     "plugins/github-actions/skills": ["investigating-runs"],
+    "plugins/herdr/skills": ["herdr-side"],
     "plugins/hk/skills": ["hk-creating-checks"],
     "plugins/inflight-artifact/skills": ["inflight-artifact-design", "inflight-artifact-refresh"],
     "plugins/mcpproxy/skills": ["working-with-mcp"],
