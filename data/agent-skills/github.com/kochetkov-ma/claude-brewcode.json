@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v8.1.1",
-  "version": "8.1.1",
-  "hash": "mO6oe+9qDovLBMK5Wt4vEOsJDL7IJQ7197J/nFnxbXQ=",
+  "rev": "refs/tags/v8.1.2",
+  "version": "8.1.2",
+  "hash": "FAxGlLGiKT+7V5NuPzGrLsOEXIvhJN+Q4rGqgfhBWSg=",
   "paths": {
-    ".codex/skills": ["docs", "memory-sync", "superreview"],
+    ".claude/skills": ["memory-sync", "superreview", "task-board", "task-spec"],
+    ".codex/skills": ["docs"],
     "brewcode/skills": ["convention-setup", "e2e", "semble-setup", "setup-status", "superreview-setup", "teams-setup"],
     "brewdoc/skills": ["memory-sync-setup", "publish"],
     "brewtools/skills": ["agent-deadline-setup", "plugin-update", "task-board-setup", "text-human", "text-optimize"],
