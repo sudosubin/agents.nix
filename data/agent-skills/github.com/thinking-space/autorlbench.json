@@ -1,12 +1,9 @@
 {
-  "rev": "82a315f7a595fd3e74697bfb0bd83d876ac84239",
-  "version": "0-unstable-2026-12-22",
-  "hash": "hAUXQyRZoW8aq0c1RPYP3SgE7mg+Vrysu3v1PToIdUY=",
+  "rev": "9c76ad8ec7927b322f3c779f10beb260e9ca2a6a",
+  "version": "0-unstable-2026-12-23",
+  "hash": "2lTYYXmz0t44iyvttETOvx/OTpcUx1MaqrD1d4ekPHc=",
   "paths": {
     "skills": ["build-task", "harbor-evaluate", "package-task", "validate-task"],
-    "tasks/algorithm/verl_medical_qa_policy_training/workspace/verl/.agent/skills": ["upgrade-deps"],
-    "tasks/environment/slime_review_turn_drops_think/workspace/slime/.agents/skills": ["add-dynamic-filter", "add-eval-dataset-config", "add-reward-function", "add-rollout-function", "add-tests-and-ci", "slime-code-review-preferences"],
-    "tasks/infrastructure/verl_chunked_logprob_backward/workspace/.agent/skills": ["issue", "pr"],
-    "tasks/reward/miles_judge_thinking_strip_failure/workspace/skills": ["analyze-training-crash", "convert-checkpoints", "create-training-task"]
+    "tasks/algorithm/verl_medical_qa_policy_training/workspace/verl/.agent/skills": ["issue", "pr", "upgrade-deps"]
   }
 }
