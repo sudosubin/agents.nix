@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.2.48",
-  "version": "0.2.48",
-  "hash": "aO0ebOpmYha39nCmmKr7D+3o/WkLlhDjiK2rZmIyMxs=",
+  "rev": "refs/tags/v0.2.49",
+  "version": "0.2.49",
+  "hash": "XUD+AEGjmuDseetPmJsG7Udpd4dBUyPgJXzZFYQB3O0=",
   "paths": {
-    ".claude/skills": ["aws-marketplace-e2e"],
+    ".claude/skills": ["aws-marketplace-e2e", "onprem-grant"],
     "clients/plugins/ampup-memory-grok/skills": ["ampup-memory-session"],
     "clients/plugins/ampup-memory/skills": ["ampup-memory-advice", "ampup-memory-recall", "ampup-memory-remember"]
   }
