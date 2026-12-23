@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v4.5.2",
-  "version": "4.5.2",
-  "hash": "k+0Mn8Znzb8jZpO/9mfbh2WQ98BbJfQNjoJhd2Rg4jY=",
+  "rev": "refs/tags/v4.5.3",
+  "version": "4.5.3",
+  "hash": "vRMWBzWqSvNPkir7OhIgKNglmbWkqfnUuthbLyEd/Ns=",
   "paths": {
     "": ["superlite-dev"]
   },
   "plugins": {
-    "superlite-dev": ["github:iha2/claude-agent-map", "github:iha2/superlite", "github:iha2/superlite-warp"]
+    "superlite-dev": ["github:iha2/adversary", "github:iha2/claude-agent-map", "github:iha2/superlite", "github:iha2/superlite-warp"]
   }
 }
