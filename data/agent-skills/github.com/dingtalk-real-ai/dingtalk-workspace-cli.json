@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v1.0.73",
-  "version": "1.0.73",
-  "hash": "5Zwbvm0qRl46Xp3xZq0LMUtlg0mDJUvVAq6QgyY0Wus=",
+  "rev": "refs/tags/v1.0.74",
+  "version": "1.0.74",
+  "hash": "86gnnX9HgGGAasykV/FH6aPH/RobG5uz68dCBgWfKx4=",
   "paths": {
-    "internal/app/context_skill": ["dingtalk-ec"],
+    "internal/app/context_skill": ["dingtalk-ec", "service-window"],
     "skills/multi": ["dingtalk-aicard", "dingtalk-aisearch", "dingtalk-aitable", "dingtalk-calendar", "dingtalk-chat", "dingtalk-contact", "dingtalk-doc", "dingtalk-drive", "dingtalk-event", "dingtalk-mail", "dingtalk-minutes", "dingtalk-misc", "dingtalk-shared", "dingtalk-tag", "dingtalk-todo", "dingtalk-wiki"]
   }
 }
