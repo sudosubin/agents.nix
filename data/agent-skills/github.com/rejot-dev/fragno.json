@@ -1,6 +1,14 @@
 {
-  "rev": "0161b92d151678865993bfe2494cb73ccf771450",
-  "version": "0-unstable-2026-12-22",
-  "hash": "vxtQ6z9G+vSl2a3dPzjKqGemxMyak8OmcqxgpOo2SJc=",
-  "paths": {}
+  "rev": "46a9ef19188ff2884683a8cf2b9187ad1d797fff",
+  "version": "0-unstable-2026-12-23",
+  "hash": "eC7ZzAqs5i31c2PeP4tRusb0S3K9JEJGRp1bdJ79AdI=",
+  "paths": {
+    ".agents/skills": ["backoffice-apps", "fragno", "fragno-author", "fragno-workflows", "leyway-cli", "topology"],
+    "apps/backoffice/content/marketplace/council/versions/1.0.4/skills": ["council"],
+    "apps/backoffice/content/marketplace/google-meet-appointments/versions/1.0.0/skills": ["google-meet-appointments"],
+    "apps/backoffice/content/marketplace/jira-setup/versions/1.0.0/skills": ["jira-setup"],
+    "apps/backoffice/content/marketplace/slack-setup/versions/1.0.0/skills": ["slack-setup"],
+    "apps/backoffice/content/static/skills": ["admin", "api-webhooks", "building-automations", "building-pages", "building-sites", "classification", "configuring-integrations", "email", "extraction", "file-links", "generating-backoffice-uis", "image-generation", "javascript-runtime", "marketplace-publishing", "otp-system", "pi-agents", "sandbox", "web", "workflows"],
+    "apps/bookkeeping/marketplace/bookkeeper-agent/package/skills": ["bookkeeping"]
+  }
 }
