@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.4.4",
-  "version": "0.4.4",
-  "hash": "G0Q5WQWRUD93mrYePjvc2fFNG94wPtPn4HxRd5tfjS4=",
+  "rev": "refs/tags/v0.5.0",
+  "version": "0.5.0",
+  "hash": "s/uMZidnhv0Vdlrn0jpfLbTBJ7q48xjx7FtmFztSL/o=",
   "paths": {
-    ".claude/skills": ["pr", "release-notes"],
-    "stacklets/agent/workspace/skills": ["family-memory", "speaking", "zz-cache-pad"]
+    ".claude/skills": ["commit-messages", "pr", "release-notes", "testing"],
+    "stacklets/agent/workspace/skills": ["family-memory", "reminders", "speaking", "zz-cache-pad"]
   }
 }
