@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v2.24.19",
-  "version": "2.24.19",
-  "hash": "jVAG/EGB5G0giAdaTjhMzTqrbDSysZbwcD0/yApFsHo=",
+  "rev": "refs/tags/v2.25.0",
+  "version": "2.25.0",
+  "hash": "N8LIDQyFvrmeQHH5HX2ROzb+v5mXGBHebjDm9Y4fNmQ=",
   "paths": {
-    "packages/openltm-core/assets/opencode/skills": ["AgentTrustBoundaries", "CommandPathSafety", "SecretSafeHandling"],
+    "plugins/antigravity/skills": ["openltm-recall"],
     "skills": ["GitLearn", "Ltm", "MemoryReview", "Spec"]
   }
 }
