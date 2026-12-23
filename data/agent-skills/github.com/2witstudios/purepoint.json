@@ -1,10 +1,8 @@
 {
-  "rev": "refs/tags/v0.17.0",
-  "version": "0.17.0",
-  "hash": "NQn0Ou1Ctl0JFDyxJe7pX+tJVMVFZ4Qfo7LiXQaEie4=",
+  "rev": "refs/tags/v0.18.0",
+  "version": "0.18.0",
+  "hash": "if2nfaId77WOeh9A+c9IFm2Wyn4yqVt0sa6rlnNYWvk=",
   "paths": {
-    "apps/purepoint-mobile/support": ["pu", "pu-cli"],
-    "apps/purepoint-mobile/support/pointguard-workflows/skills": ["geo-interview", "handoff", "orchestrate", "pagespace-canvas-websites", "pagespace-cli", "pagespace-sdk", "pagespace-spreadsheets", "pagespace-task-management", "pagespace-writing-documents", "plan", "pr", "review", "rtc", "task", "triage"],
-    "crates/pu-core/assets/skills": ["pu-design", "pu-orchestrate"]
+    "crates/pu-core/assets/skills": ["pu", "pu-design", "pu-orchestrate"]
   }
 }
