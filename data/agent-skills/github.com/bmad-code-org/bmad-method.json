@@ -1,17 +1,22 @@
 {
-  "rev": "refs/tags/v7.2.1",
-  "version": "7.2.1",
-  "hash": "YdjM+BEX1YCB6TfKzSR+j325ZFAxgBpOtVeePssZvjg=",
+  "rev": "refs/tags/v7.3.0",
+  "version": "7.3.0",
+  "hash": "+sRrz9eSyV80xd/fkg5v7Y6POYFR4qQB2LApBqJTW3c=",
   "paths": {
     "evals/core-tools/bmad/files/mods/legacy-sec": ["bmod-legacysec", "legacy-scan"],
     "evals/core-tools/bmad/files/mods/org-acme": ["acme-arch-review", "bmod-acme"],
     "evals/core-tools/bmad/files/mods/scale10": ["bmod-m10", "bmod-m6", "bmod-m7", "bmod-m8", "bmod-m9", "m10-audit", "m10-report", "m6-audit", "m6-report", "m7-audit", "m7-report", "m8-audit", "m8-report", "m9-audit", "m9-report"],
     "evals/core-tools/bmad/files/mods/slots-sec": ["bmod-sec", "sec-threat-model"],
     "evals/core-tools/bmad/lifecycle-files": ["bmod-sample"],
-    "skills/core-tools": ["bmad", "bmad-advanced-elicitation", "bmad-brainstorming", "bmad-customize", "bmad-deep-recon", "bmad-facilitate", "bmad-forge-idea", "bmad-ingest", "bmad-party-mode", "bmad-review", "bmad-shard-pro", "bmod-core-tools"],
+    "evals/toolsmith/bmad-eval/files": ["acme-brief", "acme-deploy-helper", "coaching-skill"],
+    "evals/toolsmith/bmad-toolsmith/files": ["acme-changelog", "acme-release-check", "broken-skill", "cringy-bloated-agent", "cringy-workflow-skill", "healthy", "one-note", "over-scripted-skill", "wordy-skill"],
+    "evals/toolsmith/bmad-toolsmith/files/high-review-fixture/skills": ["acme-release-notes"],
+    "evals/toolsmith/bmad-toolsmith/files/legacy-v6-module": ["acme-ops-runbook-audit", "acme-ops-setup"],
+    "evals/toolsmith/bmad-toolsmith/files/warden/facts": ["acme-agent-warden"],
+    "skills/core-tools": ["bmad", "bmad-advanced-elicitation", "bmad-brainstorming", "bmad-customize", "bmad-deep-recon", "bmad-distill", "bmad-facilitate", "bmad-forge-idea", "bmad-party-mode", "bmad-review", "bmad-shard-pro", "bmod-core-tools"],
     "skills/creative": ["bmad-creative-agent-director"],
     "skills/founder": ["bmad-founder-agent-advisor"],
-    "skills/method": ["bmad-agent-analyst", "bmad-agent-architect", "bmad-agent-dev", "bmad-agent-pm", "bmad-agent-po", "bmad-agent-ux-designer", "bmad-build", "bmad-build-auto", "bmad-code-review", "bmad-project-context", "bmad-qa-generate-e2e-tests", "bmad-retrospective", "bmad-walkthrough", "bmod-method"],
+    "skills/method": ["bmad-agent-analyst", "bmad-agent-architect", "bmad-agent-dev", "bmad-agent-pm", "bmad-agent-po", "bmad-agent-ux-designer", "bmad-build", "bmad-build-auto", "bmad-code-review", "bmad-project-context", "bmad-retrospective", "bmad-walkthrough", "bmod-method"],
     "skills/toolsmith": ["bmad-eval", "bmad-toolsmith", "bmod-toolsmith"],
     "skills/toolsmith/bmad-toolsmith/shapes/plain-skill/assets": ["sample-skill"]
   }
