@@ -1,6 +1,9 @@
 {
-  "rev": "refs/tags/v0.12.1",
-  "version": "0.12.1",
-  "hash": "ia+TOT67LMExv9YpcPdbW4scm+B/k5ueYLr3/7l8FMs=",
-  "paths": {}
+  "rev": "refs/tags/v1.0.0",
+  "version": "1.0.0",
+  "hash": "t3isRRfC1ERCCoCLtAcsE0s+2JIrQYPEC3dMZATWNF0=",
+  "paths": {
+    ".claude/skills": ["release"],
+    "skills": ["pt-grow", "pt-plant", "pt-prune", "pt-tend", "purpose-decide", "purpose-plant", "purpose-reconcile", "purpose-review", "purpose-tree", "purpose-work"]
+  }
 }
