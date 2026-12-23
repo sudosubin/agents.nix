@@ -1,8 +1,8 @@
 {
-  "rev": "refs/tags/v1.1.7",
-  "version": "1.1.7",
-  "hash": "PIxqBlGfAZ8uopJx6uktvxhCd15Xjouxb6uieVM7yQ4=",
+  "rev": "refs/tags/v0.0.2",
+  "version": "0.0.2",
+  "hash": "f04InjJ573LPp+C6ANdVRK4eAktZ1e/CjotIN5i5w28=",
   "paths": {
-    "apps/claude-code-plugin/skills": ["init", "reset", "status", "stop"]
+    "integrations/claude-code/plugins/powercontext/skills": ["project-context"]
   }
 }
