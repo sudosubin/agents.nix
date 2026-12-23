@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.2.1",
-  "version": "0.2.1",
-  "hash": "icYFjA/Yk609nw9Mw9lE+1HhJRrzn/+XF4tht/xllYU=",
+  "rev": "refs/tags/v0.2.2",
+  "version": "0.2.2",
+  "hash": "zp7QmVuhY5AJ/yUA4NnrlEwVRq1PFcUVuGaDQWM9rCQ=",
   "paths": {
+    ".claude/skills": ["verify-incremental-drc", "verify-save-recovery", "verify-update-launch"],
     "xtask/src/bench_agent/arms": ["kicad-ipc", "kicad-skill"]
   }
 }
