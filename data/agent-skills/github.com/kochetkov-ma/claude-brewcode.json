@@ -1,13 +1,14 @@
 {
-  "rev": "refs/tags/v8.3.0",
-  "version": "8.3.0",
-  "hash": "wcrXZu/A9gcEEK1rckPyEu5ux7p543uVG+zMgXrXLiU=",
+  "rev": "refs/tags/v8.4.1",
+  "version": "8.4.1",
+  "hash": "n6e2vpXcu6ayypAlfE4JnvKiXU0JjVpcm45apl47Rvc=",
   "paths": {
     ".claude/skills": ["memory-sync", "superreview", "task-board", "task-spec"],
     ".codex/skills": ["docs"],
     "brewcode/skills": ["convention-setup", "e2e", "semble-setup", "setup-status", "superreview-setup", "teams-setup"],
     "brewdoc/skills": ["memory-sync-setup", "publish"],
     "brewtools/skills": ["agent-deadline-setup", "plugin-update", "task-board-setup", "text-human", "text-optimize"],
+    "openclaw": ["brewpage-share"],
     "skills": ["brewpage-publish", "brewpage-publish-safe"]
   }
 }
