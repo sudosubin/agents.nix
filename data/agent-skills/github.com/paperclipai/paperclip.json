@@ -1,14 +1,14 @@
 {
-  "rev": "fa2d5d37fac307c654191b0c6d50a2a64c31058d",
+  "rev": "d1d2cca5b2404bf08052374d69e50b97ca7d7ea8",
   "version": "0-unstable-2026-12-23",
-  "hash": "ALopt2fs4kjkXxSr+8qhRe7dS4s7vl/rCNBv9n3/i9Y=",
+  "hash": "GObkwfZw4Eul8sEftQlrPtYKlJqDNRWYT9ksTYQLS08=",
   "paths": {
     ".agents/skills": ["add-product-e2e-eval", "add-runner-eval", "channels-queues-and-workflows", "check-pr", "company-creator", "create-agent-adapter", "create-connector", "create-external-bot-integration", "create-issue-interaction-ui", "create-paperclip-bundled-skill", "create-runner-adapter", "create-verification-skill", "deal-with-security-advisory", "diagnose-why-work-stopped", "directions-lab", "doc-maintenance", "fix-failed-paperclip-run", "fix-slow-queries", "garden-inbox", "honeycomb-tracing", "maintain-storybook", "maintain-verification-skill", "paperclip-build-responsibility-interview", "paperclip-create-plugin", "paperclip-dev-workspace-run-verify-fix", "paperclip-evals", "paperclip-model-records-interview", "paperclip-page", "paperclip-records", "paperclip-workflow-coordination", "pr-gardening", "pr-report", "prcheckloop", "prepare-paperclip-pr", "release", "release-changelog", "release-changelog-discord-message", "review-storybook", "setup-code-maintenance-bot", "terminal-bench-loop", "test-audit", "verify-paperclip"],
     ".claude/skills": ["design-guide"],
     "integrations/assistant-plugins/claude/paperclip/skills": ["delegate-work", "follow-up-results", "review-my-team"],
     "packages/adapters/hermes/skills": ["paperclip-task-bridge"],
     "packages/plugins/plugin-llm-wiki/skills": ["index-refresh", "paperclip-distill", "wiki-ingest", "wiki-lint", "wiki-maintainer", "wiki-query"],
-    "packages/skills-catalog/catalog/bundled/paperclip-operations": ["issue-triage", "reflection-coach", "status-card-query", "summarize-status", "task-planning"],
+    "packages/skills-catalog/catalog/bundled/paperclip-operations": ["issue-triage", "reflection-coach", "task-planning"],
     "packages/skills-catalog/catalog/bundled/product": ["paperclip-capsules", "wireframe"],
     "packages/skills-catalog/catalog/bundled/quality": ["qa-acceptance"],
     "packages/skills-catalog/catalog/bundled/software-development": ["github-pr-workflow"],
