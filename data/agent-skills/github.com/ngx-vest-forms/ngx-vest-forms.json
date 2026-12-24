@@ -1,0 +1,12 @@
+{
+  "rev": "refs/tags/v2.7.0",
+  "version": "2.7.0",
+  "hash": "8FXOn0yWuY+eSD5J0avYHjBwkdsNbSgvah19Wj7i7eE=",
+  "paths": {
+    ".agents/skills": ["angular-developer"],
+    ".github/skills": ["ngx-vest-forms", "pr-toolkit", "vestjs", "web-design-guidelines"],
+    ".github/skills/ngx-vest-forms": ["built-in-wrappers", "child-components", "composite-adapter", "core", "custom-wrapper-patterns", "dynamic-form-behavior", "field-blur-events", "root-form-validation", "validation-config-builder"],
+    ".github/skills/pr-toolkit": ["code-reviewer", "code-simplifier", "comment-analyzer", "pr-test-analyzer", "silent-failure-hunter", "type-design-analyzer"],
+    ".github/skills/vestjs": ["async-and-warnings", "conditional-control-flow", "enforce-and-custom-rules", "results-groups-and-types", "server-side-validation"]
+  }
+}
