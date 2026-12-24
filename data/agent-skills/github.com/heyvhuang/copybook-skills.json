@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v1.0.103",
-  "version": "1.0.103",
-  "hash": "C2XPA1nfikpOA0beAaQz1UGKEZp00ZvdN9iTWEdGyck=",
+  "rev": "refs/tags/v1.0.105",
+  "version": "1.0.105",
+  "hash": "49arlPAcMmtMQ4nZ0Yjcvn/+0EOGVicV3XydwP0yw1w=",
   "paths": {
     ".agents/plugins/copybook/skills": ["copybook"],
     "plugins/coordinator/skills": ["coordinator", "parallel-goal-fleet"],
-    "plugins/copybook-skills/skills": ["add-pre-commit-checks", "build-throwaway-prototype", "check-current-docs", "check-live-deploy", "check-skill-before-install", "debug-flaky-tests", "design-cli-for-agents", "find-root-cause", "find-stale-docs", "fix-failing-pr-checks", "optimize-agent-usage", "optimize-hot-path", "optimize-react", "plan-fixes-for-agents", "polish-ui-details", "polish-video-motion", "review-my-changes", "run-affected-tests", "ship-web-video", "split-boolean-props", "stop-destructive-git", "test-in-browser", "test-ui-worst-case", "trim-rules-for-model", "verify-work-done", "write-codex-goal", "write-domain-glossary", "write-issue-briefs", "write-session-handoff", "write-video-brief"],
+    "plugins/copybook-skills/skills": ["add-pre-commit-checks", "build-throwaway-prototype", "check-current-docs", "check-live-deploy", "check-skill-before-install", "debug-flaky-tests", "design-cli-for-agents", "find-root-cause", "find-stale-docs", "fix-failing-pr-checks", "optimize-agent-usage", "optimize-hot-path", "optimize-react", "plan-fixes-for-agents", "polish-ui-details", "polish-video-motion", "review-my-changes", "run-affected-tests", "say-tasks-clearly", "ship-web-video", "split-boolean-props", "stop-destructive-git", "test-in-browser", "test-ui-worst-case", "trim-rules-for-model", "verify-work-done", "what-i-mean", "write-codex-goal", "write-domain-glossary", "write-issue-briefs", "write-session-handoff", "write-video-brief"],
     "plugins/copybook/skills": ["codebase-tips", "design-tips", "launch-tips", "long-run-tips", "model-tips", "review-tips", "writing-tips"],
     "plugins/skills/skills": ["install-renamed-plugin"],
     "standalone/tips": ["add-agents-md-rules", "add-writing-rules", "check-before-launch", "clean-mac-disk", "coordinate-parallel-agents", "design-html-pages", "find-startup-ideas", "review-agent-rules", "stop-overengineering", "use-design-prompts"]
