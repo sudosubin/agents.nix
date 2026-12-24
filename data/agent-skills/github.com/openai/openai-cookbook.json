@@ -1,9 +1,11 @@
 {
-  "rev": "d9e5840b4b4e270f94687bcb35db8d7de747ab16",
-  "version": "0-unstable-2026-07-17",
-  "hash": "IbqoWVRUVM/cjomoaeSksOG3gI9erFaxXvp3DDACDjI=",
+  "rev": "772cb7a9678bfcdcb279946c27752083c8a49150",
+  "version": "0-unstable-2026-12-24",
+  "hash": "iDEaK3mn/8bxrE5zcN5Fdt6palPB5CB0DJNDCfyvExI=",
   "paths": {
     ".codex/skills": ["docs-editor"],
+    "examples": ["csv_insights_skill"],
+    "examples/agents_api/apps/document_review/skills": ["expense-review-policy"],
     "examples/evals/realtime_evals/skills": ["bootstrap-realtime-eval"]
   }
 }
