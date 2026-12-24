@@ -1,8 +1,20 @@
 {
-  "rev": "refs/tags/v1.3.0",
-  "version": "1.3.0",
-  "hash": "YWuXfmIwke6kqyeYRvUsKx2q8lmgSpFqt3ZTDlijBvc=",
+  "rev": "refs/tags/v1.9.1",
+  "version": "1.9.1",
+  "hash": "KC7VjaV6rcSkyuZANUgal10bXjntoZl62WVFm7/ji9Q=",
   "paths": {
-    "claude-code-plugins": ["cre-asset-management", "cre-brokerage", "cre-closing", "cre-document-ingestion", "cre-due-diligence", "cre-financing", "cre-industrial", "cre-legal", "cre-underwriting"]
+    "plugins/aicn-cre-acquisitions/skills": ["cre-document-ingestion", "cre-due-diligence", "cre-underwriting"],
+    "plugins/aicn-cre-asset-management/skills": ["cre-asset-management"],
+    "plugins/aicn-cre-capital-markets/skills": ["cre-brokerage", "cre-capital-markets"],
+    "plugins/aicn-cre-deal-sourcing/skills": ["cre-deal-sourcing"],
+    "plugins/aicn-cre-development/skills": ["cre-development"],
+    "plugins/aicn-cre-financing-legal-closing/skills": ["cre-closing", "cre-financing", "cre-legal"],
+    "plugins/aicn-cre-hospitality/skills": ["cre-hospitality"],
+    "plugins/aicn-cre-investor-reporting/skills": ["cre-investor-reporting"],
+    "plugins/aicn-cre-leasing/skills": ["cre-leasing"],
+    "plugins/aicn-cre-lender-credit/skills": ["cre-lender-credit"],
+    "plugins/aicn-cre-market-data/skills": ["cre-market-data"],
+    "plugins/aicn-cre-office-industrial/skills": ["cre-industrial", "cre-office"],
+    "plugins/aicn-cre-retail/skills": ["cre-retail"]
   }
 }
