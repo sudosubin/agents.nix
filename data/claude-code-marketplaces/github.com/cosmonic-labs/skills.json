@@ -1,11 +1,11 @@
 {
-  "rev": "c86d7bbfeebc413bb5fcca98229dc61717fca4e2",
-  "version": "0-unstable-2026-10-12",
-  "hash": "681J698J85INgU5depM7+BkQAJWQFd0cNqLfGO2XfXA=",
+  "rev": "refs/tags/v2.0.0",
+  "version": "2.0.0",
+  "hash": "FimR38WDKFHtda98Ynp1RB8btltqY3QKqCUIhXCxpvs=",
   "paths": {
     "": ["cosmonic-labs-skills"]
   },
   "plugins": {
-    "cosmonic-labs-skills": ["."]
+    "cosmonic-labs-skills": ["brand/cosmonic-wasmcloud-brand-guidelines", "interfaces", "interfaces/cosmonic-kafka", "interfaces/cosmonic-nats", "interfaces/cosmonic-nats-tuning", "products/desktop", "webassembly", "webassembly/cosmonic-go", "webassembly/helm-charts", "webassembly/rust-development", "webassembly/wash"]
   }
 }
