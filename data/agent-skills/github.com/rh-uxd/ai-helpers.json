@@ -1,7 +1,7 @@
 {
-  "rev": "7f4308817d965bdd6ff221b157e4b23366de590b",
-  "version": "0-unstable-2026-12-22",
-  "hash": "shtvH/rlz5CNb//xjPt4I8B9o5THghLMbKWrsqdmTWU=",
+  "rev": "672177e5a0142fff9d108fb4788d7533678d80c2",
+  "version": "0-unstable-2026-12-23",
+  "hash": "1uPvva0yqpB1la0DiEWbrRIVofX3G3ZzIxb/5IRp5zw=",
   "paths": {
     ".fullsend/skills": ["ai-helpers-review", "prototype-context"],
     "plugins/patternfly/pf-a11y/skills": ["pf-a11y-audit", "pf-a11y-keyboard", "pf-a11y-review", "pf-a11y-test-gen"],
@@ -16,6 +16,6 @@
     "plugins/uxd-design/skills": ["uxd-canvas-create", "uxd-canvas-export", "uxd-canvas-publish", "uxd-design-handoff", "uxd-figma-read"],
     "plugins/uxd-prototype/skills": ["uxd-prototype-create", "uxd-prototype-evaluate", "uxd-prototype-export", "uxd-prototype-publish", "uxd-prototype-walkthrough"],
     "plugins/uxd-research/skills": ["uxd-discovery", "uxd-evaluate-code-heuristics", "uxd-evaluate-design-heuristics", "uxd-research-heuristic-eval"],
-    "plugins/uxd-workshop/skills": ["uxd-experience-narrative-create", "uxd-experience-review", "uxd-kit", "uxd-problem-brief-create"]
+    "plugins/uxd-workshop/skills": ["uxd-experience-narrative-create", "uxd-experience-review", "uxd-feedback", "uxd-kit", "uxd-problem-brief-create"]
   }
 }
