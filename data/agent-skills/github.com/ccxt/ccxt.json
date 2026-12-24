@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v4.5.98",
-  "version": "4.5.98",
-  "hash": "NAC7SJiZ2KkjfRwwUj61GayHJQ/brG8usp21/zk2mBU=",
+  "rev": "refs/tags/v4.5.99",
+  "version": "4.5.99",
+  "hash": "xuCShkMwvn/qNFJGdVCFEk/nlGHiAjsXIIVu3SIOqf0=",
   "paths": {
     ".agents/skills": ["binance", "binance-agentic-wallet", "binance-sports-ai-analyzer", "binance-tokenized-securities-info", "crypto-market-rank", "fiat", "meme-rush", "onchain-pay-open-api", "p2p", "payment-assistant", "query-address-info", "query-token-audit", "query-token-info", "square-post", "trading-signal"],
-    ".claude/skills": ["ccxt-cli", "ccxt-csharp", "ccxt-go", "ccxt-java", "ccxt-mcp", "ccxt-php", "ccxt-python", "ccxt-rust", "ccxt-typescript", "new-exchange"]
+    ".claude/skills": ["ccxt-cli", "ccxt-csharp", "ccxt-go", "ccxt-java", "ccxt-mcp", "ccxt-php", "ccxt-python", "ccxt-rust", "ccxt-typescript", "new-exchange"],
+    "mcp/hosted/plugin/skills": ["ccxt"]
   }
 }
