@@ -1,9 +1,10 @@
 {
-  "rev": "710c38c0dadc4287fa68ff76f8df5a9fe59d0c56",
-  "version": "0-unstable-2026-12-23",
-  "hash": "Pv5i84ZO9zJsQ9UA0ISzCV4RFGem97i7pV8ClgUOTEM=",
+  "rev": "9c29eaff81403f455403a0e87db878cf99be35d2",
+  "version": "0-unstable-2026-12-24",
+  "hash": "Gq4TVT6K1Dh89Lj8ngD8EV2LuEJ68WDAgjW0cAExGdg=",
   "paths": {
-    "nano-skill": ["nano-code2video", "nano-coding"],
-    "src/skills": ["nanolize", "nanolize-product", "nanolize-run", "simplify-code"]
+    "": ["nano-skill"],
+    "nano-code2video": ["skill"],
+    "nanolize/skills": ["nanolize", "nanolize-product", "nanolize-run", "simplify-code"]
   }
 }
