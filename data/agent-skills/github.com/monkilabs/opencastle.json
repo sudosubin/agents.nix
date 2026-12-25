@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v1.19.0",
-  "version": "1.19.0",
-  "hash": "MYvf5ks/9HJXj//2XkGhqswcrSct3DA/HQCVA+LSeRU=",
+  "rev": "refs/tags/v1.20.0",
+  "version": "1.20.0",
+  "hash": "eAFNNxjoMECN7RccQtwvfaDCoI4n7C5Ec5npC1ns7hU=",
   "paths": {
+    "plugins/opencastle/skills": ["opencastle"],
     "src/orchestrator/plugins/astro/skills": ["astro-framework"],
     "src/orchestrator/plugins/chrome-devtools/skills": ["browser-testing"],
     "src/orchestrator/plugins/cloudflare/skills": ["cloudflare-platform"],
