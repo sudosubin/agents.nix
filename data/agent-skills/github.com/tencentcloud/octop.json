@@ -1,6 +1,13 @@
 {
-  "rev": "refs/tags/v1.0.2",
-  "version": "1.0.2",
-  "hash": "eD59TCLl/sHAsSP8UDfkNFuPSO5b6UTeQpzLN08pCLs=",
-  "paths": {}
+  "rev": "refs/tags/v1.0.3",
+  "version": "1.0.3",
+  "hash": "fKYESSaL+F1j7KrDba3r/pD7AcmtqSpdqfLNv9khF9I=",
+  "paths": {
+    ".cursor/skills": ["publish"],
+    "plugins/demo-greeting-skill/skills": ["polite-greeting"],
+    "src/octop/infra/agents/builtin_skills": ["office-documents", "skill-manager"],
+    "src/octop/infra/agents/experts/library/tencent-cvm-ops/skills": ["cvm-ai-doctor", "tencentcloud-infra"],
+    "src/octop/infra/agents/experts/supplements": ["octop-assistant"],
+    "src/octop/infra/agents/plugins/bundled/tailscale/skills": ["tailscale-reachability"]
+  }
 }
