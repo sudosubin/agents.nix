@@ -1,8 +1,9 @@
 {
-  "rev": "9bc41a628a412bebee26ce9bd43f20b8d4bf6d96",
-  "version": "0-unstable-2026-12-24",
-  "hash": "wTaNfSAL9rbCkzzMh5wxwUCplHrTlykA3BnCWhCJZ+o=",
+  "rev": "96fcf78a4ba991ce2c54b56342f9da35c65ddedf",
+  "version": "0-unstable-2026-12-25",
+  "hash": "EHDvNn3+s0J3EKNAQYyDlRcm13aR+HiXDBh3s+f6VCQ=",
   "paths": {
-    "plugins": ["fud-ai"]
+    "plugins": ["fud-ai"],
+    "scripts/computer-plugin": ["branch-files"]
   }
 }
