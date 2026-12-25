@@ -1,15 +1,17 @@
 {
-  "rev": "refs/tags/v1.11.1",
-  "version": "1.11.1",
-  "hash": "7YG+PuqXM9GGxzDVWI0CklIEKnbEaDLeLc3e7PWGvWE=",
+  "rev": "refs/tags/v1.12.0",
+  "version": "1.12.0",
+  "hash": "yYjRO0G5OjbMcBgdAbScQEg9x4hPELXz4WtD4Q2u6Co=",
   "paths": {
-    "antigravity/skills": ["asset-import", "chatcut-plugin-basics", "create-motion-graphics", "digital-human", "export", "known-errors", "multicam-sync", "music", "product-help", "shader-gen", "talking-head-guide", "transcription", "verification", "video-gen", "video-translation", "visual-analysis", "voice", "widget-forms"],
-    "chatcut-desktop-codex-plugin/skills": ["connect-chatcut-desktop"],
+    "antigravity-desktop/skills": ["connect-chatcut-desktop"],
+    "antigravity/skills": ["asset-import", "chatcut-plugin-basics", "create-motion-graphics", "digital-human", "export", "known-errors", "multicam-sync", "music", "product-help", "shader-gen", "talking-head-guide", "transcription", "verification", "video-gen", "video-remake", "video-translation", "visual-analysis", "voice", "widget-forms"],
+    "claude-directory/skills": ["chatcut-editing-basics"],
     "claude/skills": ["chatcut-plugin-basics-claude", "image-gen"],
     "codex/skills": ["get-started"],
-    "doubao/skills": ["chatcut-video-editor"],
+    "dsh/skills": ["chatcut-desktop"],
     "grok/skills": ["lipsync"],
     "kimi/skills": ["chatcut-captions-guide", "chatcut-connect", "chatcut-editing-guide", "chatcut-editor-handoff", "chatcut-export-guide", "chatcut-media-guide", "chatcut-plugin-basics-kimi-work", "chatcut-verification-guide"],
+    "qwen-assistant": ["chatcut-ai-video-remake", "chatcut-audio-dubbing", "chatcut-motion-graphics-effects", "chatcut-talking-head-captions", "chatcut-video-editor"],
     "qwen/skills": ["app-promo-guide"],
     "workbuddy/skills": ["motion-graphics"]
   }
