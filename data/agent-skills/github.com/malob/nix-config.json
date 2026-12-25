@@ -1,12 +1,13 @@
 {
-  "rev": "96bfe2f1b62cdd21565d4f9b291fe4899415b6dc",
-  "version": "0-unstable-2026-02-09",
-  "hash": "JUt2SC7azOmYU5Syruo6oO3KhG6V1egDKL4Qq1YFS7c=",
+  "rev": "5f15c6569e5f77eae1c1b9efc6ea29bdf0c050d0",
+  "version": "0-unstable-2026-11-22",
+  "hash": "Xk0RZZuuQOSSJTAJhD0uC+t5hMnDqpwba8RJ4VGKLhY=",
   "paths": {
     "configs/claude/plugins/ai-sdk/skills": ["ai-sdk-docs"],
     "configs/claude/plugins/cc-maintenance/skills": ["audit-permissions"],
     "configs/claude/plugins/homebrew/skills": ["new-cask"],
     "configs/claude/plugins/pua-unicode/skills": ["icon-lookup"],
-    "configs/claude/skills": ["deep-research-team", "malo-find-skills"]
+    "configs/claude/plugins/tts/skills": ["cancel", "say", "start", "stop"],
+    "configs/claude/skills": ["deep-research-team", "docx", "malo-find-skills", "mcp-builder", "pdf", "search-tips"]
   }
 }
