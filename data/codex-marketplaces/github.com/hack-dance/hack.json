@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/provider-smolvm-1.35.4-hack.1",
+  "version": "1.35.4-hack.1",
+  "hash": "+VAyUywzgIxwFnqGq4CnPqQqbzfmy6i5yAjcqbMBn14=",
+  "paths": {
+    "": ["hack-dance"]
+  },
+  "plugins": {
+    "hack-dance": ["plugins/hack", "plugins/hack-mcp"]
+  }
+}
