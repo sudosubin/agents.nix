@@ -1,7 +1,7 @@
 {
-  "rev": "8e5b3ffbc026b9965d5a10182b13b32429114330",
-  "version": "0-unstable-2026-12-20",
-  "hash": "ORS44ROqcSPjW+UliXjDZ95+ZUBK5LGtoeQ0+C8LMT4=",
+  "rev": "679dd27bbf3276c04c2d4532df27b1e60ebf078a",
+  "version": "0-unstable-2026-12-25",
+  "hash": "1EdVxQMdBr6Gbd7eyiUG4CJXHExab2jui57wgD02Vmo=",
   "paths": {
     "skills": ["setup"],
     "skills/automation": ["appium-automation", "appium-inspect", "appium-session-validation"],
@@ -9,7 +9,7 @@
     "skills/development": ["prepare-development-environment"],
     "skills/setup/drivers": ["setup-chromium", "setup-espresso", "setup-flutter", "setup-gecko", "setup-mac2", "setup-safari", "setup-uiautomator2", "setup-wincore", "setup-xcuitest"],
     "skills/setup/integrations": ["setup-appium-mcp"],
-    "skills/troubleshooting": ["appium-flaky-test-analysis", "appium-log-analysis", "appium-troubleshooting"],
+    "skills/troubleshooting": ["appium-flaky-test-analysis", "appium-log-analysis", "appium-native-test-triage", "appium-troubleshooting", "appium-webview-test-triage"],
     "skills/utilities": ["android-cli", "appium-app-inspection"]
   }
 }
