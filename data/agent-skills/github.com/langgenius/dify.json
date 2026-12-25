@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/1.21.0",
-  "version": "1.21.0",
-  "hash": "7JpbBN/pls/PqOxZRdP0O6RflvyBepYSewzhH4lX4c8=",
+  "rev": "refs/tags/1.21.1",
+  "version": "1.21.1",
+  "hash": "wEYuYKTSACKUjBgzsKJiRtuEps6Tp+fnTQhLWa+qk7U=",
   "paths": {
     ".agents/skills": ["backend-code-review", "dify-openspec", "e2e-cucumber-playwright", "frontend-data-fetching", "frontend-testing", "how-to-write-component"],
+    "connectors/agent-plugin/skills": ["connect-app", "doctor", "logout", "new-app", "setup"],
     "skills": ["difyctl"]
   }
 }
