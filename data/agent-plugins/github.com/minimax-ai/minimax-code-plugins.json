@@ -1,7 +1,7 @@
 {
-  "rev": "f83f1c55fd5a8923eda24691436965a015e72257",
-  "version": "0-unstable-2026-12-12",
-  "hash": "n+BKsAqxywvEftMI4K5fFOyLHLhlv7VcEuSmT8mVFrU=",
+  "rev": "4be5dee6e5604b7c590250e634099d990afc0ce2",
+  "version": "0-unstable-2026-12-25",
+  "hash": "G8VG+KITDg19xdr50oRAcm6Po6Kl2Oknk8oN4htadr8=",
   "paths": {
     "examples": ["hello-mcode", "hello-mcode-hooks", "hello-mcode-hooks-v04", "hello-mcode-mcp"],
     "plugins/Corgiac": ["dance-anonymizer"],
@@ -13,7 +13,7 @@
     "plugins/antianqi": ["codex-harness-patterns", "comfyui-studio", "jianying", "mcode-island", "openclaw-acp-bridge", "skill-bridge", "tool-map"],
     "plugins/hetaoBackend": ["mcode-dynamic-workflows", "minimax-code-badge", "minimax-code-trajectory"],
     "plugins/openartifactsai": ["open-artifacts"],
-    "plugins/stevenjj33": ["web-search"],
+    "plugins/stevenjj33": ["paddleocr-vl-ocr", "web-search"],
     "plugins/weekbin": ["mcode-trajectory-studio", "octopus-meme-maker"]
   }
 }
