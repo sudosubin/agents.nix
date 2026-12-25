@@ -1,0 +1,12 @@
+{
+  "rev": "refs/tags/v1.13.0",
+  "version": "1.13.0",
+  "hash": "FmUBtmrHVIBfkePB2EfS3Qf59Je/628ylsLe+7lXiio=",
+  "paths": {
+    ".claude/skills": ["backlog-groom", "issue-lanes", "release-audit"],
+    "plugins/adlc-codex/skills": ["adlc-distill", "adlc-rail-build", "adlc-spec"],
+    "plugins/adlc-copilot/skills": ["adlc-maintain", "adlc-ticket"],
+    "plugins/adlc-gemini/skills": ["adlc-doctrine", "adlc-prosecutor", "adlc-self-orchestrate"],
+    "skills": ["adlc", "adlc-init", "adlc-prosecute"]
+  }
+}
