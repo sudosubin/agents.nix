@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v0.9.35",
-  "version": "0.9.35",
-  "hash": "kzrwEDGmixr6b9ohvJl68A0s6mKysGcxc632pjifllk=",
+  "rev": "refs/tags/v0.10.0",
+  "version": "0.10.0",
+  "hash": "st+PkNmosyPSA3YVjTS6eo1un7iLuB6wEPCju4pXPdM=",
   "paths": {
-    ".claude/skills": ["release"],
-    "skills": ["otto", "otto-advisor", "otto-committee", "otto-handoff", "otto-help", "otto-ingest-project-knowledge", "otto-onboard-project", "otto-plugin", "otto-project-knowledge", "otto-setup-project-knowledge"]
+    ".agents/skills": ["release-beta", "release-stable"],
+    ".claude/skills": ["release", "store-screenshots"],
+    "skills": ["paseo", "paseo-advisor", "paseo-committee", "paseo-handoff", "paseo-help", "paseo-plugin"]
   }
 }
