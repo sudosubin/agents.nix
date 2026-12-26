@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.24.0",
-  "version": "0.24.0",
-  "hash": "T66Jb43IxT6k2HkO3w9/0mJeh67m2ddsQrhuDUpfa0Y=",
+  "rev": "refs/tags/v0.25.0",
+  "version": "0.25.0",
+  "hash": "3iopZVtbaA82kJbslsYHclmKUV9HPv2i+znMLJ49xlA=",
   "paths": {
     ".agents/skills": ["speclink-apply", "speclink-apply-with-worktree", "speclink-archive", "speclink-audit", "speclink-baseline", "speclink-commit", "speclink-config", "speclink-discuss", "speclink-drift", "speclink-improve", "speclink-ingest", "speclink-lookup", "speclink-manual", "speclink-propose", "speclink-quality", "speclink-review", "speclink-trace", "speclink-verify", "speclink-worktree-merge"],
-    ".claude/skills": ["conventional-commit", "frontend-design", "release", "shadcn", "speclink-analyze", "tdd-workflow", "theme-factory", "ui-ux-pro-max"],
-    "integrations/herdr/skills": ["herdr-speclink"]
+    ".claude/skills": ["release", "shadcn", "speclink-analyze"],
+    "integrations/herdr/skills": ["herdr-speclink", "herdr-speclink-lead"]
   }
 }
