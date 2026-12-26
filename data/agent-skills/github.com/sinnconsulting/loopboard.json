@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v4.3.0",
-  "version": "4.3.0",
-  "hash": "YpHWaPUXQJ8DUiB62aNVPIvji6SadLHBz40FKlcG6Gc=",
+  "rev": "refs/tags/v4.4.0",
+  "version": "4.4.0",
+  "hash": "oT1z33yYnjn4uYMRXWW1LB+d/hNASUMy9RWDpPxRtQ8=",
   "paths": {
-    ".claude/skills": ["claude-md-compress", "readme-regen", "review-feedback", "template-loop-compress"]
+    ".claude/skills": ["claude-md-compress", "readme-regen", "review-feedback", "template-loop-compress"],
+    "docs/examples/role-loops": ["issue-triage", "news-fetch", "review-topic"]
   }
 }
