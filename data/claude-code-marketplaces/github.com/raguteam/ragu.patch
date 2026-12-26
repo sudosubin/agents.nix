@@ -1,0 +1,9 @@
+--- a/.claude-plugin/marketplace.json
++++ b/.claude-plugin/marketplace.json
+@@ -13,5 +13,5 @@
+     {
+       "name": "ragu-build",
+-      "source": "./ragu-build",
++      "source": "./.agents/skills/ragu-build",
+       "description": "Assemble a RAGU configuration through a short interview and generate a validated build script."
+     }
