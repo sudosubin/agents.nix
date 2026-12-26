@@ -1,0 +1,8 @@
+--- a/plugins/openai/mcp.json
++++ b/plugins/openai/mcp.json
+@@ -3,4 +3,5 @@
+   "mcpServers": {
+     "stetdoc": {
++      "type": "stdio",
+       "command": "stetdoc",
+       "args": ["mcp"]
