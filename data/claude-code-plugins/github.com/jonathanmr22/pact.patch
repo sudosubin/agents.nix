@@ -1,0 +1,8 @@
+--- a/plugins/pact/.claude-plugin/plugin.json
++++ b/plugins/pact/.claude-plugin/plugin.json
+@@ -6,4 +6,4 @@
+     "name": "jonathanmr22"
+   },
+-  "hooks": "hooks/hooks.json"
++  "hooks": "./hooks/hooks.json"
+ }

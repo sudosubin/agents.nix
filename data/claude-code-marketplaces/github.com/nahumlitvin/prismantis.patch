@@ -1,13 +1,11 @@
 --- a/.claude-plugin/marketplace.json
 +++ b/.claude-plugin/marketplace.json
-@@ -9,5 +9,9 @@
-       "name": "prismantis",
-       "description": "Colorful, themeable rendering for Claude Code replies: tables, headings, code, numbers, paths and links.",
--      "source": { "source": "archive", "url": "https://github.com/NahumLitvin/prismantis/releases/download/v0.50.0/prismantis-plugin.zip", "sha256": "981285a93ae521ab4ca7dcee31e81ef8e724445cfd50be0f9b5af14306e9970e" },
-+      "source": {
-+        "source": "archive",
-+        "url": "https://github.com/NahumLitvin/prismantis/releases/download/v0.51.0/prismantis-plugin.zip",
-+        "sha256": "018fa3ed4eaba12558bbf9fdbf285f988868513732ef125b2145497dbcd3068c"
-+      },
-       "version": "0.51.0",
-       "category": "appearance",
+@@ -11,6 +11,6 @@
+       "source": {
+         "source": "archive",
+-        "url": "https://github.com/NahumLitvin/prismantis/releases/download/v0.57.0/prismantis-plugin.zip",
+-        "sha256": "e90f63a0694722ec1f4340dca0850c69ff743aca7cd8896c112258d0cea51be6"
++        "url": "https://github.com/NahumLitvin/prismantis/releases/download/v0.58.0/prismantis-plugin.zip",
++        "sha256": "aff96914d1379ff4a2fa7e8026e7952d44fb6fa53da05c84c0edb917e5ae7518"
+       },
+       "version": "0.58.0",

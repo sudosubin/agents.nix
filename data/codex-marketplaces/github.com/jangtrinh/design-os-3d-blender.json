@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.1.0",
-  "version": "0.1.0",
-  "hash": "BSLWrwQaSMCj8szYX6OJwCzOQwkBGwFwHjRS/UtnltI=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.2.0",
+  "version": "0.2.0",
+  "hash": "Z5YsMHYCwlCfUAxSJDqjoTjCTrTx5TBNxS6TeP+hlMc=",
+  "paths": {
+    "": ["design-os-3d-blender"]
+  },
+  "plugins": {
+    "design-os-3d-blender": ["."]
+  }
 }

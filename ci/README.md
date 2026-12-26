@@ -56,8 +56,9 @@ regex that tells its packages' tags apart. A rule that does not fit
 `ci/schemas/sources.json` is refused before it lands.
 
 Discovery ignores dependency and fixture directories, including `__fixtures__`.
-Plugin and marketplace discovery also ignores `templates` and `_example`.
-Skills and powers keep them; unchanged pins need separate snapshot cleanup.
+Plugin and marketplace discovery also ignores `templates`, `_example`,
+`_tools`, `conformance` and `template-claude`. Skills and powers keep them;
+unchanged pins need separate snapshot cleanup.
 
 ## Packaging patches
 
