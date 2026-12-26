@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v2.0.18",
-  "version": "2.0.18",
-  "hash": "sZmtasxbAUTKD7a9HtkXxa0GLyivcGmLbrgyQa0shJs=",
+  "rev": "refs/tags/v2.0.19",
+  "version": "2.0.19",
+  "hash": "FgGVgM0JbOTGObFb9KiHxn43Q+fknzRYuu21+xgEmmM=",
   "paths": {
-    ".claude/skills": ["anti-slop", "changelog", "investigate-user-bug", "release"]
+    ".claude/skills": ["anti-slop", "changelog", "investigate-user-bug", "release"],
+    "diri-odin/plugins/create-plugin/skills": ["create-plugin"]
   }
 }
