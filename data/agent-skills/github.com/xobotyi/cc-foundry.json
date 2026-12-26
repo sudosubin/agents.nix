@@ -1,13 +1,14 @@
 {
-  "rev": "73dba0e4c9b1d246b355ff1dd7d92480e49acc26",
-  "version": "0-unstable-2026-12-23",
-  "hash": "ILap8sLwgoriOGOqm2ISTbbYWwj3c3c3Nad5jPciEGc=",
+  "rev": "b1fcc416eeb420d80c36b9ba6f6653e988a64e5e",
+  "version": "0-unstable-2026-12-26",
+  "hash": "ZwSY4snWCXLBUjFJCP8PZh76pRa7gg/LKKu+00cnZcs=",
   "paths": {
     ".claude/skills": ["release"],
     "plugins/ai-helpers/skills": ["output-style-engineering", "prompt-engineering", "prompt-terser", "skill-engineering", "subagent-engineering"],
     "plugins/backend/skills": ["observability", "otel-tracing", "prometheus", "statsd"],
     "plugins/better-memory/skills": ["sift"],
     "plugins/cli/skills": ["cli", "shell-scripting"],
+    "plugins/draft/skills": ["alignment", "diagramming", "discovery", "frame", "research", "tasks"],
     "plugins/frontend/skills": ["accessibility", "css", "frontend-design", "react", "svelte", "tailwindcss", "vue"],
     "plugins/git-commit/skills": ["commit", "commit-message"],
     "plugins/golang/skills": ["charm-tui", "golang", "templ", "zog"],
@@ -18,9 +19,8 @@
     "plugins/php/skills": ["pest", "php", "phpunit"],
     "plugins/python/skills": ["pytest", "python"],
     "plugins/rust/skills": ["rust", "rust-testing"],
-    "plugins/the-blueprint/skills": ["adr", "alignment", "diagramming", "discovery", "frame", "glossary", "research", "task-creation", "tasks", "youtrack"],
     "plugins/the-coder/skills": ["coding"],
-    "plugins/the-workflow/skills": ["claude-md", "debrief", "handoff"],
+    "plugins/the-workflow/skills": ["adr", "claude-md", "debrief", "glossary", "handoff", "task-creation"],
     "plugins/the-writer/skills": ["humanize"]
   }
 }
