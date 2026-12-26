@@ -1,10 +1,15 @@
 {
-  "rev": "refs/tags/v0.233.0",
-  "version": "0.233.0",
-  "hash": "A1EX8lBqb6NR2Em4AksMnZPS4iQ/pbm+NSsIOB/e1Ps=",
+  "rev": "refs/tags/v0.235.0",
+  "version": "0.235.0",
+  "hash": "/C4qL6zlpPd0MIawCteLl4ad4oh7SYGkclc2MjV2m8o=",
   "paths": {
     ".claude/skills": ["cold-review", "parallel-feature-managers", "pixel-face"],
     "claude-plugin/cotal-skills/skills": ["team-topology"],
+    "packages/workspace/skill-packages/alone-with-notes/ai.cotal/skills": ["close-a-session", "start-from-the-notes"],
+    "packages/workspace/skill-packages/coding-skills/skills": ["build-a-feature", "check-blast-radius", "design-a-change", "fix-a-bug", "improve-performance", "plan-a-migration", "prevent-a-repeat", "refactor", "review-a-change", "review-access", "split-code-work", "trace-a-system", "verify-a-release", "verify-a-user-flow", "why-this-design"],
+    "packages/workspace/skill-packages/general-skills/skills": ["choose-a-way-of-working", "find-out-what-happened", "hand-over-work", "review-independently", "sum-up-finished-work"],
+    "packages/workspace/skill-packages/lead-run-lanes/ai.cotal/skills": ["change-the-owner-of-a-lane", "check-your-lanes", "close-a-lane", "give-work-to-a-worker", "settle-an-outside-review"],
+    "packages/workspace/skill-packages/shared-board/ai.cotal/skills": ["claim-a-question", "finish-a-board", "settle-a-disagreement"],
     "packages/workspace/stacks/coding/skills": ["cstack-build-feature", "cstack-check-blast-radius", "cstack-design-change", "cstack-fix-bug", "cstack-handoff-or-resume", "cstack-improve-performance", "cstack-orchestrate-coding", "cstack-plan-migration", "cstack-prevent-repeat", "cstack-refactor", "cstack-review-access", "cstack-review-change", "cstack-trace-system", "cstack-unblock-work", "cstack-verify-release", "cstack-verify-user-flow", "cstack-why-this-design"],
     "skills": ["cotal-mesh"],
     "website/public/.well-known/agent-skills": ["cotal-setup"]
