@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v0.5.1",
-  "version": "0.5.1",
-  "hash": "T9vDQt31B+Ve7+OxIZiynoUJnH8AQU52AYR4W3NjXxE=",
+  "rev": "refs/tags/v0.5.3",
+  "version": "0.5.3",
+  "hash": "AUnRPqkA3veIcSgxTs9XzAWpllxbZTZDdHGI/8WciB4=",
   "paths": {
     "examples": ["openclaw"],
+    "examples/openclaw-skills": ["clawock", "clawock-agent-workbench", "clawock-daily-brief", "clawock-earnings-review", "clawock-entry-gate", "clawock-hk-stock-analysis", "clawock-portfolio-risk-review", "clawock-portfolio-swarm-review", "clawock-strategy-lab", "clawock-us-stock-analysis"],
     "ops/host": ["shared-memory"],
     "skills": ["daily-deep-brief", "earnings-review", "entry-gate", "hk-stock-analysis", "openclaw-tune", "openclaw-upgrade", "portfolio-risk-review", "portfolio-swarm-review", "scrapling", "serenity-skill", "tavily-search", "us-stock-analysis"],
     "src/clawock/workflows/packs": ["investment-decision"]
