@@ -1,12 +1,12 @@
 {
-  "rev": "refs/tags/v0.3.88",
-  "version": "0.3.88",
-  "hash": "3fFLht1EUcuU2TcLYm1Us1c685cqzyoUYLS63gbePSs=",
+  "rev": "refs/tags/v0.3.103",
+  "version": "0.3.103",
+  "hash": "oU6c11RleOD6ibzp3e5zGwf5ql/Yq5DJYLlz7vwcqbU=",
   "paths": {
     "cursor-plugin/skills": ["revyl-ci-sync", "revyl-cloud-agent", "revyl-proof-automation", "revyl-proof-ci"],
     "examples": ["omnara"],
     "plugins/revyl-amp/skills": ["revyl-device-loop"],
-    "plugins/revyl-claude/skills": ["revyl-workspace"],
+    "plugins/revyl-antigravity/skills": ["revyl-workspace"],
     "plugins/revyl-openai/skills": ["revyl-cloud-app"],
     "plugins/revyl/skills": ["revyl-build", "revyl-build-ci-upload", "revyl-build-config", "revyl-dev-loop", "revyl-device", "revyl-find-build", "revyl-github", "revyl-headless", "revyl-proof", "revyl-setup", "revyl-status", "revyl-stop", "revyl-test"],
     "skills": ["cloud-android-emulator", "ios-simulator-from-linux", "revyl-artifacts", "revyl-cli", "revyl-cli-analyze", "revyl-cli-atlas", "revyl-cli-atlas-review", "revyl-cli-auth-bypass", "revyl-cli-create", "revyl-cli-cross-platform-review", "revyl-cli-dev-loop", "revyl-cli-figma-review", "revyl-cli-import-tests", "revyl-cli-optimize-tests", "revyl-mcp", "revyl-mcp-analyze", "revyl-mcp-artifacts", "revyl-mcp-create", "revyl-mcp-dev-loop", "verify-mobile-change"]

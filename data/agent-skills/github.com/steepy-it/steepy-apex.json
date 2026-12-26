@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v1.4.2",
-  "version": "1.4.2",
-  "hash": "oaf1d9MrOI7MVhQHz26cB+4r9zaKCvNTCwD1Z5ItsmY=",
+  "rev": "refs/tags/v1.6.1",
+  "version": "1.6.1",
+  "hash": "bBnoaprOlNd/O9dqo84Y6kr/pZBsLYW4k3FO1axfDD8=",
   "paths": {
     ".agents/skills": ["steepy-apex-bootstrap"],
+    "adapters/antigravity/skills": ["steepy-plan"],
     "skills": ["brainstorm", "check", "discovery", "implement", "inception", "init", "loop-engineer", "new-surface", "plan", "review", "security"]
   }
 }

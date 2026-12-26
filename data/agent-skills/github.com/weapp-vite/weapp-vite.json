@@ -1,13 +1,11 @@
 {
-  "rev": "refs/tags/weapp-vite@7.15.0",
-  "version": "7.15.0",
-  "hash": "XI5UEz3+IKjrhyKQVXE0f4ToKhd9gpeO2izUNQHquVU=",
+  "rev": "refs/tags/weapp-vite@7.16.0",
+  "version": "7.16.0",
+  "hash": "MlRnOKd6u4AoD7gZbzysWRGuzpSW5e5+wfHiDZHkbLA=",
   "paths": {
-    ".agents/skills": ["playwright-cli", "test-audit"],
+    ".agents/skills": ["playwright-cli", "test-audit", "tla"],
     "maintainers/skills": ["weapp-vite-website-curator"],
     "mpcore/packages/test/skills": ["mpcore-test"],
-    "packages-runtime/a2ui/skills": ["wevu-a2ui-best-practices"],
-    "packages-runtime/json-render/skills": ["wevu-json-render-best-practices"],
     "packages-runtime/react/skills": ["weapp-vite-react-best-practices"],
     "packages-runtime/wevu/skills": ["wevu-best-practices"],
     "packages/weapp-vite/skills": ["weapp-vite-best-practices", "weapp-vite-vue-sfc-best-practices"],

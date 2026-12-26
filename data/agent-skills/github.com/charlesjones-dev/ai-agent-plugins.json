@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v3.28.0",
-  "version": "3.28.0",
-  "hash": "SJOXra9IJXOMTykF8FvIvpdOxQToMspYyOrO8dCCuOI=",
+  "rev": "refs/tags/v3.32.1",
+  "version": "3.32.1",
+  "hash": "mRhFYxjBB9fHd18zOLlzokh81e/Gb9ajnwlVk6A34EI=",
   "paths": {
     "plugins/ai-accessibility/skills": ["accessibility-audit"],
     "plugins/ai-ado/skills": ["ado-create", "ado-init", "ado-log-story-work", "ado-timesheet-report"],
@@ -15,7 +15,7 @@
     "plugins/ai-prompt/skills": ["prompt-reframe", "prompt-sharpen"],
     "plugins/ai-route/skills": ["route-task"],
     "plugins/ai-rules/skills": ["rules-calibrate", "rules-cleanup", "rules-setup"],
-    "plugins/ai-security/skills": ["security-audit", "security-cvp-audit", "security-init", "security-scan-dependencies", "security-supply-chain"],
+    "plugins/ai-security/skills": ["security-advisory", "security-audit", "security-cvp-audit", "security-init", "security-scan-dependencies", "security-supply-chain"],
     "plugins/ai-seo/skills": ["seo-audit", "seo-crawl", "seo-faq", "seo-fix", "seo-index", "seo-llms-txt", "seo-questions", "seo-schema"],
     "plugins/ai-slop/skills": ["slop-audit", "slop-comments", "slop-design", "slop-rebuild", "slop-rewrite", "slop-tests"],
     "plugins/ai-statusline/skills": ["statusline-edit", "statusline-wizard"],

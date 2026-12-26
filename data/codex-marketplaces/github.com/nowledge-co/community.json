@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v0.10.143",
-  "version": "0.10.143",
-  "hash": "3rRgQGuS2vAPX9OFze38rn5G5zeE13MXvv6UD3vgXOg=",
+  "rev": "refs/tags/v0.10.145",
+  "version": "0.10.145",
+  "hash": "kns/TeC0Y4Ic4MzEh9yxln3Ed0CLK9ejSlzA78EPNw4=",
   "paths": {
     "": ["nowledge-community"]
   },
   "plugins": {
-    "nowledge-community": ["nowledge-mem-codex-plugin", "nowledge-mem-dimagent-plugin"]
+    "nowledge-community": ["nowledge-mem-dimagent-plugin", "github:nowledge-co/community"]
   }
 }

@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.23.1",
-  "version": "0.23.1",
-  "hash": "b9Jb3LmQQpQX91vK1uDCOSfcBZDZjF47w81OKkohp+c=",
+  "rev": "refs/tags/v0.24.0",
+  "version": "0.24.0",
+  "hash": "qufC3qXPFr6dmCwI8X5dp6572Gl/fKG2mcTPp4B69mc=",
   "paths": {
     ".agents/skills": ["backend-debug", "backend-testing", "docs-design-tokens", "docs-social-images", "ee-feature", "github-issue", "playground-script", "pull-request", "python-linting", "update-branch", "worktree"],
-    ".claude/skills": ["project-migration"],
-    "skills": ["rhesis"]
+    ".claude/skills": ["feature-video", "project-migration"],
+    "skills": ["rhesis", "rhesis-update"]
   }
 }

@@ -1,11 +1,11 @@
 {
-  "rev": "96bfe2f1b62cdd21565d4f9b291fe4899415b6dc",
-  "version": "0-unstable-2026-02-09",
-  "hash": "JUt2SC7azOmYU5Syruo6oO3KhG6V1egDKL4Qq1YFS7c=",
+  "rev": "5f15c6569e5f77eae1c1b9efc6ea29bdf0c050d0",
+  "version": "0-unstable-2026-11-22",
+  "hash": "Xk0RZZuuQOSSJTAJhD0uC+t5hMnDqpwba8RJ4VGKLhY=",
   "paths": {
     "configs/claude/plugins": ["malos-plugins"]
   },
   "plugins": {
-    "configs/claude/plugins/malos-plugins": ["configs/claude/plugins/ai-sdk", "configs/claude/plugins/cc-maintenance", "configs/claude/plugins/homebrew", "configs/claude/plugins/json-lsp", "configs/claude/plugins/nix-lsp", "configs/claude/plugins/pua-unicode", "configs/claude/plugins/tts"]
+    "configs/claude/plugins/malos-plugins": ["configs/claude/plugins/ai-sdk", "configs/claude/plugins/cc-maintenance", "configs/claude/plugins/haskell-lsp", "configs/claude/plugins/homebrew", "configs/claude/plugins/json-lsp", "configs/claude/plugins/nix-lsp", "configs/claude/plugins/pua-unicode", "configs/claude/plugins/tts"]
   }
 }

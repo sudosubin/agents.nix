@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.7.3",
-  "version": "0.7.3",
-  "hash": "BP1H8Isew2jwLYDk51wIMjRvEoxtiw8SwQdbQmp6+YQ=",
+  "rev": "refs/tags/v0.8.0",
+  "version": "0.8.0",
+  "hash": "0hBfYYCeJMDi36k/nF8mExdA/x+hrHBdFsBexMuZNJk=",
   "paths": {
-    ".claude/skills": ["audit-harness", "harvest", "ideas", "init", "install-claude-dev", "install-codex-dev", "install-harness-statusline", "install-opencode-dev", "install-vibe-dev", "materialize", "prepare-ship", "release-version", "review-harness", "run-eval", "scan-plugins", "update-diagrams", "update-history", "update-research", "upgrade-deps"],
+    ".claude/skills": ["audit-harness", "ideas", "init", "install-claude-dev", "install-codex-dev", "install-dev", "install-harness-statusline", "install-opencode-dev", "install-vibe-dev", "materialize", "prepare-ship", "release-version", "review-harness", "run-eval", "scan-plugins", "update-diagrams", "update-history", "update-research", "upgrade-deps"],
     "harness/core/.claude/skills": ["adr-template", "audit-agents", "audit-docs", "change-grading", "derive-briefs", "doctor", "document-writing", "handoff-append", "handoff-board", "handoff-routing", "intake", "new-feature", "next", "prd-authoring", "review-workflow", "ship-it", "tdd-workflow"],
     "samples/generic/.agents/skills": ["code-quality-gate", "code-quality-review", "design-validation", "doc-sync", "security-checks", "test-review"],
     "samples/go/.agents/skills": ["goland", "goland-doctor"],

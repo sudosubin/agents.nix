@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v0.7.1",
-  "version": "0.7.1",
-  "hash": "Fk8x+5tdru9dihN+hu1Q0oJj/bTP273SUkFLGywsUlk=",
+  "rev": "refs/tags/v1.2.3",
+  "version": "1.2.3",
+  "hash": "/C8YYV+LNCSL5RjHqAmKxcM/SB2blxLxumQqkYpXMGo=",
   "paths": {
     "": ["."],
     "plugins/asset-library/skills": ["asset-library"],
+    "plugins/model-subagents/skills": ["model-subagents"],
     "plugins/project-board/skills": ["project-board"],
     "plugins/worktree-cleaner/skills": ["worktree-cleaner"]
   }

@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.3.3",
-  "version": "0.3.3",
-  "hash": "8ZsAMc6sLmGlh6UIXS/syEuJbA5M7fpEfXdQ+YHCwck=",
+  "rev": "refs/tags/v0.4.0",
+  "version": "0.4.0",
+  "hash": "TkXTJ+IBLHEabHXMviRY1eLkHbUInOzEQLBjKK+vNHc=",
   "paths": {
-    ".agents/skills": ["add-atomic-skill", "add-embodiment-component", "add-functor", "add-robot", "add-semantic-call", "add-solver", "add-task-env", "add-task-program", "add-test", "benchmark", "implement-performance", "pr", "pre-commit-check", "project-dev-context", "release", "review-pr", "update-api-docs"]
+    ".agents/skills": ["add-atomic-skill", "add-embodiment-component", "add-functor", "add-robot", "add-semantic-call", "add-solver", "add-task-env", "add-task-program", "add-test", "benchmark", "implement-performance", "pr", "pre-commit-check", "project-dev-context", "release", "review-pr", "update-api-docs"],
+    "embodichain/lab/sim/dexsim_session/dexpilot_plugin/skills": ["capabilities"]
   }
 }

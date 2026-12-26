@@ -1,14 +1,15 @@
 {
-  "rev": "a112645863b7423438173367b3f8d8b1c3471b09",
-  "version": "0-unstable-2026-12-18",
-  "hash": "/ZXp4vv/XLrzIIqkMArsnQtcTBlNtuk8kZI25k5HAGY=",
+  "rev": "2f814ddfd26d205b380a9f94b9a9465c0bdcf1eb",
+  "version": "0-unstable-2026-12-26",
+  "hash": "4u6Dv34yj6QTOhdocurDgZWm+ZSfae6ha5PoCV9Qa28=",
   "paths": {
     ".claude/skills": ["release"],
     "plugins/ai-helpers/skills": ["output-style-engineering", "prompt-engineering", "prompt-terser", "skill-engineering", "subagent-engineering"],
     "plugins/backend/skills": ["observability", "otel-tracing", "prometheus", "statsd"],
     "plugins/better-memory/skills": ["sift"],
     "plugins/cli/skills": ["cli", "shell-scripting"],
-    "plugins/frontend/skills": ["accessibility", "css", "frontend-design", "react", "svelte", "tailwindcss", "vue"],
+    "plugins/draft/skills": ["alignment", "diagramming", "discovery", "frame", "research", "tasks"],
+    "plugins/frontend/skills": ["accessibility", "css", "frontend-design", "graphic-design", "react", "svelte", "tailwindcss", "vue"],
     "plugins/git-commit/skills": ["commit", "commit-message"],
     "plugins/golang/skills": ["charm-tui", "golang", "templ", "zog"],
     "plugins/grafana/skills": ["alerting", "dashboards", "dataviz", "logsql", "metricsql", "promql", "provisioning"],
@@ -18,9 +19,8 @@
     "plugins/php/skills": ["pest", "php", "phpunit"],
     "plugins/python/skills": ["pytest", "python"],
     "plugins/rust/skills": ["rust", "rust-testing"],
-    "plugins/the-blueprint/skills": ["adr", "alignment", "diagramming", "discovery", "frame", "glossary", "research", "task-creation", "tasks", "youtrack"],
     "plugins/the-coder/skills": ["coding"],
-    "plugins/the-workflow/skills": ["claude-md", "debrief", "handoff"],
+    "plugins/the-workflow/skills": ["adr", "claude-md", "debrief", "glossary", "handoff", "task-creation"],
     "plugins/the-writer/skills": ["humanize"]
   }
 }

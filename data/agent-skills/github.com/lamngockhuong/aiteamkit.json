@@ -1,10 +1,10 @@
 {
-  "rev": "b1dce3b81170d03bba27cb3a50481f490f34060b",
-  "version": "0-unstable-2026-12-22",
-  "hash": "2Rsw/Pyk4UktlTIW0r5h/B0dmF9w0QWhRbba6CBIe+w=",
+  "rev": "566e554ba0bcb2f5f7b066e27a50878409fb948d",
+  "version": "0-unstable-2026-12-25",
+  "hash": "eKf7T1SbIaT3NZEdVW6StwosXG0egSeh2eQp9OD5kaI=",
   "paths": {
     "plugins/atk/skills": ["breakdown", "catchup", "convention", "design-doc", "estimate", "fix", "git", "handover", "help", "implement", "incident", "init", "intake", "onboard", "orchestrate", "plan", "qa", "release", "retro", "review", "run-cases", "security", "spec", "tailor", "verify"],
-    "plugins/atkx/skills": ["doc-audit", "skill-eval"],
+    "plugins/atkx/skills": ["doc-audit", "request-audit", "skill-eval"],
     "tests/skill-eval-fixtures": ["good-skill", "malicious-skill", "weak-skill"]
   }
 }

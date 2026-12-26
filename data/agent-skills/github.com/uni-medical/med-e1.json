@@ -1,0 +1,13 @@
+{
+  "rev": "c5cf8924631639702309a87145d4c94f5199edf2",
+  "version": "0-unstable-2026-12-24",
+  "hash": "bXWx/l0LLHg5msjTvezJWRUShYdRaZk3U0XaJYOPu3U=",
+  "paths": {
+    "engine/process_template/static-plugins/clinical-norms/skills": ["norms-to-skill"],
+    "engine/process_template/static-plugins/deepseek-harness-docs/skills": ["deepseek-harness-docs"],
+    "plugins/clinical-decision/skills": ["clinical-decision"],
+    "plugins/ehr-clinical-note/skills": ["ehr-clinical-note"],
+    "plugins/mental-health-support-reply/skills": ["mental-health-support-reply"],
+    "plugins/patient-clinical-question-reply/skills": ["patient-clinical-question-reply"]
+  }
+}

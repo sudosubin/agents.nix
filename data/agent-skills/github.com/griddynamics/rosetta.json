@@ -1,10 +1,9 @@
 {
-  "rev": "refs/tags/v3.1.40",
-  "version": "3.1.40",
-  "hash": "q65WipKjJZmMQdKz+C4RcBd6m5HN19NRat8EEGu5EyE=",
+  "rev": "refs/tags/v3.1.46",
+  "version": "3.1.46",
+  "hash": "lxFzp3ul7IzXC/iljOayTfJbeAJJ60lPfsj9gcKxBNg=",
   "paths": {
     ".claude/skills": ["collect-github-stats", "compress-prompt", "documentation", "maintain-repo", "merge-main", "optimize-harness", "sync-web-site", "update-change-log"],
-    "instructions/r2/core/skills": ["init-workspace-context", "init-workspace-discovery", "init-workspace-documentation", "init-workspace-patterns", "init-workspace-rules", "init-workspace-shells", "init-workspace-verification", "load-context", "orchestrator-contract", "subagent-contract"],
-    "plugins/rosetta-antigravity/skills": ["adhoc-flow", "api-aqa-flow", "aqa-flow", "arrange-workspace-flow", "backlog", "checklist", "code-analysis-flow", "codemap", "coding", "coding-agents-farm", "coding-agents-hooks-authoring", "coding-agents-prompt-authoring", "coding-agents-prompting-flow", "coding-flow", "coding-light-flow", "dangerous-actions", "data-collection", "debugging", "design", "deviation", "discovery", "external-lib-flow", "harness", "help-flow", "hitl", "init-workspace-flow", "large-workspace-handling", "load-project-context", "modernization-flow", "natural-writing", "orchestration", "planning", "post-mortem", "qa-knowledge", "qa-structure", "questioning", "reasoning", "requirements-authoring", "requirements-authoring-flow", "requirements-use", "research", "research-flow", "reverse-engineering", "risk-assessment", "rosetta", "security", "security-flow", "self-learning", "self-organization", "sensitive-data", "solr-extending", "solr-query", "solr-schema", "solr-semantic-search", "specflow-use", "subagent-directives", "tech-specs", "testgen-flow", "testing", "ui-aqa-flow"]
+    "plugins/rosetta-antigravity/skills": ["adhoc-flow", "api-aqa-flow", "aqa-flow", "arrange-workspace-flow", "backlog", "checklist", "code-analysis-flow", "codemap", "coding", "coding-agents-farm", "coding-agents-hooks-authoring", "coding-agents-prompt-authoring", "coding-agents-prompting-flow", "coding-flow", "coding-light-flow", "dangerous-actions", "data-collection", "debugging", "design", "deviation", "discovery", "external-lib-flow", "harness", "help-flow", "hitl", "init-workspace-flow", "large-workspace-handling", "load-project-context", "modernization-flow", "natural-writing", "orchestration", "planning", "post-mortem", "qa-knowledge", "qa-structure", "questioning", "reasoning", "requirements-authoring", "requirements-authoring-flow", "requirements-use", "research", "research-flow", "reverse-engineering", "risk-assessment", "rosetta", "security", "security-flow", "self-learning", "self-organization", "sensitive-data", "solr-extending", "solr-query", "solr-schema", "solr-semantic-search", "specflow-use", "subagent-directives", "tech-specs", "testgen-flow", "testing", "tutorial", "ui-aqa-flow"]
   }
 }

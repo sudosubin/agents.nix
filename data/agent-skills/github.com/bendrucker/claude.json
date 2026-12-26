@@ -1,7 +1,7 @@
 {
-  "rev": "34b6a7f29169b9337f1f34026e4f310f811d502d",
-  "version": "0-unstable-2026-12-23",
-  "hash": "HWS7pthwJYTEI3k91Kkl0V3R9z3YxwOEg4K92cWgyxk=",
+  "rev": "1f09ce5a9367b870c40f75f8eb5b52ef08d280d4",
+  "version": "0-unstable-2026-12-26",
+  "hash": "8kFlryyuOMN9Z41wY6yvrtPnScNpTCe9s6BU6CRglJ4=",
   "paths": {
     ".claude/skills": ["agent-ideas", "cli", "prose-lab", "steward"],
     "plugins/agents/skills": ["agent-team", "handoff"],
@@ -15,7 +15,7 @@
     "plugins/git/skills": ["conflicts"],
     "plugins/github/skills": ["actions-monitor", "attach", "copilot", "pr-comments", "stack"],
     "plugins/gitlab/skills": ["ci-monitor", "merge-request"],
-    "plugins/hunk/skills": ["review"],
+    "plugins/greptile/skills": ["review"],
     "plugins/issue/skills": ["issue", "refine"],
     "plugins/linear/skills": ["linear"],
     "plugins/mac/skills": ["jxa", "jxa-run"],

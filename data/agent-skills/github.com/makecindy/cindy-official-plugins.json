@@ -1,11 +1,13 @@
 {
-  "rev": "34d5da87324cfa185c0b9d662038585823e3adff",
-  "version": "0-unstable-2026-12-23",
-  "hash": "TKWIdjP4gSTdRrNRCVsRKJWNPk8ZJoaRwg4GL1EicWQ=",
+  "rev": "3f4dfd4a610d8c41f7c0e257c7785cba76e2e727",
+  "version": "0-unstable-2026-12-25",
+  "hash": "qsswMkcth5JDUH/7g3tK0Kg21KIPUimu+exzf4JMl3k=",
   "paths": {
     ".agents/skills": ["taptap-maker-runtime-upgrade"],
     "cindy-github/skills": ["pr"],
     "cindy-gitlab/skills": ["mr"],
+    "miaoquxiang-webxr/skills": ["webxr-author", "webxr-interaction", "webxr-layout", "webxr-verify"],
+    "miaoquxiang-webxr/skills/webxr-author/specialists": ["webxr-art-direction", "webxr-community-submission", "webxr-https", "webxr-production"],
     "open-artifact/skills": ["artifacts"],
     "x-manager/skills": ["x-ops"]
   }

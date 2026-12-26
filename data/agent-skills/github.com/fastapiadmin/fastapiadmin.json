@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v3.4.1",
-  "version": "3.4.1",
-  "hash": "lZXqmW6odil+iWKJxrwvl+cJtBXNTAyy8Jo+Fu+w+oU=",
+  "rev": "refs/tags/v3.5.6",
+  "version": "3.5.6",
+  "hash": "zRMDSdj1rdlWNfmZ6aynDE3xxA3WNjOMBN5mESRyYPc=",
   "paths": {
-    "": ["."],
-    "frontend/app/.agents/skills": ["create-wot-ui-theme", "starter-cleaner", "wot-ui-cli", "wot-ui-unocss-preset-guide", "wot-ui-v2"]
+    "frontend/app/.agents/skills": ["create-wot-ui-theme", "starter-cleaner", "wot-ui-cli", "wot-ui-unocss-preset-guide", "wot-ui-v2"],
+    "skills": ["alova-api-module", "brainstorming", "codebase-design", "element-plus", "executing-plans", "fastapi", "fastapiadmin-dev", "frontend-design", "frontend-polish", "global-feedback", "grill-me", "grilling", "handoff", "mattpocock", "pinia-store-generator", "receiving-code-review", "requesting-code-review", "security-and-hardening", "skill-creator", "subagent-driven-development", "superpowers", "systematic-debugging", "test-driven-development", "uni-page-generator", "verification-before-completion", "vue-composable-creator", "webapp-testing", "wot-router-usage", "writing-plans"]
   }
 }

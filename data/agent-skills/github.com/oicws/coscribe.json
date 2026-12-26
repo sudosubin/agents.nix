@@ -1,8 +1,12 @@
 {
-  "rev": "refs/tags/promo-film-v1",
-  "version": "1",
-  "hash": "vhqgaAWdpTQDFm2L1qug5BSEYbz3ygf0kPGsFsVbfao=",
+  "rev": "15746cfc9efecfb06a80c922efea1feb85594fd8",
+  "version": "0-unstable-2026-12-26",
+  "hash": "Le7VztROrj5YuFLVelq0IN7xE6HSrgypn2bo1+b6370=",
   "paths": {
-    "office-agent/src/coscribe/builtin_skills": ["excel", "pptx", "skill-creator", "word"]
+    "office-agent/src/coscribe/builtin_skills": ["design", "doc", "excel", "markdown", "pptx", "skill-creator", "word"],
+    "office-agent/src/coscribe/tools/office/pptx/engine": ["sections_guide"],
+    "plugins/dashboard/skills": ["dashboard"],
+    "plugins/pptx-editing/skills": ["pptx-editing"],
+    "plugins/pptx-pages/skills": ["pptx-pages"]
   }
 }

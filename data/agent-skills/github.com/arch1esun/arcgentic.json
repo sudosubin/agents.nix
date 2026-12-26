@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v2.2.1",
-  "version": "2.2.1",
-  "hash": "6rnzx2PO5mSXwPb4rLQHP61ieX1Br4j6vINL98QhW7k=",
+  "rev": "refs/tags/v3.0.0",
+  "version": "3.0.0",
+  "hash": "UeMNm3nucQItCY5oHSghEtHeKBL9psUotiEsLCVfGzg=",
   "paths": {
-    "skills": ["agency-roster", "arcgentic", "audit-round", "claude-code-session-broker", "close-round", "codex-thread-orchestration", "codify-lesson", "cross-session-handoff", "execute-round", "orchestrate-round", "plan-round", "pre-round-scan", "session-mode", "source-intake", "spec-governance", "track-refs", "using-arcgentic", "verify-gates"]
+    "packaging/agensi": ["arcgentic"],
+    "skills": ["lead", "review", "work", "wrap-up"]
   }
 }

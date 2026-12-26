@@ -1,8 +1,11 @@
 {
-  "rev": "refs/tags/0.0.8",
-  "version": "0.0.8",
-  "hash": "xd45mxLUmIiJCAVd/rvniyzBrchruB2oQ86RgTC9O7Q=",
+  "rev": "refs/tags/0.0.9",
+  "version": "0.0.9",
+  "hash": "KtqwzRq2VJrh9AE9xT+8j2gFkpEzo6+o/TJzqvQ+KtM=",
   "paths": {
+    "playbook/resources/arithmetic/skills": ["check-units"],
+    "playbook/resources/jiuwenswarm/packages/office-tools/skills": ["office-toolchain"],
+    "playbook/resources/jiuwenswarm/skills": ["office-report"],
     "skills": ["arsi-evaluator", "arsi-evaluator-setup"]
   }
 }

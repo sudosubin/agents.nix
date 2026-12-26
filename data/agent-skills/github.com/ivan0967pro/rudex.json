@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v6.6.2",
-  "version": "6.6.2",
-  "hash": "GghYoQ1OMKwp25qnKGY3Kl9/VjhVsFOfkPauOkkcvlI=",
+  "rev": "refs/tags/v6.8.0",
+  "version": "6.8.0",
+  "hash": "wgbd8wRdrDb4jmGP4POOlfLnoO2d0iZpNOicl5h21EA=",
   "paths": {
-    "skills": ["rudex", "rudex-edit", "rudex-pc", "rudex-phone", "rudex-ssh"]
+    ".agent/skills": ["rudex-project"],
+    "skills": ["rudex", "rudex-codex", "rudex-edit", "rudex-pc", "rudex-phone", "rudex-ssh"]
   }
 }

@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v26.12.0",
-  "version": "26.12.0",
-  "hash": "zCq1coCg9jxN72ivQlH5GYIQIMb2FN9621SgnjETYAU=",
+  "rev": "refs/tags/v26.12.1",
+  "version": "26.12.1",
+  "hash": "0QBhN/XQWC5ptBw4j4ChjdYzkxRwvhCYqJZVvzrGSzc=",
   "paths": {
-    "harness/skills": ["aklr-kernel-rules", "bad-cases", "build-runtime-image", "forge-loop-campaign", "geak-campaign", "kernel-optimization-book", "monitor-upstreams", "open-pr", "port-generated-kernels", "qualify-downstream", "read-validation", "release", "remote-gpu", "remote-gpu-setup", "report-progress", "review-kernel-pr", "tdd", "upgrade-stack"],
+    "harness/skills": ["aklr-kernel-rules", "babysit-pr", "bad-cases", "build-runtime-image", "daily-e2e-recipe", "forge-loop-campaign", "geak-campaign", "kernel-optimization-book", "monitor-upstreams", "op-census", "open-pr", "port-generated-kernels", "qualify-downstream", "read-validation", "release", "remote-gpu", "remote-gpu-setup", "report-progress", "review-kernel-pr", "root-cause-fix", "start-op-work", "tdd", "triton-tlx", "upgrade-stack"],
     "harness/skills/kernel-optimization-book": ["flydsl", "hip", "triton"]
   }
 }

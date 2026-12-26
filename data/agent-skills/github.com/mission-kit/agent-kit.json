@@ -1,14 +1,14 @@
 {
-  "rev": "refs/tags/v6.36.0",
-  "version": "6.36.0",
-  "hash": "6CzbTfPidk65b2jCT5XR5/qKzoh1jpK4gQlnJbSYPPg=",
+  "rev": "refs/tags/v6.38.1",
+  "version": "6.38.1",
+  "hash": "spG9jyOmaBTRP2xXIx8oeSlIyZFmUUMkJ7SbpqQFflg=",
   "paths": {
-    ".cursor/skills/community": ["clickup", "cursor-skills-node", "json-data-config", "mission-kit-comms", "n8n-workflows", "prompts-markdown", "sql-postgres", "ux-message-flows"],
+    ".cursor/skills/community": ["clickup", "cursor-skills-node", "json-data-config", "n8n-workflows", "prompts-markdown", "sql-postgres", "ux-message-flows"],
     ".cursor/skills/domain": ["llm-security-ops"],
     "mcp/test/fixture/registry/skills/core": ["beta"],
     "mcp/test/fixture/skills": ["alpha"],
     "registry/skills/community": ["cursor-skills-api", "cursor-skills-integrations", "cursor-skills-mobile", "cursor-skills-php", "cursor-skills-python", "cursor-skills-webdesign", "jira"],
     "registry/skills/core": ["git-workflow", "ide-guide", "security-review"],
-    "skills": ["agent-kit-onboard", "backlog-add", "clean-code", "dashboard-broadcast", "docs-repo", "field-report-resolve", "hitl-gates", "plan-external-review", "plan-review-triage", "qa"]
+    "skills": ["agent-kit-onboard", "backlog-add", "clean-code", "dashboard-broadcast", "docs-repo", "field-report-resolve", "forge-roadmap-sync", "hitl-gates", "interface-review", "plan-external-review", "plan-review-triage", "qa"]
   }
 }

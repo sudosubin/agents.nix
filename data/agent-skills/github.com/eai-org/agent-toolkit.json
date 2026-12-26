@@ -1,9 +1,9 @@
 {
-  "rev": "8920b24ee3c994e8929115676cc054b87fbcea09",
-  "version": "0-unstable-2026-12-22",
-  "hash": "L+Bpncy9IYhFjXe2ULZ/f87gvhUFBvl1NBAQV29udhw=",
+  "rev": "63c103ac9d1fedb358151d1337128a535e00face",
+  "version": "0-unstable-2026-12-25",
+  "hash": "9JXK6+SR/1qKJeVI2uakO6yHY23xYj0jpnqABvtU6Fc=",
   "paths": {
-    ".agents/skills": ["cheap-model-test", "model-sweep", "quality-sweep"],
+    ".agents/skills": ["cheap-model-test", "merge-check", "model-sweep", "quality-sweep"],
     "skills": ["agentify-project", "attach-to-ticket", "check-ticket-implementation", "compact-docs-writer", "compact-skill-creator", "context-checkup", "create-implementation-plan", "create-manual-test-instructions", "ensure-self-contained-doc", "execute-plan-tasks", "explain-in-simple-language", "extract-pr-review-rules", "fetch-pr-review", "fetch-ticket", "fresh-eyes-review", "generate-lessons", "grill-me", "handover", "harden-artifact", "maintainer-review", "memory-doctor", "prepare-prompt", "refine-pr-review", "refine-ticket", "review-code-assistant", "review-ticket", "run-nx-checks", "self-improve", "self-review", "split-plan-tasks", "use-conversational-language", "verify-understanding"]
   }
 }

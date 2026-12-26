@@ -1,13 +1,13 @@
 {
-  "rev": "refs/tags/v17.19.0",
-  "version": "17.19.0",
-  "hash": "TtWzDx2BxA0CxhLSqUEU03gIStqp9h+ljEjdRt15UTI=",
+  "rev": "refs/tags/v17.20.8",
+  "version": "17.20.8",
+  "hash": "hS9Xk/d11YgF5gn919omP51wgkCdMsBK5FAx5twCa5Y=",
   "paths": {
     "": ["openclaw"],
-    ".claude/skills": ["community-sweep"],
+    ".claude/skills": ["claude-mem-core", "community-sweep"],
     "claude-mem-cursor/skills": ["2026", "agent-cost-report", "install", "mem-search"],
     "claude-mem-grok-bot/skills": ["host-observer"],
-    "cowork/skills": ["mem-setup"],
+    "cowork/skills": ["mem-setup", "top-of-mind"],
     "integrations/eve/template/.agents/skills": ["dashboard-chat-best-practices", "eve-chat-template-eve"],
     "integrations/goose-plugin/skills": ["memory"],
     "plugin/skills": ["babysit", "backup-setup", "build-and-release", "ccs-align", "childhood", "cloud-sync", "codex-setup", "design-is", "do", "gbrain", "handoff", "how-it-works", "knowledge-agent", "learn-codebase", "make-plan", "mode-creator", "oh-my-issues", "owner-goals", "pathfinder", "release", "repo-index-trace", "request-progress", "screenpipe", "set-mode", "smart-explore", "standup", "timeline-report", "version-bump", "weekly-digests", "what-the", "wowerpoint"]

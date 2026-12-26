@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/0.1.47",
-  "version": "0.1.47",
-  "hash": "lFlxnOmy7lrdytuYJXiBmTEiwRQ1i8lzv611TI9j9Nk=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/0.1.56",
+  "version": "0.1.56",
+  "hash": "vBhk10xKJeWaW9V2XdI35/st4Rpqvjm5YLyunaVw2WQ=",
+  "paths": {
+    "": ["wax-plugins"]
+  },
+  "plugins": {
+    "wax-plugins": ["Resources/claude-plugin/wax"]
+  }
 }

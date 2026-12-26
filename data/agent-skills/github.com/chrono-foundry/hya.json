@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.67.4",
-  "version": "0.67.4",
-  "hash": "ClpJk255hhcVidetIPiV5Dptvoc9B3oRvQGkTpEuR18=",
+  "rev": "refs/tags/v0.68.0",
+  "version": "0.68.0",
+  "hash": "JJqsybQ+1vDW1e3J2OMlXpSMkYuB1CkueOTp0WU7bmI=",
   "paths": {
+    ".agents/skills": ["dev-workflow"],
     "bundle/builtin/core-skills/resources/skills": ["agent-bundle-authoring", "secure-self-update"],
     "bundle/builtin/goal/skills": ["evaluator-prompt", "goal-contract", "guided-goal"],
     "bundle/builtin/loop/skills": ["loop-planner-prompt", "loop-verifier-prompt"],

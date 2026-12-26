@@ -1,9 +1,10 @@
 {
-  "rev": "d856434e0cd1c882c7c1e3735a1406a42a713ead",
-  "version": "0-unstable-2026-12-21",
-  "hash": "UI213gSIFh4Pvk5o1//gg34YlNAdtjD2a7Ecx6TNL8Y=",
+  "rev": "fe7195900d7f77e96a786d29d641d7ea447125e5",
+  "version": "0-unstable-2026-12-23",
+  "hash": "xukeoZL0uJ+UhFvEfiwkV8dcy8VS2cgNNpmav2ESqWA=",
   "paths": {
     ".agents/skills": ["documenting-rust-code", "exploring-rust-crates", "fractal-file-structuring", "handling-rust-errors", "managing-cargo-dependencies", "managing-git-workflow", "meaningful-identifiers", "petrinaut-shipping", "publishing-packages", "rust-coding-style", "rust-testing-strategy", "rust-tracing-practices", "testing-hashql", "writing-hashql-diagnostics", "writing-hashql-jexpr"],
-    "apps/brunch-agent/src/agents/hash/skills": ["eliciting", "hash-graph", "modelling", "petrinaut"]
+    "apps/brunch-agent/src/agents/petrinaut/skills": ["eliciting", "modelling", "petrinaut"],
+    "libs/@hashintel/brunch-agent/src/server/guidance/hash/skills": ["hash-graph"]
   }
 }

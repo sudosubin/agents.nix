@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/v2.1.0",
+  "version": "2.1.0",
+  "hash": "Q+LlqzdVCBWEFKTHyiw48MSgXSDBGEBIwJv0ITVLiKg=",
+  "paths": {
+    "plugins/claude-code/skills": ["handoff"],
+    "plugins/codex/skills": ["inflight-handoff"],
+    "skills/agent": ["inflight-tracker"]
+  }
+}
