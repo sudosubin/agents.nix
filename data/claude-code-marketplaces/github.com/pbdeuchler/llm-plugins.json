@@ -1,11 +1,11 @@
 {
-  "rev": "66fce03e0a51a6a7e41f73549efda193efb6462f",
-  "version": "0-unstable-2026-12-10",
-  "hash": "LG1/qns+HFdIuSQEfaG6ls3b0bjVPyWV86peFuIrqkk=",
+  "rev": "8403ad08d313f85aa5c9d88ab004d534afb99f0e",
+  "version": "0-unstable-2026-12-26",
+  "hash": "WvjAfCizSM+9yhAyYoX8mqcsO/rsG67WoZ5qKizqenY=",
   "paths": {
     "": ["llm-plugins"]
   },
   "plugins": {
-    "llm-plugins": ["plugins/autoresearch", "plugins/blank-slate-review", "plugins/house-rules", "plugins/house-style", "plugins/one-shot", "plugins/quick-plan", "plugins/tooling"]
+    "llm-plugins": ["plugins/autoresearch", "plugins/blank-slate-review", "plugins/house-rules", "plugins/house-style", "plugins/one-shot", "plugins/quick-plan", "plugins/research-swarm", "plugins/tooling"]
   }
 }
