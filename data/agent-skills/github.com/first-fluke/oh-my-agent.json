@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v1",
-  "version": "1",
-  "hash": "jHtSxy1TO+f2qMGIFWHzB3U5/+kt+B9FcKrRUbHlYKk=",
+  "rev": "100c90362fee33b7626ad84ed850b00fc6fd3ef9",
+  "version": "0-unstable-2026-12-26",
+  "hash": "dLc9LoXvYx8FbayCNp6SkThbPEGMAybeWy3jBKWJE5g=",
   "paths": {
+    ".agents/skills": ["architecture", "brainstorm", "convert", "debug", "deepinit", "design", "docs", "explain", "oma-mode", "plan", "recap", "review", "schedule", "scm", "security", "stack-set", "ultrawork", "unslop", "video", "work"],
     ".cursor-plugin/skills": ["oma-bootstrap"],
     "benchmarks/runs/oma/.agents/skills": ["oma-coordination", "oma-orchestrator", "oma-skill-creator", "oma-translator"],
     "skills": ["oma-academic-writing", "oma-architecture", "oma-backend", "oma-brainstorm", "oma-db", "oma-debug", "oma-design", "oma-dev-workflow", "oma-docs", "oma-explanation", "oma-frontend", "oma-hwp", "oma-image", "oma-market", "oma-mobile", "oma-observability", "oma-orchestration", "oma-pdf", "oma-pm", "oma-qa", "oma-recap", "oma-refactor", "oma-scholar", "oma-scm", "oma-search", "oma-security", "oma-skill-creation", "oma-slide", "oma-tf-infra", "oma-translation", "oma-unslop", "oma-video", "oma-voice"]
