@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/rust-mcp-sdk-v2.3.0",
+  "version": "2.3.0",
+  "hash": "259MOVyfCUwLZ66JufRAMVCqpvvZs9yTUX8PLWvx3ho=",
+  "paths": {
+    ".agents/skills": ["pr-check", "verify-conformance"],
+    "docs-site": ["agent"],
+    "docs-site/agent/skills": ["build-mcp-server", "enable-webmcp", "scaffold-mcp-server", "webmcp-bridge"]
+  }
+}
