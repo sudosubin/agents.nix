@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v2.9.0",
-  "version": "2.9.0",
-  "hash": "uAlVd2a350Xu8HkceAAqxFkSMFiEbgfhhw6diif9/D8=",
+  "rev": "refs/tags/v2.9.1",
+  "version": "2.9.1",
+  "hash": "mmQammxDYm4gWuvjEk5oNgrhJGJLEL1/BUeZ/ULCTRI=",
   "paths": {
     ".agents/skills": ["cns-govern", "cns-workflow"],
+    "plugins": ["herdr-swarmcns"],
     "plugins/agent-plugin/skills": ["cns", "cns-audit", "cns-autopilot", "cns-bug", "cns-card", "cns-crucible", "cns-design", "cns-flow", "cns-harden", "cns-next", "cns-panel", "cns-plan", "cns-rewind", "cns-ship", "cns-status", "cns-top"]
   }
 }
