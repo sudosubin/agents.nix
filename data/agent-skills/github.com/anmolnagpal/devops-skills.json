@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v3.0.0",
-  "version": "3.0.0",
-  "hash": "tEMNXfSLKHs89hDAVH1nzUAhyfkH5XnEMaSBFO3pw7M=",
+  "rev": "refs/tags/v3.0.1",
+  "version": "3.0.1",
+  "hash": "62obuNIQiJNVxzsfta6jnQmmj6jbHWO7zlmO6xiFwug=",
   "paths": {
+    "clawhub": ["activity-log-detector", "anomaly-explainer", "bandwidth-optimizer", "bigquery-optimizer", "cloudtrail-threat-detector", "compliance-analyzer", "cud-advisor", "data-transfer-optimizer", "defender-posture-reviewer", "devtest-optimizer", "entra-id-auditor", "finops-report", "guardduty-explainer", "iam-policy-auditor", "idle-resource-detector", "key-vault-auditor", "networking-optimizer", "nsg-firewall-auditor", "reservations-hybrid-advisor", "ri-savings-advisor", "s3-exposure-auditor", "secrets-scanner", "security-group-auditor", "spend-analyzer", "spot-strategy", "spot-vm-strategy", "storage-exposure-auditor", "tagging-auditor", "terraform-reviewer"],
     "skills": ["adr", "ansible", "app-security-scan", "deploy-readiness", "docker", "finops", "github-actions", "github-repo", "gitlab-ci", "gitlab-repo", "gitops", "incident-response", "kubernetes", "observability", "owasp", "security-logging", "terraform", "terraform-module", "terraform-plan-review", "terraform-wrapper", "vulnerability-management"]
   }
 }
