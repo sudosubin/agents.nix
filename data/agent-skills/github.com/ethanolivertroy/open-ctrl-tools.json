@@ -1,0 +1,18 @@
+{
+  "rev": "f4a94b2075c1f7594c477faa22690cd7df427806",
+  "version": "0-unstable-2026-12-26",
+  "hash": "g7ZicJzgs9hcD2vX8eIHZUStUV2zJrR97GrS/AHH0L4=",
+  "paths": {
+    "apps/myctrl/skills": ["myctrl-local-standards"],
+    "apps/openctrl/skills": ["openctrl"],
+    "skills/emass-skills/skills": ["emasser-artifacts", "emasser-delete", "emasser-get", "emasser-post", "emasser-put", "emasser-setup"],
+    "skills/nist-cybersecurity-skills/skills": ["nist-cybersecurity-skills"],
+    "skills/post-quantum-crypto/skills": ["post-quantum-crypto"],
+    "skills/security-skills/skills": ["iac-security-scanner", "mesh-security"],
+    "tools/drata-cli/skills": ["drata-cli-workflow"],
+    "tools/grclanker/cli/skills": ["crypto-validation"],
+    "tools/grclanker/skills": ["grclanker"],
+    "tools/nist-cmvp-api/skills": ["nist-cmvp-pipeline"],
+    "tools/pi-kevin/skills": ["kev-analyst"]
+  }
+}
