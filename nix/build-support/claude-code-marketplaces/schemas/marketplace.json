@@ -1003,6 +1003,10 @@
                       "max": {
                         "description": "Maximum value (number type only)",
                         "type": "number"
+                      },
+                      "options": {
+                        "type": "array",
+                        "items": { "type": "string" }
                       }
                     },
                     "required": ["type", "title", "description"],
@@ -1751,6 +1755,10 @@
                 "max": {
                   "description": "Maximum value (number type only)",
                   "type": "number"
+                },
+                "options": {
+                  "type": "array",
+                  "items": { "type": "string" }
                 }
               },
               "required": ["type", "title", "description"],
