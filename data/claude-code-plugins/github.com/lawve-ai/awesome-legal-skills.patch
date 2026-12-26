@@ -1,0 +1,22 @@
+--- a/plugins/legal-project-management-scott-margetts/.claude-plugin/plugin.json
++++ b/plugins/legal-project-management-scott-margetts/.claude-plugin/plugin.json
+@@ -3,5 +3,7 @@
+   "version": "1.0.0",
+   "description": "14 skills encoding legal project management methodology — the operational layer covering the full LPM lifecycle from matter setup through execution, financial management, team coordination, and close. Practice-area agnostic. Works on any legal matter type.",
+-  "author": "Scott Margetts / LegalOps Consulting Limited",
++  "author": {
++    "name": "Scott Margetts / LegalOps Consulting Limited"
++  },
+   "license": "Apache-2.0",
+   "homepage": "https://github.com/legalopsconsulting/lpm-skills",
+--- a/plugins/outside-counsel-management-scott-margetts/.claude-plugin/plugin.json
++++ b/plugins/outside-counsel-management-scott-margetts/.claude-plugin/plugin.json
+@@ -3,5 +3,7 @@
+   "version": "1.0.0",
+   "description": "8 skills encoding how experienced legal operations managers actually manage outside counsel relationships — the operational methodology that usually lives in spreadsheets, email chains, and the heads of people who've done it before.",
+-  "author": "Scott Margetts / LegalOps Consulting Limited",
++  "author": {
++    "name": "Scott Margetts / LegalOps Consulting Limited"
++  },
+   "license": "Apache-2.0",
+   "homepage": "https://github.com/legalopsconsulting/lops-outsidecounsel-skills",
