@@ -1,0 +1,23 @@
+--- a/plugins/defender/.claude-plugin/plugin.json
++++ b/plugins/defender/.claude-plugin/plugin.json
+@@ -3,5 +3,7 @@
+   "version": "1.0.0",
+   "description": "Blue-team release-gate skill for smart contract systems. Classifies projects, reviews deployment and upgrade execution paths, inspects CI/CD and dependency trust boundaries, evaluates signer/admin operational security, and produces evidence-based release blockers, warnings, and release verdicts.",
+-  "author": "QuillAI Network",
++  "author": {
++    "name": "QuillAI Network"
++  },
+   "license": "MIT",
+   "homepage": "https://github.com/quillai-network/quillshield_skills",
+@@ -13,11 +15,4 @@
+     "defence",
+     "blue-team"
+-  ],
+-  "skills": [
+-    {
+-      "name": "defender",
+-      "path": "skills/defender/SKILL.md",
+-      "description": "Deployment-readiness and release-gate defence for blockchain repositories and smart contract systems."
+-    }
+   ]
+ }
