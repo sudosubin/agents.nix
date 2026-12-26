@@ -1,10 +1,10 @@
 {
-  "rev": "b94c900424d274e541a0dc06e91abdd2fbc8e9ab",
-  "version": "0-unstable-2026-12-20",
-  "hash": "NsCmjkm3WSwEDaM4NI5L+LXTJUxaTmUZYPOAbFNES5Q=",
+  "rev": "69ab940004b4169cc4708566fc678ce11fb489ce",
+  "version": "0-unstable-2026-12-26",
+  "hash": "PI8gcSrdLfu9WbCZLb6qFRm01PmTRdoC3kgbp2ZtsS8=",
   "paths": {
-    ".claude/skills": ["kaizen-update"],
+    ".claude/skills": ["kaizen-update", "nvim-plugins-update"],
     "stow/host/renoir/.claude/skills": ["gemini"],
-    "stow/shared/.claude/skills": ["aip", "codebase-audit", "dependabot-review", "gh-cli", "gh-pr", "git-commit", "github-repos", "golang-style", "neovim", "nvim-config", "nvim-plugin", "plan-loop", "pr-style", "proof", "self-review"]
+    "stow/shared/.claude/skills": ["aip", "codebase-audit", "dependabot-review", "gh-cli", "gh-pr", "git-commit", "github-repos", "golang-style", "nvim-config", "nvim-plugin", "nvim-rpc", "plan-loop", "pr-style", "proof", "self-review", "trmnl-plugin"]
   }
 }
