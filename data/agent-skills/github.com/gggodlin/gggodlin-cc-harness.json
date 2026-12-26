@@ -1,8 +1,28 @@
 {
-  "rev": "2bb30a679bef12fdf0bd1e2a34152c7a8b3cd75c",
-  "version": "0-unstable-2026-12-12",
-  "hash": "80zlpEMor6xDo2Gp5b3OHFgdfdFW2eUIqdtESV+9E6s=",
+  "rev": "311047bd2eaa164b50550eafe71a7f927294a9c3",
+  "version": "0-unstable-2026-12-26",
+  "hash": "AxIekopWuJK/2rILMP7FNd8pXmZt3kM0qI+gHXQi6F0=",
   "paths": {
-    "skills": ["absorb-pack", "agent-authoring", "agent-dispatch", "align-intent", "auto-choice", "brainstorm", "caveman", "check-my-stack", "create-verify", "debugging", "deep-check", "domain-modeling", "e2e-contract", "e2e-explore-then-batch", "e2e-route", "figma-context-budget", "find-skills", "gate-authoring", "github-repo-research", "grill-me", "hackathon", "handoff-impl", "hillclimb", "implement", "model-onboard", "multi-ai-ideate", "multi-qa", "mutation-testing", "prototype", "receiving-code-review", "repo-guard", "research-before-answer", "resolving-merge-conflicts", "review-brainstorm", "review-implement", "review-method", "review-zh", "sharpen", "skill-creator", "software-factory", "strategic-compact", "tdd", "to-questionnaire", "to-spec", "to-tickets", "wayfinder", "wizard", "workflow-hardening", "write-pr-description", "zoom-out"]
+    "library/skills": ["absorb-pack", "agent-authoring", "agent-dispatch", "caveman", "chaos-loop", "check-my-stack", "create-verify", "e2e-explore-then-batch", "e2e-route", "figma-context-budget", "find-skills", "gate-authoring", "github-repo-research", "implement", "multi-ai-ideate", "multi-qa", "mutation-testing", "research-before-answer", "review-brainstorm", "review-method", "review-zh", "skill-creator", "software-factory", "strategic-compact", "to-questionnaire", "to-tickets", "wizard", "workflow-hardening", "zoom-out"],
+    "plugins/agent-qa/skills": ["agent-qa"],
+    "plugins/align-intent/skills": ["align-intent"],
+    "plugins/auto-choice/skills": ["auto-choice"],
+    "plugins/brainstorm/skills": ["brainstorm"],
+    "plugins/debugging/skills": ["debugging"],
+    "plugins/deep-check/skills": ["deep-check"],
+    "plugins/domain-modeling/skills": ["domain-modeling"],
+    "plugins/e2e-contract/skills": ["e2e-contract"],
+    "plugins/grill-me/skills": ["grill-me"],
+    "plugins/hillclimb/skills": ["hillclimb"],
+    "plugins/prototype/skills": ["prototype"],
+    "plugins/receiving-code-review/skills": ["receiving-code-review"],
+    "plugins/repo-guard/skills": ["repo-guard"],
+    "plugins/resolving-merge-conflicts/skills": ["resolving-merge-conflicts"],
+    "plugins/review-implement/skills": ["review-implement"],
+    "plugins/sharpen/skills": ["sharpen"],
+    "plugins/tdd/skills": ["tdd"],
+    "plugins/to-spec/skills": ["to-spec"],
+    "plugins/wayfinder/skills": ["wayfinder"],
+    "plugins/write-pr-description/skills": ["write-pr-description"]
   }
 }
