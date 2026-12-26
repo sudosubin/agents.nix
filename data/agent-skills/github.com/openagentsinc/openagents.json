@@ -1,9 +1,9 @@
 {
-  "rev": "a6587cf97a0014e7f26791e804b9f86fd6680f9b",
+  "rev": "8078d0832f36d1af497b939059518e89b7b3ec30",
   "version": "0-unstable-2026-12-26",
-  "hash": "n+uS5jmIZe539oVfDQrd3Ml47ZZRorFRua8ooi2GEl0=",
+  "hash": "yWq98RsGIHeoyFHrL3lli3umD8EuTU7LBGziLmjuvGc=",
   "paths": {
-    ".agents/skills": ["arxiv", "coax-pitfalls", "desktop-ship-verify", "effect", "psionic-code-tbench-hillclimb", "psionic-inference-hillclimb", "session-handoff", "tear", "transcript-hillclimb", "ui-sdk", "writing-coalesce-apps", "zealot-training"],
+    ".agents/skills": ["arxiv", "coalesce-ui-and-gpu", "coax-authority-and-shaders", "coax-pitfalls", "database-and-models", "desktop-ship-verify", "effect", "effuse-ai-agents", "effuse-pages-and-ssr", "effuse-services-and-layers", "psionic-3tier-ml", "psionic-code-tbench-hillclimb", "psionic-inference-hillclimb", "queues-and-workflows", "session-handoff", "tear", "testing-coalesce-apps", "testing-effuse-apps", "transcript-hillclimb", "ui-sdk", "upgrading-coalesce", "upgrading-effuse", "validation-and-auth", "writing-coalesce-apps", "writing-effuse-apps", "zealot-training"],
     "apps/psionic-code/plugins/first-party/oa-containers/skills": ["container-ops"],
     "apps/psionic-code/plugins/first-party/oa-image-gen/skills": ["image-gen"],
     "apps/psionic-code/plugins/first-party/oa-notebooks/skills": ["notebooks"],
@@ -16,7 +16,6 @@
     "apps/psionic-code/plugins/reference/linear-github-ops/skills": ["eng-ops-triage"],
     "apps/psionic-code/plugins/reference/omni-channel-bridge/skills": ["omni-channel-gateway"],
     "apps/psionic-code/plugins/reference/postgres-k8s-ops/skills": ["postgres-k8s-sre"],
-    "packages/coalesce/templates/starter/.agents/skills": ["coalesce-ui-and-gpu", "coax-authority-and-shaders", "database-and-models", "psionic-3tier-ml", "queues-and-workflows", "testing-coalesce-apps", "upgrading-coalesce", "validation-and-auth"],
     "packages/trace-seller/skills": ["sell-traces"]
   }
 }
