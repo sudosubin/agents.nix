@@ -1,7 +1,7 @@
 {
-  "rev": "c2c784c6f2ccae71785b101fc18163654bd6782f",
+  "rev": "ee5d48a48a3347e2b2286213b70b103feb4f4066",
   "version": "0-unstable-2026-12-25",
-  "hash": "96UU0mIizgOcTakRxvwkkRKwfE4PIvo5ZRtZnJFuBa0=",
+  "hash": "KinIfNIAkalt6kxlksNBiDrxu+YxZnt36WvxCmxZwYM=",
   "paths": {
     "core/src": ["computer_use", "gpu"],
     "core/src/mac": ["room-cli", "user-computer"],
@@ -13,6 +13,7 @@
     "gui/plugins/cloudroom-guide/skills": ["plugin-authoring", "skill-creator"],
     "gui/plugins/computer-use/skills": ["computer-use"],
     "gui/plugins/connect/skills": ["share-server-links"],
+    "gui/plugins/editor-3d/skills": ["3d-models"],
     "gui/plugins/gpu/skills": ["macos"],
     "gui/plugins/inline-vis/skills": ["inline-vis"],
     "gui/plugins/provider-acp/skills": ["acp-provider"],
