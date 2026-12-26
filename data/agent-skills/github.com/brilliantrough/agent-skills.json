@@ -1,10 +1,10 @@
 {
-  "rev": "51a342ecdef276eb4a8aeadb948363c89483643c",
-  "version": "0-unstable-2026-12-25",
-  "hash": "rhpPCpEyeofM7fxQMJSJftolLIJrpvp7DNQ8vo+pyrM=",
+  "rev": "a6577b2ee65763782e3d06691c78b23f73c5a666",
+  "version": "0-unstable-2026-12-26",
+  "hash": "ne+V0G3lTHoy9tFKOxM2h8gp0AVAS05LVkmIc8mJRdQ=",
   "paths": {
     "skills/accel": ["accel-init", "accel-platform-install", "accel-pytorch-code-porting", "accel-pytorch-python", "accel-skill-template", "model-datasets", "platform-environment-skill-audit"],
-    "skills/base": ["agent-reach-install", "code-review", "codebase-taste", "consolidator", "deepseek-efficiency", "diagnosing-bugs", "discipline", "distill-project-kb", "domain-modeling", "editable-vector-slides", "goal-explore", "goal-first", "goal-run", "grilling", "image-gen", "load-mem", "migrate-mem", "multi-agent", "orca-plan-execute", "personal-ui-taste", "plan-brief", "problem-framing", "project-profile", "quick-do", "readable-docs", "save-mem", "steady-do", "t3-plan-execute", "tdd", "teach", "trust-pyramid", "unslop-changes", "verification", "verification-setup", "writing-skill"],
+    "skills/base": ["agent-reach-install", "code-review", "codebase-design", "codebase-taste", "consolidator", "deepseek-efficiency", "diagnosing-bugs", "discipline", "distill-project-kb", "domain-modeling", "editable-vector-slides", "goal-explore", "goal-first", "goal-run", "grilling", "image-gen", "load-mem", "migrate-mem", "multi-agent", "orca-plan-execute", "personal-ui-taste", "plan-brief", "pr", "prior-art", "problem-framing", "project-profile", "prototype", "quick-do", "readable-docs", "save-mem", "steady-do", "t3-plan-execute", "tdd", "teach", "trust-pyramid", "unslop-changes", "verification", "verification-setup", "wizard", "writing-skill"],
     "skills/kb": ["kb-8bit-quantization", "kb-accel-sdk"],
     "skills/ppt": ["nju-ppt"],
     "skills/research": ["eval-time-estimate", "exp-batch", "exp-calibration", "exp-campaign", "exp-discuss", "exp-probe", "exp-workflow", "gpu-idle-watch", "kernel-worker", "pi05-nero-state-rtc", "pytorch-perf-tuning", "research-evidence"]
