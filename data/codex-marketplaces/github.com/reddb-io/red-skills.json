@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v4.4.1",
-  "version": "4.4.1",
-  "hash": "NCe1hMnEOKRKw7e49W95bihVxDtgmY3uEA/6mFqWPQA=",
+  "rev": "refs/tags/v5.1.0",
+  "version": "5.1.0",
+  "hash": "hBPX3KI28qN5LZo3BUZcWsan+umInZzX8MFWVt4r+qw=",
   "paths": {
     "": ["red-skills"]
   },
   "plugins": {
-    "red-skills": ["plugins/brain", "plugins/dev", "plugins/internal", "plugins/memory"]
+    "red-skills": ["plugins/brain", "plugins/dev", "plugins/memory"]
   }
 }
