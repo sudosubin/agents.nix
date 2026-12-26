@@ -1,19 +1,18 @@
 {
-  "rev": "refs/tags/v0.7.9",
-  "version": "0.7.9",
-  "hash": "TkNEy8XYoKBJHFpv5EqMXaZy75Y7wi36Ec0QTCK3M7A=",
+  "rev": "refs/tags/v0.7.10",
+  "version": "0.7.10",
+  "hash": "1zae2xEf8QQMKuRXvEKp7rOezY5Ii4YkBFmvAxOlVC4=",
   "paths": {
     "benchmarks/androidworld/skills": ["broccoli", "camera", "markor", "osmand", "simple-calendar", "tasks"],
-    "challenges/submissions/AsadullahMansoor/app-skill": ["google-play-store"],
     "challenges/submissions/GtaV121VatG/app-skill": ["notion"],
     "challenges/submissions/Ranashamrozkhan/app-skill": ["vlc-android"],
     "challenges/submissions/anuroopjajoba3/app-skill": ["yelp"],
     "challenges/submissions/choonhows/app-skill": ["google-clock"],
     "integrations/rex/skills": ["rexphone"],
-    "kits": ["airbnb-stay-finder", "amazon-price-compare", "authenticated-purchase", "mobile-qa-checkout", "tiktok-video-research"],
+    "kits": ["airbnb-stay-finder", "amazon-price-compare", "authenticated-purchase", "mobile-qa-checkout", "social-trend-to-mobile-action", "tiktok-video-research"],
     "packages/pi/skills": ["lusor-phone"],
-    "plugins/lusor/skills": ["lusor", "phone-app-data", "phone-controls", "phone-fleet", "phone-secure-references", "phone-setup", "phone-tasks"],
+    "plugins/lusor/skills": ["lusor", "phone-account", "phone-app-data", "phone-controls", "phone-fleet", "phone-secure-references", "phone-setup", "phone-tasks"],
     "skills": ["airbnb", "amazon-shopping", "baemin", "best-buy", "booking-com", "catchtable", "coupang", "discord", "doordash", "ebay", "etsy", "expedia", "gmail", "google-account", "google-maps", "instacart", "instagram", "kakaomap", "kakaotalk", "linkedin", "lyft", "naver", "naver-map", "olive-young", "reddit", "settings", "slack", "spotify", "threads", "tiktok", "uber", "uber-eats", "walmart", "web-browser", "whatsapp", "x", "youtube"],
-    "skills-unverified": ["antennapod", "apple-clock", "apple-notes", "apple-reminders", "chatgpt", "duolingo", "fossify-notes", "github-mobile", "google-calendar", "korail", "obsidian", "perplexity", "shopee", "telegram", "wechat", "wikipedia"]
+    "skills-unverified": ["android-files", "antennapod", "apple-clock", "apple-notes", "apple-reminders", "chatgpt", "duolingo", "fossify-notes", "github-mobile", "google-calendar", "google-messages", "google-play-store", "grab", "imdb", "korail", "obsidian", "perplexity", "pinterest", "shazam", "shopee", "talabat", "telegram", "termux", "todoist", "wechat", "wikipedia", "zillow"]
   }
 }
