@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v0.6.62",
-  "version": "0.6.62",
-  "hash": "13RjhqG6Bd0PrTpgZ012L6ylKLMSUiolgquOZ0t9/Wk=",
+  "rev": "refs/tags/v0.6.70",
+  "version": "0.6.70",
+  "hash": "/wTMPjObGDwD1YNTlMovxwgOePYGmX0Z2mWI14wZbA4=",
   "paths": {
     ".agents/skills": ["compose-component-design", "compose-state-and-effects", "design-taste-frontend", "diagnose", "find-skills", "frontend-design", "grill-me", "grill-with-docs", "handoff", "mobile-android-design", "vetta-release", "vetta-review", "vetta-ship", "vetta-testing", "web-design-guidelines", "zoom-out"],
+    "docs/swarm/examples": ["external-cli-worker"],
     "packages/coding-agent/examples/extensions": ["dynamic-resources"],
     "packages/coding-agent/examples/runtime-agents/skills/researcher": ["evidence-review"],
     "packages/coding-agent/examples/runtime-agents/skills/reviewer": ["release-checklist"],
@@ -15,6 +16,6 @@
     "packages/plugins/presets/remotion-renderer/agent/skills": ["remotion-video"],
     "packages/plugins/presets/vetta-actions/agent/skills": ["vetta-storage-cleanup"],
     "packages/plugins/presets/vetta-ui-design/agent/skills": ["vetta-ui-design"],
-    "packages/skill-presets": ["create-skill", "install-ability", "plugin-dev"]
+    "packages/skill-presets": ["create-skill", "install-ability", "plugin-dev", "swarm"]
   }
 }

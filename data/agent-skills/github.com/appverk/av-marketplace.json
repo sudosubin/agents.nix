@@ -1,9 +1,9 @@
 {
-  "rev": "ec324a54dace12d05c15d43f0a21889c64817841",
-  "version": "0-unstable-2026-12-20",
-  "hash": "woejI+PP2lOYnACWyO6hCD2aiONdA5iWK2XhxjKzKSM=",
+  "rev": "7ade467e9581e99eb9ed1c69d8acf894db3fbed3",
+  "version": "0-unstable-2026-12-22",
+  "hash": "JA+stAIN8dWmrKz8krwhlkTIx4J5MCL/nvmOQXCHfvA=",
   "paths": {
-    "omp/native/delivery/skills": ["orchestration"],
+    "omp/native/delivery/skills": ["debugging", "orchestration"],
     "plugins-omp/code-review/skills": ["architecture-analysis", "decision-gate", "dependency-scanning", "developer-plugins-integration", "docs-drift", "docs-fact-registry", "finding-falsification", "linter-integration", "overview-format", "sast-analysis", "secret-scanning", "standards-discovery", "verdict-protocol"],
     "plugins-omp/frontend-developer/skills": ["bun-package-manager", "coding-standards", "form-patterns", "pnpm-package-manager", "state-combination-modeling", "tailwind-patterns", "tanstack-query-patterns", "tanstack-router-patterns", "tdd-workflow", "zustand-patterns"],
     "plugins-omp/php-developer/skills": ["composer", "ddd-patterns", "doctrine-orm-patterns", "symfony-patterns"],

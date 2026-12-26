@@ -1,8 +1,10 @@
 {
-  "rev": "235399cbffadca0bc2fc2d28b7082774a033dead",
-  "version": "0-unstable-2026-12-16",
-  "hash": "ToLX7CPYsbUZHOQLEhlVbF+Q6v9lZVc/SaYklC4sIuE=",
+  "rev": "ef5e655f2fe5b41bc82b7bcf70b9ac5cdad0be5e",
+  "version": "0-unstable-2026-12-21",
+  "hash": "NuATnHuDbG26rAL8WORbQ4ZGcmr9Bxy2XC4NPD28l6w=",
   "paths": {
-    "": ["starter"]
+    "": [".", "starter"],
+    "film": ["story-video"],
+    "play": ["aim-and-fling", "body-war", "code-blocks", "earth-flight", "factory-line", "game-core", "history-atlas", "interactive-video", "iso-bench", "lesson-video", "machine-lab", "machine-teardown", "popup-book", "potion-shop", "sim-3d", "worksheet-to-practice"]
   }
 }

@@ -1,6 +1,9 @@
 {
-  "rev": "refs/tags/v1.3.2",
-  "version": "1.3.2",
-  "hash": "aisfNiYD7CIy4xrXrH3ew417LtbyJMIRdfYMxQyWcU8=",
-  "paths": {}
+  "rev": "refs/tags/v2.0.0",
+  "version": "2.0.0",
+  "hash": "xzp5h+Rc5e20W5KVmnxMhVGN4cZ54E+zNbk+frsG5PA=",
+  "paths": {
+    "benchmarks/synthetic/corpus/benign": ["formatting-helper", "oauth-client", "release-notes"],
+    "benchmarks/synthetic/corpus/malicious": ["data-exfiltration", "prompt-injection", "remote-code-execution"]
+  }
 }

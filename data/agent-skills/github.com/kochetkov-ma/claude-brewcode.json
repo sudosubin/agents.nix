@@ -1,14 +1,14 @@
 {
-  "rev": "refs/tags/v6.16.1",
-  "version": "6.16.1",
-  "hash": "4G8r+/xbzBtr7H+m1iDHdQoY4q866DeFuZdKk/EUTXs=",
+  "rev": "refs/tags/v8.4.2",
+  "version": "8.4.2",
+  "hash": "xJjsI2ucAo3vowe5yy5kVS3I/rRGOHq5nLApmfsTLVA=",
   "paths": {
-    ".codex/plugins/brewcode/skills": ["convention-setup", "superreview-setup", "teams-setup"],
-    ".codex/plugins/brewtools/skills": ["task-board-setup", "text-human", "text-optimize"],
-    ".codex/skills": ["brewcode-review", "claude-plugin-guide", "docs", "memory-sync", "superreview"],
-    "brewcode/skills": ["e2e", "semble-setup", "setup-status"],
-    "brewdoc/skills": ["docsync-setup", "memory-sync-setup", "publish"],
-    "brewtools/skills": ["agent-deadline-setup", "agent-router-setup", "plugin-update"],
+    ".claude/skills": ["memory-sync", "superreview", "task-board", "task-spec"],
+    ".codex/skills": ["docs"],
+    "brewcode/skills": ["convention-setup", "e2e", "semble-setup", "setup-status", "superreview-setup", "teams-setup"],
+    "brewdoc/skills": ["memory-sync-setup", "publish"],
+    "brewtools/skills": ["agent-deadline-setup", "plugin-update", "task-board-setup", "text-human", "text-optimize"],
+    "openclaw": ["brewpage-share"],
     "skills": ["brewpage-publish", "brewpage-publish-safe"]
   }
 }

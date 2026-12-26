@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.26.1",
-  "version": "0.26.1",
-  "hash": "Pd9hE0ltd0nehnJErDa3vPoLHNlEpdTTPDIBYbYcOTU=",
+  "rev": "refs/tags/v0.27.0",
+  "version": "0.27.0",
+  "hash": "PoTjnmgMi9QSogd+/1BfTydqfy4gfAWq7MvNoB8tRaE=",
   "paths": {
     "plugins/amp": ["last9"],
-    "skills": ["analyze-slow-queries", "author-alert", "diagnose-error-rate", "exception-root-cause-investigation", "investigate-latency-spike", "last9-dashboards", "last9-query-languages", "on-call-runbook", "scoped-log-attribute-discovery"]
+    "skills": ["analyze-slow-queries", "author-alert", "diagnose-error-rate", "exception-root-cause-investigation", "frontend-performance-investigation", "investigate-latency-spike", "last9-dashboards", "last9-query-languages", "on-call-runbook", "otel-instrumentation-audit", "rum-setup", "scoped-log-attribute-discovery"]
   }
 }

@@ -1,8 +1,8 @@
 {
-  "rev": "refs/tags/v0.4.2",
-  "version": "0.4.2",
-  "hash": "GDSzC7zZR4ss3Wn+kzk2LBtOoCc64rqlkEpATuvQNok=",
+  "rev": "refs/tags/v0.5.1",
+  "version": "0.5.1",
+  "hash": "PEvmnjs8vGr2FApVysjyMQk/UF8sI1kB+67ydRwMBB4=",
   "paths": {
-    "skills": ["go-anything", "port-cli", "port-database-layer", "port-http-service", "port-partial-updates", "port-protobuf", "port-python-extension", "port-queue-worker", "port-scheduled-jobs", "port-streams", "review-migration", "verify-benchmarks", "verify-child-processes", "verify-concurrency", "verify-fallback", "verify-file-state", "verify-json-ids"]
+    "skills": ["decide-what-to-port", "fix-mismatches", "follow-the-original", "go-anything", "port-agent-tools", "port-cancellation", "port-cli", "port-command-routing", "port-database-layer", "port-editor-behavior", "port-http-service", "port-kafka-consumer", "port-parallel-exports", "port-partial-updates", "port-plugin-contracts", "port-protobuf", "port-python-extension", "port-queue-worker", "port-reconnecting-clients", "port-reports", "port-retries", "port-scheduled-jobs", "port-server-sent-events", "port-streams", "port-track-selection", "port-websocket-streams", "review-language-pitfalls", "review-migration", "shadow-before-switch", "verify-aliasing", "verify-async-writes", "verify-audio-cuts", "verify-benchmarks", "verify-buffer-reuse", "verify-cache-locale", "verify-child-processes", "verify-concurrency", "verify-credential-scope", "verify-fallback", "verify-file-identity", "verify-file-state", "verify-http-transport", "verify-idle-work", "verify-json-ids", "verify-native-install", "verify-profile-isolation", "verify-recording", "verify-schema-evolution", "verify-session-restore", "verify-stream-memory", "verify-text-positions", "verify-thumbnail-cache", "verify-video-seeking"]
   }
 }

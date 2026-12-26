@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.15.0",
-  "version": "0.15.0",
-  "hash": "tMcvSQl4sR5mkftwEsnd71IgTAEgiXhjM0i870aDwqs=",
+  "rev": "refs/tags/v0.16.1",
+  "version": "0.16.1",
+  "hash": "aopRUs+nmSU/yedoiONjna76aJnP/c01KNI32h4RuQ8=",
   "paths": {
-    ".claude/skills": ["announce", "app-release", "br", "changes", "deps", "design-review", "feature-check", "fr", "issue", "language", "language-check", "release", "release-all", "rtfm", "security", "security-audit", "ship", "sponsors"]
+    ".claude/skills": ["announce", "app-release", "br", "changes", "deps", "design-review", "feature-check", "fr", "issue", "language", "language-check", "release", "release-all", "rtfm", "security", "security-audit", "ship", "sponsors"],
+    "sdk": ["flowlet-cli"]
   }
 }

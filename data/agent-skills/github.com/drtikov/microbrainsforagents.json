@@ -1,6 +1,10 @@
 {
-  "rev": "refs/tags/v0.7.5",
-  "version": "0.7.5",
-  "hash": "+as+aqt14rOCRh0Ox/su/mDh9S8I4JBMt0bIwaZNYcM=",
-  "paths": {}
+  "rev": "refs/tags/v0.17.0",
+  "version": "0.17.0",
+  "hash": "5GYK4gmje30eKJcZczt5VN7/EbwKqnTwTnWxZLZiSiM=",
+  "paths": {
+    ".agents/skills": ["microbrains"],
+    ".antigravity-plugin/skills": ["aetheris-microbrains"],
+    ".kimi-plugin/skills": ["microbrains-gate"]
+  }
 }

@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/1.4.0",
-  "version": "1.4.0",
-  "hash": "S2ecS2cOESwReAt5yFVEA2s9yrxAj/plXXpzVlZJRHA=",
+  "rev": "refs/tags/1.5.0",
+  "version": "1.5.0",
+  "hash": "y1xjXHKQZrYag/Dtm549qj1+vShWrU9u95s+nBq9DLs=",
   "paths": {
     ".claude/skills": ["add-java-code-snippets-in-docs", "split-jvm-nonjvm"],
+    "a2a/.agents/skills": ["check-a2a-tck", "check-python-sdk", "check-specification"],
     "integration-tests/src/jvmTest/resources/skills": ["arithmetic-evaluator", "weather-retrieval"]
   }
 }

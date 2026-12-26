@@ -1,14 +1,14 @@
 {
-  "rev": "64d60c178478b9f7602be544951a6cf65b0e83bd",
-  "version": "0-unstable-2026-12-20",
-  "hash": "aU1VWBIx2pdQCIcCDnbRo1tFdIMvuENOAvcMw+VJh8E=",
+  "rev": "02addd8598d34401ba0189cb210de657222c7361",
+  "version": "0-unstable-2026-12-26",
+  "hash": "J9sIuVrCC9/l8zIwk3kimEhY4hgmWlSIyDBtZtOlcII=",
   "paths": {
     ".agents/skills": ["add-product-e2e-eval", "add-runner-eval", "channels-queues-and-workflows", "check-pr", "company-creator", "create-agent-adapter", "create-connector", "create-external-bot-integration", "create-issue-interaction-ui", "create-paperclip-bundled-skill", "create-runner-adapter", "create-verification-skill", "deal-with-security-advisory", "diagnose-why-work-stopped", "directions-lab", "doc-maintenance", "fix-failed-paperclip-run", "fix-slow-queries", "garden-inbox", "honeycomb-tracing", "maintain-storybook", "maintain-verification-skill", "paperclip-build-responsibility-interview", "paperclip-create-plugin", "paperclip-dev-workspace-run-verify-fix", "paperclip-evals", "paperclip-model-records-interview", "paperclip-page", "paperclip-records", "paperclip-workflow-coordination", "pr-gardening", "pr-report", "prcheckloop", "prepare-paperclip-pr", "release", "release-changelog", "release-changelog-discord-message", "review-storybook", "setup-code-maintenance-bot", "terminal-bench-loop", "test-audit", "verify-paperclip"],
     ".claude/skills": ["design-guide"],
     "integrations/assistant-plugins/claude/paperclip/skills": ["delegate-work", "follow-up-results", "review-my-team"],
     "packages/adapters/hermes/skills": ["paperclip-task-bridge"],
     "packages/plugins/plugin-llm-wiki/skills": ["index-refresh", "paperclip-distill", "wiki-ingest", "wiki-lint", "wiki-maintainer", "wiki-query"],
-    "packages/skills-catalog/catalog/bundled/paperclip-operations": ["issue-triage", "reflection-coach", "status-card-query", "summarize-status", "task-planning"],
+    "packages/skills-catalog/catalog/bundled/paperclip-operations": ["issue-triage", "reflection-coach", "task-planning"],
     "packages/skills-catalog/catalog/bundled/product": ["paperclip-capsules", "wireframe"],
     "packages/skills-catalog/catalog/bundled/quality": ["qa-acceptance"],
     "packages/skills-catalog/catalog/bundled/software-development": ["github-pr-workflow"],
@@ -19,7 +19,7 @@
     "packages/skills-catalog/catalog/optional/software-development": ["prepare-mcp-integration"],
     "packages/teams-catalog/catalog/optional/content/content-machine/skills": ["content-calendar"],
     "server/src/onboarding-assets/first-task/skills": ["first-task"],
-    "skills": ["agentmail", "complain", "paperclip", "paperclip-board", "paperclip-converting-plans-to-tasks", "paperclip-create-agent", "paperclip-lite", "paperclip-proactive-automation", "para-memory-files", "slack", "suggestion-box"],
+    "skills": ["agentmail", "complain", "microsoft-teams", "paperclip", "paperclip-board", "paperclip-converting-plans-to-tasks", "paperclip-create-agent", "paperclip-lite", "paperclip-proactive-automation", "para-memory-files", "slack", "suggestion-box"],
     "skills-releases/paperclip": ["v0", "v7-roster"]
   }
 }

@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.1.4",
-  "version": "0.1.4",
-  "hash": "wzT0OcUWnbC6SWcMuljXC20tjyYuQMbVG6Ua76OnqOE=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.2.2",
+  "version": "0.2.2",
+  "hash": "qJnTVzfId5UQhn3b4vyoXEcK0BYzCNuGF33/Wm6PpEA=",
+  "paths": {
+    "": ["armur-claude-plugins"]
+  },
+  "plugins": {
+    "armur-claude-plugins": ["plugins/claude-code"]
+  }
 }

@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v2.26.0",
-  "version": "2.26.0",
-  "hash": "p7Q4ifrPxcQFIxGSBHtniKz324a+iqZML0BNUnJZnyY=",
+  "rev": "refs/tags/v2.33.0",
+  "version": "2.33.0",
+  "hash": "cYfJR4AsQfH/h7NKfHMkcHgGy+5fhz6iDxEDD3jXZQw=",
   "paths": {
-    "skills": ["qawolf-cli"]
+    ".agents/skills": ["code-review"],
+    "skills": ["qawolf-cli", "setup-code-review"]
   }
 }

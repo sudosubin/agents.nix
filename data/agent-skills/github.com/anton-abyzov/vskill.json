@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v1.2.25",
-  "version": "1.2.25",
-  "hash": "LL/bsLWpXqte+4uZghJ3DJ7SzoyeQD8G7NWHaYHNOzI=",
+  "rev": "refs/tags/v1.3.1",
+  "version": "1.3.1",
+  "hash": "55Xys0BzM8SiD31FF1oaUeIdXQoUvxy8RoMjSzu5apU=",
   "paths": {
     ".agents/skills": ["obsidian-brain"],
     ".claude/skills": ["animejs", "css-animations", "gsap", "higgsfield-seedance", "hyperframes", "hyperframes-cli", "hyperframes-media", "hyperframes-registry", "lottie", "private-skill", "remotion-to-hyperframes", "scout", "slack-messaging", "tailwind", "three", "waapi", "website-to-hyperframes"],
@@ -12,11 +12,11 @@
     "plugins/codex-bridge/skills": ["agents-md-author"],
     "plugins/easychamp/skills": ["tournament-manager"],
     "plugins/frontend/skills": ["figma-connect", "frontend-design", "scrollcraft-layout", "task-skill-announcer"],
-    "plugins/marketing/skills": ["apify-data-gathering", "blotato", "kie-gemini-omni", "stream-to-shorts", "video-pipeline", "x-reply-drafts"],
+    "plugins/marketing/skills": ["apify-data-gathering", "blotato", "cpp-motion-guide", "kie-gemini-omni", "stream-to-shorts", "video-pipeline", "x-reply-drafts"],
     "plugins/personal/skills": ["stripe-refund-auditor", "tax-filing"],
     "plugins/productivity/skills": ["project-wake", "survey-passing"],
     "plugins/security/skills": ["php2shell-check"],
     "plugins/skills/skills": ["skill-builder"],
-    "skills": ["excalidraw-mcp", "greet-anton", "greet-elena", "handoff", "html-report", "hyperframes-best-practices", "motion-graphics-promo", "rea", "remotion-best-practices"]
+    "skills": ["excalidraw-mcp", "greet-anton", "greet-elena", "handoff", "hillclimb", "html-report", "hyperframes-best-practices", "motion-graphics-promo", "rea", "remotion-best-practices"]
   }
 }

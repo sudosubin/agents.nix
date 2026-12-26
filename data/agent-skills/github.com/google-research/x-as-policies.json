@@ -1,8 +1,9 @@
 {
-  "rev": "a916e50286741b3e7b75442fc3b5d721caa68632",
-  "version": "0-unstable-2026-12-20",
-  "hash": "F+baSxrGzKfA577iyA8FQyiSGcb/4bV6R6d/qOaWEy8=",
+  "rev": "refs/tags/v0.3.0",
+  "version": "0.3.0",
+  "hash": "nUqqT1mR0hCBeGQaZMxJUuZ6L/uAANyZX2392zsiAJo=",
   "paths": {
-    ".agents/skills": ["xharness-quickstart"]
+    ".agents/skills": ["xharness-quickstart"],
+    ".claude/skills": ["xharness-evolve-and-rescue", "xharness-extend", "xharness-verify-hf"]
   }
 }

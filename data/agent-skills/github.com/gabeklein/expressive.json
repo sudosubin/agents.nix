@@ -1,7 +1,7 @@
 {
-  "rev": "2afeaafdeb840b719ec20be76aadbe4ae14dfa7e",
-  "version": "0-unstable-2026-12-17",
-  "hash": "sw4HOCFjxzLEYAa91mFYwC21DK7p1L4jMHwtV+pQzbM=",
+  "rev": "086ece481e5f13483991b6e863ba62c3e141c0e7",
+  "version": "0-unstable-2026-12-26",
+  "hash": "xUL9c1IysC6tl74RpbUXh7Wa3+1mFKdEwHVxRGnzGio=",
   "paths": {
     "packages/cli/skills": ["expressive-cli"],
     "packages/dev/skills": ["expressive-dev"],
@@ -10,9 +10,12 @@
     "packages/inspect/skills": ["expressive-inspect"],
     "packages/jsx/skills": ["expressive-jsx"],
     "packages/mvc/skills": ["expressive-mvc"],
+    "packages/orm/skills": ["expressive-orm"],
+    "packages/postgres/skills": ["expressive-postgres"],
     "packages/react/skills": ["expressive-react"],
     "packages/router/skills": ["expressive-router"],
     "packages/rpc/skills": ["expressive-rpc"],
+    "packages/sql/skills": ["expressive-sql"],
     "packages/steps/skills": ["expressive-steps"],
     "skills": ["expressive"]
   }

@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v0.1.8",
-  "version": "0.1.8",
-  "hash": "4ZeHs+9Aw16rtTkkgf51H23CYvG4Tn2k+XBJ8+Kr32w=",
+  "rev": "refs/tags/v0.1.10",
+  "version": "0.1.10",
+  "hash": "iAHzqd34BRJOWyTnt+LToJsUMAJiXyjrbFZ6aTZJQR8=",
   "paths": {
-    ".agents/skills": ["bug-issue", "feat-issue", "git-commit", "install-opendirector", "opendirector-agent-development", "opendirector-review"],
+    ".agents/skills": ["bug-issue", "feat-issue", "git-commit", "opendirector-agent-development", "opendirector-review"],
     "packages/agent/motion-skills": ["motion-director"],
-    "packages/agent/skills": ["character-replacement", "h3-official-prompt-optimization", "h3-prompt-optimization", "science-explainer", "seedance-prompt-optimization", "video-link-import"]
+    "packages/agent/skills": ["character-replacement", "h3-image-prompt-writing", "h3-official-prompt-optimization", "h3-prompt-optimization", "happywan-edit", "science-explainer", "screenplay", "seedance-prompt-optimization", "video-link-import"],
+    "skills": ["opendirector"]
   }
 }

@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/bex-v0.1.27-bex.1",
-  "version": "0.1.27-bex.1",
-  "hash": "zHy2Xxzz+ZMOj1qDcGLCot04B16p5iUg2UYF6NbEUb0=",
+  "rev": "refs/tags/bex-v0.14.1-bex.1",
+  "version": "0.14.1-bex.1",
+  "hash": "8II/OdJw+wLbapCTpG8JmAD+bnhdz1ARJHZpfGnUTj8=",
   "paths": {
-    ".claude/skills": ["loop-worker", "merge-upstream-main", "pm", "pm-brainstorm", "release", "ship"],
-    "plugins/codex-security/skills": ["assess-patch-risk", "attack-path-analysis", "deep-security-scan", "define-security-policy", "finding-discovery", "fix-finding", "propose-security-hardening", "security-diff-scan", "security-scan", "threat-model", "track-findings", "triage-finding", "validation", "verify-fix", "vulnerability-writeup"]
+    ".claude/skills": ["land", "loopx", "merge-upstream-main", "pm", "pm-brainstorm", "release"],
+    "plugins/codex-security/skills": ["assess-patch-risk", "attack-path-analysis", "chain-findings", "check-skills", "cloud-findings", "deep-security-scan", "define-security-policy", "encryption-pqc-audit", "finding-discovery", "fix-finding", "fix-finding-multipass", "optimize-container", "propose-security-hardening", "publish-findings", "resolve-dependency-alert", "security-diff-scan", "security-references", "security-scan", "threat-model", "threat-model-visualize", "track-findings", "triage-finding", "validation", "verify-fix", "vulnerability-writeup"],
+    "sdk/typescript/docs": ["dependency-repository", "hosted-multi-pass-patch", "validation-session"]
   }
 }

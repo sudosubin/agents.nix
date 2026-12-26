@@ -1,12 +1,11 @@
 {
-  "rev": "9fd7952efdb6c19486d8672591f4923c892e4697",
-  "version": "0-unstable-2026-12-20",
-  "hash": "Ej+KNf5svq7/vsdTtkfPUb8d3PILFJVXGD4cAsAWwOo=",
+  "rev": "4522ec398a148181a74d820c42bd8d3d58d6b937",
+  "version": "0-unstable-2026-12-21",
+  "hash": "R/IoRIPjMFHhOBQ3r25GW5hXa/tH3NzNLYG7qi7Qikk=",
   "paths": {
     ".agents/skills": ["genkit-tools-cli", "genkit-tools-testing"],
     "go/samples/basic-middleware/skills/skills": ["eli5", "haiku", "limerick", "pirate", "shakespeare"],
     "js/plugins/middleware/examples/skills": ["coding"],
-    "js/testapps/agents/skills": ["typescript"],
-    "py/samples/middleware-coding-agent/skills": ["python-expert", "test-writer"]
+    "js/testapps/agents/skills": ["typescript"]
   }
 }

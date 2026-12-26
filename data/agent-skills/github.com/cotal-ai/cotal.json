@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v0.214.0",
-  "version": "0.214.0",
-  "hash": "2fspqt9zjw5dFqhb7C6rgpDzZQnJ+epGYGdno7TKjjg=",
+  "rev": "refs/tags/v0.233.0",
+  "version": "0.233.0",
+  "hash": "A1EX8lBqb6NR2Em4AksMnZPS4iQ/pbm+NSsIOB/e1Ps=",
   "paths": {
     ".claude/skills": ["cold-review", "parallel-feature-managers", "pixel-face"],
     "claude-plugin/cotal-skills/skills": ["team-topology"],
+    "packages/workspace/stacks/coding/skills": ["cstack-build-feature", "cstack-check-blast-radius", "cstack-design-change", "cstack-fix-bug", "cstack-handoff-or-resume", "cstack-improve-performance", "cstack-orchestrate-coding", "cstack-plan-migration", "cstack-prevent-repeat", "cstack-refactor", "cstack-review-access", "cstack-review-change", "cstack-trace-system", "cstack-unblock-work", "cstack-verify-release", "cstack-verify-user-flow", "cstack-why-this-design"],
     "skills": ["cotal-mesh"],
     "website/public/.well-known/agent-skills": ["cotal-setup"]
   }

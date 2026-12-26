@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v9.0.0",
-  "version": "9.0.0",
-  "hash": "HbBxPkk9Dp/+FYtl5vdo4FVUJqoJ3UPfK9rVu2dU0Kg=",
+  "rev": "refs/tags/v13.0.0",
+  "version": "13.0.0",
+  "hash": "ChAqnop40W2ZdT5IT+X5cMjNlpXBcpTq1DIJkdJ1QzE=",
   "paths": {
     "": ["simpleclaude"]
   },
   "plugins": {
-    "simpleclaude": ["plugins/sc-core", "plugins/sc-docs", "plugins/sc-extras", "plugins/sc-hooks", "plugins/sc-mods", "plugins/sc-output-styles", "plugins/sc-research", "plugins/sc-skills"]
+    "simpleclaude": ["plugins/sc-core", "plugins/sc-hooks", "plugins/sc-mods", "plugins/sc-output-styles"]
   }
 }

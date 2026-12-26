@@ -1,9 +1,8 @@
 {
-  "rev": "refs/tags/v3.0.31",
-  "version": "3.0.31",
-  "hash": "qX8Mo0SrutT/OHPtB+cU1zb6fiIZWPQ6YoaPd1luZMo=",
+  "rev": "refs/tags/v3.0.34",
+  "version": "3.0.34",
+  "hash": "+Fj4os0l+8EYkbOIvP1e9WBZ1+DenDxJrZChT9+1nZM=",
   "paths": {
-    ".agent/skills": ["review-pr"],
     ".agents/skills": ["develop", "generate-templates", "reload-tasks", "setup-env", "setup-project", "use_venv", "write-test"],
     ".agents/skills/setup-env/assets": ["ok-script-develop"]
   }

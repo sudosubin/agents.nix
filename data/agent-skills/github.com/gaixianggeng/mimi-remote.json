@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v1.1.22",
-  "version": "1.1.22",
-  "hash": "pmXBbI45b9fatUe4TIr8aZPl5X9GU/3UPhw+/xUS9X4=",
+  "rev": "refs/tags/v1.2.0",
+  "version": "1.2.0",
+  "hash": "7qsf/rqNCkZz3tLKpj3kEynjLTv82p9UT9d5BVSB6tU=",
   "paths": {
     "": ["."],
+    ".agents/skills": ["verify"],
     "packaging/skill": ["install-mimi-remote"]
   }
 }

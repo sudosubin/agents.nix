@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.18.0",
-  "version": "0.18.0",
-  "hash": "K3HJQSSBQFpr/qXYn8XurVgtKQjro4TKCvD7PAydwxo=",
+  "rev": "refs/tags/v0.19.2",
+  "version": "0.19.2",
+  "hash": "iE2/MrYyXGwMga5JUQjdzfOLoxOOQBUNfa9aYxqob18=",
   "paths": {
     ".claude/skills": ["verify-recall"],
     "codex-plugin/skills": ["check-memory-before-acting", "keep-memory-current", "re-call", "session-close", "session-open"],
-    "directory-plugin/skills": ["install-re-call", "when-memory-helps"]
+    "directory-plugin/skills": ["check-project-notes", "write-project-note"]
   }
 }

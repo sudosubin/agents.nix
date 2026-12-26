@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.20.12",
-  "version": "0.20.12",
-  "hash": "VljHPpoUY3tQAmqVoKsocJQxG6U4AMwjKuAmc4Li7dA=",
+  "rev": "refs/tags/v0.22.1",
+  "version": "0.22.1",
+  "hash": "XMPorxNTtr63bo6DOwU6kMDuhfWV3HtAA71wdR2q8S4=",
   "paths": {
-    ".agents/skills": ["comradex-self-hosted-dev"]
+    ".agents/skills": ["comradex-self-hosted-dev"],
+    "plugins/antigravity/skills": ["delegate"]
   }
 }

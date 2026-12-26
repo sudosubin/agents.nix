@@ -1,0 +1,13 @@
+{
+  "rev": "refs/tags/v3.6.5",
+  "version": "3.6.5",
+  "hash": "mmSu0cp8RF4E0sXS73LzpE9WmVP5ndBu5L4/zmOryK4=",
+  "paths": {
+    "extensions": ["official-doc-writer", "traffic-accident-assessor"],
+    "skills/core": ["pdd-ba", "pdd-code-reviewer", "pdd-design-spec", "pdd-doc-change", "pdd-doc-gardener", "pdd-entropy-reduction", "pdd-extract-features", "pdd-generate-spec", "pdd-implement-feature", "pdd-main", "pdd-ui-prototype", "pdd-ui-tokens", "pdd-verify-feature", "pdd-vm"],
+    "skills/entropy": ["expert-arch-enforcer", "expert-auto-refactor", "expert-code-quality", "expert-entropy-auditor"],
+    "skills/expert": ["expert-activiti", "expert-android", "expert-android-test", "expert-bug-fixer", "expert-ios", "expert-ios-test", "expert-jetpack", "expert-kotlin", "expert-mysql", "expert-performance", "expert-ruoyi", "expert-ruoyi-permission", "expert-security", "expert-springcloud", "expert-swift", "expert-swiftui", "expert-ui-review", "expert-vue3", "software-architect", "software-engineer", "system-architect", "testcase-agent", "testcase-modeler"],
+    "skills/openspec": ["openspec-apply-change", "openspec-archive-change", "openspec-bulk-archive-change", "openspec-continue-change", "openspec-explore", "openspec-ff-change", "openspec-new-change", "openspec-onboard", "openspec-sync-specs", "openspec-verify-change"],
+    "skills/pr": ["pdd-multi-review", "pdd-pr-batch", "pdd-pr-create", "pdd-pr-merge", "pdd-pr-review", "pdd-task-manager", "pdd-template-engine"]
+  }
+}

@@ -1,11 +1,12 @@
 {
-  "rev": "refs/tags/v0.29.4",
-  "version": "0.29.4",
-  "hash": "Ttc+7K+RxybSNnLLXL9bL6eRfLz2QITIHWEZPtjPkn4=",
+  "rev": "refs/tags/v0.30.3",
+  "version": "0.30.3",
+  "hash": "qSy12eRvcUTH3F4kNM17apsml9L2mpC9xRzk4xcd+PM=",
   "paths": {
-    "klaude-plugin/skills": ["brainstorm", "chain-of-verification", "clarify-docs", "dependency-handling", "design", "diff-skill", "document", "handoff", "implement", "merge-docs", "model", "review-architecture", "review-code", "review-design", "review-spec", "test"],
+    "klaude-plugin/skills": ["brainstorm", "chain-of-verification", "clarify-docs", "dependency-handling", "design", "diff-skill", "document", "handoff", "implement", "merge-docs", "model", "review-architecture", "review-behavior", "review-code", "review-design", "review-security", "review-spec", "test"],
     "klaude-plugin/skills/clarify-docs/evals/skill-instruction-target": ["test-files"],
     "klaude-plugin/skills/diff-skill/evals/clean-refactor/test-files": ["after", "before"],
+    "klaude-plugin/skills/implement/evals/mixed-review-scope/test-files/skills": ["echo"],
     "klaude-plugin/skills/implement/evals/trivial-task-runs-pre-write-steps/test-files/skills": ["greet"]
   }
 }

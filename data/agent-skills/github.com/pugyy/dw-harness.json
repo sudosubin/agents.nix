@@ -1,0 +1,9 @@
+{
+  "rev": "refs/tags/v3.0.0",
+  "version": "3.0.0",
+  "hash": "qceZWiQuolYlHf3+6a4KC9qxGGmIDhRbEe+c5syP1ok=",
+  "paths": {
+    "examples/demo/v1_project/.claude/skills": ["my-custom-skill"],
+    "plugins/dw-harness/skills": ["dw-backfill", "dw-bootstrap", "dw-check", "dw-contract", "dw-data-comparison", "dw-dqc", "dw-etl", "dw-next", "dw-performance-optimization", "dw-requirement-analysis", "dw-review", "dw-run", "dw-self-test", "dw-sql-reference", "dw-sr", "dw-technical-design"]
+  }
+}

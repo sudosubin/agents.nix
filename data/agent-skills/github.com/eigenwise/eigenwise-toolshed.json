@@ -1,9 +1,9 @@
 {
-  "rev": "9c40e85e3e5aa5b94adcff00270fc324e18bd091",
-  "version": "0-unstable-2026-12-19",
-  "hash": "HF8H+aunQJ8QLw1hp3fuicald0CWR/JHt/dFYpg33f8=",
+  "rev": "4de4befe2318499b403fcfe28fa0dffe50c6635f",
+  "version": "0-unstable-2026-12-23",
+  "hash": "88rSd1brpfgY470WpLG/OotIbcFRf4CETW0MlfD1Y10=",
   "paths": {
-    "plugins/companion/skills": ["companion"],
+    "plugins/codebase-mapper/skills": ["map", "refresh"],
     "plugins/live-rules/skills": ["add-rule", "audit-rules"],
     "plugins/observability/skills": ["usage-report"],
     "plugins/quartermaster/skills": ["apply", "insights", "inspect", "outfit", "report", "resupply", "review", "setup"],

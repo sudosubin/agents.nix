@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v0.38.0",
-  "version": "0.38.0",
-  "hash": "hWahNE/b97jF0YglJSVDu1tkBDQCj/HNTSh4vt7ur9Y=",
+  "rev": "refs/tags/v0.39.0",
+  "version": "0.39.0",
+  "hash": "R1YQS9EDzOKyRXWcJDwsBdn6fxmccGf+n/jXyJCxMxE=",
   "paths": {
     "plugins/shipwright-adopt/skills": ["adopt"],
     "plugins/shipwright-changelog/skills": ["changelog"],
@@ -9,7 +9,7 @@
     "plugins/shipwright-deploy/skills": ["deploy"],
     "plugins/shipwright-design/skills": ["design"],
     "plugins/shipwright-grade/skills": ["grade"],
-    "plugins/shipwright-iterate/skills": ["iterate"],
+    "plugins/shipwright-iterate/skills": ["intent-confirm", "iterate"],
     "plugins/shipwright-plan/skills": ["plan"],
     "plugins/shipwright-preview/skills": ["preview"],
     "plugins/shipwright-project/skills": ["project"],

@@ -1,9 +1,8 @@
 {
-  "rev": "refs/tags/v4.40.43",
-  "version": "4.40.43",
-  "hash": "8WqSu27t8yy8APSZEf5Ted2COU5UQBINto8F3hx5Ax4=",
+  "rev": "refs/tags/v5.2.2",
+  "version": "5.2.2",
+  "hash": "CmUE+RSGmxQD/6L3PhcBLzVqBEDVJeqnJvP1N6L1ZR8=",
   "paths": {
-    "": ["."],
-    ".claude/skills": ["build-artifacts", "ci-pipeline-synthesizer", "code-review", "concurrent-branches", "cross-surface-changes", "defect-reports", "destructive-operations", "edge-probe", "first-try-probe", "git-hygiene", "github-actions", "mcp-server-design", "release-management", "reproducing-ci-locally", "review-page-ui", "sibling-sweep", "verifying-external-behavior"]
+    "skills": ["ffmpeg-skill"]
   }
 }

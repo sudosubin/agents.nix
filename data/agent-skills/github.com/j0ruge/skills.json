@@ -1,0 +1,21 @@
+{
+  "rev": "refs/tags/v3.0.0",
+  "version": "3.0.0",
+  "hash": "ay9/poYVQrxzp3PRZN/U6JhivgkXKmf2s7voIhAv9kQ=",
+  "paths": {
+    ".agents/skills": ["create-readme"],
+    "plugins/ansible-docker-backup-restore/skills": ["ansible-docker-backup-restore"],
+    "plugins/cicd/skills": ["cicd"],
+    "plugins/codereview/skills": ["coderabbit_pr", "codereview"],
+    "plugins/cors/skills": ["cors"],
+    "plugins/ddd/skills": ["ddd"],
+    "plugins/dev-script/skills": ["dev-script"],
+    "plugins/dotnet-wpf/skills": ["dotnet-desktop-setup", "dotnet-wpf-design", "dotnet-wpf-e2e-testing", "dotnet-wpf-mvvm"],
+    "plugins/kaizen-software/skills": ["kaizen-software"],
+    "plugins/pdf-generation/skills": ["pdf-generation"],
+    "plugins/ticket/skills": ["ticket"],
+    "plugins/whisper-preprocess/skills": ["whisper-preprocess"],
+    "plugins/wsl-windows-onboarding/skills": ["wsl-windows-onboarding"],
+    "plugins/zitadel-idp/skills": ["zitadel-idp"]
+  }
+}

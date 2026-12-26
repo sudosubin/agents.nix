@@ -1,0 +1,12 @@
+{
+  "rev": "refs/tags/v0.9.3",
+  "version": "0.9.3",
+  "hash": "KNVXtkg9+BCT+qHVXu0gCBX6UGFdhd3hK/krNeQ5jAA=",
+  "paths": {
+    "builtin/unyra/agents/designer/skills": ["content-generation", "workflow-classroom", "workflow-file-content", "workflow-superlab"],
+    "builtin/unyra/agents/dispatcher/skills": ["workflow-dispatch"],
+    "builtin/unyra/agents/examiner/skills": ["workflow-exam", "workflow-exam-grade"],
+    "builtin/unyra/agents/tutor/skills": ["workflow-browser-use", "workflow-explain", "workflow-images-to-pdf", "workflow-import-materials", "workflow-outline", "workflow-plot-fix", "workflow-teach-node"],
+    "builtin/unyra/skills": ["process-feedback", "workflow-compact"]
+  }
+}

@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v1.2.0",
-  "version": "1.2.0",
-  "hash": "VVt/ULg8f11rnNDJHEYv5Th+fxtx2pg3MmospMw4mg0=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/@tabler/core@1.8.6",
+  "version": "1.8.6",
+  "hash": "PhNjsJC12gDYWQ63R4ghGs3LCHDbQk3rMPO68Rw8MEg=",
+  "paths": {
+    "": ["tabler"]
+  },
+  "plugins": {
+    "tabler": ["skills"]
+  }
 }

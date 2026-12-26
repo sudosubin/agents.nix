@@ -1,9 +1,10 @@
 {
-  "rev": "165e1e4df3a6510fbf1759a0825bbde8f3199e4b",
-  "version": "0-unstable-2026-12-19",
-  "hash": "yymAcdSzNheuHT4uiQn+DU6FPYKN8LQMk5vzopOXJEQ=",
+  "rev": "ef3c63ee46e84fe83120f75010c0afd3c6680ecd",
+  "version": "0-unstable-2026-12-25",
+  "hash": "g++GBfu8H328DhSEsEGbMvoEoGEDd5KiZlTg6T9UIuk=",
   "paths": {
     ".agents/skills": ["create-pr", "logging-observability", "mcp-audit", "mcp-qa", "skill-creator", "testing-guidelines", "verify-toolkit"],
-    "packages/cli/plugins/sentry-cli/skills": ["sentry-cli"]
+    "packages/cli/plugins/sentry-cli/skills": ["sentry-cli"],
+    "skills": ["opentelemetry"]
   }
 }

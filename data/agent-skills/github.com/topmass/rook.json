@@ -1,9 +1,12 @@
 {
-  "rev": "73fbf047f230f087d7386a021bceb081666efa0c",
-  "version": "0-unstable-2026-12-16",
-  "hash": "PWMB3m2MTz63aECK4iLqRWSVvJeCATcrvyUsNl+i3tM=",
+  "rev": "acd2998008ec772168c9753334ec05760fe45d4e",
+  "version": "0-unstable-2026-12-21",
+  "hash": "FqInYKkCz2qG16ckStW/8bYsPyWlxZwsDK7GbVCh+aA=",
   "paths": {
+    "plugins/headset/skills": ["headset"],
     "plugins/herdr/skills": ["herdr"],
-    "skills": ["dark", "delegate", "draw", "extend", "forge", "jobs", "media", "onboarding", "rook", "show", "taste"]
+    "plugins/makase/skills": ["omarchy-makase"],
+    "plugins/omarchy/skills": ["omarchy-windows"],
+    "skills": ["dark", "delegate", "draw", "extend", "jobs", "media", "onboarding", "rook", "show", "taste"]
   }
 }

@@ -1,6 +1,11 @@
 {
-  "rev": "refs/tags/ctxpipe@0.5.1",
-  "version": "0.5.1",
-  "hash": "UeQHPwAGSmArnDh4O/UckDNUAH9NpjROm/v2Slx9LZc=",
-  "paths": {}
+  "rev": "refs/tags/ctxpipe@1.0.0",
+  "version": "1.0.0",
+  "hash": "eHvafanriiKQTMMpeAEq1C95rarI0Kp2Tql9YFilMoM=",
+  "paths": {
+    ".agents/skills": ["aws-cdk", "better-auth-best-practices", "better-auth-security-best-practices", "capture-adr", "capture-decision", "capture-glossary", "capture-lesson", "code-review", "codebase-design", "component-docs", "diagnosing-bugs", "domain-modeling", "drizzle-migrations", "factory-check", "grill-me", "grill-with-docs", "grilling", "handoff", "implement", "improve-codebase-architecture", "memory-search", "observability", "preview-env", "product-ui", "prototype", "react", "research", "resolving-merge-conflicts", "review-logging-patterns", "setup-matt-pocock-skills", "simplicity-audit", "source-connectors", "storybook", "tdd", "teach", "to-questionnaire", "to-spec", "to-tickets", "triage", "wait-what", "wayfinder", "wizard", "writing-for-agents", "writing-great-skills"],
+    ".agents/skills/preview-env": ["auth", "chat", "connectors", "files-publish", "graph", "hydrate", "mcp", "onboarding", "org-home", "resilience", "workspaces"],
+    "apps/backend/ingest-skills": ["apis", "classify-kind", "datasources-infra", "decisions", "dependencies", "discover-roots", "feature-gates", "instruction-areas", "libraries", "ownership", "repository"],
+    "plugins/ctxpipe/skills": ["ctxpipe-context"]
+  }
 }

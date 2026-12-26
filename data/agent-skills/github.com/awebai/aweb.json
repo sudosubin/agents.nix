@@ -1,15 +1,6 @@
 {
-  "rev": "ca6cd2add923ee807ef896793991e8c3615076e9",
-  "version": "0-unstable-2026-12-09",
-  "hash": "rKpV+eMManWD70B+legVu5tNGCEJwsrAsTgsmuj1+PY=",
-  "paths": {
-    ".claude/skills": ["cross-repo-change"],
-    "naapp/folio/.agents/skills": ["retire-instance", "self-maintenance", "spawn-instance"],
-    "naapp/folio/skills": ["agent-first-app", "byot-e2e-validation", "create-from-template", "present-to-human", "set-theme", "team-cert-verification"],
-    "naapp/secrets/src/aweb_secrets/skills": ["contain-access", "use-secret"],
-    "skills": ["aweb-bootstrap", "aweb-coordination", "aweb-identity", "aweb-messaging", "aweb-tasks", "aweb-team-membership"],
-    "test-vectors/blueprints/engineering/expected/materialized-home-created/developer/skills": ["implement"],
-    "test-vectors/blueprints/engineering/expected/materialized-home-legacy/coordinator/skills": ["coordinate"],
-    "test-vectors/blueprints/engineering/expected/materialized-home-legacy/reviewer/skills": ["review"]
-  }
+  "rev": "refs/tags/aweb-v0.1.9",
+  "version": "0.1.9",
+  "hash": "Nk43rpPIEM6+eie8Dwle8+2hoTsd+7QjPVMN8GYlAmk=",
+  "paths": {}
 }

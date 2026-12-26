@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v1.16.3",
-  "version": "1.16.3",
-  "hash": "9uwVGltcrhHfBV7DmwkfrFFkVvjcwJREnHRtRbhW2k4=",
+  "rev": "refs/tags/v1.20.0",
+  "version": "1.20.0",
+  "hash": "eAFNNxjoMECN7RccQtwvfaDCoI4n7C5Ec5npC1ns7hU=",
   "paths": {
+    "plugins/opencastle/skills": ["opencastle"],
     "src/orchestrator/plugins/astro/skills": ["astro-framework"],
     "src/orchestrator/plugins/chrome-devtools/skills": ["browser-testing"],
     "src/orchestrator/plugins/cloudflare/skills": ["cloudflare-platform"],
@@ -36,6 +37,6 @@
     "src/orchestrator/plugins/turborepo/skills": ["turborepo-monorepo"],
     "src/orchestrator/plugins/vercel/skills": ["vercel-deployment"],
     "src/orchestrator/plugins/vitest/skills": ["vitest-testing"],
-    "src/orchestrator/skills": ["accessibility-standards", "api-patterns", "data-engineering", "deployment-infrastructure", "fast-review", "frontend-design", "git-workflow", "panel-majority-vote", "security-hardening", "self-improvement", "seo-patterns", "technical-writing", "testing-workflow", "typescript-best-practices", "unslop", "validation-gates", "writing-for-agents"]
+    "src/orchestrator/skills": ["accessibility-standards", "api-patterns", "data-engineering", "deployment-infrastructure", "fast-review", "frontend-design", "git-workflow", "panel-majority-vote", "security-hardening", "self-improvement", "seo-patterns", "technical-writing", "testing-workflow", "typescript-best-practices", "unit-specs", "unslop", "validation-gates", "writing-for-agents"]
   }
 }

@@ -1,11 +1,10 @@
 {
-  "rev": "refs/tags/v1.6.4",
-  "version": "1.6.4",
-  "hash": "KiccQKodfUKC/MLDi5xz319m8qFyAvzq49DWFgVGxoQ=",
+  "rev": "refs/tags/v1.8.0",
+  "version": "1.8.0",
+  "hash": "z9uHHpC6AGw7GkdUnRqT24t8utt4fCEfKXEtiehQS1c=",
   "paths": {
     "": ["."],
-    ".github/skills": ["agent-collaboration", "coordinator-init-mode", "coordinator-response-mode", "coordinator-source-of-truth", "cross-squad", "cross-squad-communication", "error-recovery", "git-workflow", "iterative-retrieval", "reflect", "reviewer-protocol", "secret-handling", "session-recovery", "squad", "squad-help", "squad-version-check", "test-discipline", "tiered-memory"],
-    ".squad/templates/skills": ["agent-conduct", "architectural-proposals", "ci-validation-gates", "cli-wiring", "client-compatibility", "cross-machine-coordination", "distributed-mesh", "docs-standards", "e2e-template-testing", "economy-mode", "external-comms", "fact-checking", "gh-auth-isolation", "gh-aw-enlistment", "github-multi-account", "history-hygiene", "humanizer", "init-mode", "model-selection", "nap", "notification-routing", "pr-review-response", "pr-screenshots", "project-conventions", "ralph-two-pass-scan", "release-process", "reskill", "retro-enforcement", "squad-commands", "squad-conventions", "versioning-policy", "windows-compatibility"],
+    ".github/skills": ["test-discipline"],
     "demo-docs": ["sample-skill"]
   }
 }

@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.8.0",
-  "version": "0.8.0",
-  "hash": "VJY9LhIRKZB2ZrqCCFZpTbFP6KtPtqweGgNFW2MhOJ8=",
+  "rev": "refs/tags/v0.9.0",
+  "version": "0.9.0",
+  "hash": "MIbO4ViMU48WNhakmrdwvb08C22rZQM1OE23onCweH0=",
   "paths": {
-    ".github/skills": ["code-quality", "pr-lifecycle", "pr-review", "spec-review"],
-    "plugins/winapp/skills": ["winapp-find-api", "winapp-find-ui", "winapp-frameworks", "winapp-identity", "winapp-manifest", "winapp-maui", "winapp-package", "winapp-performance", "winapp-sandbox", "winapp-setup", "winapp-signing", "winapp-troubleshoot", "winapp-ui-automation", "winui-devtools"],
+    ".github/skills": ["code-quality", "pr-lifecycle", "pr-review", "pr-verify", "release", "spec-review"],
+    "plugins/winapp/skills": ["winapp-ask", "winapp-find-api", "winapp-find-ui", "winapp-frameworks", "winapp-identity", "winapp-manifest", "winapp-maui", "winapp-package", "winapp-performance", "winapp-sandbox", "winapp-setup", "winapp-signing", "winapp-troubleshoot", "winapp-ui-automation", "winui-devtools"],
     "plugins/winui/agent-plugin/skills": ["winui-code-review", "winui-design", "winui-dev-workflow", "winui-packaging", "winui-setup", "winui-ui-testing", "winui-wpf-migration"]
   }
 }

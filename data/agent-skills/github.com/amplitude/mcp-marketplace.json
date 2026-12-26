@@ -1,9 +1,10 @@
 {
-  "rev": "d286b3b6a5f2a6344083258457cc81523a3c1cf3",
-  "version": "0-unstable-2026-12-08",
-  "hash": "muRq9Cb30RAcuW9xeoYU/gJBRG9ItLVvrZNkCCEKq7Y=",
+  "rev": "refs/tags/amplitude-gemini-v1.0.0",
+  "version": "1.0.0",
+  "hash": "CbEQV7fF/On6z3K2ac05HvnUMtsEhTHtSHCIPBXBy8U=",
   "paths": {
     "plugins/amplitude-experimental/skills": ["event-description-generator"],
+    "plugins/amplitude-gemini/skills": ["amplitude-analyze-account-health", "amplitude-analyze-chart", "amplitude-analyze-dashboard", "amplitude-analyze-feedback", "amplitude-create-chart", "amplitude-create-dashboard", "amplitude-discover-opportunities", "amplitude-monitor-experiments"],
     "plugins/amplitude-grok/skills": ["getting-started-with-amplitude"],
     "plugins/amplitude/skills": ["add-analytics-instrumentation", "analyze-account-health", "analyze-ai-topics", "analyze-chart", "analyze-dashboard", "analyze-experiment", "analyze-experiment-consolidated", "analyze-feedback", "build-charts-with-typed-params", "chart-link-analysis", "compare-user-journeys", "copy-tracking-plan-to-projects", "create-chart", "create-dashboard", "daily-brief", "debug-replay", "diagnose-errors", "diff-intake", "discover-analytics-patterns", "discover-event-surfaces", "discover-opportunities", "edit-guides-surveys", "instrument-events", "investigate-ai-session", "live-data-forensics", "manage-amp-context", "monitor-ai-quality", "monitor-experiments", "monitor-experiments-consolidated", "monitor-reliability", "replay-ux-audit", "review-agent-insights", "scheduled-report-refresh", "taxonomy", "tracking-plan-audit", "use-mcp-analytics", "user-cohort-forensics", "weekly-brief"]
   }

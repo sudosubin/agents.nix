@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/gateway-v0.5.0",
-  "version": "0.5.0",
-  "hash": "Q/JfekyXFpBsENystLldej/g4RB8mw0/x63b3i+fKCY=",
+  "rev": "refs/tags/gateway-v0.5.2",
+  "version": "0.5.2",
+  "hash": "XiiyVtO2AnBcBa1egQkDYoKkhfmDjYmpMAl1BuR6NmU=",
   "paths": {
-    ".agents/skills": ["design-pass"],
+    ".agents/skills": ["design-pass", "pull-request"],
     "packages/cli/skills": ["build-every-app", "everyapp"],
-    "skills": ["port-to-every-app"]
+    "skills": ["every-app-mvp", "port-oss"]
   }
 }

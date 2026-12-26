@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v0.1.3",
-  "version": "0.1.3",
-  "hash": "8hKmDcoqPOM2Auv6BDy5lAwp8UK+FlOoNy+3b2UgPBs=",
+  "rev": "5a68e1f2e40ff42ed0ed501bc153cdd448fe0570",
+  "version": "0-unstable-2026-12-26",
+  "hash": "0ydc1CVOqM9lGgB2BGaQ0WQ76WYveyixBX8PTUNtA7E=",
   "paths": {
-    "": ["arkpoint"]
+    "": ["skillar"]
   },
   "plugins": {
-    "arkpoint": ["plugins/gisul"]
+    "skillar": ["plugins/skillar"]
   }
 }

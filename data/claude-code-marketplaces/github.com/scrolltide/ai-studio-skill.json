@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v1.0.0",
-  "version": "1.0.0",
-  "hash": "LZFk4D3df3IeTM52+BjR4MSznBeCIsTa80OXHKw3yEk=",
+  "rev": "refs/tags/v1.1.0",
+  "version": "1.1.0",
+  "hash": "eIYaWccJRCvMxGigFOThG7N64kMVJWdrBZxO/CV+i58=",
   "paths": {
     "": ["scrolltide"]
   },
   "plugins": {
-    "scrolltide": ["plugins/ai-studio"]
+    "scrolltide": ["github:scrolltide/ai-studio-skill", "github:scrolltide/components-skill", "github:scrolltide/sections-skill", "github:scrolltide/shaders-skill", "github:scrolltide/ui-skill"]
   }
 }

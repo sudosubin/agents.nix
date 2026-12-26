@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v0.6.7",
-  "version": "0.6.7",
-  "hash": "qoo8aTai6PvotGauOXqzd1OE78RORu2bsnE7CeVRQZs=",
+  "rev": "refs/tags/v0.9.1",
+  "version": "0.9.1",
+  "hash": "tFa7H1TKFgIHnsPRpIk3GQ+hKdCNsRLCAF5Av+6K2MI=",
   "paths": {
+    ".claude/skills": ["gpui-kit", "gpui-kit-design-guides"],
     "daemon/share/plugins/agent-mesh-root/skills": ["delegate", "delegate-review", "find-peers", "harvest-peers"],
     "daemon/share/plugins/make-concise/skills": ["make-concise"],
-    "daemon/share/skills": ["check-plan", "code-review-and-quality", "code-simplification", "codebase-design", "diagnosing-bugs", "frontend-ui-engineering", "interpret-recording", "self-review", "server-audit", "source-driven-development", "verification-before-completion"]
+    "daemon/share/skills": ["animate", "check-plan", "code-review-and-quality", "code-simplification", "codebase-design", "diagnosing-bugs", "frontend-design", "frontend-ui-engineering", "interpret-recording", "self-review", "server-audit", "source-driven-development", "verification-before-completion"]
   }
 }

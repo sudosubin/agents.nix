@@ -1,12 +1,12 @@
 {
-  "rev": "refs/tags/v1.7.0",
-  "version": "1.7.0",
-  "hash": "fH7dwa+t6iRS0nNoRomdUzf/73UVdlc1OVoHDPTBkdA=",
+  "rev": "fc7a052a417ef3e209144f3b4cc5c0c36b1f1485",
+  "version": "0-unstable-2026-12-26",
+  "hash": "EFB72tH7EEwTqfzJ9u2K5ntqTX525EYG4P22+e9f3+4=",
   "paths": {
     "examples/pbl/future-self-lite": ["skills"],
     "packages/@openmaic": ["importer"],
     "skills": ["openmaic"],
-    "skills/agent-runtime": ["build-personal-skill", "curriculum-planner", "deep-interactive", "deep-research", "fact-check", "feynman-learning", "k12-core-literacy-planning", "learning-to-learn", "lecture-style", "long-form-sitting", "page-clone", "pptx-import", "predict-observe-explain", "pro-editing", "slide-craft", "slide-dsl", "social-emotional-learning", "spiral-curriculum", "stage-design", "stage-dsl", "style-clone", "teacher-style-clone", "understanding-by-design", "vocational", "workshop-style", "zone-of-proximal-development"],
+    "skills/agent-runtime": ["build-personal-skill", "curriculum-planner", "deep-interactive", "deep-research", "fact-check", "feynman-learning", "journal-style", "k12-core-literacy-planning", "learning-to-learn", "lecture-style", "long-form-sitting", "page-clone", "papercraft-genui", "pptx-import", "predict-observe-explain", "pro-editing", "slide-craft", "slide-dsl", "social-emotional-learning", "spiral-curriculum", "stage-design", "stage-dsl", "style-clone", "teacher-style-clone", "understanding-by-design", "vocational", "workshop-style", "zone-of-proximal-development"],
     "skills/classroom": ["classroom-explanation"],
     "skills/pbl": ["pbl-check", "pbl-code", "pbl-decide", "pbl-explanation", "pbl-plan", "pbl-project-opening", "pbl-recap", "pbl-repair", "pbl-teach", "pbl-tutor"]
   }

@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.13.0",
-  "version": "0.13.0",
-  "hash": "D+8z1gj/QEcwqlVp9CbuuMnLgLGm5njd4gmRVqRd4dw=",
+  "rev": "refs/tags/v0.17.0",
+  "version": "0.17.0",
+  "hash": "/mxgc4AUMgjnA44hnKWA9O8jOqOBUgz07jf3zyYvIQE=",
   "paths": {
+    ".claude/skills": ["maintain-feature-map", "verify-codeotter"],
     "plugins/codeotter/skills": ["codeotter-fix", "codeotter-gates", "codeotter-review"]
   }
 }

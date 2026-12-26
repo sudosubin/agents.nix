@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/0.5.5",
+  "version": "0.5.5",
+  "hash": "H7DbBKHanhtrTFCBw/fdh9gd0DsQ0NQJJdUVLAdiVJc=",
+  "paths": {
+    ".claude/skills": ["readmenator-ask", "readmenator-change", "readmenator-memory", "readmenator-orient", "readmenator-receipts", "run-lazyown"],
+    "skills": ["adversary-yaml-creator", "api-recon", "apt-emulation", "atomic-exploit", "awesome-windows-security", "bof-creator", "c2-session", "claude_md_orchestrator", "edr-bypass-re", "exploitdb_c_compiler", "finding-evidence", "hermes-lazyown", "lazy-loop-admin", "lazyaddon-creator", "lazyown", "loop-llm", "marketplace-contributor", "winbox"],
+    "skills/awesome-windows-security": ["hermes"]
+  }
+}

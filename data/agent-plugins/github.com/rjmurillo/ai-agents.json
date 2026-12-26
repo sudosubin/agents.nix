@@ -1,6 +1,9 @@
 {
-  "rev": "refs/tags/v0.6.0",
-  "version": "0.6.0",
-  "hash": "i2+rmrx3gcLXljhvYdBKtJMnYIRDJsTYqkD9E3y7fEo=",
-  "paths": {}
+  "rev": "refs/tags/v0.7.0",
+  "version": "0.7.0",
+  "hash": "rIvFdJYdck8tCmvzKp6sKWSIP0nE9vyg/lgh1UfJFAU=",
+  "paths": {
+    "src": ["codex"],
+    "src/hermes": ["project-toolkit-authoring", "project-toolkit-azure-devops", "project-toolkit-delivery", "project-toolkit-knowledge", "project-toolkit-quality"]
+  }
 }

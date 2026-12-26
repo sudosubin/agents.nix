@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v1.32.6",
-  "version": "1.32.6",
-  "hash": "DeKESijS2TkmcBynjLv71Apki6tLb9+YZ2Ee3tFSWPI=",
+  "rev": "refs/tags/v1.32.9",
+  "version": "1.32.9",
+  "hash": "2QcsJlag4jZ9rUsl3On8jKudrsqPDCjkfLylgVCSprE=",
   "paths": {
     "": ["cctools-plugins"]
   },
   "plugins": {
-    "cctools-plugins": ["plugins/agent-tunnel", "plugins/aichat", "plugins/dynamic-workflow", "plugins/langroid", "plugins/msg", "plugins/safety-hooks", "plugins/tmux-cli", "plugins/visual-brief", "plugins/voice", "plugins/voxtype", "plugins/workflow", "plugins/writing"]
+    "cctools-plugins": ["plugins/agent-tunnel", "plugins/aichat", "plugins/dynamic-workflow", "plugins/langroid", "plugins/msg", "plugins/safety-hooks", "plugins/tmux-cli", "plugins/tmux2rex", "plugins/visual-brief", "plugins/voice", "plugins/voxtype", "plugins/workflow", "plugins/writing"]
   }
 }

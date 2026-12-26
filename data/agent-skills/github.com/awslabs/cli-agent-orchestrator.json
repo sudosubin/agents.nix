@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v2.6.0",
-  "version": "2.6.0",
-  "hash": "MCP1vPb8Eb6GuzcqUV6RaXRBASx3/O5ypSEER5A2Qkc=",
+  "rev": "refs/tags/v2.7.0",
+  "version": "2.7.0",
+  "hash": "EuOtVwMBPsw7lIsdpErVbBDksW0ZcUmlQn7cTkOmm0s=",
   "paths": {
-    "examples/aidlc-portfolio/skills": ["aidlc-portfolio"],
-    "examples/skills": ["python-review-checklist"],
-    "skills": ["agui-author", "cao-agent-plugin-audit", "cao-agent-plugin-creator", "cao-agent-routing", "cao-contributing", "cao-event-plugin", "cao-learning", "cao-mcp-apps", "cao-memory", "cao-provider", "cao-session-liveness", "cao-session-management", "cao-supervisor-protocols", "cao-worker-protocols", "cao-workflow", "mcp-apps-builder"]
+    "examples/basics/skills": ["python-review-checklist"],
+    "examples/showcases/aidlc-portfolio/skills": ["aidlc-portfolio"],
+    "skills": ["agui-author", "cao-agent-plugin-audit", "cao-agent-plugin-creator", "cao-agent-routing", "cao-code-coach", "cao-contributing", "cao-event-plugin", "cao-learning", "cao-mcp-apps", "cao-memory", "cao-provider", "cao-session-liveness", "cao-session-management", "cao-supervisor-protocols", "cao-worker-protocols", "cao-workflow", "mcp-apps-builder"]
   }
 }

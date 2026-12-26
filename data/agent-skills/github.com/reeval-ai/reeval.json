@@ -1,0 +1,29 @@
+{
+  "rev": "refs/tags/v0.35.1",
+  "version": "0.35.1",
+  "hash": "BDko46/R/6s2X+lnor05Sczs+89aZiui2RpgPW70hoM=",
+  "paths": {
+    ".agents/skills": ["add-a-language", "add-harness", "bump-harness", "telemetry-audit"],
+    "examples/with-capture-compare/skills": ["brand"],
+    "examples/with-case-lift/skills": ["jsdoc"],
+    "examples/with-compare-baseline/skills": ["testing"],
+    "examples/with-compare-questions/skills": ["errors"],
+    "examples/with-effort/skills": ["project-layout"],
+    "examples/with-plugin/plugins/release/skills": ["release"],
+    "examples/with-query/skills": ["changelog"],
+    "packages/reeval/test/contract": ["installed"],
+    "packages/reeval/test/contract/plugins/probe/skills": ["plugin-probe"],
+    "packages/reeval/test/contract/skills": ["contract-probe"],
+    "packages/reeval/test/features/assert/called-skill-path/skills": ["foo"],
+    "packages/reeval/test/features/harness/antigravity-plugin/plugin/skills": ["house-style"],
+    "packages/reeval/test/features/plugins/build-layer/plugin/skills": ["greet"],
+    "packages/reeval/test/features/plugins/git-ref/plugin-repo/v1/plugins/review/skills": ["review-lint"],
+    "packages/reeval/test/features/skills/only-missing/skills": ["house-farewell"],
+    "packages/reeval/test/plan/inputs/plugins/tool/skills": ["fmt"],
+    "packages/reeval/test/plan/inputs/skills": ["guide"],
+    "packages/reeval/test/plan/plugins/plugins/review-lite/skills": ["tidy"],
+    "packages/reeval/test/plan/plugins/plugins/review/skills": ["lint"],
+    "packages/reeval/test/real-agents/skills": ["house-greeting"],
+    "skills": ["eval-rubric", "reeval", "setup"]
+  }
+}

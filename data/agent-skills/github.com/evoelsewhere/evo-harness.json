@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v4.20.2",
-  "version": "4.20.2",
-  "hash": "ZuWOIy+z1SmyDYkSr0s+875eNwqC/tnwOsHD1AwjqOs=",
+  "rev": "refs/tags/v4.21.1",
+  "version": "4.21.1",
+  "hash": "Z+ZFpAaiW/eEpH6W2y/JOihiWytRgmJd8pABaLMCdc4=",
   "paths": {
+    "crates": ["evo-cli"],
     "crates/evo-engine/bundled-skills": ["computer-app-control", "docx-official", "evo-creator", "office-annotation-edit", "pptx-official", "xlsx-official"]
   }
 }

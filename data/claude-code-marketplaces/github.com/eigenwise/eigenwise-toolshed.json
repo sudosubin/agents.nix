@@ -1,11 +1,11 @@
 {
-  "rev": "9c40e85e3e5aa5b94adcff00270fc324e18bd091",
-  "version": "0-unstable-2026-12-19",
-  "hash": "HF8H+aunQJ8QLw1hp3fuicald0CWR/JHt/dFYpg33f8=",
+  "rev": "4de4befe2318499b403fcfe28fa0dffe50c6635f",
+  "version": "0-unstable-2026-12-23",
+  "hash": "88rSd1brpfgY470WpLG/OotIbcFRf4CETW0MlfD1Y10=",
   "paths": {
     "": ["eigenwise-toolshed"]
   },
   "plugins": {
-    "eigenwise-toolshed": ["plugins/companion", "plugins/live-rules", "plugins/observability", "plugins/quartermaster", "plugins/sidequest"]
+    "eigenwise-toolshed": ["plugins/codebase-mapper", "plugins/live-rules", "plugins/observability", "plugins/quartermaster", "plugins/sidequest"]
   }
 }

@@ -1,9 +1,21 @@
 {
-  "rev": "3f3e69c3c2161badfbf755f562f11fbbf1cdb006",
-  "version": "0-unstable-2026-12-19",
-  "hash": "AkOJAdnvYNKdfUw2ezfFyl8zsjrwIPMbIRiV7md+s2Y=",
+  "rev": "8078d0832f36d1af497b939059518e89b7b3ec30",
+  "version": "0-unstable-2026-12-26",
+  "hash": "yWq98RsGIHeoyFHrL3lli3umD8EuTU7LBGziLmjuvGc=",
   "paths": {
-    ".agents/skills": ["arxiv", "coax-pitfalls", "desktop-ship-verify", "effect", "psionic-code-tbench-hillclimb", "psionic-inference-hillclimb", "session-handoff", "tear", "transcript-hillclimb", "ui-sdk"],
+    ".agents/skills": ["arxiv", "coalesce-ui-and-gpu", "coax-authority-and-shaders", "coax-pitfalls", "database-and-models", "desktop-ship-verify", "effect", "effuse-ai-agents", "effuse-pages-and-ssr", "effuse-services-and-layers", "psionic-3tier-ml", "psionic-code-tbench-hillclimb", "psionic-inference-hillclimb", "queues-and-workflows", "session-handoff", "tear", "testing-coalesce-apps", "testing-effuse-apps", "transcript-hillclimb", "ui-sdk", "upgrading-coalesce", "upgrading-effuse", "validation-and-auth", "writing-coalesce-apps", "writing-effuse-apps", "zealot-training"],
+    "apps/psionic-code/plugins/first-party/oa-containers/skills": ["container-ops"],
+    "apps/psionic-code/plugins/first-party/oa-image-gen/skills": ["image-gen"],
+    "apps/psionic-code/plugins/first-party/oa-notebooks/skills": ["notebooks"],
+    "apps/psionic-code/plugins/first-party/oa-pdf/skills": ["pdf-reader"],
+    "apps/psionic-code/plugins/first-party/oa-scheduler/skills": ["scheduler"],
+    "apps/psionic-code/plugins/first-party/oa-sovereign/skills": ["sovereign-agents"],
+    "apps/psionic-code/plugins/reference/browser-cdp/skills": ["headless-cdp"],
+    "apps/psionic-code/plugins/reference/citation-graph-index/skills": ["citation-verification"],
+    "apps/psionic-code/plugins/reference/deep-research-x402/skills": ["deep-research-x402"],
+    "apps/psionic-code/plugins/reference/linear-github-ops/skills": ["eng-ops-triage"],
+    "apps/psionic-code/plugins/reference/omni-channel-bridge/skills": ["omni-channel-gateway"],
+    "apps/psionic-code/plugins/reference/postgres-k8s-ops/skills": ["postgres-k8s-sre"],
     "packages/trace-seller/skills": ["sell-traces"]
   }
 }

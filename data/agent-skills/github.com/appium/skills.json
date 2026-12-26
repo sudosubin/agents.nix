@@ -1,15 +1,15 @@
 {
-  "rev": "8e5b3ffbc026b9965d5a10182b13b32429114330",
-  "version": "0-unstable-2026-12-20",
-  "hash": "ORS44ROqcSPjW+UliXjDZ95+ZUBK5LGtoeQ0+C8LMT4=",
+  "rev": "1522164fce4c7daa48668be5a4026e1cca31ccd5",
+  "version": "0-unstable-2026-12-26",
+  "hash": "fxu67xf7n28YMnb/SAQBO4ZwOJipUftlJPK4Fm7gVtU=",
   "paths": {
     "skills": ["setup"],
-    "skills/automation": ["appium-automation", "appium-inspect", "appium-session-validation"],
+    "skills/automation": ["appium-automation", "appium-inspect", "appium-session-validation", "appium-test-authoring"],
     "skills/configuration": ["xcuitest-real-device-config"],
     "skills/development": ["prepare-development-environment"],
     "skills/setup/drivers": ["setup-chromium", "setup-espresso", "setup-flutter", "setup-gecko", "setup-mac2", "setup-safari", "setup-uiautomator2", "setup-wincore", "setup-xcuitest"],
     "skills/setup/integrations": ["setup-appium-mcp"],
-    "skills/troubleshooting": ["appium-flaky-test-analysis", "appium-log-analysis", "appium-troubleshooting"],
+    "skills/troubleshooting": ["appium-flaky-test-analysis", "appium-log-analysis", "appium-native-test-triage", "appium-troubleshooting", "appium-webview-test-triage"],
     "skills/utilities": ["android-cli", "appium-app-inspection"]
   }
 }
