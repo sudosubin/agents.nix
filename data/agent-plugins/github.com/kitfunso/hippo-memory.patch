@@ -1,0 +1,10 @@
+--- a/extensions/kiro-power/mcp.json
++++ b/extensions/kiro-power/mcp.json
+@@ -1,5 +1,7 @@
+ {
++  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+   "mcpServers": {
+     "hippo-memory": {
++      "type": "stdio",
+       "command": "npx",
+       "args": ["-y", "hippo-memory", "mcp"]
