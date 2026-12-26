@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v3.3.0",
+  "version": "3.3.0",
+  "hash": "rsdauK77IXENrrhpS5e4w3jTnWd3ST+VYrbFTmb+iRg=",
+  "paths": {
+    "": ["graph-indexer"]
+  },
+  "plugins": {
+    "graph-indexer": ["integrations/claude-code"]
+  }
+}
