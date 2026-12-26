@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.1.0",
-  "version": "0.1.0",
-  "hash": "BSLWrwQaSMCj8szYX6OJwCzOQwkBGwFwHjRS/UtnltI=",
+  "rev": "refs/tags/v0.2.0",
+  "version": "0.2.0",
+  "hash": "Z5YsMHYCwlCfUAxSJDqjoTjCTrTx5TBNxS6TeP+hlMc=",
   "paths": {
-    ".agents/skills": ["blender-agent-core", "blender-image-to-3d", "blender-knowledge-workbench", "img2threejs"]
+    ".agents/skills": ["blender-agent-core", "blender-image-to-3d", "blender-knowledge-workbench", "img2threejs"],
+    "skills": ["design-os-3d-blender"]
   }
 }
