@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v5.3.0",
-  "version": "5.3.0",
-  "hash": "2TfjB+dcdYVr0oSIYmaz5r8OUJYQJnAK/3utE3f8Rlo=",
+  "rev": "refs/tags/v5.5.0",
+  "version": "5.5.0",
+  "hash": "KHdEoeMsJyeUn5qwdpXYZPsxa1/Vctmdl6ftzZwB4Ho=",
   "paths": {
     "clients/antigravity/nowaikit/skills": ["servicenow-workspace"],
+    "plugins/nowaikit-skills/skills": ["nowaikit-ai-governance-audit", "nowaikit-atf-coverage", "nowaikit-build-app", "nowaikit-build-atf-suite", "nowaikit-build-business-rule", "nowaikit-build-catalog", "nowaikit-build-client-script", "nowaikit-build-flow", "nowaikit-build-portal", "nowaikit-build-rest-api", "nowaikit-build-test-plan", "nowaikit-build-uib", "nowaikit-cpq-price-book-change", "nowaikit-csdm-data-foundations", "nowaikit-docs-app", "nowaikit-docs-release", "nowaikit-docs-runbook", "nowaikit-docs-script", "nowaikit-fsm-triage", "nowaikit-integration-auth-audit", "nowaikit-kev-compliance-report", "nowaikit-mcp-exposure-review", "nowaikit-ops-deploy", "nowaikit-ops-risk", "nowaikit-ops-triage", "nowaikit-process-insights", "nowaikit-review-acls", "nowaikit-review-code", "nowaikit-review-flows", "nowaikit-review-scripts", "nowaikit-scan-automation", "nowaikit-scan-cmdb", "nowaikit-scan-debt", "nowaikit-scan-health", "nowaikit-scan-instance", "nowaikit-scan-security", "nowaikit-scan-upgrade", "nowaikit-table-execution-order", "nowaikit-vuln-exposure-brief", "nowaikit-zero-day-response"],
     "skills": ["servicenow-acl-auditor", "servicenow-ai-governance", "servicenow-atf-coverage", "servicenow-change-risk-review", "servicenow-cmdb-health-audit", "servicenow-field-service", "servicenow-flow-debugger", "servicenow-incident-triage", "servicenow-price-book-change", "servicenow-safe-deployment", "servicenow-update-set-review", "servicenow-upgrade-readiness", "servicenow-what-runs-when"]
   }
 }

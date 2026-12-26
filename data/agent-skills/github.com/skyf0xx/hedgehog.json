@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v6.11.1",
-  "version": "6.11.1",
-  "hash": "eRYXCFMSZg3fndLjOgzbaWU4KHH5+pohgnApmYpVIh8=",
+  "rev": "refs/tags/v6.12.3",
+  "version": "6.12.3",
+  "hash": "ZmcFhrfYM4VX3xtqKMmj29GJjhLJyqwYdXaMDgk9NcI=",
   "paths": {
     ".claude/skills": ["bmad-revendor", "hedgehog-bot", "inbound-triage"],
     "skills": ["hedgehog", "hedgehog-writing-gate"],
-    "src/skills": ["code-comment-discipline", "conventional-commits", "filing-issues", "hedgehog-contributing", "hedgehog-daily", "hedgehog-orchestrating", "hedgehog-planning-intake", "no-history-in-output", "pr-writing"],
+    "src/skills": ["code-comment-discipline", "code-structure-discipline", "conventional-commits", "filing-issues", "hedgehog-contributing", "hedgehog-daily", "hedgehog-orchestrating", "hedgehog-planning-intake", "no-history-in-output", "pr-writing"],
     "vendor-skills/BMAD/bmm-skills/plan": ["bmad-prd", "bmad-prfaq", "bmad-product-brief", "bmad-ux"],
     "vendor-skills/BMAD/core-skills": ["bmad-advanced-elicitation", "bmad-brainstorming", "bmad-deep-recon", "bmad-forge-idea"]
   }

@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v6.3.2",
-  "version": "6.3.2",
-  "hash": "sStziMmhZz5yytaU5rUDTcdQCEsXL19FI/gpSIVxI0o=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v7.0.0",
+  "version": "7.0.0",
+  "hash": "ygpoh8E2TvYqNoZxOR8NnlE6RptmYE9Vlxv343dzmm4=",
+  "paths": {
+    "": ["depscan-plugins"]
+  },
+  "plugins": {
+    "depscan-plugins": ["agent-plugin"]
+  }
 }

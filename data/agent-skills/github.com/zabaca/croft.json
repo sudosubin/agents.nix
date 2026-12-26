@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/croft-v0.5.1",
-  "version": "0.5.1",
-  "hash": "T9vmlPsZSWdfYNzojbmyJXvN7ESzrRVANt4b5tFR/kg=",
+  "rev": "refs/tags/croft-v0.7.0",
+  "version": "0.7.0",
+  "hash": "RMVr5PhX3rGBKn+tYytQiLuqeJ3uuaeCA3ogMCW6gC8=",
   "paths": {
+    ".agents/skills": ["domain-modeling"],
     ".claude/skills": ["consumer-mining"],
     "packages/croft/plugin/skills": ["getting-started"]
   }

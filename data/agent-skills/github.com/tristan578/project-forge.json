@@ -1,0 +1,9 @@
+{
+  "rev": "refs/tags/v0.11.0",
+  "version": "0.11.0",
+  "hash": "cny2hpyrqo6bskuNuZyaZ7Zm1OPmzAsd0K3/pF0GTL8=",
+  "paths": {
+    ".agent/skills": ["kanban", "sync-pull", "sync-push"],
+    ".agents/skills": ["api-middleware-migrate", "arch-validator", "architect-flow", "autonomous-sprint", "babysit-prs", "builder", "capability-review", "changelog-review", "claimable-postgres", "claude-platform-reference", "component-checklist", "cycle", "db-migrate", "deploy-engine", "deploy-to-vercel", "design", "developer-experience", "dispatch-builder", "docs", "env-health-check", "frontend", "game-engine", "game-ui-design", "generate-route", "infra-services", "mcp-commands", "multiplayer-readiness", "neon-postgres", "neon-postgres-egress-optimizer", "next-best-practices", "next-cache-components", "next-upgrade", "planner", "playwright-best-practices", "pr-code-review", "pr-green-machine", "resolve-all-pr-comments", "resolve-pr-comments", "review-protocol", "rust-best-practices", "rust-engine", "shadcn", "stripe-webhooks", "tdd", "testing", "troubleshoot", "vercel-cli-with-tokens", "vercel-composition-patterns", "vercel-react-best-practices", "vercel-react-native-skills", "vercel-react-view-transitions", "viewport", "vitest", "web-accessibility", "web-design-guidelines"]
+  }
+}

@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v17.9.0",
-  "version": "17.9.0",
-  "hash": "z98j+w2lCakbIBTGGCFkh7qUATC3f0BZYkUTbLWBRME=",
+  "rev": "refs/tags/v17.12.0",
+  "version": "17.12.0",
+  "hash": "rP26oQaKlQn/PRP5S65vrvzba4DkQOk/LebV4QoDysg=",
   "paths": {
     "": ["cc-settings"]
   },
   "plugins": {
-    "cc-settings": [".", "plugins/compaction-trigger", "plugins/context-report", "plugins/drift-fuse"]
+    "cc-settings": [".", "plugins/compaction-trigger", "plugins/context-report", "plugins/drift-fuse", "plugins/engine-jev"]
   }
 }

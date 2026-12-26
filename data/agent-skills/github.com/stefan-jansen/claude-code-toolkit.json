@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v1.1.0",
-  "version": "1.1.0",
-  "hash": "z+r75e/ujMflJJBZwcDVgFWsdxtqvlaWDHSHs0VdGAg=",
+  "rev": "233e286d3fb7dd589b253b8a1ec1e3c4cb6960e0",
+  "version": "1.1.0-unstable-2026-12-23",
+  "hash": "PM+0MsKp8grzmhkSCYwdRx6KxYAnYbKULBKa0RsJZpA=",
   "paths": {
     "examples/writing/skills": ["plain-language", "pyramid-principle", "scqa-framework"],
-    "plugins/development/skills": ["data-modeling-patterns", "error-recovery-patterns"],
     "plugins/setup/skills": ["shared-setup-patterns"],
+    "plugins/system/skills": ["project-setup"],
     "skills": ["huggingface-transformers", "llm-evaluation", "rag-implementation"],
     "skills/general-dev": ["api-authentication", "docker-optimization", "sql-optimization"]
   }

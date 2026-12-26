@@ -1,9 +1,14 @@
 {
-  "rev": "f89e9b93621d529e74d0eb2df9d97cba4f002977",
-  "version": "0-unstable-2026-05-31",
-  "hash": "vL8wtb8mAvtwJXP9Yd2Xb3dTCwEnqiIiN/QmwdV0xxw=",
+  "rev": "refs/tags/v0.4.1",
+  "version": "0.4.1",
+  "hash": "PAnBR+p9JFYCke8TqZpdj0/fKuNYF9QGGH6RFPJWZSY=",
   "paths": {
+    "examples/care-admin/skills": ["attendance", "invoice", "learning-note"],
     "examples/dev-powerpack/skills": ["code-review", "release-notes"],
-    "examples/research-analyst/skills": ["summarize"]
+    "examples/menu-planner/skills": ["cost-optimize", "dietary-check", "plan-menu"],
+    "examples/ops-orchestrator/skills": ["process-order", "reconcile", "weekly-report"],
+    "examples/recruiter-screen/skills": ["interview-kit", "screen-cv", "shortlist"],
+    "examples/research-analyst/skills": ["summarize"],
+    "examples/support-concierge/skills": ["draft-reply", "escalation-policy", "triage-inquiry"]
   }
 }

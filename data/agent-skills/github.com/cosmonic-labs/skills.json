@@ -1,8 +1,11 @@
 {
-  "rev": "c86d7bbfeebc413bb5fcca98229dc61717fca4e2",
-  "version": "0-unstable-2026-10-12",
-  "hash": "681J698J85INgU5depM7+BkQAJWQFd0cNqLfGO2XfXA=",
+  "rev": "refs/tags/v2.0.0",
+  "version": "2.0.0",
+  "hash": "FimR38WDKFHtda98Ynp1RB8btltqY3QKqCUIhXCxpvs=",
   "paths": {
-    "": ["cosmonic-wasmcloud-brand-guidelines", "helm-charts", "rust-development", "wash", "webassembly-component-development", "wit-interface-design"]
+    "brand": ["cosmonic-wasmcloud-brand-guidelines"],
+    "interfaces": ["cosmonic-kafka", "cosmonic-nats", "cosmonic-nats-tuning"],
+    "products/desktop": ["cosmonic-sandbox"],
+    "webassembly": ["cosmonic-go", "helm-charts", "rust-development", "wash", "webassembly-component-development", "wit-interface-design"]
   }
 }

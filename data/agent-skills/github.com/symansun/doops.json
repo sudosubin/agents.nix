@@ -1,12 +1,12 @@
 {
-  "rev": "refs/tags/v0.3.254",
-  "version": "0.3.254",
-  "hash": "Xd0Y6Q/I0u2fbfyLBOH+BH/qEy4GNH0fsqZ3PX9PiA0=",
+  "rev": "refs/tags/v0.3.316",
+  "version": "0.3.316",
+  "hash": "ogasPJvmsCDjpJPO1ancZVRAQ1CRfyBPtrG/84t9u48=",
   "paths": {
     "backend/agent/internal/server/skills_builtin": ["dosecurity-surface", "host-security", "inspect-app-web", "inspect-host", "inspect-k8s-cluster", "machine-workload-discovery"],
-    "plugins": ["cnb", "docodesec", "dodns", "doemail", "harbor"],
+    "plugins": ["agent-activity-audit", "cnb", "docodesec", "dodns", "doemail", "harbor", "security-posture-digest", "system-health-digest"],
     "skills": ["doops"],
-    "skills/agent": ["agent-onboard", "crowdsec-admin", "distill", "docker-runtime", "dosecurity", "dosql", "image-build", "java-ops", "k8s", "middleware-ops", "nginx-ops", "security-baseline", "shell", "vm-deploy"],
+    "skills/agent": ["agent-onboard", "crowdsec-admin", "distill", "docker-runtime", "dosecurity", "dosql", "image-build", "java-ops", "k8s", "middleware-ops", "nginx-ops", "security-baseline", "shell", "vm-deploy", "vuln-tracker"],
     "skills/system": ["run-workflow"]
   }
 }

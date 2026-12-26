@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v1.18.2",
-  "version": "1.18.2",
-  "hash": "JLqoi43a8C5QG5TcslQ4Hq/mFh+H26OMwPA7CTGv8uw=",
+  "rev": "refs/tags/v2.0.1",
+  "version": "2.0.1",
+  "hash": "mquA8AqGgET3f4rx8I0J+h6yzJsgmrLmiNN0k7J3thQ=",
   "paths": {
     "": ["skraft"]
   },
   "plugins": {
-    "skraft": ["plugins/skraft-backlog", "plugins/skraft-framework"]
+    "skraft": ["plugins/skraft-backlog", "plugins/skraft-brownfield", "plugins/skraft-framework"]
   }
 }

@@ -1,8 +1,12 @@
 {
-  "rev": "refs/tags/v0.8.0",
-  "version": "0.8.0",
-  "hash": "YSnMKKGG4n20P4yere2R0Cl4irVBAMJCOx5Onxrbr20=",
+  "rev": "f5638f1d88ebd376de6e626816c7a113125c8392",
+  "version": "0-unstable-2026-12-25",
+  "hash": "ZL3xgkmOJMF7CbBrjJjVhmSPa445v860zYBzLLmaarA=",
   "paths": {
-    "skills": ["apply", "audit", "dashboard", "optimize", "sessions"]
+    "plugins/demo-anything/skills": ["demo"],
+    "plugins/dispatch/skills": ["queue", "route"],
+    "plugins/localix-loop/skills": ["resume", "start", "status", "stop"],
+    "plugins/test-anything/skills": ["test"],
+    "plugins/tokendoctor/skills": ["apply", "audit", "dashboard", "optimize", "sessions"]
   }
 }

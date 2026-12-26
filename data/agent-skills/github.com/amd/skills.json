@@ -1,9 +1,9 @@
 {
-  "rev": "d80447b6c7b634bf8e434dc6924c0c7131dfba5a",
-  "version": "0-unstable-2026-12-18",
-  "hash": "KXFK9c46EWymmcMw1zrEuf7jG0pHF2beCbZx30ga8Tc=",
+  "rev": "fcc38eb379e65c8463ef8c796076882f3fc68178",
+  "version": "0-unstable-2026-12-22",
+  "hash": "EKojdoGQJzNtlCcSIhzQ1ij2K/RDbC3WAoAyzd3Fh8U=",
   "paths": {
-    "skills": ["aim-llm-inference", "eaiapps-guided-install", "flydsl-kernel-authoring", "flydsl-kernel-trace-analysis", "geak-kernel-optimizer", "geak-workload-optimizer", "hyperloom-workload-optimizer", "intellikit-accordo-validation", "intellikit-kerncap-isolate", "intellikit-linex-profiling", "intellikit-metrix-profiling", "intellikit-nexus-trace", "lemonade-router-builder", "local-ai-app-integration", "local-ai-use", "magpie-kernel-evaluator", "moat-cuda-to-rocm", "quark-install", "quark-onnx-accuracy-tuning", "quark-onnx-autosearch-pro", "quark-onnx-ptq", "quark-torch-llm-ptq", "rocm-doctor", "rocprof-compute-kernel-bottleneck", "rocprof-compute-memory", "rocprof-compute-pc-sampling", "rocprof-compute-roofline", "rocprof-compute-speed-of-light", "rocprof-compute-torch-trace", "rocprofiler-pc-sampling", "rocprofiler-systems-choosing-a-profiling-preset", "rocprofiler-systems-discovering-profiling-options", "rocprofiler-systems-instrumenting-binaries", "serving-llms-on-epyc", "serving-llms-on-instinct", "tracelens-analysis-orchestrator"],
+    "skills": ["aim-llm-inference", "eaiapps-guided-install", "flydsl-kernel-authoring", "flydsl-kernel-trace-analysis", "geak-kernel-optimizer", "geak-workload-optimizer", "hyperloom-workload-optimizer", "intellikit-accordo-validation", "intellikit-kerncap-isolate", "intellikit-linex-profiling", "intellikit-metrix-profiling", "intellikit-nexus-trace", "intellikit-omniprobe-memory-access", "lemonade-router-builder", "local-ai-app-integration", "local-ai-use", "magpie-kernel-evaluator", "moat-cuda-to-rocm", "quark-install", "quark-onnx-accuracy-tuning", "quark-onnx-autosearch-pro", "quark-onnx-ptq", "quark-torch-llm-ptq", "rocm-doctor", "rocprof-compute-kernel-bottleneck", "rocprof-compute-memory", "rocprof-compute-pc-sampling", "rocprof-compute-roofline", "rocprof-compute-speed-of-light", "rocprof-compute-torch-trace", "rocprofiler-pc-sampling", "rocprofiler-systems-choosing-a-profiling-preset", "rocprofiler-systems-discovering-profiling-options", "rocprofiler-systems-instrumenting-binaries", "serving-llms-on-epyc", "serving-llms-on-instinct", "tracelens-analysis-orchestrator"],
     "skills/tracelens-analysis-orchestrator/evals/skills": ["eval-post-processing", "quality-llm-eval", "workflow-llm-eval"],
     "staging": ["apu-memory-tuner"]
   }

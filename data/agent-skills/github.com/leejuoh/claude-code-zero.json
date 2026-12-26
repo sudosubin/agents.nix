@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v1.93.0",
-  "version": "1.93.0",
-  "hash": "PmFO0Q8ecPd+e3AYHdSHJ/R8bP6b4+TePwHRpAyLIEw=",
+  "rev": "refs/tags/v1.95.0",
+  "version": "1.95.0",
+  "hash": "uSEmoI678MWONDPvTrbFdY4Dg8nxFRbqZYe0aIfKVMA=",
   "paths": {
     "plugins/claw-mo/skills": ["claw-mo-down", "claw-mo-manage", "claw-mo-open", "claw-mo-setup", "claw-mo-up"],
     "plugins/claw-mux/skills": ["claw-mux", "cmux-browser", "cmux-markdown"],
@@ -13,6 +13,7 @@
     "plugins/toolbox/skills": ["fetch-sitemap", "handoff", "secret-setup", "sync-references"],
     "plugins/vibeproxy-kit/skills": ["setup-aliases"],
     "plugins/vision-powers/skills": ["diff-visual", "doc-visual", "fact-check", "plugin-visual", "report-manager"],
-    "plugins/worktree-plus/skills": ["worktree-setup"]
+    "plugins/worktree-plus/skills": ["worktree-setup"],
+    "plugins/writing/skills": ["writing", "writing-help"]
   }
 }

@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.5.0",
-  "version": "0.5.0",
-  "hash": "nvLb9sXG4qz6j1X+CrnfSDfjThPo0Eu9gjjYjmYbhsw=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.8.1",
+  "version": "0.8.1",
+  "hash": "zQFjToWaB+FYd/8/42N/Xv9PFBQLFtthq6qpcjtnxi0=",
+  "paths": {
+    "": ["pmprompt-skills"]
+  },
+  "plugins": {
+    "pmprompt-skills": ["."]
+  }
 }

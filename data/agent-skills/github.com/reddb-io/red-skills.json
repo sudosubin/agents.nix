@@ -1,16 +1,11 @@
 {
-  "rev": "refs/tags/v4.4.1",
-  "version": "4.4.1",
-  "hash": "NCe1hMnEOKRKw7e49W95bihVxDtgmY3uEA/6mFqWPQA=",
+  "rev": "refs/tags/v5.1.0",
+  "version": "5.1.0",
+  "hash": "hBPX3KI28qN5LZo3BUZcWsan+umInZzX8MFWVt4r+qw=",
   "paths": {
-    "packages/worker/.agents/skills": ["pre-release"],
-    "packaging/pi/brain/skills/core": ["capture", "search", "status", "think", "view"],
-    "packaging/pi/dev/skills/engineering": ["adr-editor", "afk", "ask-red", "audit-skills", "code-review", "context", "curate", "daily-review", "dashboard", "diagnose", "go", "ground-truth", "guard-process-birth", "guard-serialization", "hitl", "how", "implement", "improve-codebase-architecture", "manager", "model-tier-policy", "prototype", "red-doctor", "red-gains", "red-setup", "red-statusline", "redskilled", "report-bug", "resolving-merge-conflicts", "retake", "start", "tdd", "to-spec", "to-tickets", "triage", "verify", "wayfinder", "wizard", "zoom-out"],
-    "packaging/pi/dev/skills/knowledge": ["research"],
-    "packaging/pi/dev/skills/misc": ["branch-lock", "git-guardrails-claude-code", "migrate-to-shoehorn", "setup-pre-commit"],
-    "packaging/pi/dev/skills/productivity": ["ff", "handoff", "reflect", "to-questionnaire", "unslop", "what", "writing-for-agents"],
-    "packaging/pi/internal/skills/maintainer": ["bootstrap", "create-plugin"],
-    "packaging/pi/memory/skills/core": ["context-status", "doctor", "export", "extract", "health", "improve-skills", "ingest", "init", "recall", "skills-status", "store", "wiki", "wiki-init"],
-    "plugins/dev/skills/in-progress": ["browser-review", "writing-beats", "writing-fragments", "writing-shape"]
+    "plugins/brain/skills/core": ["capture", "search", "status", "think", "view"],
+    "plugins/dev/skills/core": ["catch-up", "council", "decide", "design-system", "diagnose", "full-stop", "improve-architecture", "issue", "open-pr", "prove", "ready-pr", "retro", "review-pr"],
+    "plugins/memory/skills/core": ["context-status", "doctor", "export", "extract", "health", "improve-skills", "ingest", "init", "recall", "skills-status", "store", "wiki", "wiki-init"],
+    "quarantine": ["ff", "handoff", "how", "migrate-to-shoehorn", "prototype", "research", "resolving-merge-conflicts", "setup-pre-commit", "to-questionnaire", "unslop", "what", "work", "writing-beats", "writing-for-agents", "writing-fragments", "writing-shape"]
   }
 }

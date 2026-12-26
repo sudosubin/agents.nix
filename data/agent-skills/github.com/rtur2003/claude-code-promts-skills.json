@@ -1,8 +1,18 @@
 {
-  "rev": "40e758f88e7c53814e76289aeabecab8cfb94764",
-  "version": "0-unstable-2026-11-21",
-  "hash": "3+GueXrJzfgHqC2pNaMsnmbvL5nlr6ejclWRjNrGFc8=",
+  "rev": "refs/tags/v4.0.0",
+  "version": "4.0.0",
+  "hash": "XlSke3Y36MhPZdZri/xpQpHXfHOBGmaxfP1xCutAPkY=",
   "paths": {
-    ".agents/skills": ["capability-audit", "changelog-from-commits", "deterministic-checks", "doc-link-audit", "find-prompt", "prompt-audit", "skill-audit"]
+    ".claude/skills": ["prompt-audit"],
+    "plugins/apei-ai/skills": ["agent-eval", "claude-api-scan", "enforce-rules", "long-run", "session-cost", "tool-audit"],
+    "plugins/apei-apps/skills": ["desktop-check", "firmware-check", "game-check", "mobile-release", "solidity-check"],
+    "plugins/apei-backend/skills": ["access-rules-check", "contract-diff", "migration-check", "privacy-check"],
+    "plugins/apei-data/skills": ["experiment-check", "notebook-check", "pipeline-check", "split-check", "table-check"],
+    "plugins/apei-infra/skills": ["container-check", "plan-risk", "slo-check", "workflow-audit"],
+    "plugins/apei-office/skills": ["deck-check", "document-check", "document-diff", "reconcile-lists", "schedule-check", "workbook-check"],
+    "plugins/apei-quality/skills": ["change-coverage", "flaky-check", "mutation-check", "pr-check", "release-check", "reuse-check"],
+    "plugins/apei-research/skills": ["caption-check", "doc-drift", "quote-check", "reference-check", "research-brief", "rubric-check", "spec-check", "stats-check"],
+    "plugins/apei-web/skills": ["a11y-check", "frontend-design", "locale-check", "site-check", "theme-contrast"],
+    "skills": ["capability-audit", "changelog-from-commits", "dependency-check", "deterministic-checks", "diff-integrity", "doc-link-audit", "find-prompt", "handoff", "plan-work", "prove-done", "root-cause", "setup-audit", "skill-audit", "test-first"]
   }
 }

@@ -1,14 +1,19 @@
 {
-  "rev": "refs/tags/v0.7.4",
-  "version": "0.7.4",
-  "hash": "l7Q07uFols8oUcIW1oMomRKs0TZirhWetPSQ7ycm9+E=",
+  "rev": "refs/tags/v0.7.9",
+  "version": "0.7.9",
+  "hash": "TkNEy8XYoKBJHFpv5EqMXaZy75Y7wi36Ec0QTCK3M7A=",
   "paths": {
     "benchmarks/androidworld/skills": ["broccoli", "camera", "markor", "osmand", "simple-calendar", "tasks"],
+    "challenges/submissions/AsadullahMansoor/app-skill": ["google-play-store"],
+    "challenges/submissions/GtaV121VatG/app-skill": ["notion"],
+    "challenges/submissions/Ranashamrozkhan/app-skill": ["vlc-android"],
+    "challenges/submissions/anuroopjajoba3/app-skill": ["yelp"],
+    "challenges/submissions/choonhows/app-skill": ["google-clock"],
     "integrations/rex/skills": ["rexphone"],
     "kits": ["airbnb-stay-finder", "amazon-price-compare", "authenticated-purchase", "mobile-qa-checkout", "tiktok-video-research"],
     "packages/pi/skills": ["lusor-phone"],
-    "plugins/lusor/skills": ["lusor", "phone-app-data", "phone-setup", "phone-tasks"],
-    "skills": ["airbnb", "amazon-shopping", "best-buy", "booking-com", "discord", "doordash", "ebay", "etsy", "expedia", "gmail", "google-account", "google-maps", "instacart", "instagram", "linkedin", "lyft", "reddit", "settings", "slack", "spotify", "threads", "tiktok", "uber", "uber-eats", "walmart", "web-browser", "whatsapp", "x", "youtube"],
-    "skills-unverified": ["google-calendar", "shopee", "telegram", "wechat"]
+    "plugins/lusor/skills": ["lusor", "phone-app-data", "phone-controls", "phone-fleet", "phone-secure-references", "phone-setup", "phone-tasks"],
+    "skills": ["airbnb", "amazon-shopping", "baemin", "best-buy", "booking-com", "catchtable", "coupang", "discord", "doordash", "ebay", "etsy", "expedia", "gmail", "google-account", "google-maps", "instacart", "instagram", "kakaomap", "kakaotalk", "linkedin", "lyft", "naver", "naver-map", "olive-young", "reddit", "settings", "slack", "spotify", "threads", "tiktok", "uber", "uber-eats", "walmart", "web-browser", "whatsapp", "x", "youtube"],
+    "skills-unverified": ["antennapod", "apple-clock", "apple-notes", "apple-reminders", "chatgpt", "duolingo", "fossify-notes", "github-mobile", "google-calendar", "korail", "obsidian", "perplexity", "shopee", "telegram", "wechat", "wikipedia"]
   }
 }

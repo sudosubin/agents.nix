@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v1.32.7",
-  "version": "1.32.7",
-  "hash": "D3Yh92tDkSxrazVtGZRx4rP2W0xCrTEikbg9144pLX4=",
+  "rev": "refs/tags/v1.32.9",
+  "version": "1.32.9",
+  "hash": "2QcsJlag4jZ9rUsl3On8jKudrsqPDCjkfLylgVCSprE=",
   "paths": {
     "packages/jev-prose/src": ["jev_prose"],
     "plugins/aichat/skills": ["recover-context", "session-search"],
@@ -9,6 +9,7 @@
     "plugins/langroid/skills": ["add-pattern", "patterns"],
     "plugins/msg/skills": ["msg"],
     "plugins/tmux-cli/skills": ["tmux-cli"],
+    "plugins/tmux2rex/skills": ["tmux2rex"],
     "plugins/visual-brief/skills": ["visual-brief"],
     "plugins/voice/skills": ["voice-update"],
     "plugins/voxtype/skills": ["voxtype-install"],

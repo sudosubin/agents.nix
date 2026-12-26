@@ -1,12 +1,13 @@
 {
-  "rev": "refs/tags/v0.19.0",
-  "version": "0.19.0",
-  "hash": "UgMqAKOmUdf6IaChH1EHd+VlsDf2ThGCGMjDO1VyJbI=",
+  "rev": "refs/tags/v0.20.0",
+  "version": "0.20.0",
+  "hash": "1mI2SqE0SgvaC/ifjYlcMgFCbidYk6y+Xbo/34GWMQs=",
   "paths": {
     ".agents/skills": ["agent-system", "ai-models", "code-react", "code-react-ui-components", "code-ts", "database", "desktop", "docs", "docs-canvas", "docs-svg-kit", "docs-wg", "editor-perf", "ee", "etiology", "externals", "gg", "grounding", "io-figma", "io-grida", "links", "naming", "opt-library", "oss-standards", "pedantic", "platform-consumers", "releasing", "sdk-design", "sdk-seam", "security", "seo", "vision"],
     "extensions/browser/skills": ["browser"],
     "extensions/desktop-film/skills": ["desktop-film"],
     "extensions/desktop-fx/skills": ["desktop-fx", "generate-media"],
+    "extensions/desktop-python/skills": ["desktop-python"],
     "skills": ["dotcanvas", "slides", "svg"]
   }
 }

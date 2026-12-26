@@ -1,6 +1,10 @@
 {
-  "rev": "refs/tags/v0.6.0",
-  "version": "0.6.0",
-  "hash": "i2+rmrx3gcLXljhvYdBKtJMnYIRDJsTYqkD9E3y7fEo=",
-  "paths": {}
+  "rev": "refs/tags/v0.7.0",
+  "version": "0.7.0",
+  "hash": "rIvFdJYdck8tCmvzKp6sKWSIP0nE9vyg/lgh1UfJFAU=",
+  "paths": {
+    ".claude/skills": ["ai-agents-architecture-contract", "ai-agents-build-and-env", "ai-agents-change-control", "ai-agents-config-catalog", "ai-agents-debugging-playbook", "ai-agents-diagnostics-toolkit", "ai-agents-docs-of-record", "ai-agents-empirical-probe-toolkit", "ai-agents-failure-archaeology", "ai-agents-generation-and-release", "ai-agents-portability-campaign", "ai-agents-research-frontier", "ai-agents-research-methodology", "ai-agents-validation-and-qa", "repository-completion-proof", "repository-consumer-proof", "repository-pr-recovery"],
+    "evals/security-spike": ["skill-content-controlled"],
+    "src/claude/skills": ["adr-generator", "adr-review", "agent-harness-reference", "ai-agents-external-claims", "analyze", "autoplan", "avoiding-manufactured-work", "benchmark-models", "business-strategy", "buy-vs-build-framework", "chaos-experiment", "chestertons-fence", "code-qualities-assessment", "codeql-scan", "context-optimizer", "cva-analysis", "decision-critic", "decision-question", "destructive-change-safety", "domain-design", "dx-review", "evidence-provenance", "friction", "git-advanced-workflows", "github", "llm-council", "memory", "memory-search", "merge-resolver", "observability", "orphan-ref-validator", "panning-for-gold", "pipeline-validator", "plan", "pr", "pre-mortem", "programming-advisor", "prompt-engineer", "quality-grades", "research", "retrospective", "review", "security-review", "security-scan", "ship", "skill-bootstrap", "skill-doctor", "skillforge", "skillify", "skillopt", "slo-designer", "software-engineering-library", "sol-loop", "spec", "steering-matcher", "stuck-detection", "sync", "technical-writing", "test", "threat-modeling", "using-serena-symbols", "validate-pr-description", "windows-image-updater", "work-operating-model"]
+  }
 }

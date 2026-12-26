@@ -1,8 +1,9 @@
 {
-  "rev": "2eef433492455d7daa4b656f6c44aef4de6569e3",
-  "version": "0-unstable-2026-11-21",
-  "hash": "3+GueXrJzfgHqC2pNaMsnmbvL5nlr6ejclWRjNrGFc8=",
+  "rev": "refs/tags/v4.0.1",
+  "version": "4.0.1",
+  "hash": "LuIwpQTvhSdcq1DQMTS0LZUZJl/CvSqeQJrZhmURmpM=",
   "paths": {
-    "": ["."]
+    "": ["."],
+    "plugins": ["apei-ai", "apei-all", "apei-apps", "apei-backend", "apei-data", "apei-infra", "apei-office", "apei-quality", "apei-research", "apei-web"]
   }
 }

@@ -1,0 +1,12 @@
+{
+  "rev": "8b221f10d27549fa8b65e7d99057450240630d93",
+  "version": "0-unstable-2026-06-28",
+  "hash": "ibs30W9GXJf7YXFhAe3/2tY8ihiPrDSMdaQdpGXwwa8=",
+  "paths": {
+    ".claude/skills": ["agent-browser", "commit", "frontend-design", "quality", "upgrade-backend-deps", "upgrade-frontend-deps", "write-prd"],
+    "backend/app/career_agent/skills/career-agent": ["interview-battlecard"],
+    "backend/app/career_agent/skills/hiring-recon": ["hiring-recon"],
+    "backend/app/career_agent/skills/interview-coach": ["interview-coach"],
+    "backend/app/career_agent/skills/resume-tailor": ["resume-tailor"]
+  }
+}

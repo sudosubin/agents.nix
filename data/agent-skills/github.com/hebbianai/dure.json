@@ -1,11 +1,10 @@
 {
-  "rev": "refs/tags/v0.3.9",
-  "version": "0.3.9",
-  "hash": "q+c7MGcTKlQR/9SZvGRlZBr9QB43CzXtTU+DRlOOg4k=",
+  "rev": "refs/tags/v0.3.67",
+  "version": "0.3.67",
+  "hash": "5uli21l6voOKfhdaI0BlAj20XC/nWlRCEZmPsE04uWs=",
   "paths": {
     "cli/skills": ["dure", "dure-browser", "dure-cli", "dure-computer", "dure-feedback", "dure-lead"],
     "orchestration": ["integration"],
-    "plugins/beads/agents/claude/plugins/dure-beads/skills": ["beads"],
-    "plugins/slack/agents/claude/plugins/dure-slack/skills": ["slack"]
+    "plugins/beads/agents/claude/plugins/dure-beads/skills": ["beads"]
   }
 }

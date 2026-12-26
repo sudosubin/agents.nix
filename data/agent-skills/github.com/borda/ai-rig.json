@@ -1,7 +1,7 @@
 {
-  "rev": "c2d3f738e945d69a77bdd7c3343b0459589d74a5",
-  "version": "0-unstable-2026-12-20",
-  "hash": "nJzW6agbhAzLU/UnzDg+CM5kJKb9RmaobCh6qXmTNyY=",
+  "rev": "40b111383510deee895e71903f0f117d0ea83319",
+  "version": "0-unstable-2026-12-26",
+  "hash": "1GJuwjUQeDXaqIhKY47WTKfgKEUzZF15IDuWBVWA+uk=",
   "paths": {
     "plugins/bridge_cc-codex/claude-skills": ["advise", "cancel", "result", "status"],
     "plugins/cc_develop/skills": ["debug", "feature", "fix", "plan", "refactor", "review", "setup"],
@@ -10,6 +10,7 @@
     "plugins/cc_research/skills": ["fortify", "judge", "kaggle", "retro", "run", "sweep", "topic", "verify"],
     "plugins/codemap-py/claude-skills": ["debrief-coding", "integration", "query-code", "rename-refs", "scan-codebase", "test-impact"],
     "plugins/codex-rig/skills": ["agent-shims", "assess", "challenge-resolve", "code-remediate", "code-review", "implement", "optimize", "research", "sync"],
+    "plugins/jobs-runner/claude-skills": ["cleanup"],
     "plugins/opencode-rig/src/resources/skills": ["rig-challenge", "rig-distill", "rig-health", "rig-implement", "rig-investigate", "rig-optimize", "rig-plan", "rig-release", "rig-research"]
   }
 }

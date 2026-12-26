@@ -1,0 +1,9 @@
+{
+  "rev": "refs/tags/v4.1.1",
+  "version": "4.1.1",
+  "hash": "mVsGFRQ3gptHm8xJuREzOuT+/PTu8wRYTJ9ATc4Xk/4=",
+  "paths": {
+    "demo/skills": ["ragbot-demo-skill"],
+    "src/synthesis_engine/skills/starter_pack": ["agent-self-review", "cross-workspace-synthesis", "draft-and-revise", "fact-check-claims", "summarize-document", "workspace-search-with-citations"]
+  }
+}

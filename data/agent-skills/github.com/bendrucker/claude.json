@@ -1,7 +1,7 @@
 {
-  "rev": "32f28e3548a9890f2a97d9542ed01ec4972425cd",
-  "version": "0-unstable-2026-12-21",
-  "hash": "1ayLKc+wP6/vO6sugWII7uiU/Leu7HMWvHdXTwyc9k4=",
+  "rev": "1f09ce5a9367b870c40f75f8eb5b52ef08d280d4",
+  "version": "0-unstable-2026-12-26",
+  "hash": "8kFlryyuOMN9Z41wY6yvrtPnScNpTCe9s6BU6CRglJ4=",
   "paths": {
     ".claude/skills": ["agent-ideas", "cli", "prose-lab", "steward"],
     "plugins/agents/skills": ["agent-team", "handoff"],
@@ -15,7 +15,7 @@
     "plugins/git/skills": ["conflicts"],
     "plugins/github/skills": ["actions-monitor", "attach", "copilot", "pr-comments", "stack"],
     "plugins/gitlab/skills": ["ci-monitor", "merge-request"],
-    "plugins/hunk/skills": ["review"],
+    "plugins/greptile/skills": ["review"],
     "plugins/issue/skills": ["issue", "refine"],
     "plugins/linear/skills": ["linear"],
     "plugins/mac/skills": ["jxa", "jxa-run"],
@@ -28,7 +28,7 @@
     "plugins/refactor/skills": ["candidates", "port", "split"],
     "plugins/research/skills": ["prior-art"],
     "plugins/review/skills": ["design", "human", "inbox", "meat-proxy", "peer"],
-    "plugins/rex/skills": ["rex"],
+    "plugins/rex/skills": ["workspace"],
     "plugins/terraform/skills": ["terraform"],
     "plugins/things/skills": ["triage", "url"],
     "plugins/type-ignore/skills": ["fix"],

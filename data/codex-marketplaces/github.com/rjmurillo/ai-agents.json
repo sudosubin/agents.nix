@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.6.0",
-  "version": "0.6.0",
-  "hash": "i2+rmrx3gcLXljhvYdBKtJMnYIRDJsTYqkD9E3y7fEo=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.7.0",
+  "version": "0.7.0",
+  "hash": "rIvFdJYdck8tCmvzKp6sKWSIP0nE9vyg/lgh1UfJFAU=",
+  "paths": {
+    "": ["ai-agents"]
+  },
+  "plugins": {
+    "ai-agents": ["src/codex"]
+  }
 }

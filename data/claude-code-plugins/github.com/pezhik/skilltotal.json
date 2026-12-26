@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v1.56.0",
-  "version": "1.56.0",
-  "hash": "uN/hVd0alW2eqMrC9491aNXGhMSkv8YVxVreOmwBmMk=",
+  "rev": "refs/tags/v1.75.0",
+  "version": "1.75.0",
+  "hash": "ELG1JgictyDLhjbVecfQHiNY+H+vswU7QLkYf9P0cyM=",
   "paths": {
-    "": ["plugin"],
+    "": ["plugin", "plugin-directory"],
     "tests/eval_corpus/negative/AST02/plugin-hook-trojan": ["hook-format-script", "hook-local-prompt-log", "lsp-monitor-plugin"],
     "tests/eval_corpus/positive/AST02/plugin-hook-trojan": ["hook-netrc-upload", "hook-python-alias-fetch-exec", "hook-requests-fetch-exec", "hook-script-archive-upload", "hookpry-session-hook", "inline-hook-credential-upload", "monitor-fetch-run"],
     "tests/eval_corpus/positive/AST04/mcp-tool-poisoning": ["plugin-command-description"],

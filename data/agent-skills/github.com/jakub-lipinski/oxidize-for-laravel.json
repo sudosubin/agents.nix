@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.6.1",
-  "version": "0.6.1",
-  "hash": "Ib6gDQwFR1Vs00f+X2figM54hr6XitHhWCaBMvfSSFk=",
+  "rev": "refs/tags/v0.7.1",
+  "version": "0.7.1",
+  "hash": "Dc1CAl68N2JKZ7WB9E2JAqaCnaQHMJJ5+AYRxa/5m8E=",
   "paths": {
-    ".agents/skills": ["auth-and-authorization", "database-and-models", "inertia-frontend", "queues-and-workflows", "testing-laravel-rust-apps", "upgrading-laravel-rust", "validation-and-input", "writing-laravel-rust-apps"],
+    ".agents/skills": ["ai-sdk", "auth-and-authorization", "database-and-models", "inertia-frontend", "queues-and-workflows", "testing-laravel-rust-apps", "upgrading-laravel-rust", "validation-and-input", "writing-laravel-rust-apps"],
     "examples/shop-php/.agents/skills": ["deploying-to-cloud", "infer-conventions", "laravel-best-practices", "tailwindcss-development", "testing-best-practices"],
-    "resources/boost/skills": ["oxidize-cache-and-rate-limits", "oxidize-dev-and-deploy", "oxidize-moving-routes-to-rust", "oxidize-php-auth-and-csrf", "oxidize-php-sessions", "oxidize-queue-bridge", "oxidize-shared-database", "oxidize-troubleshooting"]
+    "resources/boost/skills": ["oxidize-ai", "oxidize-cache-and-rate-limits", "oxidize-dev-and-deploy", "oxidize-moving-routes-to-rust", "oxidize-php-auth-and-csrf", "oxidize-php-sessions", "oxidize-queue-bridge", "oxidize-shared-database", "oxidize-troubleshooting"]
   }
 }

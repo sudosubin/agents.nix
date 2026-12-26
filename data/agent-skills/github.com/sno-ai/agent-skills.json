@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v1.4.0",
-  "version": "1.4.0",
-  "hash": "T9Cl8WR9c/JDjZqQVrDhD9izj7BDf0lHYueSAzBa/8M=",
+  "rev": "refs/tags/v1.7.6",
+  "version": "1.7.6",
+  "hash": "iXckED5Tie6f+TajjPFLj565pISHjIH58lmxs2D4JYM=",
   "paths": {
-    "plugins/sno-agent-skills-standalone/skills": ["agentic-walkthrough", "charter", "e2e-environment-preflight", "e2e-red-triage", "first-principles-review", "less-is-more", "owner-intent-audit", "python-coder", "rust-coder", "shellscript-coder", "test-writer", "ts-coder"],
+    "plugins/sno-agent-skills-standalone/skills": ["agentic-walkthrough", "charter", "e2e-environment-preflight", "e2e-red-triage", "first-principles-review", "less-is-more", "owner-intent-audit", "peer-review", "python-coder", "rust-coder", "shellscript-coder", "test-writer", "ts-coder"],
     "skills/H-reporting-and-visibility/agentic-time-estimate": ["skill"],
     "skills/M-build-and-rollout/codex-coder/overlay": ["claude", "codex"],
     "skills/T-delegation-and-work-orders/cos/skills": ["cos", "cos-evolve", "cos-review", "cos-watch"],

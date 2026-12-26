@@ -1,6 +1,8 @@
 {
-  "rev": "refs/tags/v0.17.0",
-  "version": "0.17.0",
-  "hash": "MIYkknwZj50AsMFql91cqNutFc6GyOEccVSzhFz1n4Q=",
-  "paths": {}
+  "rev": "refs/tags/v0.18.0",
+  "version": "0.18.0",
+  "hash": "xWs1zxP0KkPyJPFO9SUHV66wScwWlYpYLygK7qEPoLY=",
+  "paths": {
+    ".agents/skills": ["convergent-review-fix", "formal-concurrency-review", "lean4-formal-falsification"]
+  }
 }

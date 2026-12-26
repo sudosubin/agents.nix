@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v2026.7.13.0",
-  "version": "2026.7.13.0",
-  "hash": "kbJTPANQIvg84JGoBcDcvbFO0Braz3dVWredagPhNqY=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v2026.12.24.5",
+  "version": "2026.12.24.5",
+  "hash": "5XTJxFv0sri6Vyef5YLxYNbwoDlZvopIJYfQhuyb/ps=",
+  "paths": {
+    "": ["agents-skills"]
+  },
+  "plugins": {
+    "agents-skills": ["plugins/agents-skills-codex"]
+  }
 }

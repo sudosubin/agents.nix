@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v2.38.0",
-  "version": "2.38.0",
-  "hash": "mwAaNgAtV4f7hbSEjdQwOs1xci8Rg095DOeYfLbTeQ0=",
+  "rev": "refs/tags/v2.42.1",
+  "version": "2.42.1",
+  "hash": "TYdGsfypx8JgVomQT2p94oMDkvu3fpPbMCc7LtgyidY=",
   "paths": {
     ".agents/skills": ["caligrafy-quill", "caligrafy-quill-assistant", "caligrafy-quill-db", "caligrafy-quill-deploy", "caligrafy-quill-design", "caligrafy-quill-idea", "caligrafy-quill-marketplace", "caligrafy-quill-mobile", "caligrafy-quill-new-app", "caligrafy-quill-new-capability", "caligrafy-quill-new-resource", "caligrafy-quill-server", "caligrafy-quill-ship", "caligrafy-quill-update"],
-    "claude-plugin/skills": ["assistant", "caligrafy", "db", "deploy", "design", "idea", "marketplace", "mobile", "new-app", "new-capability", "new-resource", "server", "ship", "update"]
+    "claude-plugin/skills": ["assistant", "caligrafy", "db", "deploy", "design", "idea", "marketplace", "mobile", "new-app", "new-capability", "new-resource", "server", "ship", "update"],
+    "qa/directory-edition/skills": ["plan", "review"]
   }
 }

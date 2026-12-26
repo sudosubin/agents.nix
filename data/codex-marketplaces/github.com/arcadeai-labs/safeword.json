@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v3.0.4",
+  "version": "3.0.4",
+  "hash": "oiaetIpoe4lXitohU3K4T0CyiGomJKh/k78X+XFwzUA=",
+  "paths": {
+    "": ["safeword"]
+  },
+  "plugins": {
+    "safeword": ["packages/cli/codex-plugin"]
+  }
+}

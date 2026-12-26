@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v2.3.1",
-  "version": "2.3.1",
-  "hash": "SOeaHlWoMjcS786Pv+VGWG4T6NobXMMViFQm9Su8fCg=",
+  "rev": "refs/tags/v2.4.2",
+  "version": "2.4.2",
+  "hash": "EjsJVMkAZ1bLRnLtTQ9VEzNquSqTLScD1WlQQtIsKdU=",
   "paths": {
-    ".claude/skills": ["file-tech-debt", "gaia-wiki", "naming-conventions", "release-notes", "tdd", "update-deps", "update-gaia"],
-    "frontend/.claude/skills": ["a11y-fixes", "eslint-fixes", "gaia-react-perf", "new-component", "new-hook", "new-route", "new-service", "playwright-cli", "react-code", "skeleton-loaders", "tailwind", "tdd-react", "typescript"]
+    ".claude/skills": ["distribution-vet", "file-tech-debt", "gaia-cleanse", "gaia-codify", "gaia-debt", "gaia-fitness", "gaia-forensics", "gaia-init", "gaia-next", "gaia-release", "gaia-residue", "gaia-truth", "gaia-wiki", "release-notes", "setup-gaia", "update-deps", "update-gaia"],
+    ".gaia/templates": ["react-doctor"],
+    "apps/web/.claude/skills": ["gaia-react-perf", "new-component", "new-hook", "new-route", "new-service", "playwright-cli", "react-code", "skeleton-loaders"]
   }
 }

@@ -1,9 +1,8 @@
 {
-  "rev": "refs/tags/v1.7.0",
-  "version": "1.7.0",
-  "hash": "iMn3iRl6RXxgeHjodCGmW8NB99oblpFH0G8upgq7Vrk=",
+  "rev": "refs/tags/v2.1.0",
+  "version": "2.1.0",
+  "hash": "fCCn9fJts8ySmjyuYuw6xHeV8xY3SPGb3BM9RKGxmiU=",
   "paths": {
-    ".agents/skills": ["audit-opencode-session-tokens", "claroview", "code-review", "codebase-design", "diagnosing-bugs", "improve-codebase-architecture", "ontology-change", "principle-boundary-discipline", "principle-encode-lessons-in-structure", "principle-guard-the-context-window", "principle-type-system-discipline", "ready-for-agent", "research", "tdd", "typescript-best-practices", "wait-what"],
-    ".opencode/skills": ["link-workspace-packages", "nx-generate", "nx-import", "nx-plugins", "nx-run-tasks", "nx-workspace"]
+    ".agents/skills": ["claroview", "code-review", "diagnosing-bugs", "e2e-fixture", "ontology-change", "principle-type-system-discipline", "ready-for-agent", "tdd", "typescript-best-practices", "vendor-update", "wait-what"]
   }
 }

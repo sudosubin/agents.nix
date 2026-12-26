@@ -1,9 +1,9 @@
 {
-  "rev": "86bd74e937e0eeb038eea6b704156820fa479988",
-  "version": "0-unstable-2026-12-21",
-  "hash": "TomJFwU4SuPYdPYMUe5sqrmZf8aBJeYINq5DkRPBYJY=",
+  "rev": "293b94a0f2076b2554c09a5572a2cc3a6b9ec897",
+  "version": "0-unstable-2026-12-25",
+  "hash": "iCysQKZy7MftrhCg5c8I7aGrD5Nr8dMCKP302pHzRAI=",
   "paths": {
-    ".agents/skills": ["dont-code-but-answer", "land", "loop-to-meet-webby-award-bar", "loopx", "mermaid", "mobile-release", "pm", "pm-brainstorm", "pmx", "prune-agent-docs", "qa-find-bugs-cli", "qa-find-bugs-dashboard", "qa-find-bugs-mcp", "qa-find-bugs-mobile", "rt-abstraction-improver", "rt-abstraction-police", "rt-dead-code-removal", "rt-dup-unifier", "rt-flaky-test-fixer", "rt-logic-bugfixer", "rt-logic-simplifier", "rt-shipped-feature-inliner", "rt-useless-test-pruner", "unblock"],
+    ".agents/skills": ["dont-code-but-answer", "land", "loop-to-meet-webby-award-bar", "loopx", "mermaid", "mobile-release", "pm", "pm-brainstorm", "pmx", "prune-agent-docs", "qa-find-bugs-cli", "qa-find-bugs-dashboard", "qa-find-bugs-mcp", "qa-find-bugs-mobile", "recap-fix-by-the-way", "rt-abstraction-improver", "rt-abstraction-police", "rt-dead-code-removal", "rt-dup-unifier", "rt-flaky-test-fixer", "rt-logic-bugfixer", "rt-logic-simplifier", "rt-shipped-feature-inliner", "rt-useless-test-pruner", "triage-security-findings", "unblock"],
     "skills": ["beancount-accruals", "beancount-add", "beancount-ask", "beancount-business-metrics", "beancount-close", "beancount-import", "beancount-importer-author", "beancount-init", "beancount-invoices", "beancount-migrate", "beancount-options", "beancount-property", "beancount-reconcile", "beancount-report-pack", "beancount-roll-forward", "beancount-trade"]
   }
 }

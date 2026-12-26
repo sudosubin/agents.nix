@@ -1,10 +1,10 @@
 {
-  "rev": "001a81ea24e39dbd27d626e155c51908c84993ec",
-  "version": "0-unstable-2026-12-21",
-  "hash": "/F8NuJzmz8ntQ8W1eWXngvrB0iNwAy5+z92MkcUWQXg=",
+  "rev": "67f9183081a18250f845bc7518f11199fb97b783",
+  "version": "0-unstable-2026-12-26",
+  "hash": "zyEA5Sjs5wsTBiaRQ5OFeIdH5ydLfQfrCnzde1Y+QTg=",
   "paths": {
     ".agents/skills": ["poll-github-work"],
-    ".cursor/skills": ["verify-cua-driver", "verify-cua-spaces"],
+    ".cursor/skills": ["formally-verify-cua-driver", "verify-cua-driver", "verify-cua-spaces"],
     "libs/cua-driver/rust/Skills": ["cua-driver"],
     "libs/cua/skills": ["cua-sandboxes", "cua-spaces", "cua-volume", "supercomputer"],
     "skills": ["gui-automation", "jev-use"]

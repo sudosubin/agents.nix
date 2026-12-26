@@ -1,7 +1,7 @@
 {
-  "rev": "3b6013e60f06be7c401206caa45d76921ee8f60e",
-  "version": "0-unstable-2026-12-20",
-  "hash": "tXvGCDAtQk+s8hLp7BtXwwTahtGQya8TaiEgFodQUsA=",
+  "rev": "d68c5992280a96aae7c685da7a96eef0f532aed9",
+  "version": "0-unstable-2026-12-25",
+  "hash": "sXZ1ebL6vhaArnTgIBrNUXcqfN7FHA1kWi90bWSnXFg=",
   "paths": {
     "plugins/architecture/skills": ["bulletproof-functions", "code-style", "rethink-from-scratch", "testing-guidelines", "vertically-sliced-feature-modules"],
     "plugins/dependabump/skills": ["bump-dependencies", "clean-dependencies", "dependency-resolution-commands"],
@@ -14,6 +14,6 @@
     "plugins/reviews/skills": ["adversarial-diff-review", "code-quality-review", "performance-review", "review-loop", "spec-compliance-review"],
     "plugins/svelte/skills": ["shadcn-svelte-best-practices", "svelte-best-practices", "tanstack-svelte-query-best-practices", "tanstack-svelte-table-best-practices"],
     "plugins/typescript/skills": ["better-all-best-practices", "typescript-best-practices", "valibot-best-practices", "zod-best-practices"],
-    "plugins/workflows/skills": ["git-commit", "github-pull-request", "github-pull-request-comments"]
+    "plugins/workflows/skills": ["git-commit", "github-pull-request", "github-pull-request-comments", "go-cook"]
   }
 }

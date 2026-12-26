@@ -1,9 +1,11 @@
 {
-  "rev": "refs/tags/v1.0.2",
-  "version": "1.0.2",
-  "hash": "mq/fxWJRrlhDP8k5QnGGelgDY770hg1C0lsjF7p4SNA=",
+  "rev": "b1b806ae85fa8250156125388649a4b176934b9d",
+  "version": "0-unstable-2026-12-25",
+  "hash": "qZn8QY5FnNegDKxjFuq8m4mMg05zwZN74wshuLJs428=",
   "paths": {
     ".claude/skills": ["ask-matt", "code-review", "codebase-design", "diagnosing-bugs", "domain-modeling", "grill-me", "grill-with-docs", "grilling", "handoff", "implement", "improve-codebase-architecture", "prototype", "research", "resolving-merge-conflicts", "setup-matt-pocock-skills", "tdd", "teach", "to-questionnaire", "to-spec", "to-tickets", "triage", "wait-what", "wayfinder", "wizard", "writing-for-agents"],
+    "plugins/design-score/skills": ["design-score"],
+    "plugins/feega/skills": ["feega-test"],
     "skills": ["feega"]
   }
 }
