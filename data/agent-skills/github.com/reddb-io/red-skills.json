@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v5.1.0",
-  "version": "5.1.0",
-  "hash": "hBPX3KI28qN5LZo3BUZcWsan+umInZzX8MFWVt4r+qw=",
+  "rev": "refs/tags/v5.2.1",
+  "version": "5.2.1",
+  "hash": "FfVxgZM58bIDlNWY4wEhfCblrq15plEC3TdtL21Z7Hc=",
   "paths": {
     "plugins/brain/skills/core": ["capture", "search", "status", "think", "view"],
-    "plugins/dev/skills/core": ["catch-up", "council", "decide", "design-system", "diagnose", "full-stop", "improve-architecture", "issue", "open-pr", "prove", "ready-pr", "retro", "review-pr"],
+    "plugins/dev/skills/core": ["catch-up", "council", "decide", "design-system", "diagnose", "full-stop", "improve-architecture", "issue", "model-3d", "open-pr", "prove", "ready-pr", "retro", "review-pr"],
     "plugins/memory/skills/core": ["context-status", "doctor", "export", "extract", "health", "improve-skills", "ingest", "init", "recall", "skills-status", "store", "wiki", "wiki-init"],
     "quarantine": ["ff", "handoff", "how", "migrate-to-shoehorn", "prototype", "research", "resolving-merge-conflicts", "setup-pre-commit", "to-questionnaire", "unslop", "what", "work", "writing-beats", "writing-for-agents", "writing-fragments", "writing-shape"]
   }
