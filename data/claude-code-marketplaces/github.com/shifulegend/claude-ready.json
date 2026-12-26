@@ -1,7 +1,11 @@
 {
-  "rev": "53de076df9305b9681bac65973a46af451d958c9",
-  "version": "0-unstable-2026-12-25",
-  "hash": "syIqoG9VeE0db/XvrhieTAN4CK+4yUgYVXP/EF6Qv/I=",
-  "paths": {},
-  "plugins": {}
+  "rev": "dd6a376a8a895998880357aab243eeb3733ff172",
+  "version": "0-unstable-2026-12-26",
+  "hash": "evf0rMTQ8zAXeQG6CE1NQO/8VPOsPrJbrOckNSqTnT8=",
+  "paths": {
+    "": ["repo-setup-tools"]
+  },
+  "plugins": {
+    "repo-setup-tools": ["."]
+  }
 }
