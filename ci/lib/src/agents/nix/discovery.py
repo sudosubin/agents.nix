@@ -18,7 +18,13 @@ IGNORE_DIRS = frozenset(
     fixtures _fixtures __fixtures__ testdata backups
     """.split()
 )
-PLUGIN_IGNORE_DIRS = IGNORE_DIRS | {"templates", "_example"}
+PLUGIN_IGNORE_DIRS = IGNORE_DIRS | {
+    "templates",
+    "_example",
+    "_tools",
+    "conformance",
+    "template-claude",
+}
 
 
 def ignored(

@@ -1,16 +1,11 @@
 {
-  "rev": "refs/tags/v1.433.0",
-  "version": "1.433.0",
-  "hash": "fhtGbPreZwVnE/3Nd8zw4CGeSAMWMohvpVWTFggSaHg=",
+  "rev": "refs/tags/v1.474.0",
+  "version": "1.474.0",
+  "hash": "eEE3EUSk1tEvp2a43xKTOjTj4dL20xy9/6rPBLqHDkI=",
   "paths": {
-    "_sandbox/sandbox/claude-policy": [
-      "intentic-policy"
-    ]
+    "_sandbox/sandbox/claude-policy": ["intentic-policy"]
   },
   "plugins": {
-    "_sandbox/sandbox/claude-policy/intentic-policy": [
-      "_sandbox/sandbox/claude-policy/plugins/intentic-guard"
-    ],
-    "_tools/registry-scan/seed/intentic": []
+    "_sandbox/sandbox/claude-policy/intentic-policy": ["_sandbox/sandbox/claude-policy/plugins/intentic-guard"]
   }
 }
