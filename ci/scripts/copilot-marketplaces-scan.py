@@ -10,7 +10,6 @@
 # all = "error"
 # ///
 
-import collections.abc
 import logging
 import pathlib
 import sys
@@ -27,10 +26,11 @@ log = logging.getLogger(__name__)
 http = pool(github_token_headers())
 
 
-def fetch_github_code() -> collections.abc.Iterator[str]:
+def fetch_github_code(out: pathlib.Path) -> None:
     # .github/plugin is Copilot's own location, which Claude Code never reads
-    return discovery.code(
+    discovery.code(
         http,
+        out,
         ['"mcpServers" filename:marketplace.json path:.github/plugin'],
         ignore_dirs=discovery.PLUGIN_IGNORE_DIRS,
     )
@@ -41,19 +41,16 @@ def fetch_github_topics() -> list[str]:
 
 
 FETCHERS = {
-    "github-code": fetch_github_code,
     "github-topics": fetch_github_topics,
 }
-
-
-def main(site: str, out: pathlib.Path) -> None:
-    discovery.write_scan(out, site, FETCHERS[site]())
 
 
 if __name__ == "__main__":
     configure_logging()
     match sys.argv[1:]:
+        case ["github-code", out]:
+            fetch_github_code(pathlib.Path(out))
         case [site, out] if site in FETCHERS:
-            main(site, pathlib.Path(out))
+            discovery.write_scan(pathlib.Path(out), site, FETCHERS[site]())
         case _:
             sys.exit("copilot-marketplaces-scan.py <site> <out.json>")

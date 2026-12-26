@@ -10,7 +10,6 @@
 # all = "error"
 # ///
 
-import collections.abc
 import pathlib
 import sys
 
@@ -24,9 +23,10 @@ from agents.nix import (
 http = pool(github_token_headers())
 
 
-def fetch_github_code() -> collections.abc.Iterator[str]:
-    return discovery.code(
+def fetch_github_code(out: pathlib.Path) -> None:
+    discovery.code(
         http,
+        out,
         [
             '"plugins" filename:marketplace.json path:.agents/plugins',
             '"plugins" filename:api_marketplace.json path:.agents/plugins',
@@ -39,14 +39,10 @@ def fetch_github_code() -> collections.abc.Iterator[str]:
     )
 
 
-def main(out: pathlib.Path) -> None:
-    discovery.write_scan(out, "github-code", fetch_github_code())
-
-
 if __name__ == "__main__":
     configure_logging()
     match sys.argv[1:]:
         case ["github-code", out]:
-            main(pathlib.Path(out))
+            fetch_github_code(pathlib.Path(out))
         case _:
             sys.exit("codex-marketplaces-scan.py github-code <out.json>")
