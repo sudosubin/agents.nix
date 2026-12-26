@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v5.5.2",
-  "version": "5.5.2",
-  "hash": "7fdD8qF1Pp/UKLsESln+31paYw/i0tBeoFj1jX9yYM8=",
+  "rev": "refs/tags/v6.0.0",
+  "version": "6.0.0",
+  "hash": "L9niWyfrRgVjiy3Ox6B29S2K1b7HtJjsghiTSMi5zEQ=",
   "paths": {
     ".cursor/skills": ["dogfood-closeout", "focused-tests", "install-global", "publish-release", "release-signoff"],
-    "config/agent-skills": ["dev-cycle", "dev-plan", "dev-spec", "threadnote-code-graph", "threadnote-context", "threadnote-health", "threadnote-memory", "watch-pr"]
+    "config/agent-skills": ["dev-cycle", "dev-plan", "dev-spec", "threadnote-code-graph", "threadnote-context", "threadnote-health", "threadnote-memory", "watch-pr"],
+    "cursor-plugin/skills": ["threadnote-team-memory"]
   }
 }
