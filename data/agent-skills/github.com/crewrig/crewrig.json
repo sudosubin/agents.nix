@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/crewrig-v1.0.0",
-  "version": "1.0.0",
-  "hash": "HZsXhxK9GQkBZNEao0bCHbCWKIZRcU9wVsmKng7bQCE=",
+  "rev": "refs/tags/crewrig-v1.1.0",
+  "version": "1.1.0",
+  "hash": "bOrm4iHsm2G7TtWwg6W72wUEOLN50K5h5AGG6H//UcY=",
   "paths": {
     ".agents/skills": ["architect", "developer", "doc-writer", "github-actions", "gitlab-ci", "idea", "init-expertise", "init-personal-profile", "init-soul", "init-team", "pr-logbook", "pr-reviewer", "security", "spec-author", "tester"],
-    "artifacts/library/skills": ["harness-curator", "harness-report", "user-validate"],
+    "artifacts/library/skills": ["harness-curator", "harness-report", "org-authoring", "user-validate"],
     "extension-skeleton/skill/skills": ["sample-skill"],
     "extensions/core/hello-world/skills": ["greeter"]
   }
