@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.8.4",
-  "version": "0.8.4",
-  "hash": "viKA6QoE9D144JP3B7I7So/lzuQgr5d7/+gIG3Gqjv4=",
+  "rev": "refs/tags/v0.8.5",
+  "version": "0.8.5",
+  "hash": "0qT7hzZBmMbR0g5gr79rU8uLnDJdsmOJ/ZapzH6/V0Q=",
   "paths": {
     ".agents/skills": ["developing-openrig"],
-    "packages/daemon/assets/plugins/openrig-core/skills": ["agent-operated-software", "agent-operated-workflows", "applying-a-permission-policy", "claude-compaction-restore", "delegating-work", "digests", "forming-an-openrig-mental-model", "loading-addressable-markdown", "mission-slice-sop", "openrig-operating-model", "openrig-user", "orienting-to-an-inherited-seat", "queue-handoff", "refocusing", "retiring-and-inheriting-a-seat", "running-a-service", "seat-continuity-and-handover", "session-compaction-and-restore", "software-for-agents"],
+    "packages/daemon/assets/plugins/openrig-core/skills": ["agent-operated-software", "agent-operated-workflows", "applying-a-permission-policy", "claude-compaction-restore", "decisions", "delegating-work", "digests", "forming-an-openrig-mental-model", "loading-addressable-markdown", "mission-slice-sop", "openrig-operating-model", "openrig-user", "orienting-to-an-inherited-seat", "queue-handoff", "refocusing", "retiring-and-inheriting-a-seat", "running-a-service", "seat-continuity-and-handover", "session-compaction-and-restore", "software-for-agents"],
     "packages/daemon/specs/agents/apps/vault-specialist/skills": ["vault-user"],
     "skills": ["rigs"],
     "skills/_canonical/core": ["agent-starters", "agent-startup-and-context-ingestion", "cross-host-rig-commands", "human-in-the-loop", "messaging-the-human", "openrig-architect", "openrig-cmux", "openrig-herdr", "openrig-skills", "openrig-software-factory", "openrig-upgrade", "rig-bundles-and-shareable-artifacts", "rig-lifecycle", "session-source-fork", "specification-system", "topology-mutation-and-seat-management", "watchdog", "working-with-an-openrig-team"],
