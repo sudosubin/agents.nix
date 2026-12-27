@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.14.0",
-  "version": "0.14.0",
-  "hash": "WrN17PLn5deN6UeWzvWi/7rkraCYkqsK4g7MBSbA/+Q=",
+  "rev": "refs/tags/v0.15.0",
+  "version": "0.15.0",
+  "hash": "vrae6O2oISJiPCvrFMNZM8RM4TpNBxbT//yPTkseVME=",
   "paths": {
-    ".agents/skills": ["walkthrough"],
+    ".agents/skills": ["live-model-check", "walkthrough"],
     "examples/offline/skills": ["greeting"],
     "skills": ["ovh", "ovh-debug"]
   }
