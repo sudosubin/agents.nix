@@ -1,8 +1,10 @@
 {
-  "rev": "68874350c2d28d010da284eb82c651d68cae55de",
-  "version": "0-unstable-2026-12-22",
-  "hash": "P52AuOvztFWRJ2f7WhxL8qWxdiBYJf/I9Tl5dZy9dsE=",
+  "rev": "73192f3ed3ee61035e8d0fbfcf8aba019e52bd35",
+  "version": "0-unstable-2026-12-27",
+  "hash": "krRy4z/tDTNxhLack0UG3SNeblFNWBRyaDWwJj8Spuw=",
   "paths": {
-    "plugins": ["awake", "demo-anything", "dispatch", "localix-loop", "test-anything", "tokendoctor"]
+    "archive": ["awake"],
+    "experimental": ["demo-anything", "localix-loop", "rethink-anything"],
+    "plugins": ["dispatch", "test-anything", "tokendoctor"]
   }
 }
