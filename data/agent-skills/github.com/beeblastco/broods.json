@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/broods-v0.75.0",
+  "version": "0.75.0",
+  "hash": "auB6GtERHrZkP6eQeUD7Tc6DXawDWlyUh6cK3GG3ZZA=",
+  "paths": {
+    ".agents/skills": ["maintain"],
+    ".claude/skills": ["broods-cloud-run", "verify"],
+    "packages/broods/skills": ["broods"],
+    "packages/demos/skill/broods": ["greeting-skill"]
+  }
+}
