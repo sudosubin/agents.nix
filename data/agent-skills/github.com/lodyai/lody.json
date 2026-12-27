@@ -1,10 +1,10 @@
 {
-  "rev": "67407852c82c61f8455e6d36419fa2bb3e36b6a5",
-  "version": "0-unstable-2026-12-25",
-  "hash": "hFRA3hSSMXEA5Z3/6mOSeEudrQNIbhnAjMF1IqV0KGQ=",
+  "rev": "1ea8ed7ecccfd21f9286a586f8cbd393020a7540",
+  "version": "0-unstable-2026-12-27",
+  "hash": "xJQfww4kxiKVRovKFFin0dBK3ENF1CDQVu+vJv6yqfw=",
   "paths": {
     ".agents/skills": ["archive-agent-notes", "delete-comment", "effect-ts", "effect-v3-to-v4", "failure-containment-review", "verify-session-execution"],
     ".claude/skills": ["lody-loro-sync-stack"],
-    "apps/cli/src/mcp/skills": ["genui", "lody", "lody-automations"]
+    "apps/cli/src/mcp/skills": ["genui", "lody", "lody-automations", "lody-connectors"]
   }
 }
