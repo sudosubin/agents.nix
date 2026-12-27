@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v3.0.2",
-  "version": "3.0.2",
-  "hash": "2f0RNmHXLZZQvv4RDx/Hg4qZxQK95OxKO5Rjt3QhGXw=",
+  "rev": "refs/tags/v3.0.3",
+  "version": "3.0.3",
+  "hash": "AFgqz1EBWbDa/eheAlvU1aTKa/RHvQeDSRU1ryUzqL0=",
   "paths": {
+    ".agent/skills": ["land"],
     ".claude/skills": ["project-manager-init", "project-manager-new", "project-manager-status", "project-manager-triage"]
   }
 }
