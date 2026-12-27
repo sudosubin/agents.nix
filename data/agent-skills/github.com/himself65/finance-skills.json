@@ -1,11 +1,10 @@
 {
-  "rev": "refs/tags/v11.2.1",
-  "version": "11.2.1",
-  "hash": "A8MYTddx6+guk3pTvNNRVxKd+WPsQnK+yjp8Nq4qa0o=",
+  "rev": "refs/tags/v12.0.0",
+  "version": "12.0.0",
+  "hash": "iS1aHD8KyqsbUGqAik3d3LNpK1171fJm6xrFbmATAgo=",
   "paths": {
-    "plugins/data-providers/skills": ["finance-sentiment", "fintel-data", "hormuz-strait", "hyperliquid-reader", "tradingview-mcp", "tradingview-reader"],
+    "plugins/data-providers/skills": ["finance-sentiment", "fintel-data", "hormuz-strait", "hyperliquid-reader", "tradingview-reader"],
     "plugins/market-analysis/skills": ["company-valuation", "earnings-preview", "earnings-recap", "estimate-analysis", "etf-premium", "options-payoff", "saas-valuation-compression", "sepa-strategy", "stock-correlation", "stock-liquidity", "yfinance-data"],
-    "plugins/skill-creator/skills": ["skill-creator"],
     "plugins/social-readers/skills": ["discord-reader", "linkedin-reader", "opencli-reader", "telegram-reader", "twitter-reader", "yc-reader"],
     "plugins/startup-tools/skills": ["startup-analysis"],
     "plugins/ui-tools/skills": ["generative-ui"]
