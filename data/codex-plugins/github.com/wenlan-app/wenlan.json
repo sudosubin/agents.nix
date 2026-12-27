@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.24.3",
-  "version": "0.24.3",
-  "hash": "9jbaqcSAPOQWHHwwnjitlGvnE9e2YqGPfu6DKduP9zw=",
+  "rev": "refs/tags/v0.24.4",
+  "version": "0.24.4",
+  "hash": "rNXfga/MAbmCW4l0cl4C0q3L3z7iW8K8rdmaEDdgxug=",
   "paths": {
-    "": ["plugin", "plugin-codex", "plugin-directory"]
+    "": ["plugin", "plugin-codex"],
+    "tooling": ["plugin-directory"]
   }
 }
