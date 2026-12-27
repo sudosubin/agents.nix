@@ -1,7 +1,7 @@
 {
-  "rev": "3f73bc058fb3b08fa2d9e164c1e2c553a7eb4cf9",
-  "version": "0-unstable-2026-12-21",
-  "hash": "mJWZu9VHrG7z3tBD9U9ykDVwJZtkbSuaA1E+7+o7Svo=",
+  "rev": "4f320dd7af51516598788342af76d728d7f801fc",
+  "version": "0-unstable-2026-12-27",
+  "hash": "UZ3BEDSy9XIcRHIDtjk6gEtO19VZhrgIMctySkHgCv4=",
   "paths": {
     "code-review": ["go-production-review"],
     "content-ops": ["youtube-content-ops"],
@@ -9,7 +9,7 @@
     "homebrew": ["homebrew-cask-submit"],
     "maintenance": ["ci-slim", "migrate-to-bun", "roast-my-computer", "skill-repo-maintenance", "stale-docs-cleanup"],
     "web-dev": ["aeo-audit"],
-    "wiki": ["wiki-core", "wiki-linking", "wiki-quartz-publish", "wiki-slug-rename", "wiki-sources", "wiki-vcf-import"],
+    "wiki": ["wiki-chat-import", "wiki-core", "wiki-linking", "wiki-quartz-publish", "wiki-slug-rename", "wiki-sources", "wiki-vcf-import"],
     "writing": ["david-weng-writing-style"]
   }
 }
