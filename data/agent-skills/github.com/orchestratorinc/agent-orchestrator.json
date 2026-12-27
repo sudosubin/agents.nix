@@ -1,6 +1,10 @@
 {
-  "rev": "refs/tags/v0.16.2",
-  "version": "0.16.2",
-  "hash": "fkmucVSs+tTSTnAPMXvrVrHA7LZh95cF7Vrmr5ponIc=",
-  "paths": {}
+  "rev": "ea02f93b7bb95b7c04bbcfcadb6e703cac79fe1f",
+  "version": "0-unstable-2026-12-27",
+  "hash": "Tupbe05zBuZpfp02l1t+0xPEiZPKulnZZwMaOuGIKE4=",
+  "paths": {
+    ".agents/skills": ["ao-desktop-dev", "bug-triage", "pr-description"],
+    "backend/internal/skillassets": ["using-ao"],
+    "integrations/grok-bot/published": ["ao-actions", "ao-answer", "ao-event", "ao-handoff", "ao-orchestrator", "ao-rules", "ao-setup", "ao-status", "ao-update", "ao-watch"]
+  }
 }
