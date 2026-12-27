@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.7.2",
-  "version": "0.7.2",
-  "hash": "xaIXPM/lxZc+sPFkqWhNPtNMxT/zgSnGIvMOlt9omPY=",
+  "rev": "refs/tags/v0.7.3",
+  "version": "0.7.3",
+  "hash": "OUMdgNT6yn/AufPl/C2q7jLrW5Ig+hWeEUtWsCbF0iY=",
   "paths": {
-    ".claude/skills": ["qikly"]
+    ".claude/skills": ["qikly"],
+    "src/qikly/skills": ["usage-report"]
   }
 }
