@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v83.5.1",
-  "version": "83.5.1",
-  "hash": "4czsE/Qm4TYT/DkrYKNWbdNSCBUEeOYCiAJqtic7DLw=",
+  "rev": "refs/tags/v83.7.0",
+  "version": "83.7.0",
+  "hash": "gP7WoMH0pbsp8U5RdNoSNiwjMUxsaBvOyBR8anJb0gY=",
   "paths": {
     "": ["examples"],
     ".claude/skills": ["add-a-linter", "audience-check", "audit-feedback-loop", "code-quality", "deep-research", "dogfood-cli", "enforce-rules-format", "generate-logo", "hexagonal-architecture", "landing-site", "pr-to-lint-rule", "review-docs", "screenshot", "ship-a-feature", "verify-docs-findable"],
@@ -10,7 +10,7 @@
     "bench/tdd": ["isodd"],
     "examples": ["ship-pr"],
     "examples/harness/fixture-skill-plugin/skills": ["greet"],
-    "skills": ["adopt-spec", "debug-my-harness", "edit-spec", "linter-docs", "strengthen", "test-harness"],
+    "skills": ["adopt-spec", "audit-harness", "debug-my-harness", "edit-spec", "linter-docs", "strengthen", "test-harness"],
     "test/dogfood/claude-octopus@5a9cab8/skills": ["flow-define"],
     "test/dogfood/oh-my-claudecode@deee3a4/skills": ["ask", "verify"],
     "test/dogfood/superpowers@6fd4507/skills": ["systematic-debugging", "test-driven-development"],
