@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v0.104.1",
-  "version": "0.104.1",
-  "hash": "NyB7YYYrexRYGugE8Y/xQt0nzIlz1UtfjzgiH3VsnY8=",
+  "rev": "refs/tags/v0.105.0",
+  "version": "0.105.0",
+  "hash": "pOtRwSTEw6FvCAamFu3CtDq0FP+qQ5XwBYSMEKNX11s=",
   "paths": {
     "": ["docs"],
     ".agents/skills": ["pine-driver", "pine-mockup", "pine-try", "pr-reel", "verify-e2e"],
-    "desktop/.agents/skills": ["shadcn"]
+    "desktop/.agents/skills": ["shadcn"],
+    "skills": ["catalog-sync"]
   }
 }
