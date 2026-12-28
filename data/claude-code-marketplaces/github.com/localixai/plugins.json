@@ -1,11 +1,11 @@
 {
-  "rev": "61ff672afc646bd1a8010c29193c6069505995eb",
-  "version": "0-unstable-2026-12-27",
-  "hash": "C5jfrayHJYsj9NybbidlI8x3swwguFX/1aeDYK5v4yw=",
+  "rev": "24dd373b3f21d5689e3dfee2c414439479ea67dd",
+  "version": "0-unstable-2026-12-28",
+  "hash": "h0MU9sHOoTyfQGCpgI1NGSNWYZ41W7F8txYSGwbCtcA=",
   "paths": {
     "": ["localix-lab"]
   },
   "plugins": {
-    "localix-lab": ["experimental/demo-anything", "experimental/localix-loop", "experimental/rethink-anything", "plugins/dispatch", "plugins/test-anything", "plugins/tokendoctor", "github:localixai/localix-twin"]
+    "localix-lab": ["experimental/demo-anything", "experimental/explain-anything", "experimental/localix-loop", "experimental/rethink-anything", "plugins/dispatch", "plugins/test-anything", "plugins/tokendoctor", "github:localixai/localix-twin"]
   }
 }
