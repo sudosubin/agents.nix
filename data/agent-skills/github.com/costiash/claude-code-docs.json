@@ -1,8 +1,8 @@
 {
-  "rev": "refs/tags/v2.0.3",
-  "version": "2.0.3",
-  "hash": "Vhf6XUNOYPKTC1vj2F/M//Ftno4D/JxhikirURU606M=",
+  "rev": "refs/tags/v3.0.0",
+  "version": "3.0.0",
+  "hash": "4jDpK/3kyA5GzdZ0kDS1wZLfoNFGKnMBftP1kD+S9u8=",
   "paths": {
-    "plugin/skills": ["claude-docs", "claude-docs-changelog", "claude-docs-course", "claude-docs-validate", "docs"]
+    "plugin/skills": ["claude-docs", "claude-docs-audit", "claude-docs-changelog", "claude-docs-course", "claude-docs-unlock", "claude-docs-upgrade", "claude-docs-validate", "docs", "docs-access", "run-config-auditor", "run-docs-researcher", "run-fact-checker", "run-feature-scout", "run-migration-guide"]
   }
 }
