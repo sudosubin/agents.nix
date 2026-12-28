@@ -1,12 +1,13 @@
 {
-  "rev": "6ae8d11a2bce507dcfbc06d8ac0571cba28461e0",
-  "version": "0-unstable-2026-12-27",
-  "hash": "CrBCPtnIBjk/00HzEjXK+qTkv44HDVZz/zz4paKpbpc=",
+  "rev": "eca9469d0f6e457ee35b1cace79434f50db6c810",
+  "version": "0-unstable-2026-12-28",
+  "hash": "PQmW6En0Ja7DZA6rVWQOmF2vVuQU4VJjSQ+aC/52yr4=",
   "paths": {
     ".claude/skills": ["conciv-publish", "conciv-review", "conciv-see-the-widget"],
     ".github/skills": ["code-review"],
     "packages/client/skills/client": ["sign-in", "solid-query"],
     "packages/harness/plugins/claude/skills": ["react-introspection"],
+    "packages/plugins/design-experimental/skills": ["design"],
     "packages/skills/skills": ["conciv-debug", "conciv-develop", "conciv-harness", "conciv-setup"]
   }
 }
