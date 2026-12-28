@@ -1,11 +1,11 @@
 {
-  "rev": "f38996e7dd8859e1295068fb5ade1d43a47c04e6",
-  "version": "0-unstable-2026-12-27",
-  "hash": "SHXg0v4DPB2AU5Fi54U7PAlDlnPTguS+soELOPTnh9o=",
+  "rev": "b3e1117b16e3389fac616e73c21ea2b58f849094",
+  "version": "0-unstable-2026-12-28",
+  "hash": "jHuxY2+8KpF4/qV75WqmXP883FS61mOxhqtkwSRC9Nc=",
   "paths": {
     "": ["swarmauri-sdk"]
   },
   "plugins": {
-    "swarmauri-sdk": ["pkgs/60-plugins/swarmauri_plugin_repo_review/swarmauri_plugin_repo_review/repo-review", "plugins/swarmauri-sdk-authoring"]
+    "swarmauri-sdk": ["pkgs/60-plugins/swarmauri_plugin_image_provenance", "pkgs/60-plugins/swarmauri_plugin_repo_review/swarmauri_plugin_repo_review/repo-review", "plugins/swarmauri-sdk-authoring"]
   }
 }
