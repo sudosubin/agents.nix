@@ -1,9 +1,10 @@
 {
-  "rev": "a56991a9e0ee6e6113b0ce5cbcd3dc4717dfddda",
-  "version": "0-unstable-2026-12-10",
-  "hash": "khmIO2kiavksGBswOExey28+u9XK+OUkD55vYwVbKaw=",
+  "rev": "4c5134fb12a6b663b05e446b275efcb41d3fe47b",
+  "version": "0-unstable-2026-10-11",
+  "hash": "4v0g27WwhcPFby9x2UzhQY6yD3SgOY7bvZtx8L5ttlA=",
   "paths": {
-    "packages/promptminder-cli/skills": ["promptminder-cli"],
+    "": ["promptminder-cli-skill"],
+    ".agents/skills": ["impeccable", "promptminder-cli"],
     "skills/premium": ["agent-launch-checklist", "content-repurposer", "evaluation-lab", "prompt-architect", "research-synthesizer"]
   }
 }
