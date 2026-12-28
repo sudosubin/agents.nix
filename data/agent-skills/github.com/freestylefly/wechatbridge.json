@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.1.16",
-  "version": "0.1.16",
-  "hash": "FiLJjFadxRMpvUVdPd6BK7DV7sl3m6423zjHON13OFc=",
+  "rev": "refs/tags/v0.1.18",
+  "version": "0.1.18",
+  "hash": "E/BZ4nCYr1boOQKHCbwSIpnsPDtqrfMTbiiSGaEX2S0=",
   "paths": {
+    ".agents/skills": ["wechatbridge-qa"],
     "shared/Skills": ["video-information-reading", "wechat-article-download", "wechat-article-extract", "wechat-video-download"]
   }
 }
