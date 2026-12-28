@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/@chat-js/cli@0.8.0",
-  "version": "0.8.0",
-  "hash": "l4QZ0uExz176rWFprYpKRtU734a6MzXTHG9oHdjOoh4=",
+  "rev": "55a41b9450a716dba9ac34a60795798af450f152",
+  "version": "0-unstable-2026-12-25",
+  "hash": "tRrXQpHS8yvwP+Lotc+pKaItAdSYqOsnd5lgOKJ2kC0=",
   "paths": {
-    ".agents/skills": ["create-vercel-ai-issue", "dev-auth-bypass", "generate-code-snippet", "lazy-prefetch-pattern", "next-cache-components-adoption", "next-dev-loop", "next-partial-prefetching-adoption", "review-docs", "strategic-testing", "trpc-patterns", "worktree-ports"]
+    ".agents/skills": ["check-visual-changes", "create-vercel-ai-issue", "dev-auth-bypass", "develop-plugin", "economical-visual-tests", "generate-code-snippet", "lazy-prefetch-pattern", "making-ui-changes", "next-cache-components-adoption", "next-dev-loop", "next-partial-prefetching-adoption", "release-chatjs", "review-docs", "strategic-testing", "triage-visual-changes", "trpc-patterns", "vitest-visual-testing", "worktree-ports"],
+    "apps/board/agent/skills": ["add-service", "board", "check-ins", "feedback", "onboard-repo", "open-pr", "pr-lifecycle", "reproduce-bug", "review-pr", "try-it", "ui-demo"]
   }
 }
