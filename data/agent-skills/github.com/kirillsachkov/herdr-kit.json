@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.23.0",
-  "version": "0.23.0",
-  "hash": "lE5iOUcW5GjIfp6CCNtITRMTDdSpbARnyZKtBRbbjmc=",
+  "rev": "refs/tags/v0.24.2",
+  "version": "0.24.2",
+  "hash": "TIaB90zH8vpjjJMzoAiTvaS8iPGuLkz92L4pQMnByEc=",
   "paths": {
+    ".agents/skills": ["code-review", "codebase-design", "diagnosing-bugs", "domain-modeling", "grill-with-docs", "grilling", "implement", "implement-spec", "improve-codebase-architecture", "owner-gate", "pipeline", "pr", "prototype", "research", "retro", "setup-project", "tdd", "to-spec", "to-tickets", "verify-app", "wayfinder"],
     "herdr/agent/skills": ["show", "threads", "visual"]
   }
 }
