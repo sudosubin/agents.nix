@@ -1,6 +1,12 @@
 {
-  "rev": "refs/tags/9.1.1",
-  "version": "9.1.1",
-  "hash": "9bvYrdZBxXSrvcWXTwDcxv+ZSMmU2+FsNisQxNzYLd0=",
-  "paths": {}
+  "rev": "597f1e6424a09e2b56b77d0153b4adc355d8c354",
+  "version": "9.1.1-unstable-2026-12-28",
+  "hash": "XCA6UC68cbHYNUWaYjIQtQO/Jc1f3mq8Bjk9Itn8Qmc=",
+  "paths": {
+    "packages": ["octocode-benchmark"],
+    "packages/octocode-browser-tools/skills": ["octocode-browser-tools"],
+    "packages/octocode-graph/skills": ["octocode-graph"],
+    "skills": ["octocode-agentic", "octocode-agentic-simulator", "octocode-brainstorming", "octocode-consensus", "octocode-critical-inquiry", "octocode-debugging", "octocode-documentation", "octocode-engineer", "octocode-generate", "octocode-get-started", "octocode-hypothesis", "octocode-learning", "octocode-messages-proxy", "octocode-orchestrator", "octocode-pr-review", "octocode-reasoning", "octocode-research", "octocode-rfc-generator", "octocode-roast", "octocode-scraping", "octocode-skills", "octocode-test-plan", "octocode-workflows"],
+    "skills-dev": ["octocode-context-audit", "octocode-dev", "octocode-graph-dev", "octocode-harness-review", "rust-best-practices", "zod"]
+  }
 }
