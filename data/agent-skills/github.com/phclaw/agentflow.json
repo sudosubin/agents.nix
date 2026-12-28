@@ -1,6 +1,9 @@
 {
-  "rev": "refs/tags/v2.0.2",
-  "version": "2.0.2",
-  "hash": "+oGqDh7G2QWQE/5PSqMEfBD4KcLELhOMUKV0G4ij6ZY=",
-  "paths": {}
+  "rev": "refs/tags/v2.0.3",
+  "version": "2.0.3",
+  "hash": "8mxuHpBlSi5aLBNvo2DvnN7dqT3Ub3Yjhpy/IB9SA4M=",
+  "paths": {
+    "skills": ["academic-search", "algorithmic-art", "api-doc-writer", "brainstorming", "brand-guidelines", "canvas-design", "chart-visualization", "clinical-case-report", "contract-summary", "doc-coauthoring", "excel", "frontend-design", "frontend-slides-main", "html-ppt-skill-main", "internal-comms", "lit-review-notes", "mcp-builder", "meeting-minutes", "pdf", "ppt-generation", "ppt-master", "skill-creator", "statistical-analyst", "systematic-debugging", "test-driven-development", "web-artifacts-builder", "webapp-testing", "writing-plans"],
+    "skills/frontend-slides-main/plugins/frontend-slides/skills": ["frontend-slides"]
+  }
 }
