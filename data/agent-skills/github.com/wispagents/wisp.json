@@ -1,10 +1,10 @@
 {
-  "rev": "4664cb97c172666177fee1797a21a78f49a93f05",
-  "version": "2.0.18-unstable-2026-12-26",
-  "hash": "T1ZEdhZuyhGbMvwF4hQnpbWfaEKg1CoUEWcz91UosL4=",
+  "rev": "refs/tags/chrome-v2.0.19",
+  "version": "2.0.19",
+  "hash": "ZOvdAB3vWFbKG5qgLBz47wNppEuS3AVFBf5zItGWy9w=",
   "paths": {
     ".agents/skills": ["monoflow"],
-    ".claude/skills": ["add-command", "add-migration", "add-plugin", "add-ui-extension", "change-a-contract", "record-decision", "release"],
+    ".claude/skills": ["add-command", "add-migration", "add-plugin", "change-a-contract", "change-the-app", "record-decision", "release"],
     "skills": ["wisp", "wisp-design"]
   }
 }
