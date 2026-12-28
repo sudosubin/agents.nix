@@ -1,11 +1,12 @@
 {
-  "rev": "53170216bbe8d196599dbf1d90db239060db93c3",
-  "version": "0-unstable-2026-12-27",
-  "hash": "woPq9pQf9i/ZYcYUFobreZZYldZFM2vrt4Q0qPr801A=",
+  "rev": "792cf7631b8e7e961312f4f4df459b35796b6d36",
+  "version": "0-unstable-2026-12-28",
+  "hash": "sRyczuRV5nBijTxmz4WW70hVlyBxvXHF8EB4Zxzy2MM=",
   "paths": {
     "office-agent/src/coscribe/builtin_skills": ["design", "doc", "excel", "markdown", "pptx", "skill-creator", "word"],
     "office-agent/src/coscribe/tools/office/pptx/engine": ["sections_guide"],
     "plugins/dashboard/skills": ["dashboard"],
+    "plugins/docx-editing/skills": ["docx-editing"],
     "plugins/pptx-editing/skills": ["pptx-editing"],
     "plugins/pptx-pages/skills": ["pptx-pages"]
   }
