@@ -1,7 +1,7 @@
 {
-  "rev": "b64d3d438a657dde81cc686ad7bc13d5db4bcd41",
-  "version": "0-unstable-2026-12-27",
-  "hash": "G/V0TRqZKLqPtzra0VF9luK3fsHSBPtmrgII83C+mhw=",
+  "rev": "0044a47e5d0cc8515d90b61ccf8fd2b53c91c2c8",
+  "version": "0-unstable-2026-12-28",
+  "hash": "6XUTJp9kapgyiAQWD13awFxoZ5xPs3p3yI882H9dADI=",
   "paths": {
     ".agents/skills": ["scaffold-plugin"],
     "plugins/trogonstack-ask/skills": ["ask-question", "socratic-tutor"],
@@ -11,7 +11,7 @@
     "plugins/trogonstack-discovery/skills": ["discover-business-problem", "discover-business-rules", "discover-constraints", "discover-current-state", "discover-stakeholders", "discover-success-metrics"],
     "plugins/trogonstack-eda/skills": ["eda-bound-process-lifetime", "event-definition"],
     "plugins/trogonstack-elixir/skills": ["elixir-design-genserver"],
-    "plugins/trogonstack-engineering/skills": ["assess-change-impact", "design-value-objects", "engineering-place-guardrails", "make-impossible-states-unrepresentable", "parse-dont-validate", "run-controlled-experiments", "test-observable-behavior"],
+    "plugins/trogonstack-engineering/skills": ["assess-change-impact", "assess-partitionability", "design-value-objects", "engineering-place-guardrails", "make-impossible-states-unrepresentable", "parse-dont-validate", "run-controlled-experiments", "test-observable-behavior"],
     "plugins/trogonstack-eventmodeling/skills": ["eventmodeling-applying-conways-law", "eventmodeling-brainstorming-events", "eventmodeling-checking-completeness", "eventmodeling-designing-event-models", "eventmodeling-elaborating-scenarios", "eventmodeling-identifying-inputs", "eventmodeling-identifying-outputs", "eventmodeling-integrating-legacy-systems", "eventmodeling-optimizing-stream-design", "eventmodeling-orchestrating-event-modeling", "eventmodeling-plotting-events", "eventmodeling-slicing-event-models", "eventmodeling-storyboarding-events", "eventmodeling-translating-external-events", "eventmodeling-validating-event-models", "eventmodeling-validating-event-models-checklist"],
     "plugins/trogonstack-gh/skills": ["gh-enrich-pr-description"],
     "plugins/trogonstack-nats/skills": ["nats-design-subject"],
