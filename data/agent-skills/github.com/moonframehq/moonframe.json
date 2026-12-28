@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v1.11.97",
-  "version": "1.11.97",
-  "hash": "82TdXTYinG8M3CzYBJ9iNiC+T42kxgMBvYBC6fi4cdw=",
+  "rev": "refs/tags/v1.11.115",
+  "version": "1.11.115",
+  "hash": "taeoli2lM7e7mr9lDLPm7XTTTGqWwkfOdT6/E3Wlo3E=",
   "paths": {
-    ".claude/skills": ["moonframe", "moonframe-apps", "moonframe-components", "moonframe-mockups"]
+    ".claude/skills": ["moonframe", "moonframe-apps", "moonframe-components", "moonframe-mockups"],
+    "apps/simple/providers/agent_skill": ["simple-plugins"]
   }
 }
