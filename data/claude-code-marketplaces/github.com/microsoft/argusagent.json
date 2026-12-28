@@ -1,7 +1,11 @@
 {
-  "rev": "2448f93e831a458085a6dca7991eba760ff17151",
-  "version": "0-unstable-2026-12-27",
-  "hash": "k3nKr5Dska9LI7fpUZONu4npwOyGluBA57pRAd8xZXk=",
-  "paths": {},
-  "plugins": {}
+  "rev": "200741b4be89fd41a7bd4e70d50bfcda578ef101",
+  "version": "0-unstable-2026-12-28",
+  "hash": "iaOt8BST/P6JDPTgDF7fLoOe3vkTSBI2kkvcDDNdk0Q=",
+  "paths": {
+    "": ["argus"]
+  },
+  "plugins": {
+    "argus": ["plugins/argus"]
+  }
 }
