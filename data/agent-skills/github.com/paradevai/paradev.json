@@ -1,9 +1,10 @@
 {
-  "rev": "2183f7f54754e303345fe169c278f335419caeeb",
-  "version": "0-unstable-2026-12-27",
-  "hash": "snHQZz5sihaIQ0538qJoiWShPpH5ISQCwJZn4MKb7lQ=",
+  "rev": "0aed5cc5e531756e4e883ab46895e2e3e2605130",
+  "version": "0-unstable-2026-12-28",
+  "hash": "nM+D/0puFa2an6E7dEQ2yFxlcgsdiuiBP44ncr9sUFo=",
   "paths": {
-    ".agents/skills": ["autumn", "cdp-verification", "cloud-e2e-dev", "db-migrations", "decide", "dev-doctor", "incident-triage", "mobile-android-verification", "mobile-demo-film", "mobile-demo-record", "mobile-eas-dev", "mobile-sim-verification", "redesign", "superset-settings", "ticket-format", "trpc-compat", "verify-sandbox-asleep"],
+    ".agents/skills": ["autumn", "cdp-verification", "cloud-e2e-dev", "db-migrations", "decide", "dev-doctor", "incident-triage", "mobile-android-verification", "mobile-demo-film", "mobile-demo-record", "mobile-eas-dev", "mobile-sim-verification", "redesign", "release", "superset-settings", "ticket-format", "trpc-compat", "verify-sandbox-asleep"],
+    "plugins/beeper/skills": ["triage"],
     "plugins/circleback/skills": ["find-in-circleback", "prep-with-circleback", "work-circleback-action-items"],
     "plugins/github/skills": ["ci-triage", "issue-triage"],
     "plugins/granola/skills": ["find-in-granola", "follow-up-from-granola"],
