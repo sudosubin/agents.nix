@@ -1,12 +1,12 @@
 {
-  "rev": "refs/tags/v0.5.4",
-  "version": "0.5.4",
-  "hash": "nbIlVS19zjETXyTbyoUiOnPwDbEYFj6HmP++22oMFqE=",
+  "rev": "refs/tags/v0.5.5",
+  "version": "0.5.5",
+  "hash": "qUNSZc9kMHOCeTt2rKLYkWIXqIPK69+hwrlq0tUKS0o=",
   "paths": {
     ".agents/skills": ["daisyui"],
     ".agents/skills/daisyui": ["colors", "config", "install", "usage"],
     "apps/elpis-desktop/bridge/router/skills": ["mother-elpis-chat", "mother-github"],
     "codex-rs/skills/src/assets": ["personal"],
-    "codex-rs/skills/src/assets/samples": ["imagegen", "openai-docs", "review-agent", "skill-creator", "skill-installer"]
+    "codex-rs/skills/src/assets/samples": ["create-statusline", "imagegen", "match-settings-to-the-task", "openai-docs", "review-agent", "skill-creator", "skill-installer"]
   }
 }
