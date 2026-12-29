@@ -1,10 +1,12 @@
 {
-  "rev": "refs/tags/v0.3.221",
-  "version": "0.3.221",
-  "hash": "lOruxYV5Jssf2lZc+cVkHTHtGG8NWTLA6lo7dNC5LhY=",
+  "rev": "refs/tags/v0.3.224",
+  "version": "0.3.224",
+  "hash": "JWIrIFFT8VlB5RcO2lEp9v48Twz8coXOu1/a3mk09j4=",
   "paths": {
     "assets/skills": ["google-maps-parse", "jsonbill", "moltbook"],
     "plugins/achievements/skills": ["show"],
-    "plugins/showcase/skills": ["tour"]
+    "plugins/lead/skills": ["lead"],
+    "plugins/showcase/skills": ["tour"],
+    "plugins/swarm/skills": ["swarm"]
   }
 }
