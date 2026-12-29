@@ -1,8 +1,9 @@
 {
-  "rev": "4ba4573c8286ce5cd5c34fbb58cb7a5b170f7555",
-  "version": "0-unstable-2026-12-20",
-  "hash": "koqwYtM+kqNc5YLTrPB9XlMhkgumt7RQnl0zckzHJiA=",
+  "rev": "2971aa06178dc281db7110ba6efa3048e2b13a27",
+  "version": "0-unstable-2026-12-28",
+  "hash": "vT+R0GVOqwpIJkZjPONOL2m/rVyGomLGlNab5YYC0t8=",
   "paths": {
+    "plugins/agents/plugins/agents/skills": ["agents-result-handling", "codex-task-prompting", "models"],
     "plugins/argus/skills": ["authoring-skills", "confirm-first", "session-relay"],
     "plugins/mneme/skills": ["dreaming", "remembering", "retro"]
   }
