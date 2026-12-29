@@ -1,6 +1,10 @@
 {
-  "rev": "refs/tags/v1.0.1",
-  "version": "1.0.1",
-  "hash": "1y1dMmTSLWFXqdXbClVkfn+RkEqtckSBO6jerssqqdo=",
-  "paths": {}
+  "rev": "refs/tags/v0.9.0",
+  "version": "0.9.0",
+  "hash": "jQlkJqNm3neL918STzhwKZTv/Wdzs31X4jjbg15woSs=",
+  "paths": {
+    "plugins/modcrafting-claude/skills": ["fabric-game-validation", "fabric-mod-development", "modcrafting-plan", "modcrafting-start"],
+    "plugins/modcrafting-fabric/editions/texture/skills": ["texture-authoring"],
+    "plugins/modcrafting-workbuddy/skills": ["workbuddy-workflow"]
+  }
 }
