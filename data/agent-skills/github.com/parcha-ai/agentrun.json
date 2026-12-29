@@ -1,7 +1,7 @@
 {
-  "rev": "c4639d5fce4087bd2127ab6ed40354ff19893ff4",
+  "rev": "bb30ea7e39abc68d5f7986f73b530008231beab8",
   "version": "0-unstable-2026-12-28",
-  "hash": "H7MQZfCyu2ae3GJA3Gr33dWBmeu9zotXiPgw//Pr1kY=",
+  "hash": "NxJKgZ0UmiNtI3v1TZ3wY8Ly08lOL4Pg2ZRYL9NPE94=",
   "paths": {
     "": ["docs"],
     ".agents/skills": ["code-review-knowledge", "gh-stack", "ship", "ship-pr"],
@@ -12,6 +12,7 @@
     "packages/serve/src/workspace/kind-skills": ["board", "browser", "desktop", "phone"],
     "packages/serve/templates/agent-scout/skills": ["scout"],
     "packages/serve/templates/code-review-composio/skills": ["review"],
+    "packages/serve/templates/code-review/skills": ["review-again"],
     "packages/serve/templates/inbound-lead/skills": ["lead"],
     "packages/serve/templates/kyb/skills": ["kyb"],
     "packages/serve/templates/market-monitor/skills": ["monitor"],
