@@ -1,6 +1,15 @@
 {
-  "rev": "663a6498df17604eae32ade7ed34702604d8de2d",
-  "version": "1.1.22-unstable-2026-12-28",
-  "hash": "UjE/HTG2zcBOqOM3riGPBLkoygDvHknOAQASpNRRUz8=",
-  "paths": {}
+  "rev": "374bd394462784cf907aacf2940684db7bbfe4d4",
+  "version": "0-unstable-2026-12-29",
+  "hash": "TszJkUkELJcTGS3mbVqZDC1qg9HhnyUqZSYWEhxz+AU=",
+  "paths": {
+    "abilities/plugins/build-apple-apps/agent/skills": ["vetta-apple-app-dev-guide"],
+    "abilities/plugins/chart-renderer/agent/skills": ["chart-renderer"],
+    "abilities/plugins/ego/agent/skills": ["ego-browser"],
+    "abilities/plugins/feishu/agent/skills": ["feishu"],
+    "abilities/plugins/ppt-toolbox/agent/skills": ["ppt-authoring"],
+    "abilities/plugins/rea/agent/skills": ["rea-investigation"],
+    "abilities/plugins/seo-geo-observatory/agent/skills": ["seo-geo-observatory", "seo-geo-observatory-setup"],
+    "abilities/skills": ["bug-report", "cloudflare", "docx", "pdf", "remotion-best-practices", "workers-best-practices", "wrangler", "xlsx", "zhihu-search"]
+  }
 }
