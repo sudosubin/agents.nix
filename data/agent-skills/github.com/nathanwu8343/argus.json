@@ -1,8 +1,9 @@
 {
-  "rev": "8195b271c7ab43cd90f0fcf6a573c341995f3ec3",
-  "version": "0-unstable-2026-09-25",
-  "hash": "wTJHy+aAku+le+G/EtZKUfwuwkX506WyaUTLv6y57ZI=",
+  "rev": "4ba4573c8286ce5cd5c34fbb58cb7a5b170f7555",
+  "version": "0-unstable-2026-12-20",
+  "hash": "koqwYtM+kqNc5YLTrPB9XlMhkgumt7RQnl0zckzHJiA=",
   "paths": {
-    "skills": ["confirm-first", "session-relay"]
+    "plugins/argus/skills": ["authoring-skills", "confirm-first", "session-relay"],
+    "plugins/mneme/skills": ["dreaming", "remembering", "retro"]
   }
 }
