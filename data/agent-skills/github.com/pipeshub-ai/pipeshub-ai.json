@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v1.3.0",
-  "version": "1.3.0",
-  "hash": "A2wCozN+5wLL1aJT9bNr2Jk9t6hvBbFHJWIz2OlKMxk=",
+  "rev": "refs/tags/v2.0.0",
+  "version": "2.0.0",
+  "hash": "a4xXaOQ1Z/OEz1g4kcs5tgvB51/m5qcewNDUFLzDFRM=",
   "paths": {
     ".claude/skills": ["add-connector", "pr-review", "release-changelog"],
-    "backend/python/app/agents/agent_loop/skills/builtin_packs": ["data-analysis", "data-visualization", "docx", "file-conversion", "office-utils", "pdf", "pptx", "xlsx"]
+    "backend/python/app/agents/agent_loop/skills/builtin_packs": ["action-items", "data-analysis", "data-visualization", "docx", "draft-reply", "file-conversion", "office-utils", "pdf", "pptx", "summarize", "xlsx"]
   }
 }
