@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v2.1.0",
-  "version": "2.1.0",
-  "hash": "aNTrqOt20MQeFTICxfXsj0MgLjPFplR6a313kcK3OjU=",
+  "rev": "refs/tags/v2.2.0",
+  "version": "2.2.0",
+  "hash": "/NyX0+qeUuccyZh8JUX0D1C347l9SaAaRE2dS6ad/H4=",
   "paths": {
     ".clausura/skills": ["clausura-rust-review"],
+    "eval/scenarios/clean-sanitized-pr/workspace/.clausura/skills": ["security-and-reliability"],
     "eval/scenarios/context-stress/workspace/.clausura/skills": ["secret-scan"],
     "eval/scenarios/legacy-refactor/workspace/.clausura/skills": ["python-review"],
     "eval/scenarios/rust-service/workspace/.clausura/skills": ["rust-review"],
