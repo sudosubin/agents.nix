@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.0.30",
-  "version": "0.0.30",
-  "hash": "UaBKzmzZ3S/tM+h9n19BVsIta6nViHYXHcUzlZkVP8A=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.0.31",
+  "version": "0.0.31",
+  "hash": "aHHrRF5kaRqx4gbeMClEnQYNDIfYR7G7G8uGwb6xTI0=",
+  "paths": {
+    "": ["soniqo-local"]
+  },
+  "plugins": {
+    "soniqo-local": ["plugins/soniqo-speech"]
+  }
 }
