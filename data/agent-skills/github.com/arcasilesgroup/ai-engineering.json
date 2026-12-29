@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v5.1.0",
-  "version": "5.1.0",
-  "hash": "B/59peaiF5BQgvMul78yQGt+S8h2xegYlaZD/si0zH0=",
+  "rev": "refs/tags/v6.0.1",
+  "version": "6.0.1",
+  "hash": "iynjxhm4HMmSl/0VDgZkimEG2i71/NdXz3wwIwnwxIc=",
   "paths": {
-    "skills": ["ai-adversarial-loop", "ai-architect", "ai-audit-code", "ai-audit-design", "ai-audit-docs", "ai-brainstorm", "ai-codegraph", "ai-debug", "ai-design-md-planner", "ai-explore", "ai-geo-seo", "ai-issue-report", "ai-note", "ai-orchestrator", "ai-pr", "ai-prototype", "ai-read-docs", "ai-refresh-project", "ai-research", "ai-review-ui", "ai-security", "ai-stress-test", "ai-test-planner", "ai-triage", "ai-verify", "ai-visual-recap", "ai-write", "ai-writing-behavior"]
+    "skills": ["ai-architect", "ai-audit-code", "ai-audit-design", "ai-audit-docs", "ai-debug", "ai-design-md-planner", "ai-explore", "ai-geo-seo", "ai-issue-report", "ai-note", "ai-prototype", "ai-read-docs", "ai-refresh-project", "ai-research", "ai-review-ui", "ai-security", "ai-stress-test", "ai-test-planner", "ai-triage", "ai-verify", "ai-write"],
+    "templates/infinitary/runbook/skills": ["arcasiles-engineering-rules"]
   }
 }
