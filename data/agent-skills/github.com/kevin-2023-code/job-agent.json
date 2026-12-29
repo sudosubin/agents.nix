@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.4.2",
-  "version": "0.4.2",
-  "hash": "FagGiq1m2cU6cYdSD/5q5/kZbDsC6FtMV6/lQ0YH0RI=",
+  "rev": "refs/tags/v0.7.0",
+  "version": "0.7.0",
+  "hash": "Am3kiubsXV4bMfirFZFQcvIgvdKXXpfdx8OdGjTembo=",
   "paths": {
-    "skills": ["job-agent", "job-apply", "job-evaluate", "job-outreach", "job-practice", "job-prep", "job-run", "job-scan", "job-setup", "job-sync", "job-tailor", "job-track"]
+    ".claude/skills": ["upstream-port"],
+    "skills": ["job-agent", "job-apply", "job-compare", "job-evaluate", "job-followup", "job-insights", "job-learn", "job-offer", "job-outreach", "job-pitch", "job-practice", "job-prep", "job-profile", "job-research", "job-retro", "job-run", "job-scan", "job-setup", "job-sync", "job-tailor", "job-track"]
   }
 }
