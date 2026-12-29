@@ -1,12 +1,13 @@
 {
-  "rev": "refs/tags/lobu-v29.1.0",
-  "version": "29.1.0",
-  "hash": "BMDFkdToLVaaeCgSFFOTbFXbrDBnjRQ/zeoAvLdnd/A=",
+  "rev": "refs/tags/lobu-v29.2.0",
+  "version": "29.2.0",
+  "hash": "pChZDaRjAHR/kVZ4jgIkeLf4NSd/jpN0QwwHxX5e9PQ=",
   "paths": {
     "claude-plugin/skills": ["company-agent-infrastructure"],
     "codex-skills": ["lobu-builder"],
     "examples/lobu-crm/skills": ["crm-ops"],
     "examples/sales/skills": ["account-brief"],
+    "integrations/tell-who-asked/skills": ["tell-who-asked"],
     "skills": ["lobu", "lobu-operator"]
   }
 }
