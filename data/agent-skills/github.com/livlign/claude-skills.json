@@ -1,9 +1,10 @@
 {
-  "rev": "10c6f3f646d06cf9d212e32a83ad887f31cc0660",
-  "version": "0-unstable-2026-08-04",
-  "hash": "d6R/qzodyz2oibX2aKcco/xmNwSWxs99qOsB1shawh0=",
+  "rev": "3607030bb087794d28c358525fbf59825f40603e",
+  "version": "0-unstable-2026-12-29",
+  "hash": "6S1SexcE3lCH61bm+tC5qm4nsVAsNUlCHgXT7PeDFlE=",
   "paths": {
     "plugins/dotnet-coverage-kit/skills": ["coverage-init", "coverage-redo", "coverage-report", "generate-tests"],
+    "plugins/pr-voice/skills": ["pr-voice"],
     "plugins/repo-doctor/skills": ["readme-doctor"],
     "plugins/repo-visuals/skills": ["repo-visuals", "repo-visuals-retro"]
   }
