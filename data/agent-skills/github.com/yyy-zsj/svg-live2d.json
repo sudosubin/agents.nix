@@ -1,8 +1,9 @@
 {
-  "rev": "c8a8056efb99c491773c9c127dfce71a9bb4135e",
-  "version": "0-unstable-2026-12-18",
-  "hash": "S1B8iRzNzxhx6pl9qLRGDrhdtqliiKf0qp8cDAl3fJU=",
+  "rev": "refs/tags/v0.2.0",
+  "version": "0.2.0",
+  "hash": "Wqr2eBzPFE8NbeGlXEd+07tGgyu+WnQXWMg2HXHtDFI=",
   "paths": {
-    "": ["mdpro3-summon", "svg-live2d", "svg-live2d-garments", "svg-live2d-hands", "svg-live2d-limbs", "svg-live2d-skin-wash", "svg-live2d-torso"]
+    "": ["mdpro3-summon", "svg-live2d", "svg-live2d-garments", "svg-live2d-hands", "svg-live2d-limbs", "svg-live2d-skin-wash", "svg-live2d-torso"],
+    ".agents/skills": ["svg-live2d-studio"]
   }
 }
