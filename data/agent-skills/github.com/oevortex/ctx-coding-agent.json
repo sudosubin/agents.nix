@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v2.0.3",
-  "version": "2.0.3",
-  "hash": "wfJNusHxXrpDMegSli9dcu7fo5M12TWl1KXs8/ARpgY=",
+  "rev": "refs/tags/v2.1.0",
+  "version": "2.1.0",
+  "hash": "NWhpETRUwFmv5BjvE7DKpjekE7J3WHwxnNvotR7Nhhs=",
   "paths": {
     ".agents/skills": ["ctx-release-publish", "ctx-tmux-test"],
-    "packages/code/src/ctx/code/builtin_skills/meta": ["swarm"]
+    "packages/code/src/ctx/code/builtin_skills/meta": ["swarm"],
+    "packages/code/src/ctx/code/builtin_skills/reverse-engineering": ["clone-site", "rea"]
   }
 }
