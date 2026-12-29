@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.18.7",
-  "version": "0.18.7",
-  "hash": "V4T0SlF0STiAakGk+4Tdkzbrx7L/WAPwNTfKPaU4qWU=",
+  "rev": "refs/tags/v0.18.17",
+  "version": "0.18.17",
+  "hash": "6ePCxopoJe7Y2uNOOWtydI6SO8tOBigYCH7/4r098HM=",
   "paths": {
-    "plugin/agy/skills": ["ai-checker", "atlas", "brainstorm", "correct", "explore-and-engage", "first-principles", "grill", "handoff", "intent-modeling", "kb-capture", "knowledge-layers", "llm-writing", "md-validation", "qi-layer", "qi-maintenance", "research-web", "shared-dao", "shared-workspace", "swarm", "webfetch", "websearch", "work-artifacts", "writing-sync", "zoom-out"],
-    "skills": ["arc-loop", "character-sim", "creative-research", "creative-writing-craft", "creative-writing-muse", "draft-separately", "iceberg-theory", "media-production", "press", "project-setup", "reader-sim", "scene-blocking", "screen-and-sound-craft", "spark", "spine-rethink", "story-memory", "story-planning", "story-review", "story-workflow", "style-creator", "worldbuilding", "writing-loop", "writing-principles"]
+    "plugin/agy/skills": ["ai-checker", "atlas", "brainstorm", "cold-reader", "cold-reader-skill", "correct", "explore-and-engage", "explorer-skill", "first-principles", "grill", "handoff", "intent-modeling", "kb-capture", "kb-lead", "kb-lead-skill", "knowledge-layers", "llm-writing", "md-validation", "qi-layer", "qi-maintenance", "research-web", "session-miner", "session-miner-skill", "shared-dao", "shared-workspace", "swarm", "web-researcher", "webfetch", "websearch", "work-artifacts", "writing-sync", "zoom-out"],
+    "skills": ["arc-loop", "brainstormer", "character-sim", "character-sim-skill", "creative-research", "creative-writing-craft", "creative-writing-muse", "critic", "draft-separately", "iceberg-theory", "media-production", "press", "project-setup", "reader-sim", "reader-sim-skill", "scene-blocking", "screen-and-sound-craft", "spark", "spine-rethink", "story-memory", "story-planning", "story-review", "story-workflow", "style-creator", "worldbuilding", "writing-loop", "writing-principles"]
   }
 }
