@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.7.3",
-  "version": "0.7.3",
-  "hash": "YYXpvOLmhuHV4qi1RB9EYziP9+8G/7ffVE3nFnAhww0=",
+  "rev": "refs/tags/v0.8.0",
+  "version": "0.8.0",
+  "hash": "YTNeT6r0cgXNW8m2nHHHcXVbzmt3xUIzp26uyJI7LKc=",
   "paths": {
+    ".agents/skills": ["verify"],
     "skills": ["agent-browser", "ask-matt", "code-review", "codebase-design", "ddd", "ddd-ground", "ddd-scope", "ddd-verify", "diagnosing-bugs", "domain-modeling", "engineering-workflow", "frontend-design", "grill-me", "grill-with-docs", "grilling", "handoff", "herdr", "herdr-core", "implement", "implement-spec", "improve-codebase-architecture", "pr", "prototype", "research", "retro", "setup-matt-pocock-skills", "tdd", "team-lead", "to-questionnaire", "to-spec", "to-tickets", "triage", "wait-what", "wayfinder", "wizard", "writing-for-agents"]
   }
 }
