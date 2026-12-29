@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v0.5.16",
-  "version": "0.5.16",
-  "hash": "/B5a8kPhjJGTNALge5O5wpCAwlRQ/gywcCAMjTKoztg=",
+  "rev": "refs/tags/v0.5.17",
+  "version": "0.5.17",
+  "hash": "IEeCjT7ukFW2zDh6mwu7rtwUWzCc5MVHCFagWbgl1fs=",
   "paths": {
+    "examples/skills": ["rex-pane-message"],
     "extensions/repoprompt-mcp/skills": ["rp"],
     "scripts": ["agy-session-ask"],
-    "skills": ["gemini-orca", "gemini-rex", "prose-review", "session-retrieval"]
+    "skills": ["delegate", "gemini-orca", "gemini-rex", "intercom-resume", "orchestrate", "plan", "prose-review", "review", "session-retrieval"]
   }
 }
