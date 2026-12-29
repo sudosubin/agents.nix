@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v17.21.0",
-  "version": "17.21.0",
-  "hash": "SrkyMSg38+tl+gDHN1HT5O+lPQBQPMXKPDULaYLZ45k=",
+  "rev": "refs/tags/v18.0.1",
+  "version": "18.0.1",
+  "hash": "9VnV1k5ApcEC6P8qvjs6QZ6CobcGcBouq6yVgYwoegM=",
   "paths": {
     "": ["openclaw"],
     ".claude/skills": ["claude-mem-core", "community-sweep"],
@@ -10,6 +10,6 @@
     "cowork/skills": ["mem-setup", "top-of-mind"],
     "integrations/eve/template/.agents/skills": ["dashboard-chat-best-practices", "eve-chat-template-eve"],
     "integrations/goose-plugin/skills": ["memory"],
-    "plugin/skills": ["babysit", "backup-setup", "build-and-release", "ccs-align", "childhood", "cloud-sync", "codex-setup", "design-is", "do", "gbrain", "handoff", "how-it-works", "knowledge-agent", "learn-codebase", "make-plan", "mode-creator", "oh-my-issues", "owner-goals", "pathfinder", "release", "repo-index-trace", "request-progress", "screenpipe", "set-mode", "smart-explore", "standup", "timeline-report", "version-bump", "weekly-digests", "what-the", "wowerpoint"]
+    "plugin/skills": ["babysit", "backup-setup", "build-and-release", "ccs-align", "childhood", "cloud-sync", "codex-setup", "design-is", "do", "gbrain", "handoff", "how-it-works", "knowledge-agent", "learn-codebase", "make-plan", "me", "mode-creator", "oh-my-issues", "owner-goals", "pathfinder", "release", "repo-index-trace", "request-progress", "screenpipe", "set-mode", "smart-explore", "standup", "timeline-report", "version-bump", "weekly-digests", "what-the", "wowerpoint"]
   }
 }
