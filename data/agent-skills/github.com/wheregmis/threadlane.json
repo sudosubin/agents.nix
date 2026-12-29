@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.1.84",
-  "version": "0.1.84",
-  "hash": "uO6WaVP6w0URUWtcXo7ue5Ynht71uBWUMbnzVYpKjs4=",
+  "rev": "refs/tags/v0.2.0",
+  "version": "0.2.0",
+  "hash": "suIkJp2BV1Kdam+7RqKVVvlwAUgRj5YOwzWMws6khzQ=",
   "paths": {
-    ".agents/skills": ["gpui", "gpui-kit", "gpui-kit-design-guides"]
+    ".agents/skills": ["blood"],
+    "old/.agents/skills": ["gpui", "gpui-kit", "gpui-kit-design-guides"]
   }
 }
