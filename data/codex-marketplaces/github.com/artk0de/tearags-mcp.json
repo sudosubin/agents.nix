@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v1.54.1",
-  "version": "1.54.1",
-  "hash": "sAsjzYKHoFocF8bMGfen6kmHirqRnePYVJ8QDPdjnxY=",
+  "rev": "refs/tags/v1.55.0",
+  "version": "1.55.0",
+  "hash": "d/sq8VuDkF5svok14vVGEcS6CAPyIIKKjNfk3yBsKQM=",
   "paths": {
     "": ["tea-rags"]
   },
   "plugins": {
-    "tea-rags": ["harness/codex/dinopowers", "harness/codex/tea-rags", "harness/codex/tea-rags-setup"]
+    "tea-rags": ["harness/codex/dinopowers", "harness/codex/tea-rags", "harness/codex/tea-rags-recipes", "harness/codex/tea-rags-setup"]
   }
 }
