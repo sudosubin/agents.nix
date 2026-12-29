@@ -1,10 +1,23 @@
 {
-  "rev": "refs/tags/v1.5.0",
-  "version": "1.5.0",
-  "hash": "ZO/KfijdpuvltPxeAaNbZ47GK/KpGecM47kUk/Wfj+4=",
+  "rev": "refs/tags/v1.5.1",
+  "version": "1.5.1",
+  "hash": "BfovEAS92GYB4Hsdj3+2wZ3gsNqA8LPI1MM1fEgHS5Y=",
   "paths": {
     ".agents/skills": ["add-oauth-provider", "code-quality", "compare-pages", "dev-local", "google-ads", "google-analytics", "google-search-console", "portrait-clone", "tools-registry-context", "ugc-talking-head-video", "vendor-listing", "write-provider-skill"],
     "examples/skills": ["job-hunt"],
+    "plugins/openclaw-templates/treg-aeo/skills": ["treg-aeo-workflow"],
+    "plugins/openclaw-templates/treg-company-api/skills": ["treg-company-api-workflow"],
+    "plugins/openclaw-templates/treg-doomscroll/skills": ["treg-doomscroll-workflow"],
+    "plugins/openclaw-templates/treg-follower-analysis/skills": ["treg-follower-analysis-workflow"],
+    "plugins/openclaw-templates/treg-jobs-api/skills": ["treg-jobs-api-workflow"],
+    "plugins/openclaw-templates/treg-leads-signals/skills": ["treg-leads-signals-workflow"],
+    "plugins/openclaw-templates/treg-local-business/skills": ["treg-local-business-workflow"],
+    "plugins/openclaw-templates/treg-rea-growth/skills": ["treg-rea-growth-workflow"],
+    "plugins/openclaw-templates/treg-rea-seo/skills": ["treg-rea-seo-workflow"],
+    "plugins/openclaw-templates/treg-recruit/skills": ["treg-recruit-workflow"],
+    "plugins/openclaw-templates/treg-reviews/skills": ["treg-reviews-workflow"],
+    "plugins/openclaw-templates/treg-social/skills": ["treg-social-workflow"],
+    "plugins/openclaw-templates/treg-web-access/skills": ["treg-web-access-workflow"],
     "skills": ["ai-ugc-video", "doomscroll", "follower-analysis", "jev-memory", "lead-signals", "make-ugc", "rea-growth", "rea-marketing", "rea-seo", "recruit", "review-analysis", "treg", "web-access"]
   }
 }
