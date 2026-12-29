@@ -1,9 +1,8 @@
 {
-  "rev": "refs/tags/v0.4.2.3",
-  "version": "0.4.2.3",
-  "hash": "lroRamizl3wM91Ln0Y6mHrRr7D3JVzSInoP6YkPvSZU=",
+  "rev": "refs/tags/v0.5.0",
+  "version": "0.5.0",
+  "hash": "2CBPXcgr1Yyz64FcqeFeccJ++ba1usLG16uccWRE7tU=",
   "paths": {
-    "integrations/claude_code/reme/skills": ["reme-memory"],
-    "skills": ["dingtalk-message", "qwenpaw_memory", "reme_memory", "serper-search", "tushare-data"]
+    "reme/builtin/skills": ["reme-cli", "reme-cli_zh", "reme-fs-mcp", "reme-fs-mcp_zh", "reme-record", "reme-record_zh"]
   }
 }
