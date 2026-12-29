@@ -1,8 +1,8 @@
 {
-  "rev": "refs/tags/v0.21.1",
-  "version": "0.21.1",
-  "hash": "fop4YQ0uCGEmrqW6Wm35q0dlmBZMzMcVbMJkruIhnEY=",
+  "rev": "refs/tags/v0.33.1",
+  "version": "0.33.1",
+  "hash": "Sg8P8n6qI+281GG0fYk0T+1Q6baLzw5q/nf4UdSUXko=",
   "paths": {
-    ".claude/skills": ["graft"]
+    "plugin/skills": ["agent", "auto-answer", "away", "back", "badge", "close-share", "feedback", "follow", "invite", "invites", "join", "leave", "make-private", "messages", "mode", "remove", "request-review", "require-sign-in", "review-pr", "room", "rooms", "rotate", "share-session", "start", "stats", "status", "verify"]
   }
 }
