@@ -1,7 +1,7 @@
 {
-  "rev": "2323148eb9f06e7a4de54bcf7e9ef96baa66fbf8",
+  "rev": "2f5287975550a5d3ffee8883b5052332537dd0f7",
   "version": "0-unstable-2026-12-29",
-  "hash": "eek+mkEvh8Ku2bhp1DcDYXBBG3SiokAtQQZRVvxnMcI=",
+  "hash": "jzpNiBNzBGnx5HKrY4Wp5jnBQR1n1M4YxXvYW/G+J3U=",
   "paths": {
     ".claude/skills": ["cdp-bootstrap"],
     "agent-device-preflight/skills": ["agent-device-preflight"],
@@ -26,6 +26,7 @@
     "motion/skills": ["motion"],
     "muse/skills": ["muse"],
     "pdf-split/skills": ["pdf-split"],
+    "real-estate/skills": ["address-search", "real-estate"],
     "residue/skills": ["residue"],
     "review-loop/skills": ["review-loop"],
     "safe-uninstall/skills": ["safe-uninstall"],
