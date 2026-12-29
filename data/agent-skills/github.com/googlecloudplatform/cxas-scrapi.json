@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v1.11.0",
-  "version": "1.11.0",
-  "hash": "wXtnml5YCCAr2+b/xruqgTXQVMpXyveeeHDkgmoChQo=",
+  "rev": "refs/tags/v1.12.0",
+  "version": "1.12.0",
+  "hash": "XNdwdr+S7mmSF8hF9A/jTcRVVhHZrqB6HW1WGk6rpWc=",
   "paths": {
-    ".agents/skills": ["cxas-agent-foundry", "cxas-autolabel-rules", "cxas-composite-voice-agent-optimizer", "cxas-configurable-dashboards", "cxas-cuj-report-generator", "cxas-dfcx-migration", "cxas-loss-analysis", "cxas-sim-eval"],
+    ".agents/skills": ["cxas-agent-foundry", "cxas-arc", "cxas-autolabel-rules", "cxas-composite-voice-agent-optimizer", "cxas-configurable-dashboards", "cxas-cuj-report-generator", "cxas-dfcx-migration", "cxas-loss-analysis", "cxas-self-steering-agent", "cxas-sim-eval", "cxas-vector-steering"],
     ".agents/skills/cxas-cuj-report-generator/ingestors/files": ["drawio"],
     ".agents/skills/cxas-cuj-report-generator/ingestors/frameworks": ["adk", "cyara", "dfcx"],
     ".agents/skills/cxas-cuj-report-generator/protocols": ["cxas-protocol-robust-extraction", "cxas-protocol-two-phase-ingestion", "task-coverage-protocol"]
