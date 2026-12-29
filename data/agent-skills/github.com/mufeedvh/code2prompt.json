@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v4.4.0",
-  "version": "4.4.0",
-  "hash": "aYTeggoUF5jmaDitUHIy538kCwKStQXfBuiuHNNVSkI=",
+  "rev": "refs/tags/v5.0.0",
+  "version": "5.0.0",
+  "hash": "xaYwQpE5FYRZ+bKsZsHSXL3NAWOVg/9/AaLDpFntNf4=",
   "paths": {
-    ".agents/skills": ["code2prompt-conventions", "code2prompt-doc", "documentation", "verify-cli", "verify-core", "verify-python", "verify-website"],
+    ".agents/skills": ["code2prompt-conventions", "contribute", "document-code", "document-website", "pull-request", "review", "verify-cli", "verify-core", "verify-mcp", "verify-python", "verify-website"],
     "skills": ["code2prompt"]
   }
 }
