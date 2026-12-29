@@ -1,9 +1,11 @@
 {
-  "rev": "refs/tags/v3.0.5",
-  "version": "3.0.5",
-  "hash": "ZUMBIinU6Z0OsNx7f497i0cEYZYauJKNZpgSX4b01Vs=",
+  "rev": "refs/tags/v3.0.6",
+  "version": "3.0.6",
+  "hash": "RO19PHnR4NsKRMZNtbqVxL54UN9aETxu8svryOKtWX8=",
   "paths": {
     ".agents/skills": ["simple-english", "write-pr"],
-    "skills": ["decompose", "execute-capsule", "test-campaign"]
+    "content/delivery/skills": ["execute-capsule"],
+    "content/design/skills": ["decompose"],
+    "content/review/skills": ["test-campaign"]
   }
 }
