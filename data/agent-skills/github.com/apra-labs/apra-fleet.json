@@ -1,12 +1,13 @@
 {
-  "rev": "refs/tags/v0.4.6",
-  "version": "0.4.6",
-  "hash": "LDiMWOSa5vOBN4cfRD7FgvWtzqKdTeQP1Xna3QKi8dE=",
+  "rev": "refs/tags/v0.4.7",
+  "version": "0.4.7",
+  "hash": "CM8g3V8HLv0sJM2Se71MIOmU1HEiqvT7sdHCSBw2Vu8=",
   "paths": {
     ".claude/skills/gitnexus": ["gitnexus-cli", "gitnexus-debugging", "gitnexus-exploring", "gitnexus-guide", "gitnexus-impact-analysis", "gitnexus-refactoring"],
-    "packages/apra-fleet-se/apra-pm/.claude/skills": ["auto-sprint-args"],
+    "packages/apra-fleet-gateway/skills": ["fleet-gateway-setup"],
     "packages/apra-fleet-se/apra-pm/skills": ["pm"],
     "packages/apra-fleet-se/fleet-sprint/skills": ["fleet-sprint-cli", "fleet-supervisor"],
+    "plugins/claude-code/fleet-kb/skills": ["kb"],
     "skills": ["fleet"]
   }
 }
