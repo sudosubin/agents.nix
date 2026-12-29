@@ -1,0 +1,12 @@
+{
+  "rev": "refs/tags/0.6.1",
+  "version": "0.6.1",
+  "hash": "TK8Z0fm3vKYBqG7GijLjEPJqmqAOplEQfFluR/B8Www=",
+  "paths": {
+    ".agents/skills": ["benchmark-core-ops", "benchmark-module-parallelism", "model-enable-intel-xpu", "profile-model-module", "remove-ai-code-smell", "support-contiguous-block-offload", "support-cpu-block-offload", "support-model-compile", "support-model-warmup", "support-new-model", "support-static-block-residency"],
+    ".agents/skills/lightx2v-kernel-skills/intel-xpu/integration-skills": ["sycl-esimd-to-python-wheel"],
+    ".agents/skills/lightx2v-kernel-skills/intel-xpu/kernel-basic-skills": ["esimd-lsc-2d-gather-scatter", "esimd-lsc-slm", "intel-esimd-base", "intel-esimd-fuse", "intel-gpu-hw-info", "intel-gpu-kernel-opt", "xe2-dpas-patterns", "xe2-nbarrier-pipelining"],
+    ".agents/skills/lightx2v-kernel-skills/intel-xpu/kernel-specific-skills": ["onednn-fp8-gemm", "xe2-esimd-gemm", "xe2-esimd-gemv", "xe2-sdp-bf16", "xe2-sdp-hd256", "xe2-sdp-kernels"],
+    ".agents/skills/model-enable-intel-xpu": ["xpu-enable", "xpu-exec"]
+  }
+}
