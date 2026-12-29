@@ -1,11 +1,12 @@
 {
-  "rev": "refs/tags/v1.11.0",
-  "version": "1.11.0",
-  "hash": "VyIjeWzx2FJGVg0EjcH4H1NwJjKDWohJuxG+FDa7sow=",
+  "rev": "refs/tags/v1.12.0",
+  "version": "1.12.0",
+  "hash": "yVPSP/+0+3ATkbAwWhYSMnE6bNsJk9tg+vVV1l6rI6w=",
   "paths": {
     ".claude/skills": ["implement-issue"],
     "plugins/addons/skills": ["write-addon"],
     "plugins/orchestration/skills": ["orchestrate-tickets"],
+    "plugins/scheduled-tasks/skills": ["scheduled-tasks"],
     "plugins/visualize/skills": ["visualize"]
   }
 }
