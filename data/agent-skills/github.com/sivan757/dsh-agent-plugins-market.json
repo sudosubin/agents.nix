@@ -1,10 +1,12 @@
 {
-  "rev": "refs/tags/dsh-agent-plugins-market-v0.17.0",
-  "version": "0.17.0",
-  "hash": "uOhco3Kf1u47v/XCXkpaiPxkJr/9XmHvZGHwu4OoCMM=",
+  "rev": "refs/tags/dsh-agent-plugins-market-v0.18.0",
+  "version": "0.18.0",
+  "hash": "gxzRarIez9nY85t5md4NwmYXxC5UfCfNbJpNSpYRr3g=",
   "paths": {
     "plugins/engineering/skills": ["frontend-design", "playground"],
+    "plugins/lsp-essentials/skills": ["lsp-setup"],
     "plugins/plugin-dev/skills": ["agent-development", "command-development", "hook-development", "mcp-integration", "plugin-evals", "plugin-settings", "plugin-structure", "skill-creator"],
-    "plugins/toolkit/skills": ["agents-md-audit", "automation-recommender", "explore", "init", "insight", "simplify", "verify"]
+    "plugins/safety-guard/skills": ["security-hygiene"],
+    "plugins/toolkit/skills": ["agents-md-audit", "automation-recommender", "dsh-market-guide", "explore", "init", "insight", "plan-task", "remember", "simplify", "verify"]
   }
 }
