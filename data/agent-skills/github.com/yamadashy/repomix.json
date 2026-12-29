@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v1.19.0",
-  "version": "1.19.0",
-  "hash": "/UuFQBIXSIgPvILPwttlJY8kVydjuVNGkZribo0X44o=",
+  "rev": "refs/tags/v1.20.0",
+  "version": "1.20.0",
+  "hash": "5ZRqMYsHAmRdUZzzrov0okv+nGDl25B3UyuC30PNXcY=",
   "paths": {
     ".agents": ["clawhub"],
-    ".agents/skills": ["agent-carnet", "contextual-commit"],
+    ".agents/skills": ["agent-carnet", "contextual-commit", "fix-bug-repomix", "tune-perf-repomix", "verify-repomix"],
     "browser/.claude/skills": ["browser-extension-developer"],
     "skills": ["repomix-explorer"],
     "website/.claude/skills": ["website-maintainer"]
