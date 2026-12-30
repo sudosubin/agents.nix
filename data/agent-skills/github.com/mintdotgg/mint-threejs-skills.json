@@ -1,9 +1,12 @@
 {
-  "rev": "52fb0ce78e596a4e08acf20290e1eba1a8e64889",
-  "version": "0-unstable-2026-12-28",
-  "hash": "iHYer/IetM+EkxYJmaqT+DlzJM5Vx+AtLqMddnpGiDY=",
+  "rev": "45eec6031a575324d6c37579cbc468ec7f4cf009",
+  "version": "0-unstable-2026-12-30",
+  "hash": "4vsByWuqJx8pIsgMWMsKIhEglVTBIPXvQibcm+Zst3g=",
   "paths": {
+    "plugins/mint-3d-museum/skills": ["3d-museum"],
+    "plugins/mint-game-models/skills": ["3d-models-for-games"],
     "plugins/mint-threejs/skills": ["free-3d-models", "threejs-game", "threejs-website"],
+    "plugins/mint-vocabulary-trainer/skills": ["vocabulary-trainer"],
     "skills": ["mint-threejs-skills"],
     "skills/mint-threejs-skills/skills": ["threejs-app-director", "threejs-debug-profiler", "threejs-game-director", "threejs-game-ui-designer", "threejs-gameplay-systems", "threejs-interaction-systems", "threejs-qa-release", "threejs-visual-systems"]
   }
