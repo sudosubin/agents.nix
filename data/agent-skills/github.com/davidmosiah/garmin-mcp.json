@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.7.6",
-  "version": "0.7.6",
-  "hash": "NH547tHCduZa0RZzozA8QjR4XMr8a/3pheKAu8Yho2M=",
+  "rev": "refs/tags/v0.8.0",
+  "version": "0.8.0",
+  "hash": "zyxScloll+vOFNkaX0LWaO2QD4V350oA1b2cEEqaw8g=",
   "paths": {
-    "": ["skill"]
+    "": ["skill"],
+    "agent-plugin/skills": ["garmin-mcp"]
   }
 }
