@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v6.0.1",
-  "version": "6.0.1",
-  "hash": "iynjxhm4HMmSl/0VDgZkimEG2i71/NdXz3wwIwnwxIc=",
+  "rev": "refs/tags/v6.1.0",
+  "version": "6.1.0",
+  "hash": "I1QZciy7GtD2XQbvjNsZHE0H2YtZc8Wx6FOppDecw8Y=",
   "paths": {
+    "runbooks/web-page-check/skills": ["web-page-check"],
     "skills": ["ai-architect", "ai-audit-code", "ai-audit-design", "ai-audit-docs", "ai-debug", "ai-design-md-planner", "ai-explore", "ai-geo-seo", "ai-issue-report", "ai-note", "ai-prototype", "ai-read-docs", "ai-refresh-project", "ai-research", "ai-review-ui", "ai-security", "ai-stress-test", "ai-test-planner", "ai-triage", "ai-verify", "ai-write"],
     "templates/infinitary/runbook/skills": ["arcasiles-engineering-rules"]
   }
