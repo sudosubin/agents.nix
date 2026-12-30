@@ -1,10 +1,11 @@
 {
-  "rev": "refs/tags/v0.11.0",
-  "version": "0.11.0",
-  "hash": "H/GGp35lB5tb+zs1bJXRJZwxODBaG1w/DYRUsT/q0xg=",
+  "rev": "refs/tags/v0.12.0",
+  "version": "0.12.0",
+  "hash": "vGUZT5FAeXEML+nVoXgQ+ZsbNr5akOYZTGvKi4tasnU=",
   "paths": {
     "plugins/mesh-repair-auto/skills": ["auto-repair"],
     "plugins/mesh-repair-core/skills": ["verify-mesh"],
-    "plugins/mesh-repair-mcp/skills": ["check-cad"]
+    "plugins/mesh-repair-mcp/skills": ["check-cad"],
+    "skills": ["mesh-repair"]
   }
 }
