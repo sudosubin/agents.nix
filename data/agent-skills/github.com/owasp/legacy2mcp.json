@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.13.0",
-  "version": "0.13.0",
-  "hash": "QXNOJiAY6lF/TLDv6kbZ4DlB5Y/H1SHYn16xIIyqxvA=",
+  "rev": "refs/tags/v0.14.0",
+  "version": "0.14.0",
+  "hash": "ydCa7gTWTj20QAN9r5qrRKQ6Lw7bL7FKvooEUYUBZpA=",
   "paths": {
-    "skill": ["legacy2mcp"]
+    ".claude/skills": ["legacy2mcp-add-analyzer"],
+    "plugins/legacy2mcp/skills": ["legacy2mcp", "legacy2mcp-analyze", "legacy2mcp-connect", "legacy2mcp-wire"]
   }
 }
