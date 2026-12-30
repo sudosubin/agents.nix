@@ -1,9 +1,10 @@
 {
-  "rev": "f8df5684ab135ab6093463f005b8aa40fdfd2c9f",
-  "version": "0-unstable-2026-12-25",
-  "hash": "d42bfQVfXM1Kgqlyz3WVnaM0dmIrZ2x2zZePs/xqc70=",
+  "rev": "48e2785bdc9af74fb7e1ad36ea3d584e6642cbe2",
+  "version": "0-unstable-2026-12-30",
+  "hash": "nMmnP8KJ3g0Dx8OwgXZjR5PLrS1rHnPl8SY0NLIrqXc=",
   "paths": {
-    "skills": ["develop-with-evidence", "doris-architecture-advisor", "doris-best-practices", "doris-debug", "doris-pr-description", "doris-profile-reader", "doris-repo-review"],
-    "skills/doris-debug": ["cloud", "compaction", "data-lake", "deployment", "import", "materialized-view", "node", "query", "resource-isolation", "tablet"]
+    "skills/cluster": ["doris-architecture-advisor", "doris-best-practices", "doris-debug", "doris-profile-reader"],
+    "skills/cluster/doris-debug": ["cloud", "compaction", "data-lake", "deployment", "import", "materialized-view", "node", "query", "resource-isolation", "tablet"],
+    "skills/contributor": ["develop-with-evidence", "doris-pr-description", "doris-repo-review"]
   }
 }
