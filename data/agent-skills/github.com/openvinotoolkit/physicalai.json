@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.5.0",
-  "version": "0.5.0",
-  "hash": "CU4UfbQi6i9L8b7fybfsO59V1rC1bYbsRCrFgxqUB5Q=",
+  "rev": "refs/tags/v0.6.0",
+  "version": "0.6.0",
+  "hash": "6d5yNflKGAnTphgCLmu81fVf2f0Rh9NaThPBy6FiAjU=",
   "paths": {
-    "skills/contributing": ["add-camera-backend", "add-inference-component", "add-robot-integration", "maintain-config"],
+    "skills/contributing": ["add-camera-backend", "add-inference-component", "add-robot-integration", "create-pr", "maintain-config"],
     "skills/using": ["pai-configure-inference", "pai-configure-runtime", "pai-create-robot-plugin", "pai-load-policy", "pai-run-policy"]
   }
 }
