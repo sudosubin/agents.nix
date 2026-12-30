@@ -1,6 +1,9 @@
 {
-  "rev": "refs/tags/v0.0.28",
-  "version": "0.0.28",
-  "hash": "Yg/aVdUnnJ0n9/RIEizHdcGyzKWyHlu/KPYTDVChjvM=",
-  "paths": {}
+  "rev": "00cc5886e8e1493f1af56343218e70083d40b176",
+  "version": "0.0.28-unstable-2026-12-30",
+  "hash": "Sxb1QOej3Vk5pwrdkbcZC8sbRvujun+XFZhcbG2QNKg=",
+  "paths": {
+    "": [".", ".claude-plugin"],
+    ".claude-plugin": ["with-dashboard"]
+  }
 }
