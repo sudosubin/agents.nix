@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.1.5",
-  "version": "0.1.5",
-  "hash": "K0li2Kc7aNTSctHbnQKiTQf1ejroXbWiXiXfoFGTiWI=",
+  "rev": "refs/tags/v0.2.0",
+  "version": "0.2.0",
+  "hash": "KSlUV6ARlEQF8amiXrmPyVksG/NfG9499v6HVIFr1kQ=",
   "paths": {
+    "crates/insar-agent/skills/insar": ["earthdata-readiness", "hyp3-jobs-and-credits", "insar-parameter-presets", "mintpy-inversion-diagnostics"],
     "runtime/plugins/eostage-era5-geohazard-plugin/skills": ["plugin-skill-era5-extreme-precip-trigger"],
     "runtime/plugins/eostage-gdal-stream-plugin/skills": ["plugin-skill-gdal-vsicurl-stream"],
     "runtime/plugins/eostage-gee-plugin/skills": ["gee-assistant"],
@@ -15,6 +16,6 @@
     "runtime/plugins/eostage-sbas-insar-plugin/skills": ["plugin-skill-sbas-closure-phase-qc"],
     "runtime/plugins/eostage-stac-harmonized-plugin/skills": ["plugin-skill-stac-harmonized"],
     "runtime/plugins/eostage-whitebox-duckdb-plugin/skills": ["plugin-skill-duckdb-spatial-sql", "plugin-skill-whitebox-hydrology"],
-    "ui/public/skills": ["cartography-geoviz", "change-detection", "cryosphere-glacier-dem", "dem-datum-conversion", "ecmwf-open-data", "eo-agent-capability-routing", "eo-analysis-recipes", "eo-foundation-models", "eo-model-explanation-review", "eo-model-transfer-evaluation", "eo-workbench-concept", "gacos-ztd-atmo", "gee-textbook-cookbook", "geo-deep-learning", "geostatistics-interpolation", "landcover-change-clcd", "network-accessibility-analysis", "nisar-rslc-subset", "ocean-tides-bathymetry", "point-cloud-lidar", "radar-satellite-analysis", "remote-sensing-analysis", "s1-precise-orbit", "s1-tops-burst", "sar-insar-textbook", "skill-creator", "spatial-sql", "spatial-statistics", "terrain-hydrology"]
+    "ui/public/skills": ["cartography-geoviz", "change-detection", "cryosphere-glacier-dem", "dem-datum-conversion", "ecmwf-open-data", "eo-agent-capability-routing", "eo-analysis-recipes", "eo-foundation-models", "eo-model-explanation-review", "eo-model-transfer-evaluation", "eo-workbench-concept", "gacos-ztd-atmo", "gee-textbook-cookbook", "geo-deep-learning", "geodata-license-provenance", "geodetector-opgd", "geostatistics-interpolation", "landcover-change-clcd", "landsat-observation-availability", "network-accessibility-analysis", "nisar-rslc-subset", "ocean-tides-bathymetry", "point-cloud-lidar", "radar-satellite-analysis", "remote-sensing-analysis", "s1-precise-orbit", "s1-tops-burst", "sar-insar-textbook", "skill-creator", "spatial-data-preflight", "spatial-sql", "spatial-statistics", "terrain-hydrology", "uncertainty-and-units", "zarr-dask-datacube"]
   }
 }
