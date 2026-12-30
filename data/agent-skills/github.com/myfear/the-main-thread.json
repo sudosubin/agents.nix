@@ -1,0 +1,18 @@
+{
+  "rev": "2af8b79602455749c3e5bca7a9e9b112af6b33af",
+  "version": "0-unstable-2026-12-30",
+  "hash": "aJFg98CgbjR9xWH5EC00SLTcQDPuSq9VHrNKGeBhKKQ=",
+  "paths": {
+    "agent-memory-storage/.bob/skills": ["agent-memory-architecture"],
+    "agent-memory-storage/demo/.bob/skills": ["agent-memory"],
+    "bob-lifecycle-hooks/demo/.bob/skills": ["safe-release-change"],
+    "cleardesk-skills/src/main/resources/skills": ["dev-ops", "finance-ops", "support-triage"],
+    "excel-context-xray/.bob/skills": ["excel-xray"],
+    "gizmo-bobshell/fixture/.bob/skills": ["gizmo-brief", "gizmo-capture", "gizmo-weekly"],
+    "gridcraft-agent-workflow/.bob/skills": ["gridcraft-report"],
+    "nebulatrack-testdata/.bob/skills": ["synthetic-test-data"],
+    "photocraft-techvoices-hero/.bob/skills": ["techvoices-hero-image"],
+    "review-standards-skill/samples/v1/.agents/skills": ["review-standards"],
+    "sbom-demo/.agents/skills": ["article-reviewer", "authentic-voice", "main-thread-publishing-pack", "main-thread-tutorial-structure"]
+  }
+}
