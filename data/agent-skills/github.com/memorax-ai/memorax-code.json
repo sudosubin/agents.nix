@@ -1,8 +1,10 @@
 {
-  "rev": "refs/tags/v0.1.30",
-  "version": "0.1.30",
-  "hash": "YJ0CRHavj2+I0pWrEeLmM0m1+GfPs4GkR65tdtWb4Us=",
+  "rev": "refs/tags/v0.1.31",
+  "version": "0.1.31",
+  "hash": "gPv63QDMNHdBR3sRyytwrdOJfw6oZ1mcwsF3hbR/qHY=",
   "paths": {
-    "packages/ts/memorax-code-codex-adapter/skills": ["memorax-code"]
+    "packages/ts/memorax-code-codex-adapter/skills": ["memorax-code"],
+    "plugins/codex/memorax-work/skills": ["recall-project-memory", "save-project-memory"],
+    "skills": ["memorax-work"]
   }
 }
