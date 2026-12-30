@@ -1,0 +1,20 @@
+{
+  "rev": "refs/tags/v1.6.0",
+  "version": "1.6.0",
+  "hash": "R9CvE1d5YWbaM03RxbUxAlfGLF/Fut6oSXh3gbiOizk=",
+  "paths": {
+    "plugins/create-dataset/skills": ["create-dataset"],
+    "plugins/create-evaluator/skills": ["create-evaluator"],
+    "plugins/create-experiment/skills": ["create-experiment"],
+    "plugins/create-tests/skills": ["create-tests"],
+    "plugins/evaluate-adk/skills": ["evaluate-adk"],
+    "plugins/evaluate-agent/skills": ["evaluate-agent"],
+    "plugins/evaluate-embabel/skills": ["evaluate-embabel"],
+    "plugins/evaluate-koog/skills": ["evaluate-koog"],
+    "plugins/evaluate-langchain4j/skills": ["evaluate-langchain4j"],
+    "plugins/evaluate-openai/skills": ["evaluate-openai"],
+    "plugins/evaluate-spring-ai-alibaba/skills": ["evaluate-spring-ai-alibaba"],
+    "plugins/evaluate-spring-ai/skills": ["evaluate-spring-ai"],
+    "plugins/generate-goldens/skills": ["generate-goldens"]
+  }
+}
