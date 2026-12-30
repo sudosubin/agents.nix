@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/3.0.1",
-  "version": "3.0.1",
-  "hash": "JgZiQOVNduibRxIxkvIx3DX78TOOQstlGjSpGvOoVOc=",
-  "paths": {},
-  "plugins": {}
+  "rev": "5c32b3332c19b86db235dd5f60773fb5b5e90d89",
+  "version": "3.0.1-unstable-2026-12-29",
+  "hash": "xI+HBy+BpafW7vBXBlhE/Dn9aKzpeM0NOQINbZXIfNw=",
+  "paths": {
+    "": ["memex-plugins"]
+  },
+  "plugins": {
+    "memex-plugins": ["client/touchpoints/agent-plugins/claude"]
+  }
 }
