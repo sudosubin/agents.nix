@@ -1,6 +1,8 @@
 {
-  "rev": "refs/tags/v0.3.0",
-  "version": "0.3.0",
-  "hash": "8WvX4kGI+Eau9lVwOrP4dbQanT+p1dQweuMNh2cEbOo=",
-  "paths": {}
+  "rev": "refs/tags/v0.4.0",
+  "version": "0.4.0",
+  "hash": "fpdLVFd5d5yT8k/4E67l2PdoW8auItlC4aoZWg2d8pY=",
+  "paths": {
+    ".claude/skills": ["draft-issue", "factory-chat", "fix-pr", "implement-issue", "write-release-notes"]
+  }
 }
