@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.1.10",
-  "version": "0.1.10",
-  "hash": "MehM5y4HR47LgDrTvVepj+u6f5UwU4H5kYeyWA0a6Dw=",
+  "rev": "refs/tags/v0.2.0",
+  "version": "0.2.0",
+  "hash": "c/g2hHqft5e0JA02JUPOH7jq9v/aSH6LEbh5Qr7Am/Y=",
   "paths": {
     ".agents/skills": ["launch"],
-    "src/vs/sessions/skills": ["act-on-feedback", "code-review", "commit", "create-draft-pr", "create-pr", "fix-ci", "generate-run-commands", "merge", "sync", "sync-upstream", "troubleshoot", "update-pr", "update-skills"]
+    "src/vs/sessions/skills": ["act-on-feedback", "automate", "code-review", "commit", "create-draft-pr", "create-pr", "dev-container-handoff", "fix-ci", "generate-chat-background", "generate-run-commands", "html-preview", "merge", "present-work", "sync", "sync-upstream", "update-pr", "update-skills", "vscode-ui"]
   }
 }
