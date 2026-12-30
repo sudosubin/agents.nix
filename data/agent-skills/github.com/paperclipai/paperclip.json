@@ -1,7 +1,7 @@
 {
-  "rev": "43e8d0ec89b7ddd13141db816e0193a0be54c0e2",
+  "rev": "5289348af68889dfa7c9bc7dc8d83bf606d1ccba",
   "version": "0-unstable-2026-12-30",
-  "hash": "nB3+TAwgIY130gcUFF9Q4ULjnMKamrIKW0qLHCopbOE=",
+  "hash": "foCxSHWVjComiqKr5ygtsZOm/RP0yuzVe43qnY/r5rs=",
   "paths": {
     ".agents/skills": ["add-product-e2e-eval", "add-runner-eval", "channels-queues-and-workflows", "check-pr", "company-creator", "create-agent-adapter", "create-connector", "create-external-bot-integration", "create-issue-interaction-ui", "create-paperclip-bundled-skill", "create-runner-adapter", "create-verification-skill", "deal-with-security-advisory", "diagnose-why-work-stopped", "directions-lab", "doc-maintenance", "fix-failed-paperclip-run", "fix-slow-queries", "garden-inbox", "honeycomb-tracing", "maintain-storybook", "maintain-verification-skill", "paperclip-build-responsibility-interview", "paperclip-create-plugin", "paperclip-dev-workspace-run-verify-fix", "paperclip-evals", "paperclip-model-records-interview", "paperclip-page", "paperclip-records", "paperclip-workflow-coordination", "pr-gardening", "pr-report", "prcheckloop", "prepare-paperclip-pr", "release", "release-changelog", "release-changelog-discord-message", "review-storybook", "setup-code-maintenance-bot", "terminal-bench-loop", "test-audit", "verify-paperclip"],
     ".claude/skills": ["design-guide"],
@@ -19,7 +19,7 @@
     "packages/skills-catalog/catalog/optional/software-development": ["prepare-mcp-integration"],
     "packages/teams-catalog/catalog/optional/content/content-machine/skills": ["content-calendar"],
     "server/src/onboarding-assets/first-task/skills": ["first-task"],
-    "skills": ["agentmail", "complain", "microsoft-teams", "paperclip", "paperclip-board", "paperclip-converting-plans-to-tasks", "paperclip-create-agent", "paperclip-lite", "paperclip-proactive-automation", "para-memory-files", "slack", "suggestion-box"],
+    "skills": ["agentmail", "complain", "discord", "microsoft-teams", "paperclip", "paperclip-board", "paperclip-converting-plans-to-tasks", "paperclip-create-agent", "paperclip-lite", "paperclip-proactive-automation", "para-memory-files", "slack", "suggestion-box", "telegram"],
     "skills-releases/paperclip": ["v0", "v7-roster"]
   }
 }
