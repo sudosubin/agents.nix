@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.1.0",
-  "version": "0.1.0",
-  "hash": "+jbjR0qTodhbe54We/8/XPCXBPhJn/kc/OGY0qWEGiM=",
+  "rev": "refs/tags/v0.1.1",
+  "version": "0.1.1",
+  "hash": "KgBgVURj8lx80bu0pWEdkYn2Ro4T2/x4Azd8eIOzZbQ=",
   "paths": {
-    ".agents/skills": ["assetstudio-character-assembly", "assetstudio-concept-drafts", "assetstudio-game-delivery", "assetstudio-joints", "assetstudio-modeling", "assetstudio-motion", "assetstudio-part-sheets", "assetstudio-project-brief", "assetstudio-scene", "assetstudio-sfx", "assetstudio-ui", "assetstudio-vfx", "provider-browser-3d"]
+    "core_daemon/presets/bundled/skill": ["assetstudio-character-assembly", "assetstudio-concept-drafts", "assetstudio-game-delivery", "assetstudio-joints", "assetstudio-modeling", "assetstudio-motion", "assetstudio-part-sheets", "assetstudio-scene", "assetstudio-sfx", "assetstudio-ui", "assetstudio-vfx", "provider-browser-3d"],
+    "tests/backend/helpers/data/workflow_package/skills": ["plain-pages"]
   }
 }
