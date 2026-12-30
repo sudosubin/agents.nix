@@ -1,15 +1,17 @@
 {
-  "rev": "374bd394462784cf907aacf2940684db7bbfe4d4",
-  "version": "0-unstable-2026-12-29",
-  "hash": "TszJkUkELJcTGS3mbVqZDC1qg9HhnyUqZSYWEhxz+AU=",
+  "rev": "1fa7bfd40dcfa2cc91c65ab67bc498c51aa71ebf",
+  "version": "0-unstable-2026-12-30",
+  "hash": "R9WOBs8zEExFAdIig45pgOf1ULHFKXgIslQIQRg5p1w=",
   "paths": {
     "abilities/plugins/build-apple-apps/agent/skills": ["vetta-apple-app-dev-guide"],
     "abilities/plugins/chart-renderer/agent/skills": ["chart-renderer"],
+    "abilities/plugins/dbx-observatory/agent/skills": ["dbx-databases"],
+    "abilities/plugins/docker-console/agent/skills": ["docker-ops"],
     "abilities/plugins/ego/agent/skills": ["ego-browser"],
     "abilities/plugins/feishu/agent/skills": ["feishu"],
     "abilities/plugins/ppt-toolbox/agent/skills": ["ppt-authoring"],
     "abilities/plugins/rea/agent/skills": ["rea-investigation"],
     "abilities/plugins/seo-geo-observatory/agent/skills": ["seo-geo-observatory", "seo-geo-observatory-setup"],
-    "abilities/skills": ["bug-report", "cloudflare", "docx", "pdf", "remotion-best-practices", "workers-best-practices", "wrangler", "xlsx", "zhihu-search"]
+    "abilities/skills": ["bug-report", "cloudflare", "docx", "pdf", "remotion-best-practices", "workers-best-practices", "wrangler", "xlsx"]
   }
 }
