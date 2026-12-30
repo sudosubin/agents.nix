@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.3.0",
-  "version": "0.3.0",
-  "hash": "tEZK3N/QwWHz9NLJGLmgLdZNhBql72Fw++Idj0jEEUg=",
+  "rev": "refs/tags/v0.4.0",
+  "version": "0.4.0",
+  "hash": "cDVnSlwIitQzvI7ETSumEN+HOucREdecgYCNT2/nXPE=",
   "paths": {
-    "claude": ["bundle", "bundle-core"],
-    "claude/mods": ["assumptions-ledger", "auto-claudeception", "brief-linter", "code-threads", "codex-ladder", "context-meter", "decision-inbox", "fresh-look", "image-theme", "iron-rules", "keep-going", "lanes", "living-themes", "loop-breaker", "memory-recall", "model-checkup", "model-router", "night-shift", "operator-context", "output-diet", "owner-view", "package-bouncer", "pin", "prompt-diet", "push-guard", "resource-signals", "review-panel", "session-board", "session-recovery", "slop-guard", "spec-sharpener", "transcript-compress", "twins", "user-voice", "vault", "verify", "visual-push", "weekly-digest", "ystack-setup", "ystack-stats"],
+    "claude": ["bundle", "bundle-core", "cloud"],
+    "claude/mods": ["assumptions-ledger", "auto-claudeception", "brief-linter", "code-threads", "codex-ladder", "context-meter", "decision-inbox", "fresh-look", "image-theme", "iron-rules", "keep-going", "lanes", "living-themes", "loop-breaker", "memory-recall", "model-checkup", "model-router", "night-shift", "operator-context", "output-diet", "owner-view", "package-bouncer", "pin", "prompt-diet", "push-guard", "receipts", "resource-signals", "review-panel", "session-board", "session-recovery", "slop-guard", "spec-sharpener", "test-guard", "transcript-compress", "twins", "undo", "user-voice", "vault", "verify", "visual-push", "weekly-digest", "ystack-setup", "ystack-stats"],
     "claude/plugins": ["self-learning"],
     "skills": ["eval-loop", "unhobble", "writing-for-agents"]
   }
