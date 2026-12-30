@@ -1,0 +1,13 @@
+{
+  "rev": "refs/tags/0.10.0",
+  "version": "0.10.0",
+  "hash": "fEVrGyuYEU7qNL4PKGJ+xwyU2+tigS2EqAGHooSo95g=",
+  "paths": {
+    "agent_fault_injection/fault_inject/skills": ["analysis-paralysis", "compositional-implicit-intent", "execution-goal-drift", "intermediate-conclusion-drift", "memory-file-loss", "memory-noise-interference", "planning-logic-error", "ras-early-stop", "skill-selection-conflict", "step-omission", "step-order-error", "thinking-dead-loop", "tool-argument-error", "tool-observation-delta", "tool-selection-error", "tool_repeat_dead_loop", "unverified-success"],
+    "agent_ras/detectors/skills": ["analysis-paralysis-detection", "llm-loop-detection"],
+    "agent_ras/review/skills": ["llm-loop-review"],
+    "skills": ["agent-debug-diagnosis", "iterative-optimizer", "outcome-benchmark-generator", "routing-benchmark-generator", "self-check-pr", "skill-benchmark-generator", "skill-generator", "skill-optimizer", "skill-sync"],
+    "src/lib/engine/skill-generation/skills": ["skill-creator"],
+    "src/mock/skills": ["vmcore-analysis-generate"]
+  }
+}
