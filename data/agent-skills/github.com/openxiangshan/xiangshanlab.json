@@ -1,0 +1,16 @@
+{
+  "rev": "97fc741dc24d91b4f64f147ed21e6723fc317069",
+  "version": "0-unstable-2026-12-29",
+  "hash": "KhTwFYSiTadJweOi4UbrY0JXJTYE0DSEnCa+tgHPz54=",
+  "paths": {
+    "tools": ["analyze-xiangshan-wavekit", "riscv-skill-pack", "xiangshan-bugs-analyzer", "xiangshan-wave-analysis"],
+    "tools/RISC-V skill/openclaw-skills-main": ["riscv-spec"],
+    "tools/scenarios-extractor": ["skills"],
+    "tools/specification-analyzer": ["riscv-security-hc-spec"],
+    "tools/xiangshan-bugs-analyzer": ["fetch-xiangshan-bugs", "xiangshan-bugs-analysis"],
+    "tools/xiangshan-code-analyzer/skills": ["analyze-xiangshan-kunminghu"],
+    "tools/xiangshan-debug": ["bug-fixer", "difftest-tracer"],
+    "xiangshan-course/docs/3-riscv-specification/riscv-xs-unified-db/.agents/skills": ["extract-instructions-from-subsection"],
+    "xiangshan-programming-practice/mmu-smmpt/skill": ["xiangshan-mpt-dut"]
+  }
+}
