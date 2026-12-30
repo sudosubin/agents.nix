@@ -1,13 +1,8 @@
 {
-  "rev": "f9b88867ea755b8990067b090d21be80c897da86",
-  "version": "0-unstable-2026-12-10",
-  "hash": "9j294JZpgfhJxwX2A5pr0JkFeZouj593Rsa8pKZls6o=",
+  "rev": "dbc3a6246e59e32479234f2155c2fd5212fd980f",
+  "version": "0-unstable-2026-12-30",
+  "hash": "TyikHSsCnBII45GRkcvFkjMBff6gB2XLy5n0MF3FISw=",
   "paths": {
-    "": ["dolphindb-backtest-skill", "dolphindb-data-import", "dolphindb-ficc-pricing", "dolphindb-machinelearning", "dolphindb-ops", "dolphindb-orca-dstream", "dolphindb-plot", "dolphindb-report-factor-replication", "dolphindb-test"],
-    "dolphindb-coding-style": ["dolphindb-basic-syntax-programming", "dolphindb-functional-programming", "dolphindb-sql-programming", "dolphindb-vectorization-programming"],
-    "dolphindb-factor": ["dolphindb-daily-factor", "dolphindb-highfreq-factor", "dolphindb-rag"],
-    "dolphindb-hfdataimport": ["dolphindb-csmar-import", "dolphindb-datayes-import", "dolphindb-hfdataimport-check-env"],
-    "dolphindb-tushare-import": ["dolphindb-tushare-check-env", "dolphindb-tushare-import"],
-    "dolphindb-universal-financial-data": ["dolphindb-finance-dataimport", "dolphindb-finance-dbtbcreate"]
+    "": ["dolphindb-backtest-skill", "dolphindb-basic-syntax-programming", "dolphindb-csmar-import", "dolphindb-daily-factor", "dolphindb-data-import", "dolphindb-datayes-import", "dolphindb-ficc-pricing", "dolphindb-finance-dataimport", "dolphindb-finance-dbtbcreate", "dolphindb-functional-programming", "dolphindb-hfdataimport-check-env", "dolphindb-highfreq-factor", "dolphindb-machinelearning", "dolphindb-ops", "dolphindb-orca-dstream", "dolphindb-plot", "dolphindb-rag", "dolphindb-report-factor-replication", "dolphindb-sql-programming", "dolphindb-test", "dolphindb-tushare-check-env", "dolphindb-tushare-import", "dolphindb-vectorization-programming"]
   }
 }
