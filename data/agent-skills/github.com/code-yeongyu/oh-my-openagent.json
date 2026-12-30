@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v5.1.204",
-  "version": "5.1.204",
-  "hash": "NOL7ZvC9OCXmmLv34Kr8q/Mj6jgRe1/OLpCYFKG4IS0=",
+  "rev": "refs/tags/v5.1.205",
+  "version": "5.1.205",
+  "hash": "Jrsh5Xug27B4CgWRibsJ4roPGaPcw8FcYEwF4wl/Dc0=",
   "paths": {
     ".agents/skills": ["codex-qa", "get-unpublished-changes", "github-triage", "hyperplan", "omomomo", "opencode-qa", "pre-publish-review", "publish", "remove-deadcode", "security-research", "senpi-qa", "tech-debt-audit", "work-with-pr"],
     "packages/omo-codex/plugin/components/comment-checker/skills": ["comment-checker"],
@@ -9,8 +9,8 @@
     "packages/omo-codex/plugin/components/lsp/skills": ["lsp"],
     "packages/omo-codex/plugin/components/rules/skills": ["rules"],
     "packages/omo-codex/plugin/components/teammode/skills": ["teammode"],
-    "packages/omo-senpi/skills": ["give-me-tips", "init-deep", "mass-ulw", "omo-relay", "onboarding", "ultrawork", "ulw-loop", "ulw-plan", "ulw-research", "visualize"],
-    "packages/omo-senpi/src/components/x-search": ["skill"],
+    "packages/omo-computer-prelude": ["skill"],
+    "packages/omo-senpi/skills": ["computer-use", "give-me-tips", "init-deep", "mass-ulw", "omo-relay", "onboarding", "ultrawork", "ulw-loop", "ulw-plan", "ulw-research", "visualize"],
     "packages/shared-skills/skills": ["ast-grep", "browser", "coding-agent-sessions", "data-scientist", "debugging", "eval-integrity", "frontend", "git", "github", "lsp-setup", "programming", "refactor", "remove-ai-slops", "review-work", "ultimate-browsing", "ulw-execute", "visual-qa"],
     "packages/skills-loader-core/src/features/builtin-skills": ["dev-browser"]
   }
