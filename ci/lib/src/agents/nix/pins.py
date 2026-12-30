@@ -447,6 +447,8 @@ class Engine[S: Snapshot]:
         rev: str,
         want: collections.abc.Callable[[str], bool] | None = None,
         reads: int = 1000,
+        *,
+        strict: bool = True,
     ) -> tuple[str, list[str], dict[str, bytes]]:
         """The tree's NAR hash, its file list, and the bytes `want` selects."""
         spool = 256 << 20
@@ -484,13 +486,18 @@ class Engine[S: Snapshot]:
                     if want is not None:
                         wanted = [path for path in files if want(path)]
                         if len(wanted) > reads:
-                            raise ValueError(
-                                f"{len(wanted)} metadata files exceed {reads}"
-                            )
+                            if strict:
+                                raise ValueError(
+                                    f"{len(wanted)} metadata files"
+                                    f" exceed {reads}"
+                                )
+                            wanted = []
                         for path in wanted:
                             data = archive_read(tar, tree, path)
                             if data is None:
-                                raise ValueError(f"cannot read {path}")
+                                if strict:
+                                    raise ValueError(f"cannot read {path}")
+                                continue
                             blobs[path] = data
                     return nar_hash(tar, tree), files, blobs
         except broken as error:
