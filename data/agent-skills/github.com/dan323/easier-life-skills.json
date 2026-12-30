@@ -1,0 +1,24 @@
+{
+  "rev": "refs/tags/v1.33.0",
+  "version": "1.33.0",
+  "hash": "97XPahKAWykfLSg8gDYRTTAENHx8oHGmjMwjCP0xFV4=",
+  "paths": {
+    "plugins/auto-board-task/skills": ["auto-board-task", "gh-project-sync"],
+    "plugins/brainstorm/skills": ["brainstorm"],
+    "plugins/ci-doctor/skills": ["ci-doctor"],
+    "plugins/code-audit/skills": ["find-breaking-rest-api", "find-dead-code", "improve-logging"],
+    "plugins/cv-linkedin/skills": ["cv-linkedin"],
+    "plugins/dependency-audit/skills": ["dependency-audit"],
+    "plugins/docs/skills": ["changelog", "document-project"],
+    "plugins/explain-codebase/skills": ["explain-codebase"],
+    "plugins/find-skills/skills": ["find-skills"],
+    "plugins/pr-description/skills": ["pr-description"],
+    "plugins/release/skills": ["release"],
+    "plugins/scaffold/examples/scaffolded-output/skills": ["index-audit"],
+    "plugins/scaffold/skills": ["scaffold"],
+    "plugins/security-review/skills": ["security-review"],
+    "plugins/site-audit/skills": ["site-audit"],
+    "plugins/task-agent/skills": ["pr-reviewer", "pr-reviewer-workflow", "review-fixer", "review-fixer-workflow", "task-agent", "task-agent-workflow"],
+    "plugins/workflow/skills": ["workflow"]
+  }
+}
