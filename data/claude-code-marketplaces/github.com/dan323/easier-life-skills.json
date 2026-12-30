@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v1.33.0",
+  "version": "1.33.0",
+  "hash": "97XPahKAWykfLSg8gDYRTTAENHx8oHGmjMwjCP0xFV4=",
+  "paths": {
+    "": ["easier-life-skills"]
+  },
+  "plugins": {
+    "easier-life-skills": ["plugins/auto-board-task", "plugins/brainstorm", "plugins/ci-doctor", "plugins/code-audit", "plugins/commit-message", "plugins/cost-tracker", "plugins/cv-linkedin", "plugins/dependency-audit", "plugins/docs", "plugins/explain-codebase", "plugins/find-skills", "plugins/github-issues-mcp", "plugins/new-issue", "plugins/pr-description", "plugins/release", "plugins/scaffold", "plugins/security-review", "plugins/site-audit", "plugins/standup", "plugins/task-agent", "plugins/workflow"]
+  }
+}
