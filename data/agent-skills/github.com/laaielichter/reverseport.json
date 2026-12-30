@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/reverseport-1.41.0",
-  "version": "1.41.0",
-  "hash": "p0nbk5UvIklWw2fClii+zwkeya0Ibqm5p7BxdMTANG0=",
+  "rev": "refs/tags/reverseport-1.43.0",
+  "version": "1.43.0",
+  "hash": "M1b/s6h1wH+N+XFJkPpIfTNIUoEHu+E6uUC99XeT2Gs=",
   "paths": {
     ".agents/skills": ["rea-analysis-optimization", "rea-changelog-update", "rea-ci-tests-audit", "rea-tool-design", "reverse-engineer-anything"],
     "docs": ["claude-ai-skill"],
-    "skills": ["build-inspector", "godot-port", "port-project", "port-verify", "proof-case", "rebuild", "reverse-engineer", "troubleshoot", "unity-to-godot"]
+    "skills": ["build-inspector", "godot-port", "match-decompile", "port-project", "port-verify", "proof-case", "rebuild", "reverse-engineer", "troubleshoot", "unity-to-godot"]
   }
 }
