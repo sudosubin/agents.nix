@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v6.1.0",
-  "version": "6.1.0",
-  "hash": "lgoPu/8D3ddFUVXTKQ2Gz2oX07tm4qfOoC/ECRGksdo=",
+  "rev": "refs/tags/v7.0.0",
+  "version": "7.0.0",
+  "hash": "7puokAadM9AioXytMM+idUDF/s++L/McIavEGGkqFYs=",
   "paths": {
+    "packaging/claude-plugin/skills": ["checkup", "review"],
     "skills": ["link-health", "link-ingest", "link-memory", "link-retrieve"]
   }
 }
