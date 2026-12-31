@@ -1,9 +1,10 @@
 {
-  "rev": "e1c6ebb471f0a51285a649f6d11e3c2897929767",
-  "version": "0-unstable-2026-12-29",
-  "hash": "NtpFLmXxs5fhpk75jH6TrnY4CbxlGBPNw20NWdqeOSw=",
+  "rev": "88920374da11ee96718cbc357ee67e22932f9307",
+  "version": "0-unstable-2026-12-31",
+  "hash": "BFNpn6kwnkH7aXBq3rcRbdCBG9ILn0heREZo4kw38RI=",
   "paths": {
     ".claude/skills": ["gitnexus-cli", "gitnexus-debugging", "gitnexus-exploring", "gitnexus-guide", "gitnexus-impact-analysis", "gitnexus-lfg", "gitnexus-plan", "gitnexus-pr-swarm-review", "gitnexus-refactoring", "gitnexus-review", "gitnexus-work", "pr-tri-review"],
-    ".claude/skills/gitnexus": ["gitnexus-pdg-query", "gitnexus-taint-analysis"]
+    ".claude/skills/gitnexus": ["gitnexus-pdg-query", "gitnexus-taint-analysis"],
+    "tools": ["gitnexus-test-cleanup"]
   }
 }
