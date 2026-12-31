@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v3.44.1",
-  "version": "3.44.1",
-  "hash": "X4gFexeX5qEi7i5+OnJEqplhqiGfq3htSNzzZ1bVVzA=",
+  "rev": "refs/tags/v3.44.2",
+  "version": "3.44.2",
+  "hash": "wKxpvNN894d3zFXGXhHunteTBweo/ie3nDbsV8jIWXc=",
   "paths": {
     "": ["conorbronsdon-skills"]
   },
   "plugins": {
-    "conorbronsdon-skills": ["plugins/avoid-ai-writing", "github:conorbronsdon/fact-check"]
+    "conorbronsdon-skills": ["plugins/avoid-ai-writing", "github:conorbronsdon/fact-check", "github:conorbronsdon/write-like-me"]
   }
 }
