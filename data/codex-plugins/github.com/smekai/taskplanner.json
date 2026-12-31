@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v3.1.0",
-  "version": "3.1.0",
-  "hash": "74hqjD7pujKrlBJ5nRW318Q1fINqludEIqJ29otrXUw=",
+  "rev": "refs/tags/v3.2.0",
+  "version": "3.2.0",
+  "hash": "YCgAXJNfypRxFrMxLFvOuMpRl4Cy2J8dh/d/vKGkfz8=",
   "paths": {
-    "views": ["claude", "codex"]
+    "views": ["codex"],
+    "views/claude": ["full", "plugin"]
   }
 }
