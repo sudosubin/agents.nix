@@ -1,13 +1,13 @@
 {
-  "rev": "b944d6d39654b0dd86e3c746e78de04a2c13400d",
-  "version": "0-unstable-2026-12-29",
-  "hash": "mRbR5WrZYwBRDngCFyo/zZXekyR4UfLgBgQ8X+kJ9/k=",
+  "rev": "560e0897bf658585535240a36eb02a159ce09f3f",
+  "version": "0-unstable-2026-12-31",
+  "hash": "+jIBjSJ7uCdWrBB1Le2lIRc0B05oLfUQ2kJQ3iQNWro=",
   "paths": {
     "skills/applicative-pentest": ["broken-access-control", "cdn-peek", "http-request-smuggling", "jwt-attacks", "ssrf-oob", "webapp-probe"],
     "skills/blockchain": ["blockchain-forensics", "foundry-poc", "safe-hunt", "smart-contract-audit"],
     "skills/cloud": ["cloud-bucket-brute", "infrastructure-audit"],
     "skills/defensive": ["dylib-hijack-scan", "endpoint-threat-hunt", "parse-security"],
-    "skills/generic-utils": ["agent-onboarding", "agentic-seo", "beautifui", "before-after", "context-window-to-skill", "git-commit", "keen-eyes", "no-aispeak", "secure-1pass-access", "self-improve", "shadow-partner", "subagenter", "training-guide", "variant-table"],
+    "skills/generic-utils": ["agent-onboarding", "agentic-seo", "beautifui", "before-after", "context-window-to-skill", "git-commit", "keen-eyes", "no-aispeak", "secure-1pass-access", "self-improve", "shadow-partner", "subagenter", "topo", "training-guide", "variant-table"],
     "skills/hunter-utils": ["audit-scope", "auditor-quiz", "evidence-capture", "external-enumeration", "gdocs-audit-report", "hackerone-report", "jira-harvester", "nuclei-suggest", "pre-bounty", "sandboxed-audit-runner", "tiny-auditor", "vm-lab"],
     "skills/llms": ["llm-fuzz-tools", "mcp-server-pentest", "prompt-injection-audit"]
   }
