@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v1.4.2",
-  "version": "1.4.2",
-  "hash": "nZOIbfeobS1Ajf4xBrAR485beoM+6pktoJMxZpVbgak=",
+  "rev": "refs/tags/v1.5.0",
+  "version": "1.5.0",
+  "hash": "QUlIL6LhkoIdvmh/q61/ejBb9NxypwMqAc4HeodHy/M=",
   "paths": {
     ".claude/skills": ["loom-address-review", "loom-bench", "loom-change", "loom-debug", "loom-deploy", "loom-dev-setup", "loom-file-issue", "loom-investigate-ci", "loom-pre-push", "loom-release", "loom-review", "loom-ship-pr", "loom-writing"],
-    "integrations/claude-code-plugin/skills": ["improve-loom-for-my-repo", "loom-mentor", "loom-optimize", "loom-session", "loom-setup"],
+    "integrations/claude-code-plugin/skills": ["improve-loom-for-my-repo", "loom-mentor", "loom-optimize", "loom-promote", "loom-runs", "loom-session", "loom-setup", "loom-source-spec", "loom-switch"],
     "skills": ["loom", "loom-code", "loom-memory", "loom-status"]
   }
 }
