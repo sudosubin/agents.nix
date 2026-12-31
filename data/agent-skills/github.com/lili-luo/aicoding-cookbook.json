@@ -1,9 +1,9 @@
 {
-  "rev": "96958e8a6bb10e12df3362cac046a3b7933bfbb6",
-  "version": "0-unstable-2026-07-11",
-  "hash": "9lt1gyK1xBWneIHrq4RJlH71MyDZYOB45TRwcUct3wk=",
+  "rev": "20e243367c37493736b227ac3ecc29dae686474d",
+  "version": "0-unstable-2026-12-31",
+  "hash": "W3BQR01kTi+spt7JBST3FZZ2yMsHejlDN8TLzo+6ze0=",
   "paths": {
-    "skills/claude code": ["docs-to-book"],
-    "skills/codex": ["skill-creator", "taskmaster", "todo-list-csv"]
+    "harnesses/codex/skills": ["taskmaster", "todo-list-csv"],
+    "universal/skills": ["docs-to-book", "skill-creator"]
   }
 }
