@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.28.0",
-  "version": "0.28.0",
-  "hash": "f4Etm9c9eYuYy5opledUXjFwEUe6cCN6G8PoW2kLXQY=",
+  "rev": "refs/tags/v0.29.0",
+  "version": "0.29.0",
+  "hash": "P1xR5dcw4q1Y6dD7MqDEgK/9+M90Hk4j93OjBXrE258=",
   "paths": {
     "plugins/amp": ["last9"],
-    "skills": ["analyze-slow-queries", "author-alert", "diagnose-error-rate", "exception-root-cause-investigation", "frontend-performance-investigation", "investigate-latency-spike", "last9-dashboards", "last9-query-languages", "on-call-runbook", "otel-instrumentation-audit", "rum-setup", "scoped-log-attribute-discovery"]
+    "skills": ["analyze-slow-queries", "author-alert", "coding-agent-otel", "diagnose-error-rate", "exception-root-cause-investigation", "frontend-performance-investigation", "go-agent-install", "investigate-latency-spike", "last9-api", "last9-cloudwatch", "last9-dashboards", "last9-docs", "last9-emit-telemetry", "last9-logs", "last9-query-languages", "last9-traces", "on-call-runbook", "otel-instrumentation-audit", "rum-setup", "scoped-log-attribute-discovery", "telemetry-optimization"]
   }
 }
