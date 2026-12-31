@@ -1,6 +1,9 @@
 {
-  "rev": "refs/tags/v1.17.4",
-  "version": "1.17.4",
-  "hash": "sFu7x3YROURzVcTiMC2WKYslaak0aV2I6XrRqfGf1b8=",
-  "paths": {}
+  "rev": "refs/tags/v2.0.1",
+  "version": "2.0.1",
+  "hash": "5B9srRMWmg3q3IVvIN5JleNLeGq76sL8ur3xvg/d7PY=",
+  "paths": {
+    ".agents/skills": ["blume", "blume-migrate", "blume-update-docs"],
+    "skills": ["orpc", "orpc-contract", "orpc-migrate", "orpc-openapi"]
+  }
 }
