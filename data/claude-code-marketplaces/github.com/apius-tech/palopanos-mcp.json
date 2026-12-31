@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v1.3.44",
-  "version": "1.3.44",
-  "hash": "9uIdvkqE7+i3y+bV9uYaBP58eR4JPRe/IBkTBJ0z1O0=",
+  "rev": "refs/tags/v1.3.50",
+  "version": "1.3.50",
+  "hash": "10jXm3gYcFvoC2LhmoF54uh8zFIB+nZHyH31l+I8MDQ=",
   "paths": {
-    "": ["apius-panos"]
+    "": ["apius-palo-panos"]
   },
   "plugins": {
-    "apius-panos": ["github:apius-tech/palopanos-mcp"]
+    "apius-palo-panos": ["github:apius-tech/palopanos-mcp"]
   }
 }
