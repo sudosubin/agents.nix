@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.0.28",
-  "version": "0.0.28",
-  "hash": "Yg/aVdUnnJ0n9/RIEizHdcGyzKWyHlu/KPYTDVChjvM=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v3.1.0",
+  "version": "3.1.0",
+  "hash": "OWB31NVifCQpB4o8zq/vYW+e3j9jHN7mOInWzlHwU4E=",
+  "paths": {
+    "": ["spec-workflow-mcp-marketplace"]
+  },
+  "plugins": {
+    "spec-workflow-mcp-marketplace": [".claude-plugin", ".claude-plugin/with-dashboard"]
+  }
 }
