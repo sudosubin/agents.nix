@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v1.0.3",
-  "version": "1.0.3",
-  "hash": "Pm+u0fYr+6aTpmdBCUOctjEf7x40WPaPX2HIvw6C/nc=",
+  "rev": "refs/tags/v1.1.0",
+  "version": "1.1.0",
+  "hash": "salM6pBvqjKP979SgBMvD3GAG66swImem96mYEy70mA=",
   "paths": {
-    "plugins/jarvis-skills/skills": ["counsel", "gitops", "job-source-offer", "notes", "pipeline", "workspace-intercom"],
-    "templates": ["job-source", "pipelines"]
+    "plugins/jarvis-skills/skills": ["memory", "metric-collector-offer", "notes", "pipeline", "runner-offer", "workspace-intercom"],
+    "templates": ["metric-collector", "pipelines", "runner-source"]
   }
 }
