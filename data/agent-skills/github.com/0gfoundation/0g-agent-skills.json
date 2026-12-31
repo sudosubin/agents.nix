@@ -1,0 +1,14 @@
+{
+  "rev": "3688b1c8a5924f42f6d52e179db77c922718ea0f",
+  "version": "0-unstable-2026-12-30",
+  "hash": "eGuOnHq9QJGJwRePmUmuG0KBb8g9ABeFGXmT6eQNh8Y=",
+  "paths": {
+    "plugins/0g-private-computer/skills": ["build-with-0g"],
+    "skills/agentic-id": ["agent-accounts", "agent-reputation", "deploy-agent", "interact-agent", "manage-agent"],
+    "skills/chain": ["deploy-contract", "interact-contract", "scaffold-project"],
+    "skills/compute": ["account-management", "embeddings", "fine-tuning", "image-editing", "provider-discovery", "speech-to-text", "streaming-chat", "text-to-image", "video-generation"],
+    "skills/cross-layer": ["compute-plus-storage", "storage-plus-chain"],
+    "skills/private-computer": ["0g-private-computer"],
+    "skills/storage": ["download-file", "merkle-verification", "upload-file"]
+  }
+}
