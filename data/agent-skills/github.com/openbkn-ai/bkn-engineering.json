@@ -1,10 +1,10 @@
 {
-  "rev": "c1422794002d64e0a6b6fef5a8e4641ef06421ce",
-  "version": "0-unstable-2026-11-03",
-  "hash": "P4grcTG0pOR46scUIOyYqy9sCx0KaqOlLPP7Mc4NSFg=",
+  "rev": "6884e7b65e81684d1e8106f94182cf2aadd90ac2",
+  "version": "0-unstable-2026-12-31",
+  "hash": "xcNJG1u4yzMzFM/Mxrv2+UhFzw4RNoLAYKOQKPui6W4=",
   "paths": {
-    "skills": ["bkn-creator", "bkn-methodology", "bkn-ontology-builder", "bkn-requirement"],
-    "skills/bkn-creator/internal": ["bkn-archive", "bkn-backfill", "bkn-bind", "bkn-doctor", "bkn-domain", "bkn-draft", "bkn-env", "bkn-extract", "bkn-map", "bkn-openbkn", "bkn-relation-bind", "bkn-report", "bkn-review", "bkn-skillgen"],
+    "skills": ["bkn-creator", "bkn-methodology", "bkn-ontology-builder", "bkn-requirement", "bkn-review", "bkn-review-en"],
+    "skills/bkn-creator/internal": ["bkn-archive", "bkn-backfill", "bkn-bind", "bkn-doctor", "bkn-domain", "bkn-draft", "bkn-env", "bkn-extract", "bkn-map", "bkn-openbkn", "bkn-quality-gate", "bkn-relation-bind", "bkn-report", "bkn-skillgen"],
     "skills/bkn-creator/internal/_plugins": ["bkn-anchor", "bkn-distribute", "bkn-rules", "bkn-test"],
     "skills/bkn-creator/internal/bkn-draft/references/examples": ["k8s-network"]
   }
