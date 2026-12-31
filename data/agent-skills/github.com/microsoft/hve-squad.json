@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v0.23.1",
-  "version": "0.23.1",
-  "hash": "FjAXhriZmzq7lqA65zz6NdOvC8Tab3vidMO35V0mbX0=",
+  "rev": "refs/tags/v1.0.0",
+  "version": "1.0.0",
+  "hash": "zFbq2W0QAEbZVqC1ootZ8p3JaUq7lpK3vw1jLhee7/I=",
   "paths": {
+    "copilot-code/skills": ["hve-squad", "hve-squad-coach", "hve-squad-doctor"],
     "docs/templates/tenant-squad-learnings/squad-src/.github/skills": ["squad-learnings-tenant"],
-    "squad-src/.github/skills": ["azure-scaffold", "python-diagrams", "sql-migration-advisor", "squad"]
+    "squad-src/.github/skills": ["azure-scaffold", "python-diagrams", "sql-migration-advisor", "squad", "squad-connection-setup", "squad-connector-builder", "squad-doctor", "squad-document", "squad-external-agent-builder", "squad-foundry-exporter", "squad-governance-report", "squad-learn"]
   }
 }
