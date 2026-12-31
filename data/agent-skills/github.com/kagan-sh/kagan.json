@@ -1,9 +1,11 @@
 {
-  "rev": "refs/tags/v0.34.0",
-  "version": "0.34.0",
-  "hash": "I07GVAOoQNXvF/jC9Ade5FZ2lhD3Za3cpLu3MQ1LkHY=",
+  "rev": "refs/tags/v0.35.0",
+  "version": "0.35.0",
+  "hash": "bV+HUk2iMboSSUOepiXA60kYGrA4Weylg39s7mvJpp8=",
   "paths": {
+    "": ["xtask"],
     ".agents/skills": ["kagan-fork-sync"],
+    ".kagan/skills": ["audit-rules", "how", "verify-kagan", "why"],
     "crates/core/skills": ["kg-automations", "kg-browser", "kg-cli", "kg-customize", "kg-plugin-authoring", "kg-prototype", "kg-skill-creator", "kg-threads", "kg-ui"]
   }
 }
