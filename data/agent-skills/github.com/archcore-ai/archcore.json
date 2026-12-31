@@ -1,10 +1,10 @@
 {
-  "rev": "refs/tags/v0.19.1",
-  "version": "0.19.1",
-  "hash": "EutsUBrmwJsVJUqFyE2vUxVyx0F0Ia3tDIw9vQPEWIo=",
+  "rev": "refs/tags/v0.20.0",
+  "version": "0.20.0",
+  "hash": "7qeJ44b0xmaN1c31JoFTYIULBxLIL6gjO1TOtfO1SQw=",
   "paths": {
     ".claude/skills": ["generate-release-changelog", "verify-plugin-integrity"],
     "cli/.claude/skills": ["review-go", "review-prompts-quality"],
-    "plugin/plugins/archcore/skills": ["document", "init", "plan", "review"]
+    "plugin/plugins/archcore/skills": ["init", "plan", "review"]
   }
 }
