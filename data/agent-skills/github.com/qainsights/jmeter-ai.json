@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v4.2.1",
-  "version": "4.2.1",
-  "hash": "lmvoVnTpBcJ/k4MbxlKoi8ZcPgine7cB7gv1W9/h6ns=",
+  "rev": "refs/tags/v4.2.2",
+  "version": "4.2.2",
+  "hash": "FYknidzVdI/RQl5Ow7vJijdn/3cftJnSv4LhFr7fXjQ=",
   "paths": {
-    ".agents/skills": ["testing-feather-wand-gateway"]
+    ".agents/skills": ["testing-feather-wand-gateway"],
+    "src/main/resources/org/qainsights/jmeter/ai/skills": ["groovy-jsr223-best-practices", "load-profile-design", "oauth2-token-refresh"]
   }
 }
