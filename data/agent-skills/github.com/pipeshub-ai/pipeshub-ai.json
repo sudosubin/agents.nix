@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v2.0.0",
-  "version": "2.0.0",
-  "hash": "a4xXaOQ1Z/OEz1g4kcs5tgvB51/m5qcewNDUFLzDFRM=",
+  "rev": "refs/tags/v2.1.0",
+  "version": "2.1.0",
+  "hash": "HBgA64UuXlMggyadhpZGsIIlZOEToM17ihfE/PU7nNQ=",
   "paths": {
     ".claude/skills": ["add-connector", "pr-review", "release-changelog"],
-    "backend/python/app/agents/agent_loop/skills/builtin_packs": ["action-items", "data-analysis", "data-visualization", "docx", "draft-reply", "file-conversion", "office-utils", "pdf", "pptx", "summarize", "xlsx"]
+    "backend/python/app/agents/agent_loop/skills/builtin_packs": ["action-items", "data-analysis", "data-visualization", "docx", "draft-reply", "file-conversion", "office-utils", "pdf", "pptx", "summarize", "xlsx"],
+    "integrations/claude-code/skills": ["import", "status"]
   }
 }
