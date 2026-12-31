@@ -1,12 +1,12 @@
 {
-  "rev": "refs/tags/v0.2.17",
-  "version": "0.2.17",
-  "hash": "i7pJhC92NqZy/Y2RGwGrP2ntUJyEARNLNRD6YTwRIOY=",
+  "rev": "refs/tags/v0.2.18",
+  "version": "0.2.18",
+  "hash": "KttNgoEW5YxR2EhNYnKWqTdjIMJzVIUVxaylF+pW6Ew=",
   "paths": {
     ".claude/skills": ["speckit-analyze", "speckit-checklist", "speckit-clarify", "speckit-constitution", "speckit-converge", "speckit-implement", "speckit-plan", "speckit-specify", "speckit-tasks", "speckit-taskstoissues"],
     "plugin-aws/skills": ["opscrew-aws"],
     "plugin-azure/skills": ["opscrew-azure"],
     "plugin-gcp/skills": ["opscrew-gcp"],
-    "plugin/skills": ["opscrew-adapt", "opscrew-deploy", "opscrew-rotate", "opscrew-scan", "opscrew-snapshots", "opscrew-troubleshoot"]
+    "plugin/skills": ["opscrew-adapt", "opscrew-capabilities", "opscrew-database-access", "opscrew-deploy", "opscrew-rotate", "opscrew-scan", "opscrew-snapshots", "opscrew-troubleshoot"]
   }
 }
