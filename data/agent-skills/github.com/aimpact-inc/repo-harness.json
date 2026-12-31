@@ -1,6 +1,11 @@
 {
-  "rev": "refs/tags/v0.45.0",
-  "version": "0.45.0",
-  "hash": "vpafFK7dCOS98wwqAzzy8P+mOk1wV05pNnsy13jVydQ=",
-  "paths": {}
+  "rev": "refs/tags/v0.46.0",
+  "version": "0.46.0",
+  "hash": "jYa/fGswSDoRoNoRmZ3lfs43ED9YrUV8twUiwj68+LQ=",
+  "paths": {
+    "": ["."],
+    "assets/skill-commands": ["repo-harness-architecture", "repo-harness-check"],
+    "assets/skills": ["repo-harness-archimap", "repo-harness-autopilot", "repo-harness-cloud-bridge", "repo-harness-cross-review", "repo-harness-feature-tree", "repo-harness-herdr-portal", "repo-harness-issue-flow", "repo-harness-orchestrator", "repo-harness-product", "repo-harness-seat-handoff", "repo-harness-setup", "repo-harness-test", "windows-python-first"],
+    "evals/frontier-stress-test": ["treatment"]
+  }
 }
