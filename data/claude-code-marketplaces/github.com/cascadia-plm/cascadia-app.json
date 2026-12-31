@@ -1,7 +1,11 @@
 {
-  "rev": "refs/tags/v0.6.0",
-  "version": "0.6.0",
-  "hash": "6Tq4JkUShTfuzctnnX3aDWSmRLqUDb3515z+RcDRL5o=",
-  "paths": {},
-  "plugins": {}
+  "rev": "refs/tags/v0.7.0",
+  "version": "0.7.0",
+  "hash": "Q4l/qNvBgtQLBAvZCsqhOakswL0f+1ayWUJKxAeExZA=",
+  "paths": {
+    "": ["cascadia-plm"]
+  },
+  "plugins": {
+    "cascadia-plm": ["claude-plugin"]
+  }
 }
