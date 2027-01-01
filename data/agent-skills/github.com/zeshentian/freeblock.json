@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.1",
-  "version": "0.1",
-  "hash": "hebsFVz7gD78kau3M7bvVgaOIIYv6NcPzunz9n4Erd0=",
+  "rev": "refs/tags/v1.0.0",
+  "version": "1.0.0",
+  "hash": "3YbwIvunCi7gQIxwhmn9J5KbyIxQlrt8rVbg8gHMG8Y=",
   "paths": {
-    "skills": ["web-3d-world"]
+    "scripts/world-studio/skills": ["world-studio"],
+    "skills": ["auto-nav-npc-pathfinding", "drivable-street-traffic", "interactive-world-fixtures", "physics-walk-ghost-mode", "soul-studio", "street-chaos-director", "vibe-gaming-world-studio", "vibe-world-generator", "web-3d-world", "webgpu-atmosphere-weather"]
   }
 }
