@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.25.0",
-  "version": "0.25.0",
-  "hash": "JCyVbyfLTnKSE7VYtxjgnwea62HZo/h/+BFEVgpDdx8=",
+  "rev": "refs/tags/v0.25.1",
+  "version": "0.25.1",
+  "hash": "mnxgP9aYzou4+Bhwcthmw9HAByLoKPhWKCRV7RZROZY=",
   "paths": {
     ".agents/skills": ["lab-host", "nexus-clean-test", "nexus-flow-test", "nexus-release"],
-    "skills": ["nexus-launch-worker", "nexus-meeting"]
+    "skills": ["nexus-handoff", "nexus-launch-worker", "nexus-meeting"]
   }
 }
