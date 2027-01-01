@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v3.3.0",
-  "version": "3.3.0",
-  "hash": "i97oeUnivUxful7ZWjtl6YVnayP/mTKOsSRTOwDCPQ8=",
+  "rev": "refs/tags/v4.0.0",
+  "version": "4.0.0",
+  "hash": "YSaCVJHgHn6iBVATE0oJkxoKstxxojcmUwVmgyvR9rk=",
   "paths": {
-    "skills/coordinator": ["grill-me", "orch-execute", "orch-memory", "orch-plan", "orch-verify"],
+    "skills/coordinator": ["grill-me", "orch-execute", "orch-memory", "orch-model-routing", "orch-plan", "orch-verify"],
     "skills/planner": ["plan-protocol"],
     "skills/worker": ["executor-protocol", "karpathy-guidelines", "refactor"]
   }
