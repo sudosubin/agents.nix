@@ -1,6 +1,10 @@
 {
-  "rev": "refs/tags/v1.0.0",
-  "version": "1.0.0",
-  "hash": "V3TV1PRbYcm59R3khmhoJFjhXPsqDUnxJJnnK2+AByQ=",
-  "paths": {}
+  "rev": "refs/tags/v16.0.0",
+  "version": "16.0.0",
+  "hash": "WmlAKBiflnHEHGd8xrcc9VSqquhRbUvSqtYPznsSR+A=",
+  "paths": {
+    "developer-skills": ["commera-plugin-dev"],
+    "skills": ["commera", "commera-themes", "custom-plugins", "customers-and-reports", "discounts", "gift-cards", "marketing", "markets-languages", "orders", "products", "store-setup", "storefront-content", "wholesale"],
+    "website/.agents/skills": ["commera-design"]
+  }
 }
