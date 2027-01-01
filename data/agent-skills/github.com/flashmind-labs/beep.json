@@ -1,10 +1,10 @@
 {
-  "rev": "fd9d5cce043c3a1e8981f6ce8e87a95ab2acfddc",
-  "version": "0-unstable-2026-12-31",
-  "hash": "Z4/ZWG91jjhoBPfjG56UkQuGO2rLGhKrGCHkn01Fd6g=",
+  "rev": "bafb14d2c86c05736c86525a386175e827508fd4",
+  "version": "0-unstable-2027-01-01",
+  "hash": "3kwnkGk7EzVteu1GWZnfBFXL8Z38VK3SW2qvUvQbEpA=",
   "paths": {
     ".agents/skills": ["ui-components"],
-    "crates/node/skills": ["beep_join_team", "beep_settings", "forgejo", "github", "openui", "report"],
+    "crates/node/skills": ["beep_join_team", "beep_settings", "forgejo", "github", "openui", "report", "swarm"],
     "crates/sdk/skills": ["beep-companion"]
   }
 }
