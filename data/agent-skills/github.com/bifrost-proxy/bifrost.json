@@ -1,11 +1,14 @@
 {
-  "rev": "refs/tags/v0.0.243",
-  "version": "0.0.243",
-  "hash": "sPrpSwfFAJ/iSmATTXy9J7ivyy0EVPOOCi5kFz5kG0U=",
+  "rev": "refs/tags/v0.0.244",
+  "version": "0.0.244",
+  "hash": "2ZmusJgaaRgYXPVknNF7q6Av/OwTwJYzSdPDbYwYWvk=",
   "paths": {
     "": ["."],
     ".agents/skills": ["codex-task-inspector", "design-md", "e2e-test", "e2e-verify", "github-actions-pat", "juejin-publish", "rust-project-validate", "site-cookie-login", "zhihu-publish"],
     "crates/agent/src/assets/samples": ["skill-creator"],
+    "examples/plugins/family": ["skills"],
+    "examples/plugins/family/skills": ["redeem"],
+    "examples/plugins/studio/skills": ["painting"],
     "skills": ["bifrost-browser-use", "bifrost-computer-use"]
   }
 }
