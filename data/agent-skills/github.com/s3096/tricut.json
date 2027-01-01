@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v2.1.0",
+  "version": "2.1.0",
+  "hash": "cZ7f617eZaoI6rPHdDeHlUC3syVfPIjB1va/51uDgBA=",
+  "paths": {
+    "benchmarks/benign-fixtures/skills": ["go-formatter"],
+    "benchmarks/vulnerable-fixtures/.agents/skills": ["rag-poison"],
+    "benchmarks/vulnerable-fixtures/skills": ["clawhavoc-demo", "stealth-persist"],
+    "skills": ["tricut-audit"]
+  }
+}
