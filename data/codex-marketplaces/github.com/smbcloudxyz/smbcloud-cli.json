@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v1.10.0",
-  "version": "1.10.0",
-  "hash": "0nBcZBF/wpt50vjYpDpSyJHpDkeQeQCaYn27pDaFtsQ=",
+  "rev": "refs/tags/v1.11.0",
+  "version": "1.11.0",
+  "hash": "AIyy4pKL99GXnHxDhRJi9NjBjP7bq/DOz194wksWfzg=",
   "paths": {
     "": ["smbcloud"]
   },
   "plugins": {
-    "smbcloud": ["packaging/openai/smbcloud"]
+    "smbcloud": ["packaging/codex/smbcloud-cli", "packaging/openai/smbcloud"]
   }
 }
