@@ -1,10 +1,13 @@
 {
-  "rev": "refs/tags/v1.50.0",
-  "version": "1.50.0",
-  "hash": "g3CUelRC2cqrcrPJvyLYHsDK36bDd1YqIrLj02lbnvI=",
+  "rev": "refs/tags/v1.51.0",
+  "version": "1.51.0",
+  "hash": "MP7XSuaXui+jHIG44PwqRqWOVaTM32PtwTgltNhiTi8=",
   "paths": {
+    "examples/excalidraw/plugin/plugins/excalidraw/skills": ["excalidraw"],
+    "examples/hubsidian/plugin/plugins/hubsidian/skills": ["hubsidian", "llm-wiki"],
     "examples/judgment-calls/plugin/plugins/judgment-calls/skills": ["judgment-calls"],
     "examples/projects/plugin/plugins/hub-projects/skills": ["lead-project", "promote-to-project"],
+    "examples/second-opinion/plugin/plugins/second-opinion/skills": ["second-opinion"],
     "plugin/plugins/claude-code-hub/skills": ["hub-builder"]
   }
 }
