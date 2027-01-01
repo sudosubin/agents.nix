@@ -1,0 +1,10 @@
+{
+  "rev": "57cd1d0ef219eaf81f48cba0bddf1bfd0b6f92de",
+  "version": "0-unstable-2027-01-01",
+  "hash": "yCtrfbwGGNEyvRXSraY4bdTur6B1gqccCIyPNP/hsxY=",
+  "paths": {
+    "q3tui/flows/dv/skills": ["sim-triage"],
+    "q3tui/flows/fpga/skills": ["fpga-port"],
+    "q3tui/flows/rtl/skills": ["apb-csr-tool", "csr-register-map", "lint-triage", "rule-consistency", "smoke-testbench", "smoke-triage", "verible-flags"]
+  }
+}
