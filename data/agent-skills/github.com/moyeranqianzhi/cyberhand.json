@@ -1,6 +1,9 @@
 {
-  "rev": "bd5d0b0e320b0d76563d1642de83a8bd75f1fc4d",
-  "version": "0-unstable-2026-12-31",
-  "hash": "swDLBgO6wbDecrwhA+qAN3JJcctl3dkbcCSGIOVnbrE=",
-  "paths": {}
+  "rev": "refs/tags/tutorial-01",
+  "version": "01",
+  "hash": "8DKTGdhzsq6oKXHclqDBSHItqQUljcr8nbZCfgMyrL8=",
+  "paths": {
+    ".agents/builtin": ["cyberhand-browser", "cyberhand-run", "cyberhand-workflows"],
+    ".agents/skills": ["cyberhand-cli", "cyberhand-harness", "cyberhand-install"]
+  }
 }
