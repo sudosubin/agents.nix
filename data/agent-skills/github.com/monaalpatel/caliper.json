@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v2.11.0",
+  "version": "2.11.0",
+  "hash": "4Y7c3y6+BJB7hU0pkvQOO60xDDMlIXLPeWHAC7VbFVk=",
+  "paths": {
+    "skills": ["caliper-backend", "caliper-design", "caliper-security"],
+    "skills/caliper-backend": ["caliper-api", "caliper-data", "caliper-review", "caliper-runtime", "caliper-spec", "caliper-verify"],
+    "skills/caliper-design": ["caliper-audit", "caliper-copy", "caliper-craft", "caliper-motion", "caliper-prototype", "caliper-systems"],
+    "skills/caliper-security": ["caliper-crypto", "caliper-hardening", "caliper-overwatch", "caliper-pentest", "caliper-preprod", "caliper-secure-code", "caliper-threat"]
+  }
+}
