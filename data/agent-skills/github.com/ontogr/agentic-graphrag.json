@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/v0.0.12",
+  "version": "0.0.12",
+  "hash": "YzRD487eobDf+2bx/Vc5ScNE1gYmjVR8lo4LljTNrrE=",
+  "paths": {
+    ".claude/skills": ["editing-baml", "fixing-ty-errors", "writing-diataxis-docs", "writing-docstrings", "writing-plain", "writing-tests"],
+    "agrag/evidence/retrieval_skills": ["agrag-retrieval"],
+    "plugins/agentic-graphrag/skills": ["agrag-client-work", "agrag-decisions-history", "agrag-destructive", "agrag-ingestion-jobs", "agrag-mcp", "agrag-review", "agrag-schema"]
+  }
+}
