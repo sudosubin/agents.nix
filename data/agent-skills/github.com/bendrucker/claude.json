@@ -1,7 +1,7 @@
 {
-  "rev": "f513e428e71cdb71e07c7f7908b3d3069a0a100c",
-  "version": "0-unstable-2026-12-31",
-  "hash": "RKvZKldkLncsu6OvchsdN4+05LsI06bPLmCsqyiQxdk=",
+  "rev": "c4c99b5f26bb5fee0a27a3180378242ac378bc1b",
+  "version": "0-unstable-2027-01-01",
+  "hash": "QOd6vlqTpI42oUy0ngJtxak1kSTr+rNbC5TJf9TXakk=",
   "paths": {
     ".claude/skills": ["agent-ideas", "cli", "prose-lab", "steward"],
     "plugins/agents/skills": ["agent-team", "handoff"],
@@ -30,11 +30,10 @@
     "plugins/review/skills": ["design", "human", "inbox", "meat-proxy", "peer"],
     "plugins/rex/skills": ["workspace"],
     "plugins/terraform/skills": ["terraform"],
-    "plugins/things/skills": ["triage", "url"],
+    "plugins/things/skills": ["things", "triage"],
     "plugins/type-ignore/skills": ["fix"],
     "plugins/views/skills": ["views"],
     "plugins/writing/skills": ["analyze", "no-diary", "writing"],
-    "plugins/x-callback-url/skills": ["xcall"],
     "user/skills": ["afk", "agent-browser", "ask", "bruh", "diagnosing-bugs", "flights", "github-triage", "grill-docs", "grilling", "improve-claude-code", "improve-codebase-architecture", "job", "memory-review", "show-me", "tdd"]
   }
 }
