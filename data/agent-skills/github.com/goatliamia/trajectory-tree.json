@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v0.2.9",
-  "version": "0.2.9",
-  "hash": "jvLaZEOq39yH1SN97u6r9lwp3ZJOlma6pPS9qiZ9Ve8=",
+  "rev": "refs/tags/v0.3.0",
+  "version": "0.3.0",
+  "hash": "H5Idx/LY2jlyY1imlm3zAlOO12AYJK0yWB+CnDGAXic=",
   "paths": {
     ".agents/skills": ["context-profile", "trace-analysis"],
+    "plugin/antigravity/skills": ["ctx"],
     "plugin/claude/skills": ["trajectory-eval", "trajectory-view"],
     "skill": ["trajectory-query"]
   }
