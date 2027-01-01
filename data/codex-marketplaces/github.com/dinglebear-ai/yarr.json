@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v2.2.2",
-  "version": "2.2.2",
-  "hash": "H8qe0ZDOdFbLZv7pHIIiXI6OZLBF3Lln7yu/rjsq4sY=",
+  "rev": "refs/tags/v3.1.1",
+  "version": "3.1.1",
+  "hash": "qDbDz8qQXHiVvwM2KBo5/nNcBifT6cme+vyKejMEuRs=",
   "paths": {
     "": ["yarr"]
   },
   "plugins": {
-    "yarr": ["plugins/bazarr", "plugins/jellyfin", "plugins/overseerr", "plugins/plex", "plugins/prowlarr", "plugins/qbittorrent", "plugins/radarr", "plugins/sabnzbd", "plugins/sonarr", "plugins/tautulli", "plugins/tracearr", "plugins/yarr"]
+    "yarr": ["plugins/bazarr", "plugins/jellyfin", "plugins/plex", "plugins/prowlarr", "plugins/qbittorrent", "plugins/radarr", "plugins/sabnzbd", "plugins/seerr", "plugins/sonarr", "plugins/tautulli", "plugins/tracearr", "plugins/yarr"]
   }
 }
