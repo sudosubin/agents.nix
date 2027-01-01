@@ -1,11 +1,11 @@
 {
-  "rev": "refs/tags/v6.13.0",
-  "version": "6.13.0",
-  "hash": "snv6w5OZtY7WhUkikJr+eB61qh91f5+bClLH5FV2SCY=",
+  "rev": "refs/tags/v6.14.1",
+  "version": "6.14.1",
+  "hash": "OEOTWuUUIwJrXIAubxYgCisYYWGgPoKZftBQn5eb9ho=",
   "paths": {
-    ".claude/skills": ["bmad-revendor", "hedgehog-bot", "inbound-triage"],
+    ".claude/skills": ["bmad-revendor", "game-libraries-update", "hedgehog-bot", "inbound-triage"],
     "skills": ["hedgehog", "hedgehog-writing-gate"],
-    "src/skills": ["code-comment-discipline", "code-structure-discipline", "conventional-commits", "filing-issues", "hedgehog-contributing", "hedgehog-daily", "hedgehog-orchestrating", "hedgehog-planning-intake", "no-history-in-output", "pr-writing"],
+    "src/skills": ["code-comment-discipline", "code-structure-discipline", "conventional-commits", "filing-issues", "game-libraries", "hedgehog-contributing", "hedgehog-daily", "hedgehog-orchestrating", "hedgehog-planning-intake", "no-history-in-output", "pr-writing"],
     "vendor-skills/BMAD/bmm-skills/plan": ["bmad-prd", "bmad-prfaq", "bmad-product-brief", "bmad-ux"],
     "vendor-skills/BMAD/core-skills": ["bmad-advanced-elicitation", "bmad-brainstorming", "bmad-deep-recon", "bmad-forge-idea"]
   }
