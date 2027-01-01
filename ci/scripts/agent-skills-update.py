@@ -10,6 +10,7 @@
 # all = "error"
 # ///
 
+import collections.abc
 import json
 import logging
 import posixpath
@@ -67,14 +68,129 @@ LOAD_DIRS = [
 ]
 
 
-def find_skills(tree: list[str]) -> list[str]:
+YAML_TRUE = frozenset({"true", "True", "TRUE"})
+
+
+def is_skill_file(path: str) -> bool:
+    directory, _, name = path.rpartition("/")
+    return name == MARKER and SEARCH_IGNORE_DIRS.isdisjoint(
+        directory.split("/")
+    )
+
+
+def strip_yaml_comment(text: str) -> str:
+    quote: str | None = None
+    for index, char in enumerate(text):
+        if quote is not None:
+            if char == quote and (quote == "'" or text[index - 1] != "\\"):
+                quote = None
+        elif char in {"'", '"'}:
+            quote = char
+        elif char == "#" and (index == 0 or text[index - 1].isspace()):
+            return text[:index].strip()
+    return text.strip()
+
+
+def unquote_yaml_key(key: str) -> str:
+    stripped = key.strip()
+    if (
+        len(stripped) >= 2
+        and stripped[0] == stripped[-1]
+        and stripped[0] in {"'", '"'}
+    ):
+        return stripped[1:-1]
+    return stripped
+
+
+def frontmatter_lines(blob: bytes) -> list[str]:
+    text = blob.decode("utf-8", errors="replace").removeprefix("\ufeff")
+    lines = text.splitlines()
+    if not lines or lines[0].strip() != "---":
+        return []
+    for index, line in enumerate(lines[1:], 1):
+        if line.strip() in {"---", "..."}:
+            return lines[1:index]
+    return []
+
+
+def flow_internal(text: str) -> bool:
+    depth = 0
+    quote: str | None = None
+    start = 0
+    entries: list[str] = []
+    for index, char in enumerate(text):
+        if quote is not None:
+            if char == quote and (quote == "'" or text[index - 1] != "\\"):
+                quote = None
+            continue
+        if char in {"'", '"'}:
+            quote = char
+        elif char in "{[":
+            depth += 1
+        elif char in "}]":
+            depth -= 1
+        elif char == "," and depth == 0:
+            entries.append(text[start:index])
+            start = index + 1
+    entries.append(text[start:])
+    for entry in entries:
+        key, sep, rest = entry.partition(":")
+        if sep and unquote_yaml_key(key) == "internal":
+            return rest.strip() in YAML_TRUE
+    return False
+
+
+def is_internal(blob: bytes) -> bool:
+    """Whether YAML frontmatter sets `metadata.internal: true`."""
+    in_metadata = False
+    child_indent: int | None = None
+    for line in frontmatter_lines(blob):
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#"):
+            continue
+        indent = len(line) - len(line.lstrip(" "))
+        if indent == 0:
+            key, sep, rest = stripped.partition(":")
+            if not sep or unquote_yaml_key(key) != "metadata":
+                in_metadata = False
+                child_indent = None
+                continue
+            value = strip_yaml_comment(rest)
+            if value.startswith("{") and value.endswith("}"):
+                return flow_internal(value[1:-1])
+            in_metadata = not value
+            child_indent = None
+            continue
+        if not in_metadata:
+            continue
+        if child_indent is None:
+            child_indent = indent
+        if indent < child_indent:
+            in_metadata = False
+            continue
+        if indent == child_indent:
+            key, sep, rest = stripped.partition(":")
+            if sep and unquote_yaml_key(key) == "internal":
+                return strip_yaml_comment(rest) in YAML_TRUE
+    return False
+
+
+def find_skills(
+    tree: list[str],
+    blobs: collections.abc.Mapping[str, bytes] | None = None,
+) -> list[str]:
     found = []
     for path in tree:
-        directory, _, name = path.rpartition("/")
-        if name == MARKER and SEARCH_IGNORE_DIRS.isdisjoint(
-            directory.split("/")
+        if not is_skill_file(path):
+            continue
+        if (
+            blobs
+            and (blob := blobs.get(path)) is not None
+            and is_internal(blob)
         ):
-            found.append(directory or ".")
+            continue
+        directory, _, _ = path.rpartition("/")
+        found.append(directory or ".")
     return sorted(found)
 
 
@@ -130,9 +246,14 @@ def is_mirror(paths: list[str], dirs: list[str], rule: Source) -> bool:
     return len(paths) >= vendored and len(outside) > len(paths) * ratio
 
 
-def skills_in(repo: str, files: list[str], rule: Source) -> list[str]:
+def skills_in(
+    repo: str,
+    files: list[str],
+    blobs: collections.abc.Mapping[str, bytes],
+    rule: Source,
+) -> list[str]:
     dirs = load_dirs(files)
-    paths = select_canonical(repo, find_skills(files), dirs)
+    paths = select_canonical(repo, find_skills(files, blobs), dirs)
     if not paths:
         log.info("nothing to package in %s: no skills", repo)
     elif is_mirror(paths, dirs, rule):
@@ -146,8 +267,13 @@ def update_repo(owner_repo: str, target: Target) -> Snapshot | None:
     ref = candidate.ref
     log.info("processing %s@%s", owner_repo, candidate.tag or ref[:7])
     try:
-        digest, files, _ = engine.fetch_tree(owner_repo, candidate.archive_ref)
-        paths = skills_in(owner_repo.split("/")[1], files, rule)
+        digest, files, blobs = engine.fetch_tree(
+            owner_repo,
+            candidate.archive_ref,
+            want=is_skill_file,
+            strict=False,
+        )
+        paths = skills_in(owner_repo.split("/")[1], files, blobs, rule)
         at = engine.pins_at(owner_repo, paths, candidate, extra)
     except OSError as error:
         log.warning("failed to fetch %s@%s: %s", owner_repo, ref[:7], error)
