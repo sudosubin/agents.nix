@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.6.1",
-  "version": "0.6.1",
-  "hash": "iz7BhkoR/pkUajGGNCD9xbtDFWAHL1fmj+1lIVss7N0=",
+  "rev": "refs/tags/v0.7.0",
+  "version": "0.7.0",
+  "hash": "sICOmX/it0XNBGkma2UGkXU9eY7+px6VZGRT1E27xoc=",
   "paths": {
-    "skills": ["code-authoring", "code-health", "commit-blocks", "cookbook-writing", "debug-rca", "doctor", "gitignore", "goal-loop", "handoff", "init", "lead-merge", "merge-audit", "operator", "patch-fanout", "port-audit", "review", "solution-spec", "system-design"]
+    "mods/shark-overdrive/skills": ["setup-slack"],
+    "skills": ["code-authoring", "code-health", "commit-blocks", "cookbook-writing", "debug-rca", "doctor", "gitignore", "goal-loop", "handoff", "init", "lead-merge", "merge-audit", "operator", "patch-fanout", "port-audit", "review", "solution-spec", "status", "system-design"]
   }
 }
