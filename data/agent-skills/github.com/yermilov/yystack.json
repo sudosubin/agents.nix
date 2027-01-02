@@ -1,11 +1,11 @@
 {
-  "rev": "174530a424698c5467a36a21938fc95226ec4cde",
-  "version": "0-unstable-2026-12-31",
-  "hash": "vfsfYCv4IJzpTCA6vxEMLhJLlQw0PvDfBsp0zHWcnuE=",
+  "rev": "15ec672e2d54e17f573a12be2f95988cb1c27127",
+  "version": "0-unstable-2027-01-01",
+  "hash": "a4fz2qLIb46joYUPUL8JNEnr6580cx9057IjTEc1eH0=",
   "paths": {
     "plugins/home-it/skills": ["check-network"],
     "plugins/local-ai/skills": ["setup-pi-inkling"],
-    "plugins/meta/skills": ["agents-md-author", "clone-marketplace", "enable-autoupdate", "install-bun", "marketplace-health", "plugin-dev", "skill-authoring"],
+    "plugins/meta/skills": ["agents-md-author", "choose-model-effort", "clone-marketplace", "enable-autoupdate", "install-bun", "marketplace-health", "plugin-dev", "skill-authoring"],
     "plugins/research/skills": ["deep-research", "fetch-web-sources", "link-rot-checker", "read-twitter", "watch-video"]
   }
 }
