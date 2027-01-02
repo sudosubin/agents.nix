@@ -1,7 +1,7 @@
 {
-  "rev": "6e4192d19cdfedfdd679f533486ba9fd3bfbea40",
+  "rev": "cd4c1e8df46a92fe8df7656306288be663270956",
   "version": "0-unstable-2027-01-02",
-  "hash": "rCCeNYLnR2rCJHatjYw7mI13MkBjMG4VLIuMApWVfW8=",
+  "hash": "c77q9cK3qxzieGZMuMNkL0dVKf5y9Vq72XUn/sLGyFo=",
   "paths": {
     ".codex/skills": ["playwright-interactive"],
     ".config/skills/personal": ["3d-modelling", "agy-imagegen", "artifact-patterns", "bb-coordinator", "bb-quiet-orchestrator", "brand-positioning", "claude-artifact-handoff", "codex-audiogen", "codex-imagegen", "curious-cat", "disk-reclaim", "extract-art-taste", "extract-game-taste", "extract-piece", "extract-video-taste", "extract-writing-taste", "hetzner-server", "interface-taste", "investigating-claims", "macos-mtp", "pr-before-after", "prd", "process-cleanup", "seo-geo", "single-html-page", "skill-freshness", "summon", "supervised-up", "task-plan", "technical-explainer", "terminal-fabricate", "tmux", "ui-design-playbook", "ui-skills", "update-vendored-skills", "video-clipping", "video-thumbnails", "website-mirror", "writing-precisely"],
@@ -9,6 +9,7 @@
     "src/bb-plugins/agy-swarm/skills": ["swarm"],
     "src/bb-plugins/automation-backup/skills": ["automation-backup"],
     "src/bb-plugins/bb-codemode/skills": ["bb-codemode"],
+    "src/bb-plugins/captains/skills": ["captains"],
     "src/bb-plugins/claude-connectors/skills": ["claude-connectors"],
     "src/bb-plugins/clone-repository/skills": ["clone-repository"],
     "src/bb-plugins/cost/skills": ["cost"],
