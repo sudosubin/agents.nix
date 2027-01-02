@@ -1,0 +1,10 @@
+{
+  "rev": "56cf5186b82b09d781c96ebc8842f9096714ad2d",
+  "version": "0-unstable-2027-01-01",
+  "hash": "QPP5Phy+cPHn09IPm/UoR0YubwV69GB0om0rtSbWZbI=",
+  "paths": {
+    "skills": ["artex-evidence-review", "bug-bounty-autopilot", "bug-bounty-frontier", "bug-bounty-submission", "bug-bounty-swarm", "bug-bounty-target-radar", "bug-hunt-engine", "deep-asset-hunt", "fast-browser", "hacking-tools", "link-strike", "neon-force", "neon-hunt", "strix-pentest", "target-intel"],
+    "skills/bug-bounty-submission/references/skills": ["bug-bounty-pre-submission-gate", "submission-desk"],
+    "skills/bug-hunt-engine/references/skills": ["bug-bounty-scope-first", "dsh-bugbounty-exhaustive", "hunt-supervisor", "hypotheses-engine", "proofrail", "shadow-hunt"]
+  }
+}
