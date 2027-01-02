@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v0.3.5",
+  "version": "0.3.5",
+  "hash": "9jrhZURRzoe6BL6gFSd9ZbTepOsMim/DAiNukjgadCI=",
+  "paths": {
+    ".agents/skills": ["maintain-verification-skill", "pixel-diff", "verify-ink"],
+    "skills": ["ink-design", "ink-diagram", "ink-handoff", "ink-research", "ink-scripts", "ink-shader"],
+    "skills/third-party/jakubantalik": ["transitions-dev", "transitions-polish"],
+    "skills/third-party/jakubkrehel": ["better-accessibility", "better-colors", "better-interface", "better-layout", "better-motion", "better-typography", "better-ui", "better-writing", "interface-review"]
+  }
+}
