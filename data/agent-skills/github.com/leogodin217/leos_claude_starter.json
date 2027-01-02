@@ -1,8 +1,9 @@
 {
-  "rev": "93be668e6d171207ed99821c6de995d2e8853e7a",
-  "version": "0-unstable-2026-12-28",
-  "hash": "sNhchJaf0tlPe2SGslJUCHDqbRoSiOQ2BCzJB6UEbdQ=",
+  "rev": "c197fb6a5cd0caca6fd7168503988d589da557c0",
+  "version": "0-unstable-2027-01-01",
+  "hash": "IImllTIggsmhTJIPtLBm5JRX83M2oVZOGi3xQUcAwIE=",
   "paths": {
-    ".claude/skills": ["arch-design", "arch-review", "audit-docs", "consult", "control", "create-sprint", "eval-sprint", "fold-pending", "get-started", "implement-sprint", "issue", "note", "remote-session", "remote-sprint", "review-sprint", "session", "understand", "whats-next"]
+    ".claude/skills": ["arch-design", "arch-review", "audit-docs", "build-step", "consult", "control", "create-sprint", "feature", "fold-pending", "get-started", "implement-sprint", "issue", "note", "remote-session", "review-sprint", "session", "understand", "whats-next"],
+    "deprecated_skills/skills": ["eval-sprint", "remote-sprint"]
   }
 }
