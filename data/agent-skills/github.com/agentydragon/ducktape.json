@@ -1,7 +1,7 @@
 {
-  "rev": "09ab1ca2348f8da277058b3e7c9a3e64b1ddf0a7",
-  "version": "0-unstable-2027-01-01",
-  "hash": "/NQaZQ1IpOeEmNa2xf8xtKqpuMyQLxvEGmIlhcs7CcA=",
+  "rev": "c562b19f59619abcb1d0ae4ff70684afca2ee493",
+  "version": "0-unstable-2027-01-02",
+  "hash": "qoJyr8FW9pgot8oa+Oq6wSrbC4AQToIMApm3XdWaQBI=",
   "paths": {
     ".claude/skills": ["debug_agent_traces", "narrow_matchability", "props_evaluator", "test_props", "update_container_re"],
     "agentplane/skills": ["approval_friction"],
@@ -11,7 +11,7 @@
     "devinfra/ci/skills": ["ci_latency", "ci_reliability", "cihealth"],
     "devinfra/claude/skills": ["web_selfcheck"],
     "devinfra/claude/web_env/rootfs/root/.claude/skills": ["session-start-hook"],
-    "devinfra/skills": ["current_state", "forgejo", "github_stacks", "lint_audit", "mcp_design", "reverse_engineer", "semantic_branch_pruner", "trimcode", "update_deps"],
+    "devinfra/skills": ["current_state", "forgejo", "github_stacks", "lint_audit", "mcp_design", "reverse_engineer", "semantic_branch_pruner", "trimcode", "update_deps", "update_models"],
     "props/specimens/ducktape/2026-01-17-00/code/nix/home/claude-code/skills": ["forensic-surgeon", "hetzner-vnc-screenshot", "proxmox-vm", "session-logs"],
     "props/specimens/ducktape/2026-05-20-00/code/airlock": ["openclaw"],
     "props/specimens/ducktape/2026-05-20-00/code/devinfra/js/debundle/skills": ["debundle_architect", "debundle_intake", "debundle_integrator", "debundle_lane_worker", "debundle_mint_names", "debundle_orchestrator", "debundle_plan_work"],
