@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v2.9.0",
-  "version": "2.9.0",
-  "hash": "T4LGGIispSngguCFEfMEr05Ga6pqLcv5mDw64vrvPkI=",
+  "rev": "refs/tags/v2.9.1",
+  "version": "2.9.1",
+  "hash": "g0QU0xHiz1tD7z07C87F+WfEW5zOTuxtGR+4fHPvcQk=",
   "paths": {
-    "plugins/portal-deploy/skills": ["portal-connect", "portal-expose", "portal-relay"],
-    "plugins/portal-relay/skills": ["portal-relay-admin", "portal-relay-aws", "portal-relay-cloudflare", "portal-relay-diagnose", "portal-relay-hetzner", "portal-relay-oracle"]
+    "plugins/portal-relay/skills": ["portal-relay", "portal-relay-admin", "portal-relay-aws", "portal-relay-cloudflare", "portal-relay-diagnose", "portal-relay-hetzner", "portal-relay-oracle"],
+    "plugins/portal-tunnel/skills": ["portal-connect", "portal-expose"]
   }
 }
