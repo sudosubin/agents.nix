@@ -1,7 +1,7 @@
 {
-  "rev": "refs/tags/v1.25.3",
-  "version": "1.25.3",
-  "hash": "Di1Nhql09pHEsTc0RYe+Ej15pqMQQmo6kl3XChyNB2k=",
+  "rev": "refs/tags/v1.26.1",
+  "version": "1.26.1",
+  "hash": "I6Mmeretaj+oeSD/0VbqelcWIsyoRPqi7MIVUlRueG8=",
   "paths": {
     "plugins/opencastle/skills": ["opencastle"],
     "src/orchestrator/plugins/astro/skills": ["astro-framework"],
@@ -29,6 +29,7 @@
     "src/orchestrator/plugins/sanity/skills": ["sanity-cms"],
     "src/orchestrator/plugins/sentry/skills": ["sentry-monitoring"],
     "src/orchestrator/plugins/slack/skills": ["slack-notifications"],
+    "src/orchestrator/plugins/sosie/skills": ["sosie-data"],
     "src/orchestrator/plugins/strapi/skills": ["strapi-cms"],
     "src/orchestrator/plugins/stripe/skills": ["stripe-payments"],
     "src/orchestrator/plugins/supabase/skills": ["supabase-database"],
