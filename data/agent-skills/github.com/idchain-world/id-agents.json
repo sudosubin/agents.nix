@@ -1,0 +1,19 @@
+{
+  "rev": "cf8810c81f64270c2bc36432c7b228e4b1429de1",
+  "version": "0-unstable-2027-01-02",
+  "hash": "u0Q+HhjYuURKWmfQ+XAsCVxMfIT0Eb0CaDfolqAsGe0=",
+  "paths": {
+    "configs/agents/copywriter/skills": ["copywriting"],
+    "configs/agents/devops/skills": ["ci-cd", "iac-terraform", "k8s-troubleshooter", "systematic-debugging"],
+    "configs/agents/editor/skills": ["copy-editing", "humanizer"],
+    "configs/agents/foundry-dev/skills": ["foundry-scripting-and-deploy", "gas-optimization-foundry", "solidity-style-modern", "using-foundry", "writing-foundry-tests"],
+    "configs/agents/frontend-react/skills": ["react-best-practices", "test-driven-development", "webapp-testing"],
+    "configs/agents/fullstack-nextjs/skills": ["deploy-to-vercel"],
+    "configs/agents/security/skills": ["differential-review", "insecure-defaults", "supply-chain-risk-auditor"],
+    "configs/agents/security/skills/static-analysis": ["codeql", "sarif-parsing", "semgrep"],
+    "configs/agents/solidity-security/skills": ["solidity-auditor", "x-ray"],
+    "plugins/claude-code": ["js-static-analysis"],
+    "plugins/claude-code/frontend-design/skills": ["frontend-design"],
+    "skills": ["catalog", "idagents-admin-control", "idagents-team-builder", "identity", "inter-agent", "sound-symbolism", "task-discipline", "wallet", "xmtp"]
+  }
+}
