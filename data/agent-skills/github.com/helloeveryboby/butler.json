@@ -1,9 +1,10 @@
 {
-  "rev": "83915866db43e2d640bfb25b7eef32cfa0671195",
-  "version": "0-unstable-2027-01-01",
-  "hash": "CYzyQEmakADd5IeL/S+nwJeZ0bMvgVAfLjLoHtEjJWg=",
+  "rev": "cf6c7f1294c9c454e99e9f0fbfcaeb028631f283",
+  "version": "0-unstable-2027-01-02",
+  "hash": "DIVKo3fRunj9wovGkQeT7+Z8VgLZJUHJyJw6hp1iRN4=",
   "paths": {
-    "skills": ["ai-model-playbooks", "ai_memory", "butler_expert", "calculator", "code_formatter", "daily_fashion_stylist", "doc_coauthoring", "dream", "expense_tracker", "habit_tracker", "note_scan", "office-suite-expert", "password_generator", "photoshop-expert", "pixel_pet", "skill_clip_magic", "text_analyzer", "wps-office-expert", "xiaomi"],
-    "skills/core_plugins": ["quick_launcher", "system_monitor"]
+    "skills/builtin": ["ai-model-playbooks", "ai_memory", "butler_expert", "calculator", "code_formatter", "daily_fashion_stylist", "doc_coauthoring", "dream", "expense_tracker", "habit_tracker", "note_scan", "office-suite-expert", "password_generator", "photoshop-expert", "pixel_pet", "skill_clip_magic", "text_analyzer", "wps-office-expert"],
+    "skills/builtin/core_plugins": ["quick_launcher", "system_monitor"],
+    "skills/third_party": ["xiaomi"]
   }
 }
