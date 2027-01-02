@@ -1,0 +1,13 @@
+{
+  "rev": "refs/tags/v4.10.0",
+  "version": "4.10.0",
+  "hash": "XJ0rP1Gvboa+j3m3WJwOOPbu1wI/ieEZFKtccmyrX1E=",
+  "paths": {
+    ".agents/skills": ["openspec", "openspec-apply-change", "openspec-archive-change", "openspec-explore", "openspec-propose", "openspec-sync-specs", "openspec-update-change"],
+    "skills": ["bandi-field-discovery-and-cutover", "bandi-harness-driver"],
+    "skills/fde-playbooks/disc.db-pg@0.1.0": ["pg-index-governance"],
+    "skills/fde-playbooks/disc.fde-core@0.1.0": ["adversarial-code-review", "codebase-archaeology", "dirty-data-remediation", "pg-index-perf-triage", "privacy-pii-guard", "sla-incident-triage"],
+    "skills/fde-playbooks/disc.sre-sla@0.1.0": ["sre-sla-triage"],
+    "skills/fde-playbooks/vert.pharma-gxp@0.1.0": ["gxp-alcoa-audit", "pharma-cn-compliance"]
+  }
+}
