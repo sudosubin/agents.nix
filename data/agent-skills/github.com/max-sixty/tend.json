@@ -1,0 +1,10 @@
+{
+  "rev": "refs/tags/0.3.36",
+  "version": "0.3.36",
+  "hash": "2ZewLfjnyQ/qc1WDqJhZfmmadLuo5EO5I0hb1rtfbB0=",
+  "paths": {
+    ".claude/skills": ["release", "review-reviewers", "running-tend"],
+    "plugins/install-tend/skills": ["debug-tend-run", "install-tend"],
+    "plugins/tend-ci-runner/skills": ["act-in-other-repos", "check-requester-access", "code-review", "continue-pr", "dismiss-approval", "fix-a-bug", "ground-claims", "mention", "merge-pr", "monitor-ci", "nightly", "notifications", "open-pr", "post-to-github", "propose-instructions", "push-commits", "read-session-logs", "resolve-conflicts", "respond-on-thread", "review", "review-runs", "run-tend", "triage", "weekly"]
+  }
+}
