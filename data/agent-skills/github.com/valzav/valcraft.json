@@ -1,9 +1,8 @@
 {
-  "rev": "refs/tags/v0.13.0",
-  "version": "0.13.0",
-  "hash": "UvmzOwMbbmqTIQk3czNNQazaACjHpY9Ye3Hftd+Mfbw=",
+  "rev": "refs/tags/v0.14.0",
+  "version": "0.14.0",
+  "hash": "F5U71ajAUdZg3jxRI7t6sg3QmdETe+oZx49TMaJwv6A=",
   "paths": {
-    "plugins/valcraft/skills": ["valcraft-cast", "valcraft-distill", "valcraft-draft", "valcraft-foreman", "valcraft-forge", "valcraft-hone", "valcraft-land", "valcraft-msw", "valcraft-review", "valcraft-roadmap", "valcraft-spec", "valcraft-temper", "valcraft-tune"],
-    "plugins/valcraft/skills/valcraft-distill/evals/files": ["report-writer", "status-update", "weekly-report"]
+    "plugins/valcraft/skills": ["apply", "audit", "charter", "distill", "foreman", "hone", "msw", "propose", "spec", "status", "temper"]
   }
 }
