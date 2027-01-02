@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v2026.11",
-  "version": "2026.11",
-  "hash": "8KtiNwunCNZ6L7rlGEVWgc1Hefa9c77ekLI2+YpHy10=",
+  "rev": "refs/tags/v2026.12",
+  "version": "2026.12",
+  "hash": "0h7/GofYUbLkR2u3aq8uhc5OfAiZtUNZJyPiuXS9HGE=",
   "paths": {
-    "artifacts": ["warm-intro-skill"]
+    "artifacts": ["claude-repair", "warm-intro-skill"],
+    "tools": ["linkedin-recovery"]
   }
 }
