@@ -1,9 +1,10 @@
 {
-  "rev": "refs/tags/v6.2.10",
-  "version": "6.2.10",
-  "hash": "wfLCC/pTILufjhs68o8c13zIChguuQ/oZ0N8eazV5L4=",
+  "rev": "refs/tags/v6.3.0",
+  "version": "6.3.0",
+  "hash": "v5rCQs9oep2uMOKnwvHsInqN6vY3hIkZkUDwngAIbuo=",
   "paths": {
     ".claude/skills": ["add-cog", "python-quality", "release", "security-audit", "tdd", "test-guide", "verify"],
+    "claude_code_core/agent_plugin/skills": ["relay-schedules"],
     "skills": ["relay-thread-manager"]
   }
 }
