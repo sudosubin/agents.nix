@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v1.0.1",
-  "version": "1.0.1",
-  "hash": "eImqKoQLv/SzApt0e8dlDeGRyw3CcAJG/E8csNhH/og=",
+  "rev": "refs/tags/v1.1.0",
+  "version": "1.1.0",
+  "hash": "xcARltCtoCyBKxDASMGEu2h4Th2ZZM1kKTauPdWDq+4=",
   "paths": {
-    "": ["."]
+    "": ["."],
+    "rules": ["community-pack-example", "solady-gotchas", "uniswap-v4-hooks"]
   }
 }
