@@ -1,0 +1,11 @@
+{
+  "rev": "refs/tags/v0.9.224",
+  "version": "0.9.224",
+  "hash": "C9PUlsu5qaGj0VfLL7cLve6R7gG6IM4rqeEopQgqoiA=",
+  "paths": {
+    ".agents/skills": ["golang-code-style", "golang-concurrency", "golang-context", "golang-continuous-integration", "golang-data-structures", "golang-database", "golang-dependency-management", "golang-design-patterns", "golang-error-handling", "golang-lint", "golang-modernize", "golang-naming", "golang-observability", "golang-performance", "golang-safety", "golang-security", "golang-stretchr-testify", "golang-structs-interfaces", "golang-testing", "golang-troubleshooting", "shadcn", "system-prompts", "tool-prompt-optimization"],
+    "examples/plugins/hello/skills": ["hello"],
+    "internal/controlplane/clientcli/skills": ["android-device", "aws", "github", "gitlab", "google-workspace", "hypomnema-coordinator", "lark", "pages", "pdf", "slides", "superset", "treg-research"],
+    "internal/controlplane/modules/listening/listeningmodule/skills": ["social-listening"]
+  }
+}
