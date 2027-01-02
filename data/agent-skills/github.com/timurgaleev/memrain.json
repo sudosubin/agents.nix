@@ -1,9 +1,9 @@
 {
-  "rev": "refs/tags/v0.61.0",
-  "version": "0.61.0",
-  "hash": "WQvLUVvgLBEoiE6YLjce3N7tCoej3o4fB055RJKOx+A=",
+  "rev": "refs/tags/v0.63.0",
+  "version": "0.63.0",
+  "hash": "s8/7P55XQQjzSc5Vc/+tfxMto2bKwM9f3MksqLB6m58=",
   "paths": {
-    "deploy/skills": ["advisor", "archive-crawler", "brain-pdf", "brain-taxonomist", "brain-upgrade", "cold-start", "company-brainify", "concept-synthesis", "context-audit", "conversation-archive", "cron-scheduler", "cross-modal-review", "data-research", "db-repair", "eiirp", "enrich", "frontmatter-guard", "functional-area-resolver", "idea-lineage", "install", "maintain", "mcp-access", "measure-before-you-fix", "migrate", "minion-orchestrator", "perplexity-research", "postgres-adopt", "publish", "remote-mcp", "schema-author", "schema-unify", "setup", "share-audit", "signal-detector", "skill-autobench", "skill-creator", "skill-optimizer", "skillify", "skillpack-check", "skillpack-harvest", "smoke-test", "soul-audit", "strategic-reading", "testing", "two-tier-extraction", "voice-note-ingest", "webhook-transforms"],
+    "deploy/skills": ["advisor", "archive-crawler", "brain-pdf", "brain-taxonomist", "brain-upgrade", "cold-start", "company-brainify", "concept-synthesis", "context-audit", "conversation-archive", "cron-scheduler", "cross-modal-review", "data-research", "db-repair", "eiirp", "enrich", "frontmatter-guard", "functional-area-resolver", "idea-lineage", "install", "maintain", "mcp-access", "measure-before-you-fix", "migrate", "minion-orchestrator", "perplexity-research", "postgres-adopt", "publish", "remote-mcp", "schema-author", "schema-unify", "setup", "share-audit", "signal-detector", "skill-autobench", "skill-creator", "skillify", "skillpack-check", "skillpack-harvest", "smoke-test", "soul-audit", "strategic-reading", "testing", "two-tier-extraction", "voice-note-ingest", "webhook-transforms"],
     "plugins/memrain/skills": ["academic-verify", "article-enrichment", "ask-user", "blog-ingest", "book-mirror", "brain-link-discipline", "brain-ops", "briefing", "bulk-ingestion", "capture", "chat-connectors", "citation-fixer", "citation-graph-ingest", "connect-client", "correction-pipeline", "daily-task-manager", "daily-task-prep", "data-loss-gate", "draft-in-voice", "fact-check", "idea-ingest", "ingest", "ingest-gate", "mail-loops", "media-ingest", "meeting-ingestion", "query", "repo-architecture", "reports", "research-compendium", "resolve-before-asking"]
   }
 }
