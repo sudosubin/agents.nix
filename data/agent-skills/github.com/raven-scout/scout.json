@@ -1,8 +1,9 @@
 {
-  "rev": "refs/tags/v0.19.0",
-  "version": "0.19.0",
-  "hash": "PVTNjkJSswCR6Xb9c8ql92xkuEn2iAsByCW1SdLV4vQ=",
+  "rev": "refs/tags/v0.19.1",
+  "version": "0.19.1",
+  "hash": "FpypMCxuA/CFkH13VZvfaEsw6N9IvPPXOY8Ki3E3HGU=",
   "paths": {
+    "directory-plugin/skills": ["note", "setup"],
     "hosted-plugin/skills": ["scout-ask", "scout-catch-up", "scout-propose"],
     "plugin/engine/tests/eval/scenarios/privacy-canary": ["brain"],
     "plugin/skills": ["scout-briefing", "scout-consolidation", "scout-dream", "scout-research", "scout-respond"]
